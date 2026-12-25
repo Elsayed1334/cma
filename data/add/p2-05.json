@@ -1,0 +1,356 @@
+{
+ "ar": [
+  {
+   "q": "ازدهار باحتمال ٤٠٪ وعائد ٢٥٪، وركود باحتمال ٦٠٪ وعائد ٥٪. ما العائد المتوقع؟",
+   "opts": [
+    "١٣٪",
+    "١٥٪",
+    "١٠٪",
+    "٣٠٪"
+   ],
+   "a": 0,
+   "why": "(٠٫٤ × ٢٥) + (٠٫٦ × ٥) = ١٠ + ٣ = ١٣٪.",
+   "whyopt": [
+    "صحيح: المتوسط المرجّح للاحتمالات.",
+    "خطأ: ١٥٪ متوسط بسيط.",
+    "خطأ: ١٠٪ هو جزء الازدهار.",
+    "خطأ: ٣٠٪ مجموع العوائد."
+   ],
+   "exam": true
+  },
+  {
+   "q": "عائد متوقع ١٢٪ وانحراف معياري ٦٪. ما معامل الاختلاف؟",
+   "opts": [
+    "٥٠٪",
+    "٢٠٠٪",
+    "٦٪",
+    "٧٢٪"
+   ],
+   "a": 0,
+   "why": "٦ ÷ ١٢ = ٥٠٪، أي نصف وحدة مخاطرة لكل وحدة عائد.",
+   "whyopt": [
+    "صحيح: الانحراف ÷ العائد.",
+    "خطأ: ٢٠٠٪ مقلوب النسبة.",
+    "خطأ: ٦٪ هو الانحراف نفسه.",
+    "خطأ: ٧٢٪ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "معدل خالٍ من المخاطرة ٥٪ وعائد السوق ١١٪ وبيتا ١٫٤. ما العائد المطلوب؟",
+   "opts": [
+    "١٣٫٤٪",
+    "١٢٪",
+    "١١٪",
+    "٢٠٫٤٪"
+   ],
+   "a": 0,
+   "why": "٥٪ + ١٫٤ × (١١٪ − ٥٪) = ٥٪ + ٨٫٤٪ = ١٣٫٤٪.",
+   "whyopt": [
+    "صحيح: نموذج تسعير الأصول الرأسمالية.",
+    "خطأ: ١٢٪ أهمل البيتا.",
+    "خطأ: ١١٪ عائد السوق.",
+    "خطأ: ٢٠٫٤٪ جمع خاطئ."
+   ],
+   "exam": true
+  },
+  {
+   "q": "محفظة ٥٠٪ في سهم بيتا ١٫٦ و٥٠٪ في سهم بيتا ٠٫٦. ما بيتا المحفظة؟",
+   "opts": [
+    "١٫١",
+    "٢٫٢",
+    "١٫٠",
+    "٠٫٥"
+   ],
+   "a": 0,
+   "why": "(٠٫٥ × ١٫٦) + (٠٫٥ × ٠٫٦) = ٠٫٨ + ٠٫٣ = ١٫١.",
+   "whyopt": [
+    "صحيح: متوسط مرجّح بالأوزان.",
+    "خطأ: ٢٫٢ مجموع البيتا.",
+    "خطأ: ١٫٠ ليس الناتج.",
+    "خطأ: ٠٫٥ هو الوزن لا البيتا."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أي مخاطرة لا يمكن إزالتها بالتنويع؟",
+   "opts": [
+    "المخاطرة المنتظمة (السوقية)",
+    "المخاطرة غير المنتظمة",
+    "مخاطرة الشركة الخاصة",
+    "مخاطرة المشروع الواحد"
+   ],
+   "a": 0,
+   "why": "المخاطرة المنتظمة تصيب السوق كله فلا يحيّدها التنويع، بخلاف الخاصة.",
+   "whyopt": [
+    "صحيح: تبقى بعد التنويع.",
+    "خطأ: الخاصة تُزال بالتنويع.",
+    "خطأ: الخاصة تُزال بالتنويع.",
+    "خطأ: مشروع واحد مخاطرة خاصة."
+   ]
+  },
+  {
+   "q": "سهم بيتا ١٫٥ ومعدل خالٍ من المخاطرة ٤٪ وعائد السوق ١٠٪. ما العائد المطلوب؟",
+   "opts": [
+    "١٣٪",
+    "١٥٪",
+    "١٠٪",
+    "١٩٪"
+   ],
+   "a": 0,
+   "why": "٤٪ + ١٫٥ × ٦٪ = ١٣٪.",
+   "whyopt": [
+    "صحيح: المعدل الخالي + بيتا × العلاوة.",
+    "خطأ: ١٥٪ لا ينتج عن الحساب.",
+    "خطأ: ١٠٪ عائد السوق.",
+    "خطأ: ١٩٪ جمع خاطئ."
+   ],
+   "exam": true
+  },
+  {
+   "q": "مشروع عائده المتوقع ١١٪ والعائد المطلوب لمخاطرته ١٣٪. القرار:",
+   "opts": [
+    "رفض المشروع لأنه لا يغطي العائد المطلوب لمستوى مخاطرته",
+    "قبول المشروع لأنه موجب",
+    "قبول المشروع لأن الفرق صغير",
+    "تعليق القرار حتى تتغير البيتا"
+   ],
+   "a": 0,
+   "why": "المعيار هو مقارنة العائد المتوقع بالعائد المطلوب لمستوى المخاطرة نفسه، والقبول يهدر قيمة.",
+   "whyopt": [
+    "صحيح: العائد أقل من المطلوب.",
+    "خطأ: الموجب لا يكفي.",
+    "خطأ: صغر الفرق لا يبرر القبول.",
+    "خطأ: القرار واضح."
+   ]
+  },
+  {
+   "q": "لماذا ترفع زيادة الدين تكلفة حقوق الملكية؟",
+   "opts": [
+    "لأن المخاطرة المالية على المساهمين ترتفع فيطلبون عائدًا أعلى",
+    "لأن الفوائد تصبح معفاة",
+    "لأن الدين أرخص دائمًا",
+    "لأن عدد الأسهم يزيد"
+   ],
+   "a": 0,
+   "why": "الرفع المتزايد يزيد تقلب العائد على المساهمين ومخاطرة الإفلاس فيرتفع العائد المطلوب.",
+   "whyopt": [
+    "صحيح: مخاطرة مالية أعلى.",
+    "خطأ: الإعفاء الضريبي للدين لا يفسر هذا.",
+    "خطأ: الدين قد يكون أرخص قبل المخاطرة.",
+    "خطأ: الدين لا يزيد الأسهم."
+   ]
+  },
+  {
+   "q": "ما المقصود بالمعدل الخالي من المخاطرة؟",
+   "opts": [
+    "عائد استثمار بلا مخاطرة تخلف عن السداد، كأذون الخزانة قصيرة الأجل",
+    "عائد متوسط السوق",
+    "عائد أعلى سهم في السوق",
+    "عائد سندات الشركات عالية المخاطرة"
+   ],
+   "a": 0,
+   "why": "المعدل الخالي من المخاطرة هو أساس بناء العائد المطلوب، ويُقرب بأدوات حكومية قصيرة الأجل.",
+   "whyopt": [
+    "صحيح: بلا مخاطرة تخلف.",
+    "خطأ: عائد السوق يشمل مخاطرة.",
+    "خطأ: سهم واحد ليس خاليًا.",
+    "خطأ: سندات الشركات تحمل مخاطرة."
+   ]
+  },
+  {
+   "q": "بيتا ١ تعني أن السهم:",
+   "opts": [
+    "يتحرك بمقدار حركة السوق في المتوسط",
+    "خالٍ من المخاطرة",
+    "أكثر تقلبًا من السوق بالضعف",
+    "يتحرك عكس السوق"
+   ],
+   "a": 0,
+   "why": "بيتا ١ تعني مخاطرة منتظمة مساوية للسوق، وأعلى من ١ أكثر تقلبًا وأقل أكثر استقرارًا.",
+   "whyopt": [
+    "صحيح: مساوٍ للسوق.",
+    "خطأ: الخالي من المخاطرة بيتا صفر.",
+    "خطأ: الضعف بيتا ٢.",
+    "خطأ: العكسي بيتا سالبة."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "A boom has a 40% probability with a 25% return, and a recession 60% with 5%. What is the expected return?",
+   "opts": [
+    "13%",
+    "15%",
+    "10%",
+    "30%"
+   ],
+   "a": 0,
+   "why": "(0.4 x 25) + (0.6 x 5) = 10 + 3 = 13%.",
+   "whyopt": [
+    "Correct: the probability-weighted average.",
+    "Wrong: 15% is a simple average.",
+    "Wrong: 10% is the boom component.",
+    "Wrong: 30% is the sum of the returns."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Expected return is 12% with a standard deviation of 6%. What is the coefficient of variation?",
+   "opts": [
+    "50%",
+    "200%",
+    "6%",
+    "72%"
+   ],
+   "a": 0,
+   "why": "6 / 12 = 50%, half a unit of risk per unit of return.",
+   "whyopt": [
+    "Correct: deviation over return.",
+    "Wrong: 200% is the inverse ratio.",
+    "Wrong: 6% is the deviation itself.",
+    "Wrong: 72% does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "The risk-free rate is 5%, the market return 11% and beta 1.4. What is the required return?",
+   "opts": [
+    "13.4%",
+    "12%",
+    "11%",
+    "20.4%"
+   ],
+   "a": 0,
+   "why": "5% + 1.4 x (11% - 5%) = 5% + 8.4% = 13.4%.",
+   "whyopt": [
+    "Correct: the capital asset pricing model.",
+    "Wrong: 12% ignores beta.",
+    "Wrong: 11% is the market return.",
+    "Wrong: 20.4% comes from a wrong addition."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A portfolio holds 50% in a stock with beta 1.6 and 50% in one with beta 0.6. What is the portfolio beta?",
+   "opts": [
+    "1.1",
+    "2.2",
+    "1.0",
+    "0.5"
+   ],
+   "a": 0,
+   "why": "(0.5 x 1.6) + (0.5 x 0.6) = 0.8 + 0.3 = 1.1.",
+   "whyopt": [
+    "Correct: the weighted average of betas.",
+    "Wrong: 2.2 is the sum of the betas.",
+    "Wrong: 1.0 is not the result.",
+    "Wrong: 0.5 is the weight, not the beta."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Which risk cannot be removed by diversification?",
+   "opts": [
+    "Systematic (market) risk",
+    "Unsystematic risk",
+    "Company-specific risk",
+    "Single-project risk"
+   ],
+   "a": 0,
+   "why": "Systematic risk hits the whole market and is not diversified away, unlike specific risk.",
+   "whyopt": [
+    "Correct: it remains after diversification.",
+    "Wrong: specific risk is diversified away.",
+    "Wrong: specific risk is diversified away.",
+    "Wrong: a single project is specific risk."
+   ]
+  },
+  {
+   "q": "A stock has beta 1.5, the risk-free rate is 4% and the market return 10%. What is the required return?",
+   "opts": [
+    "13%",
+    "15%",
+    "10%",
+    "19%"
+   ],
+   "a": 0,
+   "why": "4% + 1.5 x 6% = 13%.",
+   "whyopt": [
+    "Correct: risk-free plus beta times the premium.",
+    "Wrong: 15% does not come from the calculation.",
+    "Wrong: 10% is the market return.",
+    "Wrong: 19% comes from a wrong addition."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A project has an expected return of 11% and a required return for its risk of 13%. The decision is:",
+   "opts": [
+    "Reject it, because it does not cover the return required for its risk level",
+    "Accept it because the return is positive",
+    "Accept it because the gap is small",
+    "Defer until beta changes"
+   ],
+   "a": 0,
+   "why": "The test is expected return against the required return for that risk level, and accepting would destroy value.",
+   "whyopt": [
+    "Correct: the return is below the requirement.",
+    "Wrong: positive is not enough.",
+    "Wrong: a small gap is no justification.",
+    "Wrong: the decision is clear."
+   ]
+  },
+  {
+   "q": "Why does rising debt raise the cost of equity?",
+   "opts": [
+    "Because financial risk to shareholders rises and they demand a higher return",
+    "Because interest becomes tax exempt",
+    "Because debt is always cheaper",
+    "Because the share count rises"
+   ],
+   "a": 0,
+   "why": "Higher leverage increases the volatility of shareholder returns and bankruptcy risk, so the required return rises.",
+   "whyopt": [
+    "Correct: higher financial risk.",
+    "Wrong: the interest shield does not explain this.",
+    "Wrong: debt can be cheaper before risk.",
+    "Wrong: debt does not add shares."
+   ]
+  },
+  {
+   "q": "What is the risk-free rate?",
+   "opts": [
+    "The return on an investment with no default risk, such as short-term treasury bills",
+    "The average market return",
+    "The return on the market best stock",
+    "The return on high-yield corporate bonds"
+   ],
+   "a": 0,
+   "why": "The risk-free rate anchors the required return and is proxied by short-dated government instruments.",
+   "whyopt": [
+    "Correct: no default risk.",
+    "Wrong: the market return carries risk.",
+    "Wrong: one stock is not risk-free.",
+    "Wrong: corporate bonds carry risk."
+   ]
+  },
+  {
+   "q": "A beta of 1 means the stock:",
+   "opts": [
+    "Moves on average in line with the market",
+    "Is risk-free",
+    "Is twice as volatile as the market",
+    "Moves against the market"
+   ],
+   "a": 0,
+   "why": "A beta of 1 carries market-level systematic risk, above 1 is more volatile and below 1 is steadier.",
+   "whyopt": [
+    "Correct: it matches the market.",
+    "Wrong: risk-free is a beta of zero.",
+    "Wrong: double volatility is a beta of 2.",
+    "Wrong: an inverse move is a negative beta."
+   ]
+  }
+ ]
+}

@@ -1145,6 +1145,180 @@
      "صحيح: أولوية وثبات ووفر ضريبي.",
      "خطأ: الدين يُسدد."
     ]
+   },
+   {
+    "q": "دين ٣٠٪ بتكلفة ٦٪ قبل الضريبة وحقوق ٧٠٪ بعائد ١٣٪ وضريبة ٢٥٪. ما المتوسط المرجح لتكلفة رأس المال؟",
+    "opts": [
+     "١١٫٤٪",
+     "١٠٫٩٪",
+     "١٠٫٤٥٪",
+     "٩٫٥٪"
+    ],
+    "a": 2,
+    "why": "تكلفة الدين بعد الضريبة ٦٪ × ٠٫٧٥ = ٤٫٥٪، والمرجح (٠٫٣ × ٤٫٥) + (٠٫٧ × ١٣) = ١٫٣٥ + ٩٫١ = ١٠٫٤٥٪.",
+    "whyopt": [
+     "خطأ: ١١٫٤٪ أهمل الوفر الضريبي.",
+     "خطأ: ١٠٫٩٪ لا ينتج عن الحساب.",
+     "صحيح: الدين بعد الضريبة والحقوق بأوزانها.",
+     "خطأ: ٩٫٥٪ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "توزيع متوقع ٣٫٠ وسعر ٤٠ ونمو ٤٪. ما تكلفة الحقوق بنموذج النمو؟",
+    "opts": [
+     "٧٫٥٪",
+     "١١٫٥٪",
+     "١٢٪",
+     "١٥٪"
+    ],
+    "a": 1,
+    "why": "(٣٫٠ ÷ ٤٠) + ٤٪ = ٧٫٥٪ + ٤٪ = ١١٫٥٪.",
+    "whyopt": [
+     "خطأ: ٧٫٥٪ أهمل النمو.",
+     "صحيح: عائد التوزيع + النمو.",
+     "خطأ: ١٢٪ لا ينتج عن الحساب.",
+     "خطأ: ١٥٪ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "توزيع متوقع ٢٫٠ وسعر ٥٠ ونمو ٣٪ وتكلفة إصدار ٤٪ من السعر. ما تكلفة الحقوق الجديدة؟",
+    "opts": [
+     "٧٫١٧٪",
+     "٧٪",
+     "١١٪",
+     "٥٪"
+    ],
+    "a": 0,
+    "why": "صافي المتحصل ٥٠ × ٠٫٩٦ = ٤٨، فالتكلفة (٢ ÷ ٤٨) + ٣٪ = ٤٫١٧٪ + ٣٪ = ٧٫١٧٪.",
+    "whyopt": [
+     "صحيح: التوزيع على صافي المتحصل + النمو.",
+     "خطأ: ٧٪ تجاهلت تكلفة الإصدار.",
+     "خطأ: ١١٪ لا تنتج عن الحساب.",
+     "خطأ: ٥٪ لا تنتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "دين بتكلفة ٩٪ وضريبة ٢٥٪. ما التكلفة بعد الضريبة؟",
+    "opts": [
+     "٩٪",
+     "١١٫٢٥٪",
+     "٢٫٢٥٪",
+     "٦٫٧٥٪"
+    ],
+    "a": 3,
+    "why": "٩٪ × (١ − ٠٫٢٥) = ٦٫٧٥٪، لأن الفوائد تخفض الوعاء الضريبي.",
+    "whyopt": [
+     "خطأ: ٩٪ قبل الضريبة.",
+     "خطأ: ١١٫٢٥٪ جمع بدل طرح.",
+     "خطأ: ٢٫٢٥٪ هو الوفر لا التكلفة.",
+     "صحيح: تطبيق الدرع الضريبي."
+    ],
+    "exam": true
+   },
+   {
+    "q": "لماذا تُستخدم الأوزان السوقية لا الدفترية في المتوسط المرجح؟",
+    "opts": [
+     "لأن القيم السوقية تعكس التكلفة الحقيقية للتمويل في اللحظة الحالية",
+     "لأن القيم الدفترية غير متاحة",
+     "لأن السوق لا يتغير",
+     "لأن الدائنين يفضلونها"
+    ],
+    "a": 0,
+    "why": "الهدف تقدير تكلفة جمع التمويل اليوم، والقيم السوقية أقرب إلى ذلك من التاريخية.",
+    "whyopt": [
+     "صحيح: تعكس تكلفة التمويل الحالية.",
+     "خطأ: الدفترية متاحة.",
+     "خطأ: السوق يتغير.",
+     "خطأ: تفضيل الدائنين ليس السبب."
+    ]
+   },
+   {
+    "q": "ما معدل الخصم الصحيح لمشروع في قطاع مختلف المخاطرة عن نشاط الشركة؟",
+    "opts": [
+     "المتوسط المرجح للشركة كما هو",
+     "المعدل الخالي من المخاطرة",
+     "تكلفة الدين فقط",
+     "تكلفة رأس مال مشابهة لمخاطرة المشروع نفسه لا متوسط الشركة"
+    ],
+    "a": 3,
+    "why": "الخصم يجب أن يعكس مخاطرة المشروع، واستخدام متوسط الشركة لقرار مختلف المخاطرة يضلل.",
+    "whyopt": [
+     "خطأ: متوسط الشركة لمخاطرة مختلفة.",
+     "خطأ: الخالي من المخاطرة لا يعكس المخاطرة.",
+     "خطأ: الدين وحده ناقص.",
+     "صحيح: معدل يطابق مخاطرة المشروع."
+    ]
+   },
+   {
+    "q": "ما التكلفة الحدية لرأس المال؟",
+    "opts": [
+     "متوسط التكلفة التاريخية",
+     "تكلفة الدين فقط",
+     "تكلفة الأسهم الممتازة",
+     "تكلفة الحصول على وحدة إضافية من التمويل لتمويل استثمارات جديدة"
+    ],
+    "a": 3,
+    "why": "القرارات الاستثمارية تُقاس بالتكلفة الحدية للتمويل الجديد لا بمتوسط تاريخي.",
+    "whyopt": [
+     "خطأ: التاريخي غير ملائم للقرار.",
+     "خطأ: الدين جزء واحد.",
+     "خطأ: الأسهم الممتازة جزء واحد.",
+     "صحيح: تكلفة التمويل الإضافي."
+    ]
+   },
+   {
+    "q": "هل الأرباح المحتجزة بلا تكلفة؟",
+    "opts": [
+     "نعم، لأنها لا تُوزع",
+     "نعم، لأنها داخلية",
+     "لا، لها تكلفة فرصة تعادل العائد الذي يطلبه المساهمون على استثمارهم",
+     "لها تكلفة الدين فقط"
+    ],
+    "a": 2,
+    "why": "المحتجز ملك للمساهمين وله عائد مطلوب، فتظهر له تكلفة فرصة في المتوسط المرجح.",
+    "whyopt": [
+     "خطأ: عدم التوزيع لا يلغي التكلفة.",
+     "خطأ: المصدر الداخلي ليس مجانيًا.",
+     "صحيح: تكلفة فرصة للمساهمين.",
+     "خطأ: ليست تكلفة دين."
+    ]
+   },
+   {
+    "q": "في أسواق كاملة بلا ضرائب ولا تكاليف إفلاس، ماذا تقول نظرية عدم تأثير سياسة التوزيع؟",
+    "opts": [
+     "أن التوزيع يرفع القيمة دائمًا",
+     "أن التوزيع يخفض القيمة دائمًا",
+     "أن الدين يجب أن يكون صفرًا",
+     "أن قيمة المنشأة لا تتأثر بسياسة التوزيع"
+    ],
+    "a": 3,
+    "why": "في ظروف السوق الكامل تُعد سياسة التوزيع محايدة لأن المساهم يستطيع تكوين توزيعه بنفسه.",
+    "whyopt": [
+     "خطأ: لا أثر دائمًا.",
+     "خطأ: لا خفض دائم.",
+     "خطأ: النظرية لا تفرض ذلك.",
+     "صحيح: الحياد في السوق الكامل."
+    ]
+   },
+   {
+    "q": "ماذا يحدث لتكلفة الدين وتكلفة الحقوق عند تجاوز الحد الأمثل للدين؟",
+    "opts": [
+     "تنخفض الاثنتان",
+     "ترتفع الحقوق فقط",
+     "ترتفع الاثنتان بسبب مخاطرة الإفلاس المتزايدة",
+     "تنخفض الحقوق فقط"
+    ],
+    "a": 2,
+    "why": "بعد حد معين يزيد خطر الإفلاس فيطلب الدائنون والمساهمون عائدًا أعلى، فيرتفع المتوسط المرجح.",
+    "whyopt": [
+     "خطأ: لا انخفاض.",
+     "خطأ: الدين يرتفع أيضًا.",
+     "صحيح: مخاطرة إفلاس أعلى.",
+     "خطأ: الحقوق ترتفع."
+    ]
    }
   ],
   "essay": [
@@ -1561,6 +1735,180 @@
      "Wrong: shareholders do demand a return.",
      "Correct: priority, fixity and the tax shield.",
      "Wrong: debt is repaid."
+    ]
+   },
+   {
+    "q": "Debt is 30% at a 6% pre-tax cost, equity 70% at 13%, and the tax rate is 25%. What is the weighted average cost of capital?",
+    "opts": [
+     "11.4%",
+     "10.9%",
+     "10.45%",
+     "9.5%"
+    ],
+    "a": 2,
+    "why": "After-tax debt is 6% x 0.75 = 4.5%, so (0.3 x 4.5) + (0.7 x 13) = 1.35 + 9.1 = 10.45%.",
+    "whyopt": [
+     "Wrong: 11.4% ignores the tax shield.",
+     "Wrong: 10.9% does not come from the calculation.",
+     "Correct: after-tax debt and equity at their weights.",
+     "Wrong: 9.5% does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The expected dividend is 3.0, the price 40 and growth 4%. What is the cost of equity under the growth model?",
+    "opts": [
+     "7.5%",
+     "11.5%",
+     "12%",
+     "15%"
+    ],
+    "a": 1,
+    "why": "(3.0 / 40) + 4% = 7.5% + 4% = 11.5%.",
+    "whyopt": [
+     "Wrong: 7.5% omits growth.",
+     "Correct: dividend yield plus growth.",
+     "Wrong: 12% does not come from the calculation.",
+     "Wrong: 15% does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The expected dividend is 2.0, the price 50, growth 3% and flotation cost 4% of price. What is the cost of new equity?",
+    "opts": [
+     "7.17%",
+     "7%",
+     "11%",
+     "5%"
+    ],
+    "a": 0,
+    "why": "Net proceeds are 50 x 0.96 = 48, so (2 / 48) + 3% = 4.17% + 3% = 7.17%.",
+    "whyopt": [
+     "Correct: dividend over net proceeds plus growth.",
+     "Wrong: 7% ignores flotation cost.",
+     "Wrong: 11% does not come from the calculation.",
+     "Wrong: 5% does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Debt costs 9% with a 25% tax rate. What is the after-tax cost?",
+    "opts": [
+     "9%",
+     "11.25%",
+     "2.25%",
+     "6.75%"
+    ],
+    "a": 3,
+    "why": "9% x (1 - 0.25) = 6.75%, because interest reduces the taxable base.",
+    "whyopt": [
+     "Wrong: 9% is the pre-tax cost.",
+     "Wrong: 11.25% adds instead of subtracting.",
+     "Wrong: 2.25% is the shield, not the cost.",
+     "Correct: applying the tax shield."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Why use market weights rather than book weights in the WACC?",
+    "opts": [
+     "Because market values reflect the real current cost of financing",
+     "Because book values are unavailable",
+     "Because the market never changes",
+     "Because lenders prefer them"
+    ],
+    "a": 0,
+    "why": "The aim is the cost of raising finance today, and market values are closer to that than historical book values.",
+    "whyopt": [
+     "Correct: they reflect the current financing cost.",
+     "Wrong: book values are available.",
+     "Wrong: the market changes.",
+     "Wrong: lender preference is not the reason."
+    ]
+   },
+   {
+    "q": "What is the right discount rate for a project with risk different from the company average?",
+    "opts": [
+     "The company WACC unchanged",
+     "The risk-free rate",
+     "The cost of debt only",
+     "A cost of capital matching the project risk rather than the company average"
+    ],
+    "a": 3,
+    "why": "The discount rate must reflect the project risk, and the company average misleads for a different-risk decision.",
+    "whyopt": [
+     "Wrong: the average is for average risk.",
+     "Wrong: the risk-free rate ignores risk.",
+     "Wrong: debt alone is incomplete.",
+     "Correct: a rate matched to project risk."
+    ]
+   },
+   {
+    "q": "What is the marginal cost of capital?",
+    "opts": [
+     "The historical average cost",
+     "The cost of debt only",
+     "The cost of preference shares",
+     "The cost of raising one more unit of finance for new investment"
+    ],
+    "a": 3,
+    "why": "Investment decisions are tested against the marginal cost of new finance, not a historical average.",
+    "whyopt": [
+     "Wrong: historical cost is not decision relevant.",
+     "Wrong: debt is one component.",
+     "Wrong: preference shares are one component.",
+     "Correct: the cost of incremental finance."
+    ]
+   },
+   {
+    "q": "Are retained earnings cost free?",
+    "opts": [
+     "Yes, because they are not distributed",
+     "Yes, because they are internal",
+     "No, they carry an opportunity cost equal to the return shareholders require",
+     "They cost only the debt rate"
+    ],
+    "a": 2,
+    "why": "Retained earnings belong to shareholders and carry a required return, so they have an opportunity cost in the WACC.",
+    "whyopt": [
+     "Wrong: not distributing does not remove the cost.",
+     "Wrong: an internal source is not free.",
+     "Correct: an opportunity cost to shareholders.",
+     "Wrong: it is not the debt rate."
+    ]
+   },
+   {
+    "q": "In perfect markets with no taxes or bankruptcy costs, what does dividend irrelevance say?",
+    "opts": [
+     "Dividends always raise value",
+     "Dividends always lower value",
+     "Debt must be zero",
+     "Firm value is unaffected by dividend policy"
+    ],
+    "a": 3,
+    "why": "In perfect markets dividend policy is neutral because shareholders can create their own income.",
+    "whyopt": [
+     "Wrong: there is no certain effect.",
+     "Wrong: no certain reduction.",
+     "Wrong: the theory does not require that.",
+     "Correct: neutrality in a perfect market."
+    ]
+   },
+   {
+    "q": "What happens to the cost of debt and equity beyond the optimal debt level?",
+    "opts": [
+     "Both fall",
+     "Only equity rises",
+     "Both rise because bankruptcy risk increases",
+     "Only equity falls"
+    ],
+    "a": 2,
+    "why": "Past a certain level, bankruptcy risk grows so both lenders and shareholders demand more, pushing the WACC up.",
+    "whyopt": [
+     "Wrong: neither falls.",
+     "Wrong: debt rises too.",
+     "Correct: higher bankruptcy risk.",
+     "Wrong: equity rises."
     ]
    }
   ],
