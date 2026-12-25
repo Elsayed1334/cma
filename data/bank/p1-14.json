@@ -1,0 +1,686 @@
+{
+ "ar": [
+  {
+   "q": "أي أساس توزيع أنسب لتكاليف الصيانة؟",
+   "opts": [
+    "ساعات عمل الآلات",
+    "عدد الموظفين",
+    "قيمة المواد",
+    "سعر البيع"
+   ],
+   "a": 0,
+   "why": "الأساس يجب أن يعكس سبب التكلفة، وتكلفة الصيانة تُسبَّب باستخدام الآلات.",
+   "whyopt": [
+    "صحيح: ساعات الآلات تعكس السبب.",
+    "خطأ: عدد الموظفين يخص نشاطًا آخر.",
+    "خطأ: المواد لا تسبب الصيانة.",
+    "خطأ: السعر ليس أساس توزيع تكلفة."
+   ]
+  },
+  {
+   "q": "تكاليف غير مباشرة ٣٠٠٬٠٠٠ وساعات عمل مباشر ١٠٬٠٠٠. ما معدل التحميل للساعة؟",
+   "opts": [
+    "٣٠",
+    "١٠",
+    "٣٠٠",
+    "٣٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٣٠٠٬٠٠٠ ÷ ١٠٬٠٠٠ = ٣٠ للساعة.",
+   "whyopt": [
+    "صحيح: التكاليف ÷ الساعات.",
+    "خطأ: ١٠ لا ينتج عن القسمة.",
+    "خطأ: ٣٠٠ ليس المعدل.",
+    "خطأ: ٣٬٠٠٠ لا ينتج عن الحساب."
+   ]
+  },
+  {
+   "q": "المعدل الموحد على مستوى المصنع يكون مضللًا عندما:",
+   "opts": [
+    "تختلف المنتجات في استهلاكها للأقسام اختلافًا كبيرًا",
+    "يكون المنتج واحدًا",
+    "تتساوى الأقسام في الاستهلاك",
+    "تكون التكاليف مباشرة"
+   ],
+   "a": 0,
+   "why": "المعدل الواحد يفترض تجانس الاستهلاك، ويشوّه التكلفة عند اختلافه.",
+   "whyopt": [
+    "صحيح: اختلاف استهلاك الأقسام.",
+    "خطأ: المنتج الواحد لا يُظهر التحيّز.",
+    "خطأ: التساوي لا يسبب تحيزًا.",
+    "خطأ: التكاليف المباشرة لا تُوزع."
+   ]
+  },
+  {
+   "q": "المعدل المزدوج (Dual rate) يفصل بين:",
+   "opts": [
+    "عنصر ثابت ومتغير في معدل التحميل",
+    "تكاليف المواد والعمل",
+    "الإيراد والتكلفة",
+    "الأقسام الإنتاجية والخدمية"
+   ],
+   "a": 0,
+   "why": "المعدل المزدوج يعطي معدلًا للجزء الثابت (على الطاقة) ومعدلًا للجزء المتغير (على الاستخدام الفعلي).",
+   "whyopt": [
+    "صحيح: فصل الثابت والمتغير.",
+    "خطأ: لا علاقة بالمواد والعمل.",
+    "خطأ: لا يفصل الإيراد.",
+    "خطأ: توزيع الأقسام الخدمية موضوع آخر."
+   ]
+  },
+  {
+   "q": "في طريقة التوزيع المباشر لتكاليف الأقسام الخدمية:",
+   "opts": [
+    "تُوزع تكاليف كل قسم خدمي على الأقسام الإنتاجية فقط",
+    "تُوزع على كل الأقسام بما فيها الخدمية",
+    "تُهمل تمامًا",
+    "تُوزع بالتساوي"
+   ],
+   "a": 0,
+   "why": "الطريقة المباشرة تتجاهل الخدمات المتبادلة بين الأقسام الخدمية وتوزع على الإنتاجية فقط.",
+   "whyopt": [
+    "صحيح: على الإنتاجية فقط.",
+    "خطأ: هذا التوزيع التبادلي.",
+    "خطأ: لا تُهمل.",
+    "خطأ: التوزيع بالتساوي ليس شرطًا."
+   ]
+  },
+  {
+   "q": "طريقة التوزيع التنازلي (Step-down) تختلف عن المباشر في أنها:",
+   "opts": [
+    "تعترف بالخدمات المتبادلة في اتجاه واحد",
+    "تتجاهل الأقسام الخدمية",
+    "توزع بالتساوي",
+    "تستخدم سعر السوق"
+   ],
+   "a": 0,
+   "why": "التنازلي يرتب الأقسام الخدمية ويوزع خدماتها على ما يليها، فيعترف ببعض التبادل جزئيًا.",
+   "whyopt": [
+    "صحيح: اعتراف جزئي بالتبادل.",
+    "خطأ: لا تتجاهلها.",
+    "خطأ: ليس توزيعًا متساويًا.",
+    "خطأ: لا تستخدم سعر السوق."
+   ]
+  },
+  {
+   "q": "الطريقة التبادلية (Reciprocal) تختلف عن التنازلي في أنها:",
+   "opts": [
+    "تعترف بالخدمات المتبادلة بين الأقسام الخدمية كاملة",
+    "أبسط في الحساب",
+    "تتجاهل التبادل",
+    "توزع على الأقسام الإنتاجية فقط"
+   ],
+   "a": 0,
+   "why": "التبادلية تحل معادلات التبادل الكامل بين الخدمية، وهي الأدق والأكثر تعقيدًا.",
+   "whyopt": [
+    "صحيح: تبادل كامل.",
+    "خطأ: هي الأعقد.",
+    "خطأ: لا تتجاهل التبادل.",
+    "خطأ: تشمل الخدمية أيضًا."
+   ]
+  },
+  {
+   "q": "قسم خدمي تكاليفه ٨٠٬٠٠٠ ويخدم قسمين إنتاجيين بنسبة ٦٠٪ و٤٠٪. نصيب القسم الأول:",
+   "opts": [
+    "٤٨٬٠٠٠",
+    "٣٢٬٠٠٠",
+    "٨٠٬٠٠٠",
+    "٤٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٨٠٬٠٠٠ × ٦٠٪ = ٤٨٬٠٠٠.",
+   "whyopt": [
+    "صحيح: النسبة × إجمالي التكلفة.",
+    "خطأ: ٣٢٬٠٠٠ نصيب الثاني.",
+    "خطأ: ٨٠٬٠٠٠ الإجمالي.",
+    "خطأ: ٤٠٬٠٠٠ النسبة لا المبلغ."
+   ]
+  },
+  {
+   "q": "تكاليف غير مباشرة ٢٤٠٬٠٠٠ والطاقة العادية ٨٬٠٠٠ ساعة. ما المعدل الثابت للساعة؟",
+   "opts": [
+    "٣٠",
+    "٢٠",
+    "٨",
+    "٢٤٠"
+   ],
+   "a": 0,
+   "why": "٢٤٠٬٠٠٠ ÷ ٨٬٠٠٠ = ٣٠ للساعة.",
+   "whyopt": [
+    "صحيح: القسمة على الطاقة العادية.",
+    "خطأ: ٢٠ لا ينتج عن القسمة.",
+    "خطأ: ٨ هي الطاقة بالآلاف.",
+    "خطأ: ٢٤٠ ليست المعدل."
+   ]
+  },
+  {
+   "q": "استخدام الطاقة العادية في حساب المعدل الثابت يهدف إلى:",
+   "opts": [
+    "تجنب تحميل تقلبات الحجم على تكلفة الوحدة",
+    "زيادة الأرباح",
+    "تقليل التكاليف الفعلية",
+    "إلغاء الحاجة للتسوية"
+   ],
+   "a": 0,
+   "why": "الطاقة العادية تعطي معدلًا مستقرًا، وتُعزل فروق الحجم في انحراف منفصل.",
+   "whyopt": [
+    "صحيح: استقرار المعدل وعزل أثر الحجم.",
+    "خطأ: ليس هدفه زيادة الأرباح.",
+    "خطأ: لا يقلل الفعلي.",
+    "خطأ: التسوية تبقى."
+   ]
+  },
+  {
+   "q": "أي مما يلي يعد قسمًا خدميًا؟",
+   "opts": [
+    "إدارة الصيانة",
+    "خط التجميع",
+    "خط التغليف",
+    "قسم الدهان"
+   ],
+   "a": 0,
+   "why": "الأقسام الخدمية تخدم الإنتاج ولا تنتج منتجًا نهائيًا مباشرة.",
+   "whyopt": [
+    "صحيح: خدمة لا إنتاج مباشر.",
+    "خطأ: التجميع إنتاجي.",
+    "خطأ: التغليف إنتاجي.",
+    "خطأ: الدهان إنتاجي."
+   ]
+  },
+  {
+   "q": "تكلفة غير مباشرة إجمالية ٥٠٠٬٠٠٠، وساعات آلات ٢٠٬٠٠٠، وساعات عمل ١٠٬٠٠٠. لو استُخدمت ساعات العمل أساسًا فالمعدل:",
+   "opts": [
+    "٥٠",
+    "٢٥",
+    "٢٠",
+    "٥٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٥٠٠٬٠٠٠ ÷ ١٠٬٠٠٠ = ٥٠ للساعة.",
+   "whyopt": [
+    "صحيح: القسمة على الساعات المختارة.",
+    "خطأ: ٢٥ ينتج عن استخدام ساعات الآلات.",
+    "خطأ: ٢٠ لا ينتج عن الحساب.",
+    "خطأ: ٥٬٠٠٠ ليس معدلًا."
+   ]
+  },
+  {
+   "q": "اختيار أساس التوزيع يجب أن يستند إلى:",
+   "opts": [
+    "علاقة سببية بين التكلفة والأساس",
+    "سهولة الحساب فقط",
+    "رأي الإدارة",
+    "تساوي الأنصبة"
+   ],
+   "a": 0,
+   "why": "الأساس الجيد يعكس سبب التكلفة فينتج توزيعًا عادلًا ومفيدًا للقرار.",
+   "whyopt": [
+    "صحيح: علاقة سببية.",
+    "خطأ: السهولة وحدها غير كافية.",
+    "خطأ: الرأي ليس معيارًا.",
+    "خطأ: التساوي يخالف السببية."
+   ]
+  },
+  {
+   "q": "إذا كانت التكاليف الفعلية ٢٦٠٬٠٠٠ والمحمّلة ٢٤٠٬٠٠٠، فالمبلغ غير المحمّل:",
+   "opts": [
+    "٢٠٬٠٠٠ ناقص يُضاف للتكلفة",
+    "٢٠٬٠٠٠ زائد يُخفض التكلفة",
+    "صفر",
+    "٥٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "الفعلي أكبر من المحمّل، فالنقص ٢٠٬٠٠٠ يُضاف إلى تكلفة المبيعات.",
+   "whyopt": [
+    "صحيح: نقص يُضاف.",
+    "خطأ: الزيادة تكون عند المحمّل أكبر.",
+    "خطأ: الفرق موجود.",
+    "خطأ: ٥٠٠٬٠٠٠ هو المجموع."
+   ]
+  },
+  {
+   "q": "التوزيع بالتساوي على الأقسام يُعاب بأنه:",
+   "opts": [
+    "لا يعكس استهلاك الخدمات فعليًا",
+    "يحتاج بيانات كثيرة",
+    "معقد الحساب",
+    "غير مسموح محاسبيًا"
+   ],
+   "a": 0,
+   "why": "التساوي يفترض استهلاكًا متساويًا وهو نادر، فيشوّه التكلفة.",
+   "whyopt": [
+    "صحيح: لا يعكس الاستهلاك.",
+    "خطأ: يحتاج بيانات قليلة.",
+    "خطأ: بسيط لا معقد.",
+    "خطأ: مسموح لكنه غير دقيق."
+   ]
+  },
+  {
+   "q": "قسم إنتاجي استهلك ٣٬٠٠٠ ساعة بمعدل ٢٥، والتكاليف الفعلية للقسم ٧٠٬٠٠٠. التحميل الزائد أو الناقص:",
+   "opts": [
+    "زائد ٥٬٠٠٠",
+    "ناقص ٥٬٠٠٠",
+    "زائد ٧٠٬٠٠٠",
+    "لا فرق"
+   ],
+   "a": 0,
+   "why": "المحمّل = ٣٬٠٠٠ × ٢٥ = ٧٥٬٠٠٠، والفعلي ٧٠٬٠٠٠، فزائد ٥٬٠٠٠.",
+   "whyopt": [
+    "صحيح: المحمّل أعلى من الفعلي.",
+    "خطأ: الناقص عكس ذلك.",
+    "خطأ: ٧٠٬٠٠٠ هو الفعلي.",
+    "خطأ: الفرق ٥٬٠٠٠."
+   ]
+  },
+  {
+   "q": "لماذا تُوزع تكاليف الأقسام الخدمية على الإنتاجية؟",
+   "opts": [
+    "لحساب تكلفة المنتج كاملة وتقييم المخزون",
+    "لزيادة الإيراد",
+    "لتحديد سعر السهم",
+    "لحساب الضريبة"
+   ],
+   "a": 0,
+   "why": "تكلفة المنتج النهائي يجب أن تشمل كل تكاليف المنشأة الصناعية، ومنها الخدمية.",
+   "whyopt": [
+    "صحيح: تكلفة كاملة وتقييم مخزون.",
+    "خطأ: لا يزيد الإيراد.",
+    "خطأ: لا يحدد سعر السهم.",
+    "خطأ: لا يحسب الضريبة."
+   ]
+  },
+  {
+   "q": "معدل تحميل ١٥ للساعة، وساعات فعلية ٤٬٠٠٠، وساعات معيارية ٣٬٨٠٠. التكاليف المحمّلة:",
+   "opts": [
+    "٦٠٬٠٠٠",
+    "٥٧٬٠٠٠",
+    "٣٬٠٠٠",
+    "٧٥٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٤٬٠٠٠ × ١٥ = ٦٠٬٠٠٠، والتحميل على الساعات الفعلية في نظام التكلفة العادية.",
+   "whyopt": [
+    "صحيح: الساعات الفعلية × المعدل.",
+    "خطأ: ٥٧٬٠٠٠ يستخدم الساعات المعيارية.",
+    "خطأ: ٣٬٠٠٠ فرق الساعات.",
+    "خطأ: ٧٥٬٠٠٠ رقم مختلف."
+   ]
+  },
+  {
+   "q": "أي مما يلي يجعل توزيع التكاليف غير المباشرة أكثر دقة؟",
+   "opts": [
+    "تقسيم المصنع إلى مراكز تكلفة بمعدلات منفصلة",
+    "معدل واحد لكل المصنع",
+    "التوزيع بالتساوي",
+    "إهمال الأقسام الخدمية"
+   ],
+   "a": 0,
+   "why": "مراكز التكلفة المتعددة تعكس اختلاف استهلاك المنتجات لكل مركز.",
+   "whyopt": [
+    "صحيح: معدلات متعددة أدق.",
+    "خطأ: المعدل الواحد أقل دقة.",
+    "خطأ: التساوي يشوه.",
+    "خطأ: إهمال الخدمية ينقص التكلفة."
+   ]
+  },
+  {
+   "q": "تكاليف قسم خدمي ١٢٠٬٠٠٠ يخدم قسمين بنسبة ٧٠٪ و٣٠٪، وخدمة قسم خدمي آخر ١٠٪. في طريقة التوزيع المباشر:",
+   "opts": [
+    "يُوزع ١٢٠٬٠٠٠ كاملًا على القسمين الإنتاجيين بنسبة ٧٠٪ و٣٠٪",
+    "يُوزع ٩٠٪ فقط",
+    "يُوزع بالتساوي",
+    "لا يُوزع"
+   ],
+   "a": 0,
+   "why": "المباشر يتجاهل الخدمات المتبادلة فيوزع الكل على الإنتاجية بحسب نسبتها.",
+   "whyopt": [
+    "صحيح: تجاهل التبادل وتوزيع الكل.",
+    "خطأ: لا استبعاد للـ١٠٪ في المباشر.",
+    "خطأ: ليس تساويًا.",
+    "خطأ: يُوزع كاملًا."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Which allocation base best suits maintenance cost?",
+   "opts": [
+    "Machine hours",
+    "Headcount",
+    "Material value",
+    "Selling price"
+   ],
+   "a": 0,
+   "why": "The base should reflect the cause of cost, and machine usage drives maintenance.",
+   "whyopt": [
+    "Correct: machine hours reflect the cause.",
+    "Wrong: headcount belongs to another activity.",
+    "Wrong: materials do not drive maintenance.",
+    "Wrong: price is not a cost allocation base."
+   ]
+  },
+  {
+   "q": "Overhead is 300,000 with 10,000 direct labour hours. Application rate per hour?",
+   "opts": [
+    "30",
+    "10",
+    "300",
+    "3,000"
+   ],
+   "a": 0,
+   "why": "300,000 ÷ 10,000 = 30 per hour.",
+   "whyopt": [
+    "Correct: overhead over hours.",
+    "Wrong: 10 does not follow.",
+    "Wrong: 300 is not the rate.",
+    "Wrong: 3,000 does not follow."
+   ]
+  },
+  {
+   "q": "A plantwide rate is misleading when:",
+   "opts": [
+    "Products consume departments very differently",
+    "There is one product",
+    "Departments consume equally",
+    "Costs are all direct"
+   ],
+   "a": 0,
+   "why": "A single rate assumes uniform consumption and distorts cost when it differs.",
+   "whyopt": [
+    "Correct: differing departmental consumption.",
+    "Wrong: one product does not reveal the bias.",
+    "Wrong: equality creates no distortion.",
+    "Wrong: direct costs are not allocated."
+   ]
+  },
+  {
+   "q": "A dual rate separates:",
+   "opts": [
+    "The fixed and variable elements of the application rate",
+    "Material and labour",
+    "Revenue and cost",
+    "Production and service departments"
+   ],
+   "a": 0,
+   "why": "Dual rates apply a fixed component on capacity and a variable component on actual usage.",
+   "whyopt": [
+    "Correct: fixed and variable split.",
+    "Wrong: unrelated to material and labour.",
+    "Wrong: it does not split revenue.",
+    "Wrong: service department allocation is separate."
+   ]
+  },
+  {
+   "q": "Under the direct method of allocating service department costs:",
+   "opts": [
+    "Each service department cost goes to production departments only",
+    "Costs go to all departments including service",
+    "Costs are ignored",
+    "Costs are allocated equally"
+   ],
+   "a": 0,
+   "why": "The direct method ignores reciprocal service between service departments and allocates to production only.",
+   "whyopt": [
+    "Correct: production departments only.",
+    "Wrong: that is reciprocal allocation.",
+    "Wrong: costs are not ignored.",
+    "Wrong: equal allocation is not required."
+   ]
+  },
+  {
+   "q": "The step-down method differs from the direct method because it:",
+   "opts": [
+    "Recognises reciprocal services in one direction",
+    "Ignores service departments",
+    "Allocates equally",
+    "Uses market price"
+   ],
+   "a": 0,
+   "why": "Step-down orders service departments and allocates each to those below it, capturing partial reciprocity.",
+   "whyopt": [
+    "Correct: partial recognition of reciprocity.",
+    "Wrong: it does not ignore them.",
+    "Wrong: it is not equal allocation.",
+    "Wrong: market price is irrelevant."
+   ]
+  },
+  {
+   "q": "The reciprocal method differs from step-down because it:",
+   "opts": [
+    "Fully recognises services exchanged among service departments",
+    "Is simpler to compute",
+    "Ignores reciprocity",
+    "Allocates to production only"
+   ],
+   "a": 0,
+   "why": "The reciprocal method solves the full set of exchanges and is the most accurate and complex.",
+   "whyopt": [
+    "Correct: full reciprocity.",
+    "Wrong: it is the most complex.",
+    "Wrong: it does not ignore reciprocity.",
+    "Wrong: it includes service departments."
+   ]
+  },
+  {
+   "q": "A service department costs 80,000 and serves two production departments 60% and 40%. First department share?",
+   "opts": [
+    "48,000",
+    "32,000",
+    "80,000",
+    "40,000"
+   ],
+   "a": 0,
+   "why": "80,000 × 60% = 48,000.",
+   "whyopt": [
+    "Correct: share times total cost.",
+    "Wrong: 32,000 is the second department.",
+    "Wrong: 80,000 is the total.",
+    "Wrong: 40,000 is the percentage, not the amount."
+   ]
+  },
+  {
+   "q": "Overhead is 240,000 with normal capacity of 8,000 hours. Fixed rate per hour?",
+   "opts": [
+    "30",
+    "20",
+    "8",
+    "240"
+   ],
+   "a": 0,
+   "why": "240,000 ÷ 8,000 = 30 per hour.",
+   "whyopt": [
+    "Correct: divided by normal capacity.",
+    "Wrong: 20 does not follow.",
+    "Wrong: 8 is the capacity in thousands.",
+    "Wrong: 240 is not the rate."
+   ]
+  },
+  {
+   "q": "Using normal capacity for the fixed rate aims to:",
+   "opts": [
+    "Avoid charging volume fluctuations to unit cost",
+    "Increase profit",
+    "Reduce actual costs",
+    "Remove the need for adjustments"
+   ],
+   "a": 0,
+   "why": "Normal capacity gives a stable rate and isolates volume effects in a separate variance.",
+   "whyopt": [
+    "Correct: stable rate and isolated volume effect.",
+    "Wrong: raising profit is not the aim.",
+    "Wrong: it does not reduce actual cost.",
+    "Wrong: adjustments remain."
+   ]
+  },
+  {
+   "q": "Which is a service department?",
+   "opts": [
+    "Maintenance",
+    "An assembly line",
+    "A packing line",
+    "The painting department"
+   ],
+   "a": 0,
+   "why": "Service departments support production without making the final product directly.",
+   "whyopt": [
+    "Correct: a support function.",
+    "Wrong: assembly is production.",
+    "Wrong: packing is production.",
+    "Wrong: painting is production."
+   ]
+  },
+  {
+   "q": "Overhead is 500,000 with 20,000 machine hours and 10,000 labour hours. Using labour hours, the rate is:",
+   "opts": [
+    "50",
+    "25",
+    "20",
+    "5,000"
+   ],
+   "a": 0,
+   "why": "500,000 ÷ 10,000 = 50 per labour hour.",
+   "whyopt": [
+    "Correct: divided by the chosen hours.",
+    "Wrong: 25 uses machine hours.",
+    "Wrong: 20 does not follow.",
+    "Wrong: 5,000 is not a rate."
+   ]
+  },
+  {
+   "q": "Choosing an allocation base should rest on:",
+   "opts": [
+    "A causal relationship between cost and base",
+    "Ease of computation only",
+    "Management preference",
+    "Equal shares"
+   ],
+   "a": 0,
+   "why": "A good base reflects the cause of cost, giving a fair and decision-useful allocation.",
+   "whyopt": [
+    "Correct: a causal relationship.",
+    "Wrong: ease alone is insufficient.",
+    "Wrong: preference is not a criterion.",
+    "Wrong: equal shares contradict causality."
+   ]
+  },
+  {
+   "q": "Actual overhead is 260,000 and applied is 240,000. The unapplied amount is:",
+   "opts": [
+    "20,000 under-applied, added to cost",
+    "20,000 over-applied, reducing cost",
+    "Zero",
+    "500,000"
+   ],
+   "a": 0,
+   "why": "Actual exceeds applied, so the 20,000 shortfall is added to cost of sales.",
+   "whyopt": [
+    "Correct: a shortfall is added.",
+    "Wrong: over-application is when applied exceeds actual.",
+    "Wrong: a difference exists.",
+    "Wrong: 500,000 is the sum."
+   ]
+  },
+  {
+   "q": "Equal allocation across departments is criticised because it:",
+   "opts": [
+    "Does not reflect actual service consumption",
+    "Needs a lot of data",
+    "Is complex to compute",
+    "Is not permitted"
+   ],
+   "a": 0,
+   "why": "Equal allocation assumes equal consumption, which is rare, so cost is distorted.",
+   "whyopt": [
+    "Correct: it ignores actual consumption.",
+    "Wrong: it needs little data.",
+    "Wrong: it is simple.",
+    "Wrong: it is permitted but imprecise."
+   ]
+  },
+  {
+   "q": "A production department uses 3,000 hours at a rate of 25 and actual cost of 70,000. Over- or under-applied?",
+   "opts": [
+    "5,000 over-applied",
+    "5,000 under-applied",
+    "70,000 over-applied",
+    "No difference"
+   ],
+   "a": 0,
+   "why": "Applied = 3,000 × 25 = 75,000 against 70,000 actual, so 5,000 over-applied.",
+   "whyopt": [
+    "Correct: applied above actual.",
+    "Wrong: under-applied is the opposite.",
+    "Wrong: 70,000 is the actual cost.",
+    "Wrong: the difference is 5,000."
+   ]
+  },
+  {
+   "q": "Why are service department costs allocated to production departments?",
+   "opts": [
+    "To obtain full product cost and value inventory",
+    "To raise revenue",
+    "To set the share price",
+    "To compute tax"
+   ],
+   "a": 0,
+   "why": "The final product cost must include all manufacturing costs, service departments included.",
+   "whyopt": [
+    "Correct: full cost and inventory valuation.",
+    "Wrong: it does not raise revenue.",
+    "Wrong: it does not set the share price.",
+    "Wrong: it does not compute tax."
+   ]
+  },
+  {
+   "q": "Rate is 15 per hour, actual hours 4,000 and standard hours 3,800. Overhead applied?",
+   "opts": [
+    "60,000",
+    "57,000",
+    "3,000",
+    "75,000"
+   ],
+   "a": 0,
+   "why": "4,000 × 15 = 60,000; normal costing applies on actual hours.",
+   "whyopt": [
+    "Correct: actual hours times the rate.",
+    "Wrong: 57,000 uses standard hours.",
+    "Wrong: 3,000 is the hours difference.",
+    "Wrong: 75,000 is a different figure."
+   ]
+  },
+  {
+   "q": "Which makes overhead allocation more accurate?",
+   "opts": [
+    "Splitting the plant into cost centres with separate rates",
+    "One plantwide rate",
+    "Equal allocation",
+    "Ignoring service departments"
+   ],
+   "a": 0,
+   "why": "Multiple cost centres reflect how products consume each centre differently.",
+   "whyopt": [
+    "Correct: multiple rates are more accurate.",
+    "Wrong: a single rate is less accurate.",
+    "Wrong: equal allocation distorts.",
+    "Wrong: ignoring service departments understates cost."
+   ]
+  },
+  {
+   "q": "A service department costs 120,000 and serves two production departments 70% and 30%, with 10% to another service department. Under the direct method:",
+   "opts": [
+    "The full 120,000 is allocated to the two production departments at 70% and 30%",
+    "Only 90% is allocated",
+    "It is allocated equally",
+    "It is not allocated"
+   ],
+   "a": 0,
+   "why": "The direct method ignores reciprocal service and allocates the whole cost to production in their relative shares.",
+   "whyopt": [
+    "Correct: ignoring reciprocity and allocating all.",
+    "Wrong: the 10% is not excluded under the direct method.",
+    "Wrong: it is not equal.",
+    "Wrong: it is fully allocated."
+   ]
+  }
+ ]
+}
