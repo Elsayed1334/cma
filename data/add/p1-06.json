@@ -1,0 +1,352 @@
+{
+ "ar": [
+  {
+   "q": "الموازنة المرنة عند ١١٬٠٠٠ وحدة: تكلفة ثابتة ٤٠٬٠٠٠ ومتغيرة ٦ للوحدة، والفعلي ١١٢٬٠٠٠. ما انحراف الإنفاق؟",
+   "opts": [
+    "٦٬٠٠٠ غير ملائم",
+    "٦٬٠٠٠ ملائم",
+    "١٢٬٠٠٠ غير ملائم",
+    "صفر"
+   ],
+   "a": 0,
+   "why": "الموازنة المرنة = ٤٠٬٠٠٠ + ٦٦٬٠٠٠ = ١٠٦٬٠٠٠، والفعلي ١١٢٬٠٠٠، فانحراف الإنفاق ٦٬٠٠٠ غير ملائم.",
+   "whyopt": [
+    "صحيح: الفعلي أعلى من المرنة.",
+    "خطأ: الإشارة معكوسة.",
+    "خطأ: ١٢٬٠٠٠ لا تنتج عن الحساب.",
+    "خطأ: الفرق قائم."
+   ],
+   "exam": true
+  },
+  {
+   "q": "حزم قرار: أ (٢٠٠٬٠٠٠، أولوية ٩)، ب (٢٥٠٬٠٠٠، أولوية ٧)، ج (١٥٠٬٠٠٠، أولوية ٨). التمويل المتاح ٤٠٠٬٠٠٠. ما الحزم الممولة في ZBB؟",
+   "opts": [
+    "أ و ج",
+    "أ و ب",
+    "ب و ج",
+    "الثلاث حزم"
+   ],
+   "a": 0,
+   "why": "ترتيب الأولوية: أ ثم ج (٣٥٠٬٠٠٠)، والمتبقي ٥٠٬٠٠٠ لا يكفي لحزمة ب.",
+   "whyopt": [
+    "صحيح: التمويل بالأولوية حتى حد المتاح.",
+    "خطأ: أ + ب = ٤٥٠٬٠٠٠ يتجاوز المتاح.",
+    "خطأ: ب + ج = ٤٠٠٬٠٠٠ لكن ب أدنى أولوية من أ.",
+    "خطأ: الإجمالي ٦٠٠٬٠٠٠ يتجاوز المتاح."
+   ],
+   "exam": true
+  },
+  {
+   "q": "ما جوهر «الموازنة بعد التخطيط» (Beyond Budgeting)؟",
+   "opts": [
+    "استبدال الموازنة السنوية الجامدة بأهداف نسبية وتفويض القرار للوحدات",
+    "إلغاء الرقابة تمامًا",
+    "إعداد الموازنة من الصفر كل عام",
+    "تحديث الموازنة شهريًا فقط"
+   ],
+   "a": 0,
+   "why": "المدخل يعتمد أهدافًا نسبية مقارنة بالسوق وتفويضًا أكبر بدل التخصيص السنوي الثابت.",
+   "whyopt": [
+    "صحيح: أهداف نسبية وتفويض.",
+    "خطأ: الرقابة تبقى بأدوات أخرى.",
+    "خطأ: هذا ZBB.",
+    "خطأ: التحديث الشهري ليس جوهرها."
+   ]
+  },
+  {
+   "q": "موازنة البرامج (Program budgeting) تربط الإنفاق بـ:",
+   "opts": [
+    "المخرجات والنتائج المرجوة للبرنامج",
+    "البنود المحاسبية فقط",
+    "أقسام المنشأة الإدارية فقط",
+    "الإنفاق التاريخي"
+   ],
+   "a": 0,
+   "why": "موازنة البرامج تنظم التخصيص حول البرامج ونتائجها لا حول البنود أو الأقسام.",
+   "whyopt": [
+    "صحيح: المخرجات والنتائج.",
+    "خطأ: البنود مدخل الموازنة التقليدية.",
+    "خطأ: الأقسام مدخل الموازنة الإدارية.",
+    "خطأ: التاريخي مدخل التزايدية."
+   ]
+  },
+  {
+   "q": "الموازنة على أساس الأنشطة تحدد التكلفة المخططة عبر:",
+   "opts": [
+    "معدل التكلفة لكل محرك نشاط مضروبًا في حجم المحرك المتوقع",
+    "نسبة ثابتة من مبيعات العام السابق",
+    "عدد العاملين في القسم",
+    "متوسط تكلفة السنوات الثلاث الماضية"
+   ],
+   "a": 0,
+   "why": "ABB يبني التكلفة من الأنشطة ومحركاتها ومعدلاتها المخططة.",
+   "whyopt": [
+    "صحيح: محرك × معدل.",
+    "خطأ: النسبة الثابتة أسلوب تزايدي.",
+    "خطأ: عدد العاملين ليس محركًا بذاته.",
+    "خطأ: المتوسط التاريخي ليس ABB."
+   ]
+  },
+  {
+   "q": "موازنة أنشطة: ٢٠٠ عملية تهيئة × ٥٠٠ و٣٠٠ فحص × ٢٠٠. ما التكلفة المخططة؟",
+   "opts": [
+    "١٦٠٬٠٠٠",
+    "١٠٠٬٠٠٠",
+    "٦٠٬٠٠٠",
+    "٢٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "(٢٠٠ × ٥٠٠) + (٣٠٠ × ٢٠٠) = ١٠٠٬٠٠٠ + ٦٠٬٠٠٠ = ١٦٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: مجموع تكلفة الأنشطة.",
+    "خطأ: ١٠٠٬٠٠٠ تكلفة التهيئة وحدها.",
+    "خطأ: ٦٠٬٠٠٠ تكلفة الفحص وحدها.",
+    "خطأ: ٢٠٠٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أي مما يلي ميزة للموازنة التزايدية؟",
+   "opts": [
+    "سريعة وقليلة الكلفة الإدارية وتعتمد على خبرة متراكمة",
+    "تربط كل بند بالاستراتيجية",
+    "تلغي أوجه القصور التاريخي",
+    "تحدد الأولوية بين الحزم"
+   ],
+   "a": 0,
+   "why": "التزايدية تبدأ من رقم العام السابق بتعديل، فتستهلك وقتًا أقل من الصفرية.",
+   "whyopt": [
+    "صحيح: بساطة وسرعة.",
+    "خطأ: هذا هدف الصفرية والبرامج.",
+    "خطأ: بالعكس تُكرّس القصور.",
+    "خطأ: ترتيب الحزم في ZBB."
+   ]
+  },
+  {
+   "q": "أي نوع تكاليف تناسب الموازنة الصفرية أكثر من غيرها؟",
+   "opts": [
+    "التكاليف الاختيارية مثل البحث والتطوير والتدريب",
+    "تكلفة المواد المباشرة",
+    "الإهلاك",
+    "تكلفة إيجار المصنع التعاقدي"
+   ],
+   "a": 0,
+   "why": "التكاليف الاختيارية تُراجَع من الصفر لأن مستوى الإنفاق فيها تقديري لا محكوم بحجم النشاط.",
+   "whyopt": [
+    "صحيح: بنود اختيارية تحتاج مراجعة.",
+    "خطأ: المواد محكومة بالإنتاج.",
+    "خطأ: الإهلاك غير نقدي وثابت.",
+    "خطأ: الإيجار التزام تعاقدي."
+   ]
+  },
+  {
+   "q": "انحراف الحجم في موازنة مرنة ينشأ أساسًا من:",
+   "opts": [
+    "الفرق بين الحجم الفعلي والحجم المخطط",
+    "الفرق بين السعر الفعلي والمخطط",
+    "الفرق بين الكفاءة والطاقة",
+    "تغير السياسة المحاسبية"
+   ],
+   "a": 0,
+   "why": "انحراف الحجم يقيس أثر بيع/إنتاج كمية مختلفة عن المخطط، لا أثر السعر أو الكفاءة.",
+   "whyopt": [
+    "صحيح: أثر الكمية.",
+    "خطأ: أثر السعر انحراف سعري.",
+    "خطأ: هذا تصنيف آخر.",
+    "خطأ: السياسة المحاسبية لا تدخل هنا."
+   ]
+  },
+  {
+   "q": "إذا كانت الموازنة الساكنة عند ١٠٬٠٠٠ وحدة والفعلي ١١٬٠٠٠ وحدة، فمقارنة الفعلي بالساكنة مباشرة:",
+   "opts": [
+    "تخلط أثر الحجم بأثر الكفاءة وتضلل التقييم",
+    "تعطي انحراف الإنفاق بدقة",
+    "تعطي انحراف الحجم بدقة",
+    "لا تعطي أي فرق"
+   ],
+   "a": 0,
+   "why": "المقارنة بالساكنة تشمل أثر زيادة الحجم في التكاليف المتغيرة، فيظهر الفرق مضلِّلًا.",
+   "whyopt": [
+    "صحيح: خلط الحجم بالكفاءة.",
+    "خطأ: الإنفاق يحتاج المرنة.",
+    "خطأ: الحجم يحتاج تحليلًا منفصلًا.",
+    "خطأ: فرق قائم لكنه مختلط."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "At 11,000 units a flexible budget has fixed cost 40,000 and variable cost 6 per unit; actual cost is 112,000. What is the spending variance?",
+   "opts": [
+    "6,000 unfavourable",
+    "6,000 favourable",
+    "12,000 unfavourable",
+    "Zero"
+   ],
+   "a": 0,
+   "why": "The flexible budget is 40,000 + 66,000 = 106,000 against 112,000 actual, so the spending variance is 6,000 unfavourable.",
+   "whyopt": [
+    "Correct: actual exceeds the flexible budget.",
+    "Wrong: the direction is reversed.",
+    "Wrong: 12,000 does not come from the calculation.",
+    "Wrong: a difference exists."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Decision packages: A (200,000, rank 9), B (250,000, rank 7), C (150,000, rank 8). Funding available is 400,000. Which packages are funded under ZBB?",
+   "opts": [
+    "A and C",
+    "A and B",
+    "B and C",
+    "All three"
+   ],
+   "a": 0,
+   "why": "Ranking funds A then C for 350,000, and the remaining 50,000 cannot fund package B.",
+   "whyopt": [
+    "Correct: fund by priority up to the limit.",
+    "Wrong: A plus B is 450,000, above the limit.",
+    "Wrong: B plus C fits but B ranks below A.",
+    "Wrong: the total of 600,000 exceeds the limit."
+   ],
+   "exam": true
+  },
+  {
+   "q": "What is the core idea of Beyond Budgeting?",
+   "opts": [
+    "Replacing the rigid annual budget with relative targets and devolved decision rights",
+    "Abolishing control entirely",
+    "Building the budget from zero each year",
+    "Only updating the budget monthly"
+   ],
+   "a": 0,
+   "why": "The model uses relative targets benchmarked to the market and greater delegation instead of a fixed annual allocation.",
+   "whyopt": [
+    "Correct: relative targets and delegation.",
+    "Wrong: control continues through other tools.",
+    "Wrong: that is zero-based budgeting.",
+    "Wrong: monthly updating is not its core."
+   ]
+  },
+  {
+   "q": "Program budgeting links spending to:",
+   "opts": [
+    "The outputs and outcomes the programme is meant to deliver",
+    "Accounting line items only",
+    "Administrative departments only",
+    "Historical spending"
+   ],
+   "a": 0,
+   "why": "Programme budgeting organises funding around programmes and their results rather than line items or departments.",
+   "whyopt": [
+    "Correct: outputs and outcomes.",
+    "Wrong: line items are the traditional input.",
+    "Wrong: departments are the administrative basis.",
+    "Wrong: historical figures are the incremental basis."
+   ]
+  },
+  {
+   "q": "Activity-based budgeting sets planned cost through:",
+   "opts": [
+    "A cost rate per activity driver multiplied by the expected driver volume",
+    "A fixed percentage of last year sales",
+    "The headcount of the department",
+    "The average cost of the last three years"
+   ],
+   "a": 0,
+   "why": "ABB builds cost from activities, their drivers and planned rates.",
+   "whyopt": [
+    "Correct: driver volume times rate.",
+    "Wrong: a fixed percentage is incremental budgeting.",
+    "Wrong: headcount is not a driver by itself.",
+    "Wrong: a historical average is not ABB."
+   ]
+  },
+  {
+   "q": "An activity budget has 200 setups at 500 and 300 inspections at 200. What is the planned cost?",
+   "opts": [
+    "160,000",
+    "100,000",
+    "60,000",
+    "200,000"
+   ],
+   "a": 0,
+   "why": "(200 x 500) + (300 x 200) = 100,000 + 60,000 = 160,000.",
+   "whyopt": [
+    "Correct: the sum of activity costs.",
+    "Wrong: 100,000 is setups alone.",
+    "Wrong: 60,000 is inspections alone.",
+    "Wrong: 200,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Which is an advantage of incremental budgeting?",
+   "opts": [
+    "It is quick and cheap administratively and uses accumulated experience",
+    "It ties every line to strategy",
+    "It removes historical inefficiencies",
+    "It ranks decision packages"
+   ],
+   "a": 0,
+   "why": "Starting from last year plus an adjustment takes far less time than building from zero.",
+   "whyopt": [
+    "Correct: simplicity and speed.",
+    "Wrong: that is the goal of zero-based and programme budgeting.",
+    "Wrong: it entrenches inefficiencies.",
+    "Wrong: ranking packages is ZBB."
+   ]
+  },
+  {
+   "q": "Which cost type suits zero-based budgeting best?",
+   "opts": [
+    "Discretionary costs such as research and development and training",
+    "Direct material cost",
+    "Depreciation",
+    "Contracted factory rent"
+   ],
+   "a": 0,
+   "why": "Discretionary costs are reviewed from zero because their level is a judgement, not driven by activity volume.",
+   "whyopt": [
+    "Correct: discretionary lines need review.",
+    "Wrong: materials are driven by production.",
+    "Wrong: depreciation is non-cash and fixed.",
+    "Wrong: rent is a contractual obligation."
+   ]
+  },
+  {
+   "q": "In a flexible budget, a volume variance arises mainly from:",
+   "opts": [
+    "The difference between actual and planned volume",
+    "The difference between actual and planned price",
+    "The difference between efficiency and capacity",
+    "A change in accounting policy"
+   ],
+   "a": 0,
+   "why": "The volume variance measures the effect of producing or selling a different quantity than planned, not price or efficiency.",
+   "whyopt": [
+    "Correct: the quantity effect.",
+    "Wrong: price is a price variance.",
+    "Wrong: that is a different classification.",
+    "Wrong: accounting policy does not enter here."
+   ]
+  },
+  {
+   "q": "If the static budget is at 10,000 units while actual output is 11,000, comparing actual directly with the static budget:",
+   "opts": [
+    "Mixes the volume effect with the efficiency effect and misleads the assessment",
+    "Gives the spending variance precisely",
+    "Gives the volume variance precisely",
+    "Gives no difference at all"
+   ],
+   "a": 0,
+   "why": "The static comparison includes the extra variable cost of the higher volume, so the reported difference is distorted.",
+   "whyopt": [
+    "Correct: it confuses volume with efficiency.",
+    "Wrong: spending needs the flexible budget.",
+    "Wrong: volume needs a separate analysis.",
+    "Wrong: a difference exists but is mixed."
+   ]
+  }
+ ]
+}

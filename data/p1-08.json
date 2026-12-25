@@ -1188,6 +1188,180 @@
      "خطأ: لا يُلغي الموازنة.",
      "خطأ: لا يضمن الأرباح."
     ]
+   },
+   {
+    "q": "ROE ١٥٪ ونسبة الاحتجاز ٤٠٪. ما معدل النمو المستدام؟",
+    "opts": [
+     "٦٪",
+     "٦٫٣٨٪",
+     "٩٪",
+     "١٠٪"
+    ],
+    "a": 1,
+    "why": "SGR = (ROE × b) ÷ (١ − ROE × b) = ٠٫٠٦ ÷ ٠٫٩٤ = ٦٫٣٨٪.",
+    "whyopt": [
+     "خطأ: ٦٪ هي ROE × b دون القسمة.",
+     "صحيح: الصيغة تأخذ الأثر المركب على حقوق الملكية.",
+     "خطأ: ٩٪ لا تنتج عن الحساب.",
+     "خطأ: ١٠٪ لا تنتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "مبيعات ٥٠٠٬٠٠٠ ترتفع إلى ٦٠٠٬٠٠٠، أصول متغيرة ٦٠٪ من المبيعات والتزامات تلقائية ٢٠٪، هامش صافي ٥٪ وتوزيع ٤٠٪. ما AFN؟",
+    "opts": [
+     "٢٢٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "١٨٬٠٠٠",
+     "٥٨٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الزيادة ١٠٠٬٠٠٠ × (٠٫٦ − ٠٫٢) = ٤٠٬٠٠٠، والمحتجز ٦٠٠٬٠٠٠ × ٥٪ × ٦٠٪ = ١٨٬٠٠٠، فـAFN = ٢٢٬٠٠٠.",
+    "whyopt": [
+     "صحيح: احتياج الأصول ناقص التمويل الذاتي.",
+     "خطأ: ٤٠٬٠٠٠ أهمل الأرباح المحتجزة.",
+     "خطأ: ١٨٬٠٠٠ هي المحتجز وحده.",
+     "خطأ: ٥٨٬٠٠٠ جمع بدل الطرح."
+    ],
+    "exam": true
+   },
+   {
+    "q": "مبيعات حالية ٨٠٠٬٠٠٠ عند استخدام ٨٠٪ من الطاقة. ما المبيعات عند الطاقة الكاملة؟",
+    "opts": [
+     "٨٨٠٬٠٠٠",
+     "٩٦٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "٨٠٠٬٠٠٠ ÷ ٠٫٨ = ١٬٠٠٠٬٠٠٠، وأي مبيعات حتى هذا الحد لا تحتاج أصولًا ثابتة إضافية.",
+    "whyopt": [
+     "خطأ: ٨٨٠٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ٩٦٠٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ١٬٢٠٠٬٠٠٠ تتجاوز الطاقة.",
+     "صحيح: قسمة على نسبة الاستخدام."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أرباح محتجزة أول الفترة ٢٠٠٬٠٠٠ وصافي الدخل المخطط ٦٠٬٠٠٠ وتوزيعات ٢٤٬٠٠٠. ما الأرباح المحتجزة المخططة؟",
+    "opts": [
+     "٢٦٠٬٠٠٠",
+     "٢٢٤٬٠٠٠",
+     "٢٣٦٬٠٠٠",
+     "١٧٦٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "٢٠٠٬٠٠٠ + ٦٠٬٠٠٠ − ٢٤٬٠٠٠ = ٢٣٦٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٢٦٠٬٠٠٠ أهمل التوزيعات.",
+     "خطأ: ٢٢٤٬٠٠٠ طرح خاطئ.",
+     "صحيح: رصيد أول + صافي الدخل − التوزيعات.",
+     "خطأ: ١٧٦٬٠٠٠ طرح خاطئ."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أي بند يتغير تلقائيًا مع حجم المبيعات في طريقة نسبة المبيعات؟",
+    "opts": [
+     "رأس المال المدفوع",
+     "السندات طويلة الأجل",
+     "الأرباح المحتجزة",
+     "حسابات الدائنين (الموردين)"
+    ],
+    "a": 3,
+    "why": "الدائنون التجاريون ينشأون من المشتريات التي تتبع المبيعات، بخلاف بنود التمويل وحقوق الملكية.",
+    "whyopt": [
+     "خطأ: رأس المال قرار تمويلي.",
+     "خطأ: السندات قرار تمويلي.",
+     "خطأ: المحتجزة نتيجة الربح لا نسبة المبيعات.",
+     "صحيح: التزام تلقائي."
+    ]
+   },
+   {
+    "q": "ما الذي يحد من النمو دون تمويل خارجي؟",
+    "opts": [
+     "عدد العاملين",
+     "سعر الصرف فقط",
+     "قدرة المنشأة على توليد أرباح محتجزة كافية لتمويل الأصول اللازمة",
+     "حجم المصروفات غير النقدية"
+    ],
+    "a": 2,
+    "why": "النمو المستدام يعتمد على الربحية وسياسة التوزيع، فهما مصدر التمويل الداخلي.",
+    "whyopt": [
+     "خطأ: عدد العاملين نتيجة لا محدد.",
+     "خطأ: سعر الصرف عامل خارجي جزئي.",
+     "صحيح: المحتجز من الأرباح.",
+     "خطأ: غير النقدي ليس مصدر تمويل."
+    ]
+   },
+   {
+    "q": "أي مما يلي افتراض غير صحيح في طريقة نسبة المبيعات؟",
+    "opts": [
+     "أن بعض البنود تتغير مع المبيعات",
+     "أن هامش الربح يبقى ثابتًا عادةً",
+     "أن كل الأصول ترتفع بنفس نسبة المبيعات بما فيها الأصول الثابتة المستغلة جزئيًا",
+     "أن سياسة التوزيع تبقى ثابتة"
+    ],
+    "a": 2,
+    "why": "الأصول الثابتة تزيد بقفزات طاقة لا بنسبة مستمرة، فافتراض النسبة المباشرة عليها خطأ.",
+    "whyopt": [
+     "خطأ: هذا افتراض مقبول.",
+     "خطأ: افتراض مقبول عادةً.",
+     "صحيح: الأصول الثابتة لا تتبع النسبة.",
+     "خطأ: افتراض مقبول عادةً."
+    ]
+   },
+   {
+    "q": "ما هدف تحليل الحساسية في التخطيط المالي؟",
+    "opts": [
+     "تغيير كل المتغيرات معًا في سيناريوهات متكاملة",
+     "قياس أثر تغير متغير واحد على النتيجة مع تثبيت الباقي",
+     "اختيار السياسة المحاسبية",
+     "حساب معدل الخصم"
+    ],
+    "a": 1,
+    "why": "الحساسية تعزل أثر متغير واحد، بخلاف السيناريو الذي يغير مجموعة متغيرات متسقة.",
+    "whyopt": [
+     "خطأ: هذا تحليل السيناريو.",
+     "صحيح: متغير واحد في المرة.",
+     "خطأ: ليس اختيار سياسة.",
+     "خطأ: معدل الخصم موضوع آخر."
+    ]
+   },
+   {
+    "q": "شركة تخطط لنمو ٢٥٪ بينما الطاقة تكفي ١٠٪ إضافية فقط. النتيجة المنطقية:",
+    "opts": [
+     "لا حاجة لتمويل إضافي",
+     "انخفاض الأصول المتغيرة",
+     "الحاجة إلى استثمار في أصول ثابتة إضافية وتمويل خارجي أكبر",
+     "انخفاض الاحتياج الخارجي للتمويل"
+    ],
+    "a": 2,
+    "why": "تجاوز الطاقة المتاحة يفرض استثمارًا في الطاقة قبل تحقيق النمو، فيرتفع AFN.",
+    "whyopt": [
+     "خطأ: النمو يتطلب تمويلًا.",
+     "خطأ: الأصول المتغيرة ترتفع مع المبيعات.",
+     "صحيح: استثمار في الطاقة وتمويل أكبر.",
+     "خطأ: الاحتياج يرتفع لا ينخفض."
+    ]
+   },
+   {
+    "q": "ما الفرق بين الموازنة المخططة (Pro forma) والموازنة الشهرية التشغيلية؟",
+    "opts": [
+     "لا فرق",
+     "المخططة تعرض القوائم المالية المتوقعة في نهاية الفترة، والتشغيلية تخطط التدفقات الشهرية",
+     "المخططة شهرية والتشغيلية سنوية",
+     "المخططة تخص النقد فقط"
+    ],
+    "a": 1,
+    "why": "القوائم المخططة نتيجة نهائية للموازنة الشاملة، بينما الموازنات التشغيلية تفصّل الأنشطة شهريًا.",
+    "whyopt": [
+     "خطأ: الفرق واضح.",
+     "صحيح: نتيجة نهائية مقابل تخطيط تفصيلي.",
+     "خطأ: معكوس.",
+     "خطأ: النقد جزء واحد فقط."
+    ]
    }
   ],
   "essay": [
@@ -1594,6 +1768,179 @@
      "Correct: testing resilience before execution.",
      "Wrong: it does not replace budgeting.",
      "Wrong: it does not guarantee profit."
+    ]
+   },
+   {
+    "q": "ROE is 15% and the retention ratio is 40%. What is the sustainable growth rate?",
+    "opts": [
+     "6%",
+     "6.38%",
+     "9%",
+     "10%"
+    ],
+    "a": 1,
+    "why": "SGR = (ROE x b) / (1 - ROE x b) = 0.06 / 0.94 = 6.38%.",
+    "whyopt": [
+     "Wrong: 6% is ROE x b without the denominator.",
+     "Correct: the formula captures the compounding effect on equity.",
+     "Wrong: 9% does not come from the calculation.",
+     "Wrong: 10% does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Sales rise from 500,000 to 600,000; variable assets are 60% of sales and spontaneous liabilities 20%; net margin is 5% with a 40% payout. What is AFN?",
+    "opts": [
+     "22,000",
+     "40,000",
+     "18,000",
+     "58,000"
+    ],
+    "a": 0,
+    "why": "The increase of 100,000 x (0.6 - 0.2) = 40,000, less retained earnings of 600,000 x 5% x 60% = 18,000, gives AFN of 22,000.",
+    "whyopt": [
+     "Correct: asset need less internal funding.",
+     "Wrong: 40,000 ignores retained earnings.",
+     "Wrong: 18,000 is retained earnings alone.",
+     "Wrong: 58,000 adds instead of subtracting."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Current sales are 800,000 at 80% of capacity. What are sales at full capacity?",
+    "opts": [
+     "880,000",
+     "960,000",
+     "1,200,000",
+     "1,000,000"
+    ],
+    "a": 3,
+    "why": "800,000 / 0.8 = 1,000,000, and sales up to that level need no additional fixed assets.",
+    "whyopt": [
+     "Wrong: 880,000 does not come from the calculation.",
+     "Wrong: 960,000 does not come from the calculation.",
+     "Wrong: 1,200,000 exceeds capacity.",
+     "Correct: divide by the utilisation rate."
+    ]
+   },
+   {
+    "q": "Opening retained earnings are 200,000, planned net income 60,000 and dividends 24,000. What are planned retained earnings?",
+    "opts": [
+     "260,000",
+     "224,000",
+     "236,000",
+     "176,000"
+    ],
+    "a": 2,
+    "why": "200,000 + 60,000 - 24,000 = 236,000.",
+    "whyopt": [
+     "Wrong: 260,000 ignores dividends.",
+     "Wrong: 224,000 comes from a wrong subtraction.",
+     "Correct: opening plus income less dividends.",
+     "Wrong: 176,000 comes from a wrong subtraction."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Which item varies spontaneously with sales under the percentage of sales method?",
+    "opts": [
+     "Paid-in capital",
+     "Long-term bonds",
+     "Retained earnings",
+     "Accounts payable to suppliers"
+    ],
+    "a": 3,
+    "why": "Trade payables arise from purchases that follow sales, unlike financing and equity items.",
+    "whyopt": [
+     "Wrong: paid-in capital is a financing decision.",
+     "Wrong: bonds are a financing decision.",
+     "Wrong: retained earnings result from profit, not a sales percentage.",
+     "Correct: a spontaneous liability."
+    ]
+   },
+   {
+    "q": "What limits growth without external financing?",
+    "opts": [
+     "Headcount",
+     "The exchange rate alone",
+     "The ability to generate enough retained earnings to fund the assets growth requires",
+     "The size of non-cash expenses"
+    ],
+    "a": 2,
+    "why": "Sustainable growth depends on profitability and distribution policy, the internal funding source.",
+    "whyopt": [
+     "Wrong: headcount is a consequence.",
+     "Wrong: the exchange rate is a partial external factor.",
+     "Correct: retained earnings.",
+     "Wrong: non-cash items are not a funding source."
+    ]
+   },
+   {
+    "q": "Which assumption is wrong under the percentage of sales method?",
+    "opts": [
+     "That some items vary with sales",
+     "That the profit margin usually stays constant",
+     "That all assets, including fixed assets used only partly, rise in proportion to sales",
+     "That distribution policy stays constant"
+    ],
+    "a": 2,
+    "why": "Fixed assets increase in capacity steps, not continuously in proportion to sales, so a straight percentage is wrong for them.",
+    "whyopt": [
+     "Wrong: this assumption is acceptable.",
+     "Wrong: usually acceptable.",
+     "Correct: fixed assets do not follow the ratio.",
+     "Wrong: usually acceptable."
+    ]
+   },
+   {
+    "q": "What is the purpose of sensitivity analysis in financial planning?",
+    "opts": [
+     "To change all variables together in integrated scenarios",
+     "To measure the effect of changing one variable while holding the others constant",
+     "To choose the accounting policy",
+     "To calculate the discount rate"
+    ],
+    "a": 1,
+    "why": "Sensitivity isolates one variable, whereas scenario analysis changes a coherent set of variables together.",
+    "whyopt": [
+     "Wrong: that is scenario analysis.",
+     "Correct: one variable at a time.",
+     "Wrong: it is not policy selection.",
+     "Wrong: the discount rate is a different topic."
+    ]
+   },
+   {
+    "q": "A company plans 25% growth while capacity allows only 10% more. The logical consequence is:",
+    "opts": [
+     "No additional financing is needed",
+     "Variable assets fall",
+     "Investment in additional fixed assets and a larger external financing need",
+     "The external financing need falls"
+    ],
+    "a": 2,
+    "why": "Exceeding available capacity forces capacity investment before growth can be delivered, raising AFN.",
+    "whyopt": [
+     "Wrong: growth requires funding.",
+     "Wrong: variable assets rise with sales.",
+     "Correct: capacity investment and more funding.",
+     "Wrong: the need rises, not falls."
+    ]
+   },
+   {
+    "q": "How does a pro forma budget differ from a monthly operating budget?",
+    "opts": [
+     "There is no difference",
+     "The pro forma shows the expected financial statements at period end, while operating budgets plan monthly flows",
+     "The pro forma is monthly and the operating budget annual",
+     "The pro forma covers cash only"
+    ],
+    "a": 1,
+    "why": "Pro forma statements are the end result of the master budget, while operating budgets detail activities month by month.",
+    "whyopt": [
+     "Wrong: the difference is clear.",
+     "Correct: end result versus detailed planning.",
+     "Wrong: this is reversed.",
+     "Wrong: cash is only one part."
     ]
    }
   ],
