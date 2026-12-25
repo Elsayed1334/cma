@@ -1,0 +1,352 @@
+{
+ "ar": [
+  {
+   "q": "إيراد يومي ٣٬٠٠٠٬٠٠٠ وفقد ٥٠٪ منه عند توقف كامل. ما خسارة يوم توقف؟",
+   "opts": [
+    "١٬٥٠٠٬٠٠٠",
+    "٣٬٠٠٠٬٠٠٠",
+    "٦٠٠٬٠٠٠",
+    "٣٬١٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٥٠٪ × ٣٬٠٠٠٬٠٠٠ = ١٬٥٠٠٬٠٠٠ خسارة الإيراد في يوم توقف كامل.",
+   "whyopt": [
+    "صحيح: نسبة الفقد من الإيراد اليومي.",
+    "خطأ: ٣٬٠٠٠٬٠٠٠ هي الإيراد كاملًا.",
+    "خطأ: ٦٠٠٬٠٠٠ نسبة ٢٠٪.",
+    "خطأ: ٣٬١٠٠٬٠٠٠ جمع خاطئ."
+   ],
+   "exam": true
+  },
+  {
+   "q": "احتمال حادثة ٢٥٪ وأثرها ١٬٦٠٠٬٠٠٠. ما الخسارة المتوقعة قبل الضوابط؟",
+   "opts": [
+    "٤٠٠٬٠٠٠",
+    "١٬٦٠٠٬٠٠٠",
+    "٢٥٬٠٠٠",
+    "٨٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٢٥٪ × ١٬٦٠٠٬٠٠٠ = ٤٠٠٬٠٠٠ خسارة متوقعة، وهي الأساس لتقييم جدوى الضابط.",
+   "whyopt": [
+    "صحيح: الاحتمال × الأثر.",
+    "خطأ: ١٬٦٠٠٬٠٠٠ هي الأثر.",
+    "خطأ: ٢٥٬٠٠٠ ليست نتيجة الحساب.",
+    "خطأ: ٨٠٠٬٠٠٠ نسبة ٥٠٪."
+   ],
+   "exam": true
+  },
+  {
+   "q": "إذا كانت RTO أربع ساعات وRPO ساعة واحدة، فأي وصف صحيح؟",
+   "opts": [
+    "يجب استعادة التشغيل خلال أربع ساعات مع فقد بيانات لا يتجاوز ساعة",
+    "يمكن فقد بيانات أربع ساعات واستعادة في ساعة",
+    "لا حاجة إلى نسخ احتياطي",
+    "RTO وRPO مترادفان"
+   ],
+   "a": 0,
+   "why": "RTO هو زمن الاستعادة الأقصى، وRPO هو مقدار البيانات المفقودة المقبول.",
+   "whyopt": [
+    "صحيح: تعريف كل منهما.",
+    "خطأ: معكوس.",
+    "خطأ: النسخ هو وسيلة تحقيق RPO.",
+    "خطأ: مفهومان مختلفان."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أي مما يلي ضابط تطبيقي (Application control) لا عام على تقنية المعلومات؟",
+   "opts": [
+    "فحص نطاق صحة المبلغ عند إدخال فاتورة",
+    "إدارة التغييرات في النظام",
+    "إدارة كلمات المرور",
+    "النسخ الاحتياطي الدوري"
+   ],
+   "a": 0,
+   "why": "فحص صحة الإدخال ضابط داخل التطبيق، بينما الباقي ضوابط عامة على بيئة تقنية المعلومات.",
+   "whyopt": [
+    "صحيح: ضابط داخل التطبيق.",
+    "خطأ: إدارة التغيير ضابط عام.",
+    "خطأ: كلمات المرور ضابط عام.",
+    "خطأ: النسخ الاحتياطي ضابط عام."
+   ]
+  },
+  {
+   "q": "ما أفضل ترتيب لخطوات الاستجابة للحادثة الأمنية؟",
+   "opts": [
+    "احتواء ثم تقييم الأثر ثم استئصال السبب ثم استعادة ثم درس مستفاد",
+    "استعادة ثم احتواء ثم درس مستفاد",
+    "درس مستفاد ثم احتواء ثم استعادة",
+    "استئصال ثم احتواء ثم تقييم"
+   ],
+   "a": 0,
+   "why": "الاحتواء أولًا يمنع الانتشار، ثم التقييم والاستئصال فالاستعادة ثم توثيق الدرس المستفاد.",
+   "whyopt": [
+    "صحيح: احتواء قبل الاستعادة.",
+    "خطأ: الاستعادة قبل الاحتواء تنشر الأثر.",
+    "خطأ: الدرس المستفاد في النهاية.",
+    "خطأ: الاستئصال يسبقه الاحتواء."
+   ]
+  },
+  {
+   "q": "أي إجراء يقلل خطر التصيد أكثر من غيره؟",
+   "opts": [
+    "تدريب العاملين مع محاكاة رسائل تصيد ومصادقة متعددة العوامل",
+    "زيادة عدد كلمات المرور",
+    "تغيير كلمات المرور شهريًا",
+    "إغلاق البريد الإلكتروني"
+   ],
+   "a": 0,
+   "why": "التوعية بالمحاكاة ترفع نسبة الإبلاغ، والمصادقة المتعددة تحمي الحساب حتى لو سُرقت كلمة المرور.",
+   "whyopt": [
+    "صحيح: توعية عملية + عامل ثانٍ.",
+    "خطأ: تعدد كلمات المرور لا يحمي.",
+    "خطأ: التغيير المتكرر قد يضعف السلوك.",
+    "خطأ: إغلاق البريد غير عملي."
+   ]
+  },
+  {
+   "q": "«أقل صلاحية» (Least privilege) يعني:",
+   "opts": [
+    "منح المستخدم الحد الأدنى من الصلاحيات اللازمة لعمله فقط",
+    "منح كل المستخدمين صلاحية القراءة فقط",
+    "إلغاء كل الصلاحيات بعد الدوام",
+    "توزيع الصلاحيات بالتساوي"
+   ],
+   "a": 0,
+   "why": "تقييد الصلاحيات بالحد اللازم يقلل مساحة الضرر عند خطأ أو اختراق.",
+   "whyopt": [
+    "صحيح: حد أدنى لازم.",
+    "خطأ: القراءة فقط ليست القاعدة.",
+    "خطأ: ليس إلغاءً بعد الدوام.",
+    "خطأ: التساوي ليس أقل صلاحية."
+   ]
+  },
+  {
+   "q": "في حادثة فدية (Ransomware)، ما أول إجراء تقني سليم؟",
+   "opts": [
+    "عزل الأنظمة المصابة عن الشبكة ثم الاستعادة من نسخة سليمة",
+    "دفع الفدية فورًا",
+    "إعادة تشغيل الخوادم",
+    "حذف السجلات لتوفير المساحة"
+   ],
+   "a": 0,
+   "why": "العزل يمنع الانتشار، والاستعادة من نسخة غير مصابة هي المسار المعتمد قبل أي تفاوض.",
+   "whyopt": [
+    "صحيح: عزل ثم استعادة.",
+    "خطأ: الدفع لا يضمن الاستعادة.",
+    "خطأ: إعادة التشغيل قد تزيد التشفير.",
+    "خطأ: حذف السجلات يمحو الأدلة."
+   ]
+  },
+  {
+   "q": "أي بند لا يُعد من بيانات التعريف الشخصية (PII)؟",
+   "opts": [
+    "رقم الصنف في المستودع",
+    "الاسم الرباعي",
+    "رقم الهوية",
+    "البريد الإلكتروني الشخصي"
+   ],
+   "a": 0,
+   "why": "رقم الصنف يعرّف منتجًا لا شخصًا، بخلاف الاسم والهوية والبريد التي تحدد فردًا.",
+   "whyopt": [
+    "صحيح: يعرّف منتجًا.",
+    "خطأ: الاسم بيانات شخصية.",
+    "خطأ: رقم الهوية بيانات شخصية.",
+    "خطأ: البريد الشخصي بيانات شخصية."
+   ]
+  },
+  {
+   "q": "ما الفرق بين استمرارية العمل والتعافي من الكوارث؟",
+   "opts": [
+    "الاستمرارية تحفظ سير الأعمال أثناء الاضطراب، والتعافي يعيد الأنظمة بعد الكارثة",
+    "الاستمرارية تخص الأفراد فقط",
+    "التعافي يشمل التخطيط المالي فقط",
+    "لا فرق بينهما"
+   ],
+   "a": 0,
+   "why": "الاستمرارية خطة تشغيل بديلة أثناء الحدث، والتعافي خطة إعادة الأصول التقنية بعد وقوعه.",
+   "whyopt": [
+    "صحيح: أثناء الحدث مقابل بعده.",
+    "خطأ: تشمل العمليات كلها.",
+    "خطأ: أوسع من المالي.",
+    "خطأ: الفرق جوهري."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Daily revenue is 3,000,000 with 50% lost in a full outage. What is the loss from one day of downtime?",
+   "opts": [
+    "1,500,000",
+    "3,000,000",
+    "600,000",
+    "3,100,000"
+   ],
+   "a": 0,
+   "why": "50% x 3,000,000 = 1,500,000 of revenue lost in a full day of downtime.",
+   "whyopt": [
+    "Correct: the loss rate applied to daily revenue.",
+    "Wrong: 3,000,000 is the whole revenue.",
+    "Wrong: 600,000 is 20%.",
+    "Wrong: 3,100,000 comes from a wrong addition."
+   ],
+   "exam": true
+  },
+  {
+   "q": "An incident has a 25% probability and an impact of 1,600,000. What is the expected loss before controls?",
+   "opts": [
+    "400,000",
+    "1,600,000",
+    "25,000",
+    "800,000"
+   ],
+   "a": 0,
+   "why": "25% x 1,600,000 = 400,000 expected loss, the basis for judging whether a control pays.",
+   "whyopt": [
+    "Correct: probability times impact.",
+    "Wrong: 1,600,000 is the impact.",
+    "Wrong: 25,000 is not the result.",
+    "Wrong: 800,000 is 50%."
+   ],
+   "exam": true
+  },
+  {
+   "q": "If RTO is four hours and RPO one hour, which statement is right?",
+   "opts": [
+    "Operations must be restored within four hours with no more than one hour of data lost",
+    "Four hours of data may be lost and recovery takes one hour",
+    "No backup is needed",
+    "RTO and RPO mean the same thing"
+   ],
+   "a": 0,
+   "why": "RTO is the maximum recovery time and RPO is the acceptable amount of data loss.",
+   "whyopt": [
+    "Correct: the definition of each.",
+    "Wrong: this is reversed.",
+    "Wrong: backup is how RPO is achieved.",
+    "Wrong: they are different concepts."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Which is an application control rather than a general IT control?",
+   "opts": [
+    "A range check on the amount entered on an invoice",
+    "Change management in the system",
+    "Password management",
+    "Periodic backup"
+   ],
+   "a": 0,
+   "why": "Input validation sits inside the application, while change management, passwords and backup are general IT controls.",
+   "whyopt": [
+    "Correct: a control inside the application.",
+    "Wrong: change management is a general control.",
+    "Wrong: passwords are a general control.",
+    "Wrong: backup is a general control."
+   ]
+  },
+  {
+   "q": "What is the best order for responding to a security incident?",
+   "opts": [
+    "Contain, assess impact, eradicate the cause, restore, then capture lessons learned",
+    "Restore, contain, then capture lessons",
+    "Capture lessons, contain, then restore",
+    "Eradicate, contain, then assess"
+   ],
+   "a": 0,
+   "why": "Containment first stops the spread, then assessment, eradication, restoration and finally the documented lesson.",
+   "whyopt": [
+    "Correct: contain before restoring.",
+    "Wrong: restoring before containing spreads the damage.",
+    "Wrong: lessons come last.",
+    "Wrong: eradication follows containment."
+   ]
+  },
+  {
+   "q": "Which action reduces phishing risk most?",
+   "opts": [
+    "Staff training with simulated phishing plus multi-factor authentication",
+    "Adding more passwords",
+    "Forcing monthly password changes",
+    "Shutting down email"
+   ],
+   "a": 0,
+   "why": "Simulation raises reporting rates, and MFA protects the account even when a password is stolen.",
+   "whyopt": [
+    "Correct: practical training plus a second factor.",
+    "Wrong: more passwords do not protect.",
+    "Wrong: frequent rotation can weaken behaviour.",
+    "Wrong: closing email is not workable."
+   ]
+  },
+  {
+   "q": "Least privilege means:",
+   "opts": [
+    "Granting a user only the minimum access needed for their job",
+    "Giving everyone read-only access",
+    "Revoking all access after hours",
+    "Distributing access equally"
+   ],
+   "a": 0,
+   "why": "Limiting access to what the job needs reduces the damage from error or compromise.",
+   "whyopt": [
+    "Correct: the minimum needed.",
+    "Wrong: read-only is not the rule.",
+    "Wrong: it is not an after-hours revocation.",
+    "Wrong: equal access is not least privilege."
+   ]
+  },
+  {
+   "q": "In a ransomware incident, what is the first sound technical action?",
+   "opts": [
+    "Isolate affected systems from the network, then restore from a clean backup",
+    "Pay the ransom immediately",
+    "Reboot the servers",
+    "Delete logs to free space"
+   ],
+   "a": 0,
+   "why": "Isolation stops propagation, and restoring from a clean copy is the approved path before any negotiation.",
+   "whyopt": [
+    "Correct: isolate then restore.",
+    "Wrong: paying does not guarantee recovery.",
+    "Wrong: a reboot can trigger further encryption.",
+    "Wrong: deleting logs destroys evidence."
+   ]
+  },
+  {
+   "q": "Which item is not personal identifying information (PII)?",
+   "opts": [
+    "A warehouse item number",
+    "A full name",
+    "A national ID number",
+    "A personal email address"
+   ],
+   "a": 0,
+   "why": "An item number identifies a product, not a person, unlike a name, ID or personal email.",
+   "whyopt": [
+    "Correct: it identifies a product.",
+    "Wrong: a name is personal data.",
+    "Wrong: a national ID is personal data.",
+    "Wrong: a personal email is personal data."
+   ]
+  },
+  {
+   "q": "What is the difference between business continuity and disaster recovery?",
+   "opts": [
+    "Continuity keeps work going during disruption, while recovery restores systems after the disaster",
+    "Continuity concerns only people",
+    "Recovery covers only financial planning",
+    "There is no difference"
+   ],
+   "a": 0,
+   "why": "Continuity provides alternative operations during the event, while recovery restores technology assets afterwards.",
+   "whyopt": [
+    "Correct: during the event versus after it.",
+    "Wrong: it covers all operations.",
+    "Wrong: it is broader than finance.",
+    "Wrong: the difference is material."
+   ]
+  }
+ ]
+}

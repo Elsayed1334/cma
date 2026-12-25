@@ -1,0 +1,352 @@
+{
+ "ar": [
+  {
+   "q": "٦٠٬٠٠٠ سجل ونسبة الخطأ ٣٪ وتكلفة التصحيح عند العميل ٦٠٠ للسجل. ما التكلفة في هذه المرحلة؟",
+   "opts": [
+    "١٬٠٨٠٬٠٠٠",
+    "٦٠٠٬٠٠٠",
+    "١٨٠٬٠٠٠",
+    "١٠٨٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "عدد الأخطاء ١٬٨٠٠ × ٦٠٠ = ١٬٠٨٠٬٠٠٠، وهو أثر قاعدة ١:١٠:١٠٠ عند العميل.",
+   "whyopt": [
+    "صحيح: عدد الأخطاء × تكلفة التصحيح.",
+    "خطأ: ٦٠٠٬٠٠٠ هي تكلفة سجل واحد مضروبة خطأ.",
+    "خطأ: ١٨٠٬٠٠٠ أغفل تكلفة الوحدة.",
+    "خطأ: ١٠٨٬٠٠٠ خطأ حسابي."
+   ],
+   "exam": true
+  },
+  {
+   "q": "١٢٬٠٠٠ سجل و٨٪ منها مكرر وتكلفة السجل المكرر ١٢٠ سنويًا. ما التكلفة السنوية؟",
+   "opts": [
+    "١١٥٬٢٠٠",
+    "١٤٤٬٠٠٠",
+    "٩٦٠",
+    "٩٦٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٨٪ × ١٢٬٠٠٠ = ٩٦٠ سجلًا مكررًا × ١٢٠ = ١١٥٬٢٠٠.",
+   "whyopt": [
+    "صحيح: عدد المكرر × تكلفته.",
+    "خطأ: ١٤٤٬٠٠٠ نسبة ١٠٪.",
+    "خطأ: ٩٦٠ عدد السجلات لا التكلفة.",
+    "خطأ: ٩٦٬٠٠٠ ضرب خاطئ."
+   ],
+   "exam": true
+  },
+  {
+   "q": "٢٠٬٠٠٠ سجل منها ٨٠٠ معيب. ما نسبة العيب؟",
+   "opts": [
+    "٤٪",
+    "٨٪",
+    "٠٫٤٪",
+    "٢٫٥٪"
+   ],
+   "a": 0,
+   "why": "٨٠٠ ÷ ٢٠٬٠٠٠ = ٤٪.",
+   "whyopt": [
+    "صحيح: المعيب ÷ الإجمالي.",
+    "خطأ: ٨٪ لا تنتج عن الحساب.",
+    "خطأ: ٠٫٤٪ خطأ في الفاصلة.",
+    "خطأ: ٢٫٥٪ لا تنتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "وجود ثلاثة سجلات لنفس العميل باسم واحد يمثل مشكلة في أي بعد جودة؟",
+   "opts": [
+    "التكرار والوحدة (Uniqueness)",
+    "الدقة فقط",
+    "التوقيت",
+    "الاكتمال"
+   ],
+   "a": 0,
+   "why": "تعدد السجلات لنفس الكيان مشكلة وحدة وتكرار، وإن كانت البيانات نفسها صحيحة.",
+   "whyopt": [
+    "صحيح: بعد الوحدة.",
+    "خطأ: الدقة ليست المشكلة هنا.",
+    "خطأ: التوقيت مختلف.",
+    "خطأ: الاكتمال مختلف."
+   ]
+  },
+  {
+   "q": "سجل عميل ينقصه رقم الهاتف يمثل مشكلة في أي بعد جودة؟",
+   "opts": [
+    "الاكتمال",
+    "الوحدة",
+    "التوقيت",
+    "الاتساق"
+   ],
+   "a": 0,
+   "why": "الحقل المطلوب غائب، وهذا نقص في الاكتمال لا في الدقة أو الوحدة.",
+   "whyopt": [
+    "صحيح: حقل ناقص.",
+    "خطأ: لا تكرار هنا.",
+    "خطأ: التوقيت مختلف.",
+    "خطأ: لا تعارض بين قيمتين."
+   ]
+  },
+  {
+   "q": "نظامان يعرضان عنوانين مختلفين لنفس العميل. أي بعد جودة اختل؟",
+   "opts": [
+    "الاتساق",
+    "الاكتمال",
+    "التوقيت",
+    "الصلاحية"
+   ],
+   "a": 0,
+   "why": "تعارض القيم بين مصدرين مشكلة اتساق، وقد تكون إحدى القيمتين خاطئة أو كلتاهما.",
+   "whyopt": [
+    "صحيح: تعارض بين مصدرين.",
+    "خطأ: الحقل موجود.",
+    "خطأ: ليست مسألة توقيت.",
+    "خطأ: الصلاحية تخص الوصول."
+   ]
+  },
+  {
+   "q": "تاريخ ميلاد مسجل في المستقبل. أي بعد جودة اختل؟",
+   "opts": [
+    "الدقة والصلاحية المنطقية",
+    "الوحدة",
+    "الاكتمال",
+    "التوقيت"
+   ],
+   "a": 0,
+   "why": "القيمة غير ممكنة منطقيًا، فهي غير دقيقة ولا تجتاز قاعدة الصلاحية.",
+   "whyopt": [
+    "صحيح: قيمة غير ممكنة.",
+    "خطأ: لا تكرار.",
+    "خطأ: الحقل مكتمل.",
+    "خطأ: التوقيت ليس المشكلة."
+   ]
+  },
+  {
+   "q": "ما الترتيب المنطقي لدورة حياة البيانات؟",
+   "opts": [
+    "الإنشاء ثم التخزين ثم الاستخدام والمشاركة ثم الأرشفة ثم الإتلاف",
+    "الإتلاف ثم الإنشاء ثم الأرشفة",
+    "الاستخدام ثم الإنشاء ثم التخزين",
+    "الأرشفة ثم الإنشاء ثم الاستخدام"
+   ],
+   "a": 0,
+   "why": "الدورة تبدأ بالإنشاء وتنتهي بالإتلاف الآمن بعد الأرشفة.",
+   "whyopt": [
+    "صحيح: إنشاء إلى إتلاف.",
+    "خطأ: الإتلاف في النهاية.",
+    "خطأ: الاستخدام لا يسبق الإنشاء.",
+    "خطأ: الأرشفة ليست أولًا."
+   ]
+  },
+  {
+   "q": "لماذا لا تُعد حوكمة البيانات مشروعًا لتقنية المعلومات وحدها؟",
+   "opts": [
+    "لأن ملكية البيانات وقرارات جودتها مسؤولية الأعمال وتقنية المعلومات معًا",
+    "لأن تقنية المعلومات لا تفهم الأنظمة",
+    "لأن الحوكمة تخص المراجعة الخارجية",
+    "لأنها مشروع تسويقي"
+   ],
+   "a": 0,
+   "why": "مالك البيانات من الأعمال يقر التعريفات والسياسات، وتقنية المعلومات تنفذ الضوابط التقنية.",
+   "whyopt": [
+    "صحيح: مسؤولية مشتركة.",
+    "خطأ: السبب ليس الفهم.",
+    "خطأ: ليست عمل المراجع.",
+    "خطأ: ليست تسويقًا."
+   ]
+  },
+  {
+   "q": "أين تكون ضوابط جودة البيانات أكثر فعالية من حيث التكلفة؟",
+   "opts": [
+    "عند نقطة الإدخال (المصدر) قبل انتشار الخطأ",
+    "بعد الترحيل إلى مخزن البيانات",
+    "عند إعداد التقارير النهائية",
+    "عند تدقيق الحسابات"
+   ],
+   "a": 0,
+   "why": "قاعدة ١:١٠:١٠٠ تعني أن التصحيح في المصدر أرخص بكثير من تصحيحه لاحقًا.",
+   "whyopt": [
+    "صحيح: الضبط عند المصدر.",
+    "خطأ: بعد الترحيل ينتشر الخطأ.",
+    "خطأ: التقارير متأخرة.",
+    "خطأ: التدقيق ليس نقطة إدخال."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "There are 60,000 records with a 3% error rate and a customer-side correction cost of 600 per record. What is the cost at this stage?",
+   "opts": [
+    "1,080,000",
+    "600,000",
+    "180,000",
+    "108,000"
+   ],
+   "a": 0,
+   "why": "The errors are 1,800, and 1,800 x 600 = 1,080,000, the 1:10:100 effect at the customer.",
+   "whyopt": [
+    "Correct: error count times correction cost.",
+    "Wrong: 600,000 comes from a wrong multiplication.",
+    "Wrong: 180,000 ignores the unit cost.",
+    "Wrong: 108,000 is an arithmetic slip."
+   ],
+   "exam": true
+  },
+  {
+   "q": "There are 12,000 records, 8% duplicated, at an annual cost of 120 per duplicate. What is the annual cost?",
+   "opts": [
+    "115,200",
+    "144,000",
+    "960",
+    "96,000"
+   ],
+   "a": 0,
+   "why": "8% x 12,000 = 960 duplicates, and 960 x 120 = 115,200.",
+   "whyopt": [
+    "Correct: duplicate count times cost.",
+    "Wrong: 144,000 is 10%.",
+    "Wrong: 960 is the count, not the cost.",
+    "Wrong: 96,000 comes from a wrong multiplication."
+   ],
+   "exam": true
+  },
+  {
+   "q": "There are 20,000 records of which 800 are defective. What is the defect rate?",
+   "opts": [
+    "4%",
+    "8%",
+    "0.4%",
+    "2.5%"
+   ],
+   "a": 0,
+   "why": "800 / 20,000 = 4%.",
+   "whyopt": [
+    "Correct: defective over total.",
+    "Wrong: 8% does not come from the calculation.",
+    "Wrong: 0.4% is a decimal slip.",
+    "Wrong: 2.5% does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Three records exist for the same customer under one name. Which data quality dimension is at fault?",
+   "opts": [
+    "Uniqueness and duplication",
+    "Accuracy only",
+    "Timeliness",
+    "Completeness"
+   ],
+   "a": 0,
+   "why": "Multiple records for one entity is a uniqueness problem, even if each value is correct.",
+   "whyopt": [
+    "Correct: the uniqueness dimension.",
+    "Wrong: accuracy is not the issue here.",
+    "Wrong: timeliness is different.",
+    "Wrong: completeness is different."
+   ]
+  },
+  {
+   "q": "A customer record is missing the phone number. Which dimension is at fault?",
+   "opts": [
+    "Completeness",
+    "Uniqueness",
+    "Timeliness",
+    "Consistency"
+   ],
+   "a": 0,
+   "why": "A required field is absent, which is a completeness gap rather than accuracy or uniqueness.",
+   "whyopt": [
+    "Correct: a missing field.",
+    "Wrong: there is no duplication.",
+    "Wrong: timeliness is different.",
+    "Wrong: there are no conflicting values."
+   ]
+  },
+  {
+   "q": "Two systems show different addresses for the same customer. Which dimension fails?",
+   "opts": [
+    "Consistency",
+    "Completeness",
+    "Timeliness",
+    "Accessibility"
+   ],
+   "a": 0,
+   "why": "Conflicting values across sources is a consistency problem, and one or both may be wrong.",
+   "whyopt": [
+    "Correct: a conflict between sources.",
+    "Wrong: the field is present.",
+    "Wrong: it is not a timing matter.",
+    "Wrong: accessibility concerns access."
+   ]
+  },
+  {
+   "q": "A date of birth is recorded in the future. Which dimension fails?",
+   "opts": [
+    "Accuracy and logical validity",
+    "Uniqueness",
+    "Completeness",
+    "Timeliness"
+   ],
+   "a": 0,
+   "why": "The value is logically impossible, so it is neither accurate nor valid against a rule.",
+   "whyopt": [
+    "Correct: an impossible value.",
+    "Wrong: there is no duplication.",
+    "Wrong: the field is populated.",
+    "Wrong: timing is not the issue."
+   ]
+  },
+  {
+   "q": "What is the logical order of the data lifecycle?",
+   "opts": [
+    "Create, store, use and share, archive, then dispose",
+    "Dispose, create, archive",
+    "Use, create, store",
+    "Archive, create, use"
+   ],
+   "a": 0,
+   "why": "The lifecycle begins at creation and ends with secure disposal after archiving.",
+   "whyopt": [
+    "Correct: creation through disposal.",
+    "Wrong: disposal comes last.",
+    "Wrong: use does not precede creation.",
+    "Wrong: archiving is not first."
+   ]
+  },
+  {
+   "q": "Why is data governance not an IT-only project?",
+   "opts": [
+    "Because data ownership and quality decisions belong jointly to business and IT",
+    "Because IT does not understand systems",
+    "Because governance belongs to the external auditor",
+    "Because it is a marketing project"
+   ],
+   "a": 0,
+   "why": "The business data owner sets definitions and policy, while IT implements the technical controls.",
+   "whyopt": [
+    "Correct: a shared responsibility.",
+    "Wrong: the reason is not understanding.",
+    "Wrong: it is not the auditor role.",
+    "Wrong: it is not marketing."
+   ]
+  },
+  {
+   "q": "Where are data quality controls most cost-effective?",
+   "opts": [
+    "At the point of entry in the source, before the error spreads",
+    "After loading into the data warehouse",
+    "At final reporting",
+    "At the audit"
+   ],
+   "a": 0,
+   "why": "The 1:10:100 rule means correcting at source costs far less than fixing downstream.",
+   "whyopt": [
+    "Correct: control at source.",
+    "Wrong: after loading the error has spread.",
+    "Wrong: reporting is too late.",
+    "Wrong: audit is not an entry point."
+   ]
+  }
+ ]
+}
