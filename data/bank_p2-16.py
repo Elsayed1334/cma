@@ -158,6 +158,14 @@ ar = [
              'خطأ: ١٢٪ يعطي معاملًا أقل من ٤.',
              'خطأ: ٢٥٪ هو التدفق السنوي نسبة للاستثمار بلا خصم.',
              'خطأ: ٤٪ يعطي معاملًا أعلى.']},
+ {'q': 'مشروع صافي قيمته الحالية صفر عند تكلفة رأس مال ١٢٪. ما الاستنتاج؟',
+  'opts': ['المشروع يعطي عائدًا مساويًا لتكلفة رأس المال بالضبط', 'المشروع مربح بقيمة كبيرة', 'المشروع خاسر ويجب رفضه', 'لا يمكن الاستنتاج'],
+  'a': 0,
+  'why': 'عندما يكون NPV صفرًا فإن معدل العائد الداخلي يساوي تكلفة رأس المال، فالمشروع يعيد المطلوب بلا إضافة قيمة.',
+  'whyopt': ['صحيح: IRR يساوي تكلفة رأس المال.',
+             'خطأ: لا قيمة مضافة عند الصفر.',
+             'خطأ: ليس خاسرًا بل متعادل.',
+             'خطأ: الاستنتاج واضح.']},
 ]
 
 en = [
@@ -313,6 +321,14 @@ en = [
              'Wrong: 12% gives a factor below 4.',
              'Wrong: 25% is the annual flow over the investment with no discounting.',
              'Wrong: 4% gives a higher factor.']},
+ {'q': 'A project has an NPV of zero at a 12% cost of capital. What is the conclusion?',
+  'opts': ['The project earns exactly the cost of capital', 'The project is highly profitable', 'The project loses money and must be rejected', 'No conclusion can be drawn'],
+  'a': 0,
+  'why': 'When NPV is zero the IRR equals the cost of capital, so the project returns exactly what is required with no value added.',
+  'whyopt': ['Correct: the IRR equals the cost of capital.',
+             'Wrong: there is no value added at zero.',
+             'Wrong: it breaks even rather than loses.',
+             'Wrong: the conclusion is clear.']},
 ]
 
 out = os.path.join(HERE, 'bank', 'p2-16.json')
