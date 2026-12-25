@@ -1,0 +1,686 @@
+{
+ "ar": [
+  {
+   "q": "ما الترتيب الصحيح قبل أتمتة عملية؟",
+   "opts": [
+    "تبسيط العملية وتوحيدها ثم أتمتتها",
+    "أتمتتها ثم تبسيطها",
+    "شراء الأداة ثم دراسة العملية",
+    "أتمتة الاستثناءات أولًا"
+   ],
+   "a": 0,
+   "why": "أتمتة عملية معقدة أو غير موحدة تنقل التعقيد إلى الأداة وتضاعف التكلفة، فالتبسيط يسبق الأتمتة.",
+   "whyopt": [
+    "صحيح: تبسيط وتوحيد ثم أتمتة.",
+    "خطأ: الأتمتة أولًا تثبت الهدر.",
+    "خطأ: الأداة تُختار بعد فهم العملية.",
+    "خطأ: الاستثناءات تُعالج لا تُؤتمت أولًا."
+   ]
+  },
+  {
+   "q": "١٬٢٠٠ فاتورة شهريًا × ٦ دقائق. كم ساعة عمل سنويًا؟",
+   "opts": [
+    "١٤٤ ساعة",
+    "١٢٠ ساعة",
+    "٧٬٢٠٠ ساعة",
+    "٧٢ ساعة"
+   ],
+   "a": 0,
+   "why": "١٬٢٠٠ × ٦ = ٧٬٢٠٠ دقيقة شهريًا = ١٢٠ ساعة، × ١٢ = ١٬٤٤٠ ساعة سنويًا.",
+   "whyopt": [
+    "صحيح: ١٢٠ ساعة شهريًا × ١٢.",
+    "خطأ: ١٢٠ ساعة شهرية لا سنوية.",
+    "خطأ: ٧٬٢٠٠ دقائق شهرية لا ساعات سنوية.",
+    "خطأ: ٧٢ لا تنتج عن الحساب."
+   ]
+  },
+  {
+   "q": "متى تكون الأتمتة غير مجدية رغم انخفاض الساعات؟",
+   "opts": [
+    "عندما تكون العملية نادرة التكرار أو عالية الاستثناءات أو تتطلب حكمًا مهنيًا",
+    "عندما تكون العملية متكررة وقياسية",
+    "عندما تكون البيانات منظمة",
+    "عندما تكون الحجم كبيرًا"
+   ],
+   "a": 0,
+   "why": "الأتمتة تحتاج تكرارًا وقياسية وحجمًا؛ غيابها يجعل تكلفة الإعداد والصيانة أعلى من الوفر.",
+   "whyopt": [
+    "صحيح: ندرة أو استثناءات أو حكم مهني.",
+    "خطأ: التكرار والقياسية تجعلها مجدية.",
+    "خطأ: البيانات المنظمة تساعد.",
+    "خطأ: الحجم الكبير يدعم الجدوى."
+   ]
+  },
+  {
+   "q": "لماذا لا تُعد الساعات المحررة وفرًا بحد ذاتها؟",
+   "opts": [
+    "لأن الوفر يتحقق فقط إذا أُعيد توجيه الوقت إلى عمل ذي قيمة أو خُفضت التكلفة فعليًا",
+    "لأن الساعات لا تُقاس",
+    "لأن الأتمتة تزيد الساعات",
+    "لأن الوقت لا قيمة له"
+   ],
+   "a": 0,
+   "why": "الوقت المحرر بلا إعادة توجيه أو تخفيض فعلي في التكلفة يبقى طاقة غير مستغلة، فلا يظهر في النتائج.",
+   "whyopt": [
+    "صحيح: لا وفر بلا إعادة توجيه أو تخفيض.",
+    "خطأ: الساعات تُقاس.",
+    "خطأ: الأتمتة تقلل الساعات.",
+    "خطأ: الوقت قيمة لكنه لا يُحوَّل تلقائيًا."
+   ]
+  },
+  {
+   "q": "ما الأداة الأنسب لتصنيف كميات كبيرة من المستندات غير المنظمة؟",
+   "opts": [
+    "تقنيات التعلم الآلي مع استخراج النصوص",
+    "جدول بيانات يدوي",
+    "أتمتة روبوتية تعتمد على النقر فقط",
+    "ماسح ضوئي فقط"
+   ],
+   "a": 0,
+   "why": "المستندات غير المنظمة تحتاج فهمًا للمحتوى، وهو ما تقدمه تقنيات التعلم الآلي مع OCR لا النقر الأعمى.",
+   "whyopt": [
+    "صحيح: تعلم آلي مع استخراج نصوص.",
+    "خطأ: الجدول اليدوي لا يوسّع.",
+    "خطأ: RPA بالنقر لا يفهم المحتوى.",
+    "خطأ: المسح صورة بلا فهم."
+   ]
+  },
+  {
+   "q": "لماذا تُدخل تكلفة الصيانة السنوية في جدوى الأتمتة؟",
+   "opts": [
+    "لأن البوت يحتاج تحديثًا عند تغير الأنظمة والاستثناءات، وهي تكلفة متكررة",
+    "لأنها بند اختياري",
+    "لأنها تُدفع مرة واحدة",
+    "لأنها لا تؤثر في الاسترداد"
+   ],
+   "a": 0,
+   "why": "إغفال الصيانة يبالغ في الوفر ويطيل الاسترداد الحقيقي، وهي تكلفة سنوية دائمة.",
+   "whyopt": [
+    "صحيح: تكلفة متكررة تؤثر في الجدوى.",
+    "خطأ: ليست اختيارية.",
+    "خطأ: تُدفع سنويًا لا مرة واحدة.",
+    "خطأ: تؤثر مباشرة في الاسترداد."
+   ]
+  },
+  {
+   "q": "ما ميزة مركز الخدمة المشتركة في التحول؟",
+   "opts": [
+    "توحيد العمليات والمعايير في مكان واحد فينخفض التكرار ويرتفع التخصص",
+    "زيادة عدد الوحدات المستقلة",
+    "إلغاء الحاجة للرقابة",
+    "تقليل الاعتماد على الأنظمة"
+   ],
+   "a": 0,
+   "why": "التوحيد يقلل تعدد الإجراءات ويجمع الكفاءة، ويجعل الأتمتة والقياس أسهل.",
+   "whyopt": [
+    "صحيح: توحيد وتخصص وتقليل تكرار.",
+    "خطأ: المركز يقلل التشتت لا يزيده.",
+    "خطأ: الرقابة تبقى.",
+    "خطأ: المركز يعتمد على الأنظمة أكثر."
+   ]
+  },
+  {
+   "q": "من المسؤول عن نتيجة قاعدة آلية خاطئة طُبقت على ألف معاملة؟",
+   "opts": [
+    "الإدارة التي اعتمدت القاعدة ومالك العملية، لا الأداة",
+    "مورد الأداة وحده",
+    "الموظف الذي شغّل البوت",
+    "لا أحد لأن القرار آلي"
+   ],
+   "a": 0,
+   "why": "الأداة تنفذ ما تُبرمج عليه، فالمسؤولية تقع على من صمم القاعدة واعتمدها ومن يملك العملية.",
+   "whyopt": [
+    "صحيح: مسؤولية التصميم والاعتماد.",
+    "خطأ: المورد لا يعتمد قواعدك.",
+    "خطأ: المشغل ينفذ لا يعتمد.",
+    "خطأ: الأتمتة لا تلغي المسؤولية."
+   ]
+  },
+  {
+   "q": "لأي نوع من العمليات تناسب الأتمتة الروبوتية (RPA) أكثر؟",
+   "opts": [
+    "عمليات متكررة قاعدية عالية الحجم ذات مدخلات منظمة",
+    "قرارات تحتاج حكمًا مهنيًا معقدًا",
+    "مفاوضات مع الموردين",
+    "تقييم أداء الموظفين"
+   ],
+   "a": 0,
+   "why": "RPA يحاكي خطوات المستخدم على الواجهات، فينجح حيث القاعدة واضحة والمدخلات منظمة والحجم كبير.",
+   "whyopt": [
+    "صحيح: تكرار وقاعدة وحجم ومدخلات منظمة.",
+    "خطأ: الحكم المهني يحتاج إنسانًا أو نماذج متقدمة.",
+    "خطأ: التفاوض تفاعلي.",
+    "خطأ: التقييم حكمي."
+   ]
+  },
+  {
+   "q": "ما أبرز ضعف في الأتمتة الروبوتية القائمة على الواجهات؟",
+   "opts": [
+    "تنكسر بسهولة عند تغير شاشات الأنظمة أو مسارات العمل",
+    "أنها لا تعمل بالليل",
+    "أنها تحتاج ذكاءً اصطناعيًا دائمًا",
+    "أنها لا تحفظ سجلًا"
+   ],
+   "a": 0,
+   "why": "البوت يعتمد على مواضع العناصر على الشاشة، فأي تغيير في الواجهة يعطله حتى تُحدَّث الإعدادات.",
+   "whyopt": [
+    "صحيح: هشاشة أمام تغيير الواجهات.",
+    "خطأ: تعمل على مدار الساعة.",
+    "خطأ: لا تحتاج ذكاءً اصطناعيًا غالبًا.",
+    "خطأ: تحفظ سجلًا."
+   ]
+  },
+  {
+   "q": "أي عملية تُختار أولًا لمشروع أتمتة؟",
+   "opts": [
+    "الأعلى حجمًا والأكثر قياسية والأقل استثناءات",
+    "الأكثر تعقيدًا وحكمًا مهنيًا",
+    "الأقل تكرارًا",
+    "التي يعمل عليها أكبر عدد من الموظفين"
+   ],
+   "a": 0,
+   "why": "البداية بالحجم والقياسية ترفع الوفر وتقلل مخاطر الاستثناءات وتثبت الجدوى سريعًا.",
+   "whyopt": [
+    "صحيح: حجم وقياسية وقلة استثناءات.",
+    "خطأ: التعقيد والحكم يخفضان الجدوى.",
+    "خطأ: قلة التكرار تقلل الوفر.",
+    "خطأ: كثرة العاملين ليست معيارًا."
+   ]
+  },
+  {
+   "q": "ما شرط الإقفال المستمر (Continuous close)؟",
+   "opts": [
+    "تكامل البيانات وتحديثها المستمر مع مطابقات آلية",
+    "زيادة عدد الموظفين",
+    "إقفال أسبوعي يدوي",
+    "إلغاء المطابقات"
+   ],
+   "a": 0,
+   "why": "الإقفال المستمر يعتمد على بيانات متدفقة ومطابقات تُنفذ آليًا باستمرار لا في نهاية الشهر.",
+   "whyopt": [
+    "صحيح: تكامل ومطابقات آلية.",
+    "خطأ: زيادة الموظفين ليست شرطًا.",
+    "خطأ: الإقفال اليدوي يناقض الفكرة.",
+    "خطأ: المطابقات تبقى لكن آلية."
+   ]
+  },
+  {
+   "q": "تكلفة مشروع أتمتة ٢٤٠٬٠٠٠ ووفر سنوي ٨٠٬٠٠٠. ما فترة الاسترداد؟",
+   "opts": [
+    "٣ سنوات",
+    "٢ سنة",
+    "٤ سنوات",
+    "٨ سنوات"
+   ],
+   "a": 0,
+   "why": "٢٤٠٬٠٠٠ ÷ ٨٠٬٠٠٠ = ٣ سنوات.",
+   "whyopt": [
+    "صحيح: التكلفة ÷ الوفر السنوي.",
+    "خطأ: ٢ لا تنتج عن القسمة.",
+    "خطأ: ٤ لا تنتج عن القسمة.",
+    "خطأ: ٨ لا تنتج عن القسمة."
+   ]
+  },
+  {
+   "q": "أي بند يُعد تكلفة خفية للأتمتة؟",
+   "opts": [
+    "معالجة الاستثناءات وصيانة البوت وحوكمته",
+    "ترخيص الأداة المعلن",
+    "تكلفة التدريب الأولي",
+    "سعر الأجهزة"
+   ],
+   "a": 0,
+   "why": "الاستثناءات والصيانة والحوكمة تكاليف متكررة لا تظهر في عرض السعر، وتُغفل فتضلل الجدوى.",
+   "whyopt": [
+    "صحيح: تكاليف متكررة غير ظاهرة.",
+    "خطأ: الترخيص تكلفة معلنة.",
+    "خطأ: التدريب الأولي معلن عادة.",
+    "خطأ: الأجهزة بنود ظاهرة."
+   ]
+  },
+  {
+   "q": "ما السبب الأكثر شيوعًا لفشل مشاريع الأتمتة؟",
+   "opts": [
+    "إغفال إدارة التغيير والمهارات لا ضعف الأداة",
+    "قوة الأداة المفرطة",
+    "زيادة عدد الموظفين",
+    "قلة البيانات"
+   ],
+   "a": 0,
+   "why": "المشاريع تفشل غالبًا لأن العملية والناس لم يتهيأوا: مقاومة، مهارات ناقصة، وإجراءات لم تُحدَّث.",
+   "whyopt": [
+    "صحيح: العامل البشري والتنظيمي.",
+    "خطأ: قوة الأداة ليست سبب فشل.",
+    "خطأ: زيادة الموظفين ليست السبب.",
+    "خطأ: قلة البيانات ليست السبب الأشيع."
+   ]
+  },
+  {
+   "q": "ما التحول المطلوب في مهارات فريق التمويل بعد الأتمتة؟",
+   "opts": [
+    "من إدخال البيانات إلى التحليل والتفسير وشراكة الأعمال",
+    "من التحليل إلى الإدخال",
+    "إلى العمل بلا أنظمة",
+    "إلى تقليل الاعتماد على البيانات"
+   ],
+   "a": 0,
+   "why": "الأتمتة تسحب العمل المتكرر، فترتفع قيمة المهارات التحليلية والقدرة على قراءة الأرقام ودعم القرار.",
+   "whyopt": [
+    "صحيح: تحليل وشراكة أعمال.",
+    "خطأ: الاتجاه معاكس.",
+    "خطأ: الأنظمة تزيد لا تقل.",
+    "خطأ: الاعتماد على البيانات يزيد."
+   ]
+  },
+  {
+   "q": "كيف يُقاس نجاح الأتمتة بشكل صحيح؟",
+   "opts": [
+    "بتحسن زمن الدورة ومعدل الخطأ وقيمة الوقت المعاد توجيهه",
+    "بعدد البوتات المنشأة",
+    "بعدد ساعات التدريب",
+    "بحجم الترخيص"
+   ],
+   "a": 0,
+   "why": "الأثر الحقيقي في زمن الدورة والجودة وإعادة استخدام الطاقة، أما عدد البوتات فمؤشر نشاط لا نتيجة.",
+   "whyopt": [
+    "صحيح: زمن وجودة وقيمة معاد توجيهها.",
+    "خطأ: العدد نشاط لا أثر.",
+    "خطأ: ساعات التدريب مدخل.",
+    "خطأ: حجم الترخيص تكلفة."
+   ]
+  },
+  {
+   "q": "١٠٬٠٠٠ معاملة ونسبة الاستثناءات ٤٪ وكل استثناء ٨ دقائق. كم ساعة شهريًا لمعالجة الاستثناءات؟",
+   "opts": [
+    "٥٣٫٣ ساعة",
+    "٨٠ ساعة",
+    "٥٣٣ ساعة",
+    "٥ ساعات"
+   ],
+   "a": 0,
+   "why": "٤٠٠ استثناء × ٨ = ٣٬٢٠٠ دقيقة = ٥٣٫٣ ساعة شهريًا.",
+   "whyopt": [
+    "صحيح: ٤٠٠ × ٨ ÷ ٦٠.",
+    "خطأ: ٨٠ ساعة أهملت النسبة.",
+    "خطأ: ٥٣٣ ساعة خطأ في موضع الفاصلة.",
+    "خطأ: ٥ ساعات لا تنتج عن الحساب."
+   ]
+  },
+  {
+   "q": "ما الضابط الأساسي على البوتات في التشغيل؟",
+   "opts": [
+    "سجل جرد للبوتات وصلاحيات محددة ورقابة تغيير ومراقبة للنتائج",
+    "تركها بلا مراقبة لأنها آلية",
+    "منحها صلاحيات مدير كاملة",
+    "تشغيلها على جهاز موظف واحد"
+   ],
+   "a": 0,
+   "why": "البوت حساب يعمل نيابة عن المنشأة، فيحتاج جردًا وصلاحيات محددة ورقابة تغيير ومتابعة للأخطاء.",
+   "whyopt": [
+    "صحيح: جرد وصلاحيات ورقابة تغيير ومراقبة.",
+    "خطأ: الإهمال يخفي الأخطاء.",
+    "خطأ: الصلاحيات الكاملة تزيد الخطر.",
+    "خطأ: جهاز فردي يضعف الاستمرارية."
+   ]
+  },
+  {
+   "q": "ما مؤشر يقيس دقة التنبؤ الذي يعتمد على نموذج تحليلي؟",
+   "opts": [
+    "متوسط نسبة الخطأ المطلق (MAPE) مقارنةً بالفعلي",
+    "عدد المتغيرات في النموذج",
+    "حجم البيانات المدخلة",
+    "زمن تشغيل التقرير"
+   ],
+   "a": 0,
+   "why": "دقة التنبؤ تُقاس بمقارنة المتوقع بالفعلي، وMAPE يعبر عن ذلك كنسبة مئوية سهلة المتابعة.",
+   "whyopt": [
+    "صحيح: مقارنة المتوقع بالفعلي.",
+    "خطأ: عدد المتغيرات لا يقيس الدقة.",
+    "خطأ: الحجم ليس دقة.",
+    "خطأ: زمن التشغيل مؤشر أداء تقني."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "What is the right order before automating a process?",
+   "opts": [
+    "Simplify and standardise the process, then automate it",
+    "Automate it, then simplify",
+    "Buy the tool, then study the process",
+    "Automate the exceptions first"
+   ],
+   "a": 0,
+   "why": "Automating a complex or non-standard process moves the complexity into the tool and multiplies cost, so simplification comes first.",
+   "whyopt": [
+    "Correct: simplify and standardise, then automate.",
+    "Wrong: automating first locks in the waste.",
+    "Wrong: the tool is chosen after the process is understood.",
+    "Wrong: exceptions are handled, not automated first."
+   ]
+  },
+  {
+   "q": "There are 1,200 invoices a month at 6 minutes each. How many labour hours a year?",
+   "opts": [
+    "1,440 hours",
+    "120 hours",
+    "7,200 hours",
+    "72 hours"
+   ],
+   "a": 0,
+   "why": "1,200 x 6 = 7,200 minutes a month = 120 hours, x 12 = 1,440 hours a year.",
+   "whyopt": [
+    "Correct: 120 hours a month x 12.",
+    "Wrong: 120 hours is monthly, not annual.",
+    "Wrong: 7,200 is monthly minutes, not annual hours.",
+    "Wrong: 72 does not come from the calculation."
+   ]
+  },
+  {
+   "q": "When is automation not worthwhile even though hours are low?",
+   "opts": [
+    "When the process is infrequent, exception-heavy or needs professional judgement",
+    "When the process is repetitive and standard",
+    "When the data is structured",
+    "When the volume is large"
+   ],
+   "a": 0,
+   "why": "Automation needs frequency, standardisation and volume; without them the build and maintenance cost exceeds the saving.",
+   "whyopt": [
+    "Correct: infrequency, exceptions or judgement.",
+    "Wrong: repetition and standardisation make it worthwhile.",
+    "Wrong: structured data helps.",
+    "Wrong: large volume supports the case."
+   ]
+  },
+  {
+   "q": "Why are released hours not a saving by themselves?",
+   "opts": [
+    "Because the saving only appears if the time is redeployed to valuable work or the cost actually falls",
+    "Because hours cannot be measured",
+    "Because automation adds hours",
+    "Because time has no value"
+   ],
+   "a": 0,
+   "why": "Released time with no redeployment or real cost reduction is unused capacity and shows up nowhere in results.",
+   "whyopt": [
+    "Correct: no saving without redeployment or a cost cut.",
+    "Wrong: hours are measured.",
+    "Wrong: automation reduces hours.",
+    "Wrong: time has value but is not converted automatically."
+   ]
+  },
+  {
+   "q": "Which tool best fits classifying large volumes of unstructured documents?",
+   "opts": [
+    "Machine learning with text extraction",
+    "A manual spreadsheet",
+    "Click-based robotic automation only",
+    "A scanner only"
+   ],
+   "a": 0,
+   "why": "Unstructured documents need understanding of the content, which machine learning with OCR provides rather than blind clicking.",
+   "whyopt": [
+    "Correct: machine learning with text extraction.",
+    "Wrong: a manual spreadsheet does not scale.",
+    "Wrong: click-based RPA does not understand content.",
+    "Wrong: scanning gives an image without understanding."
+   ]
+  },
+  {
+   "q": "Why include annual maintenance cost in the automation business case?",
+   "opts": [
+    "Because the bot needs updating when systems and exceptions change, a recurring cost",
+    "Because it is optional",
+    "Because it is paid once",
+    "Because it does not affect payback"
+   ],
+   "a": 0,
+   "why": "Ignoring maintenance overstates the saving and lengthens the real payback; it is a permanent annual cost.",
+   "whyopt": [
+    "Correct: a recurring cost that affects the case.",
+    "Wrong: it is not optional.",
+    "Wrong: it is paid annually, not once.",
+    "Wrong: it directly affects payback."
+   ]
+  },
+  {
+   "q": "What is the advantage of a shared service centre in a transformation?",
+   "opts": [
+    "Standardising processes and standards in one place, cutting duplication and raising specialisation",
+    "Increasing the number of independent units",
+    "Removing the need for control",
+    "Reducing reliance on systems"
+   ],
+   "a": 0,
+   "why": "Standardisation reduces procedural variety and concentrates expertise, which also makes automation and measurement easier.",
+   "whyopt": [
+    "Correct: standardisation, specialisation and less duplication.",
+    "Wrong: the centre reduces fragmentation.",
+    "Wrong: control remains.",
+    "Wrong: the centre relies on systems more."
+   ]
+  },
+  {
+   "q": "Who is responsible when a wrong automated rule is applied to a thousand transactions?",
+   "opts": [
+    "The management that approved the rule and the process owner, not the tool",
+    "The tool vendor alone",
+    "The employee who ran the bot",
+    "Nobody, because the decision was automated"
+   ],
+   "a": 0,
+   "why": "The tool executes what it is programmed to do, so responsibility sits with whoever designed and approved the rule and owns the process.",
+   "whyopt": [
+    "Correct: responsibility for design and approval.",
+    "Wrong: the vendor does not approve your rules.",
+    "Wrong: the operator runs, not approves.",
+    "Wrong: automation does not remove accountability."
+   ]
+  },
+  {
+   "q": "Which kind of process suits robotic process automation (RPA) best?",
+   "opts": [
+    "Repetitive, rule-based, high-volume processes with structured inputs",
+    "Decisions needing complex professional judgement",
+    "Negotiation with suppliers",
+    "Employee performance appraisal"
+   ],
+   "a": 0,
+   "why": "RPA mimics a user on screens, so it works where the rule is clear, the input structured and the volume high.",
+   "whyopt": [
+    "Correct: repetition, rules, volume and structured input.",
+    "Wrong: judgement needs a person or advanced models.",
+    "Wrong: negotiation is interactive.",
+    "Wrong: appraisal is judgemental."
+   ]
+  },
+  {
+   "q": "What is the main weakness of screen-based robotic automation?",
+   "opts": [
+    "It breaks easily when system screens or workflows change",
+    "It cannot run at night",
+    "It always needs artificial intelligence",
+    "It keeps no log"
+   ],
+   "a": 0,
+   "why": "The bot depends on element positions on screen, so any interface change stops it until the setup is updated.",
+   "whyopt": [
+    "Correct: brittleness against interface change.",
+    "Wrong: it runs around the clock.",
+    "Wrong: it usually needs no AI.",
+    "Wrong: it keeps a log."
+   ]
+  },
+  {
+   "q": "Which process should be picked first for an automation project?",
+   "opts": [
+    "The highest volume, most standard one with the fewest exceptions",
+    "The most complex, judgement-heavy one",
+    "The least frequent one",
+    "The one with the most staff on it"
+   ],
+   "a": 0,
+   "why": "Starting with volume and standardisation raises the saving, lowers exception risk and proves the case quickly.",
+   "whyopt": [
+    "Correct: volume, standardisation and few exceptions.",
+    "Wrong: complexity and judgement lower the case.",
+    "Wrong: low frequency means a small saving.",
+    "Wrong: headcount is not the criterion."
+   ]
+  },
+  {
+   "q": "What does a continuous close require?",
+   "opts": [
+    "Integrated, continuously updated data with automated reconciliations",
+    "More staff",
+    "A manual weekly close",
+    "Removing reconciliations"
+   ],
+   "a": 0,
+   "why": "A continuous close relies on flowing data and reconciliations run automatically all the time, not at month end.",
+   "whyopt": [
+    "Correct: integration and automated reconciliation.",
+    "Wrong: more staff is not the requirement.",
+    "Wrong: a manual close contradicts the idea.",
+    "Wrong: reconciliations remain, but automated."
+   ]
+  },
+  {
+   "q": "An automation project costs 240,000 with an annual saving of 80,000. What is the payback period?",
+   "opts": [
+    "3 years",
+    "2 years",
+    "4 years",
+    "8 years"
+   ],
+   "a": 0,
+   "why": "240,000 / 80,000 = 3 years.",
+   "whyopt": [
+    "Correct: cost divided by the annual saving.",
+    "Wrong: 2 does not come from the division.",
+    "Wrong: 4 does not come from the division.",
+    "Wrong: 8 does not come from the division."
+   ]
+  },
+  {
+   "q": "Which item is a hidden cost of automation?",
+   "opts": [
+    "Exception handling, bot maintenance and governance",
+    "The published tool licence",
+    "Initial training cost",
+    "Hardware price"
+   ],
+   "a": 0,
+   "why": "Exceptions, maintenance and governance are recurring costs that do not appear in a price quote, and omitting them misleads the case.",
+   "whyopt": [
+    "Correct: recurring costs that stay invisible.",
+    "Wrong: the licence is a published cost.",
+    "Wrong: initial training is usually quoted.",
+    "Wrong: hardware is a visible line."
+   ]
+  },
+  {
+   "q": "What is the most common reason automation projects fail?",
+   "opts": [
+    "Neglecting change management and skills, not a weak tool",
+    "An overly powerful tool",
+    "Hiring more staff",
+    "Too little data"
+   ],
+   "a": 0,
+   "why": "Projects usually fail because the process and people were not prepared: resistance, missing skills and procedures left unchanged.",
+   "whyopt": [
+    "Correct: the human and organisational factor.",
+    "Wrong: tool strength is not the failure cause.",
+    "Wrong: hiring is not the cause.",
+    "Wrong: little data is not the most common cause."
+   ]
+  },
+  {
+   "q": "What skill shift does automation require in the finance team?",
+   "opts": [
+    "From data entry to analysis, interpretation and business partnering",
+    "From analysis to data entry",
+    "To working without systems",
+    "To relying less on data"
+   ],
+   "a": 0,
+   "why": "Automation removes repetitive work, which raises the value of analytical skills, reading the numbers and supporting decisions.",
+   "whyopt": [
+    "Correct: analysis and business partnering.",
+    "Wrong: the direction is reversed.",
+    "Wrong: systems matter more, not less.",
+    "Wrong: reliance on data increases."
+   ]
+  },
+  {
+   "q": "How should the success of automation be measured?",
+   "opts": [
+    "By better cycle time, error rate and the value of redeployed time",
+    "By the number of bots built",
+    "By training hours",
+    "By licence size"
+   ],
+   "a": 0,
+   "why": "The real effect is in cycle time, quality and reused capacity, while the bot count is an activity measure, not an outcome.",
+   "whyopt": [
+    "Correct: cycle time, quality and redeployed value.",
+    "Wrong: a count is activity, not impact.",
+    "Wrong: training hours are an input.",
+    "Wrong: licence size is a cost."
+   ]
+  },
+  {
+   "q": "There are 10,000 transactions, a 4% exception rate and 8 minutes per exception. How many hours a month go to exceptions?",
+   "opts": [
+    "53.3 hours",
+    "80 hours",
+    "533 hours",
+    "5 hours"
+   ],
+   "a": 0,
+   "why": "400 exceptions x 8 = 3,200 minutes = 53.3 hours a month.",
+   "whyopt": [
+    "Correct: 400 x 8 / 60.",
+    "Wrong: 80 hours ignores the rate.",
+    "Wrong: 533 hours misplaces the decimal point.",
+    "Wrong: 5 hours does not come from the calculation."
+   ]
+  },
+  {
+   "q": "What is the basic control over bots in operation?",
+   "opts": [
+    "A bot inventory, restricted permissions, change control and result monitoring",
+    "Leaving them unmonitored because they are automatic",
+    "Giving them full administrator rights",
+    "Running them on one employee laptop"
+   ],
+   "a": 0,
+   "why": "A bot is an account acting for the company, so it needs an inventory, limited access, change control and error monitoring.",
+   "whyopt": [
+    "Correct: inventory, access, change control and monitoring.",
+    "Wrong: neglect hides errors.",
+    "Wrong: full rights raise the risk.",
+    "Wrong: a single laptop weakens continuity."
+   ]
+  },
+  {
+   "q": "Which indicator measures the accuracy of a forecast built on an analytical model?",
+   "opts": [
+    "Mean absolute percentage error (MAPE) against actuals",
+    "The number of variables in the model",
+    "The size of the input data",
+    "The report run time"
+   ],
+   "a": 0,
+   "why": "Forecast accuracy is measured by comparing the forecast with the actual, and MAPE expresses that as an easy-to-track percentage.",
+   "whyopt": [
+    "Correct: comparing forecast with actual.",
+    "Wrong: variable count does not measure accuracy.",
+    "Wrong: size is not accuracy.",
+    "Wrong: run time is a technical performance metric."
+   ]
+  }
+ ]
+}
