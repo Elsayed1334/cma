@@ -818,92 +818,344 @@
   ],
   "mcq": [
    {
-    "q": "عملية بخطوات ١٢٠ و٩٠ و١٥٠ وحدة في الساعة. ما طاقة العملية؟",
+    "q": "عملية بثلاث خطوات طاقتها ١٢٠ و٩٠ و١٥٠ وحدة في الساعة. ما طاقة العملية؟",
     "opts": [
-     "٩٠ وحدة في الساعة",
      "١٢٠ وحدة في الساعة",
+     "٩٠ وحدة في الساعة",
      "١٥٠ وحدة في الساعة",
      "٣٦٠ وحدة في الساعة"
     ],
-    "a": 0,
-    "why": "طاقة العملية تساوي طاقة أبطأ خطوة، وهي ٩٠."
-   },
-   {
-    "q": "أين يُستثمر أولًا في العملية السابقة؟",
-    "opts": [
-     "في خطوة التغليف لأنها الأبطأ في التكلفة",
-     "في خطوة التجميع لأنها عنق الزجاجة",
-     "في الثلاث خطوات بالتساوي",
-     "في الاستلام لرفع المخزون"
-    ],
     "a": 1,
-    "why": "تحسين غير عنق الزجاجة لا يزيد مخرجات العملية."
+    "why": "طاقة العملية يحددها أبطأ خطوة (عنق الزجاجة)، وهي ٩٠.",
+    "whyopt": [
+     "خطأ: ١٢٠ خطوة أسرع من القيد.",
+     "صحيح: عنق الزجاجة يحدد المخرجات.",
+     "خطأ: ١٥٠ أسرع خطوة ولا تحكم.",
+     "خطأ: ٣٦٠ مجموع الطاقات وليس طاقة العملية."
+    ]
    },
    {
-    "q": "تكلفة الجودة: وقاية ٨٠٬٠٠٠، تقييم ٦٠٬٠٠٠، فشل داخلي ٩٠٬٠٠٠، فشل خارجي ١٥٠٬٠٠٠. ما الإجمالي؟",
+    "q": "في العملية السابقة، أين يُستثمر أولًا؟",
     "opts": [
-     "٣٨٠٬٠٠٠",
-     "٣٠٠٬٠٠٠",
-     "٤٢٠٬٠٠٠",
-     "٢٤٠٬٠٠٠"
+     "الخطوة ذات الطاقة ٩٠",
+     "الخطوة ذات الطاقة ١٢٠",
+     "الخطوة ذات الطاقة ١٥٠",
+     "الثلاث خطوات بالتساوي"
     ],
     "a": 0,
-    "why": "٨٠٬٠٠٠ + ٦٠٬٠٠٠ + ٩٠٬٠٠٠ + ١٥٠٬٠٠٠ = ٣٨٠٬٠٠٠."
+    "why": "تحسين الخطوة الأبطأ يرفع مخرجات العملية، وتحسين غيرها لا يظهر في المخرجات.",
+    "whyopt": [
+     "صحيح: القيد هو موضع الاستثمار.",
+     "خطأ: ١٢٠ ليست القيد الآن.",
+     "خطأ: ١٥٠ ليست القيد.",
+     "خطأ: التوزيع المتساوي يهدر جزءًا من الاستثمار."
+    ]
    },
    {
-    "q": "لماذا تكون الوقاية أرخص من الفشل؟",
+    "q": "تكاليف الجودة: وقاية ٨٠٬٠٠٠، تقييم ٦٠٬٠٠٠، فشل داخلي ٩٠٬٠٠٠، فشل خارجي ١٥٠٬٠٠٠. ما الإجمالي؟",
     "opts": [
-     "لأن الوقاية لا تحتاج موازنة",
-     "لأن تكلفة العيب تتضاعف كلما تحرك بعيدًا عن مصدره",
-     "لأن الفحص يغني عنها",
-     "لأن العميل يتحمل التكلفة"
+     "٢٣٠٬٠٠٠",
+     "١٤٠٬٠٠٠",
+     "٥٣٠٬٠٠٠",
+     "٣٨٠٬٠٠٠"
     ],
-    "a": 1,
-    "why": "العيب المُصلح في التصميم أرخص بكثير من العيب المكتشف عند العميل."
+    "a": 3,
+    "why": "٨٠٬٠٠٠ + ٦٠٬٠٠٠ + ٩٠٬٠٠٠ + ١٥٠٬٠٠٠ = ٣٨٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٢٣٠٬٠٠٠ أهملت فئة كاملة.",
+     "خطأ: ١٤٠٬٠٠٠ مجموع فئتين فقط.",
+     "خطأ: ٥٣٠٬٠٠٠ لا ينتج عن الجمع.",
+     "صحيح: مجموع الفئات الأربع."
+    ]
    },
    {
-    "q": "ما مراحل ستة سيجما بالترتيب؟",
+    "q": "لماذا تكون تكلفة الوقاية أرخص من تكلفة الفشل؟",
     "opts": [
-     "تخطيط، تنفيذ، فحص، تصحيح",
-     "تعريف، قياس، تحليل، تحسين، ضبط",
-     "تحليل، تعريف، ضبط، قياس",
-     "قياس، ضبط، تحليل، تعريف"
-    ],
-    "a": 1,
-    "why": "DMAIC: تعريف وقياس وتحليل وتحسين وضبط."
-   },
-   {
-    "q": "معدل الإنجاز من المرة الأولى ٩٢٪ وطلب ١٠٬٠٠٠ وحدة. كم وحدة تُعاد؟",
-    "opts": [
-     "٩٢٠",
-     "٨٠",
-     "٨٠٠",
-     "١٬٠٠٠"
+     "لأن الوقاية بند إلزامي",
+     "لأن الفشل لا يُقاس",
+     "لأن الفشل يجمع إعادة العمل والخسارة والضمان وفقد السمعة",
+     "لأن الوقاية تُدفع لاحقًا"
     ],
     "a": 2,
-    "why": "١٠٬٠٠٠ × ٨٪ = ٨٠٠ وحدة."
+    "why": "الفشل الخارجي يحمل تكاليف مباشرة وغير مباشرة (سمعة، مطالبات) تفوق تكلفة منعه.",
+    "whyopt": [
+     "خطأ: الإلزام ليس سببًا اقتصاديًا.",
+     "خطأ: الفشل يُقاس بتكاليف الرد والضمان.",
+     "صحيح: تكاليف الفشل متشعبة وأكبر.",
+     "خطأ: الوقاية تُدفع قبل الإنتاج."
+    ]
+   },
+   {
+    "q": "ما ترتيب مراحل ستة سيجما؟",
+    "opts": [
+     "التحليل ثم القياس ثم التعريف ثم الضبط",
+     "التعريف ثم القياس ثم التحليل ثم التحسين ثم الضبط",
+     "التحسين ثم الضبط ثم القياس",
+     "القياس ثم الضبط ثم التعريف"
+    ],
+    "a": 1,
+    "why": "DMAIC يبدأ بتعريف المشكلة وينتهي بضبط التحسن لمنع التراجع.",
+    "whyopt": [
+     "خطأ: التحليل لا يسبق التعريف.",
+     "صحيح: تعريف، قياس، تحليل، تحسين، ضبط.",
+     "خطأ: التحسين ليس أولًا.",
+     "خطأ: الضبط لا يسبق التعريف."
+    ]
+   },
+   {
+    "q": "معدل الإنجاز من المرة الأولى ٩٢٪ والطلب ١٠٬٠٠٠ وحدة. كم وحدة تحتاج إعادة عمل؟",
+    "opts": [
+     "٩٢٠ وحدة",
+     "٨٠ وحدة",
+     "٨٠٠ وحدة",
+     "٢٬٠٠٠ وحدة"
+    ],
+    "a": 2,
+    "why": "نسبة العيوب ٨٪ × ١٠٬٠٠٠ = ٨٠٠ وحدة.",
+    "whyopt": [
+     "خطأ: ٩٢٠ هو معدل الإنجاز نفسه لا نسبة العيوب.",
+     "خطأ: ٨٠ نسبة ٠٫٨٪.",
+     "صحيح: ٨٪ من الطلب.",
+     "خطأ: ٢٬٠٠٠ نسبة ٢٠٪."
+    ]
    },
    {
     "q": "ما أكبر مكوّن في زمن الدورة عادةً في العمليات الإدارية؟",
     "opts": [
-     "زمن المعالجة",
-     "زمن الفحص",
-     "زمن النقل",
-     "زمن الانتظار"
+     "وقت المعالجة الفعلي",
+     "وقت الانتظار بين الخطوات",
+     "وقت النقل",
+     "وقت الفحص"
     ],
-    "a": 3,
-    "why": "الانتظار يستهلك معظم الزمن عادة، وتقصيره يعطي أكبر مكسب بأقل تكلفة."
+    "a": 1,
+    "why": "الانتظار والتكدس يستهلكان معظم زمن الدورة في العمل الإداري، والمعالجة نسبة صغيرة.",
+    "whyopt": [
+     "خطأ: المعالجة الفعلية قصيرة نسبيًا.",
+     "صحيح: الانتظار أكبر مكوّن.",
+     "خطأ: النقل أقل من الانتظار.",
+     "خطأ: الفحص جزء صغير."
+    ]
    },
    {
     "q": "ما الفرق الجوهري في الجودة بين الخدمة والمنتج؟",
     "opts": [
-     "الخدمة لا تُقاس",
-     "الخدمة لا عيوب فيها",
-     "الخدمة لا تحتاج وقاية",
-     "الخدمة تُنتج وتُستهلك في اللحظة نفسها فلا فحص قبل التسليم"
+     "الخدمة لا تُقاس جودتها",
+     "الجودة في الخدمة تُحكم لحظة التقديم ولا يمكن فحصها قبلها",
+     "المنتج لا يحتاج مواصفات",
+     "الخدمة لا تتأثر بمقدمها"
+    ],
+    "a": 1,
+    "why": "الخدمة غير ملموسة وتُستهلك أثناء التقديم، فلا فرصة لفحصها قبل وصولها للعميل.",
+    "whyopt": [
+     "خطأ: تُقاس بمؤشرات مثل زمن الانتظار والشكاوى.",
+     "صحيح: الحكم لحظي ولا فحص مسبق.",
+     "خطأ: المنتج يحتاج مواصفات.",
+     "خطأ: مقدم الخدمة جزء من الجودة."
+    ]
+   },
+   {
+    "q": "أي بند يُصنَّف تكلفة وقاية؟",
+    "opts": [
+     "تدريب العاملين ومراجعة التصميم وتقييم الموردين",
+     "الفحص النهائي للمنتج",
+     "إعادة العمل",
+     "مطالبات الضمان"
+    ],
+    "a": 0,
+    "why": "الوقاية تمنع العيب قبل حدوثه، والتدريب والتصميم وتقييم الموردين من أدواتها.",
+    "whyopt": [
+     "صحيح: منع العيب قبل وقوعه.",
+     "خطأ: الفحص النهائي تكلفة تقييم.",
+     "خطأ: إعادة العمل فشل داخلي.",
+     "خطأ: الضمان فشل خارجي."
+    ]
+   },
+   {
+    "q": "مطالبات الضمان وسحب المنتجات من السوق تُصنَّف:",
+    "opts": [
+     "فشل داخلي",
+     "تقييم",
+     "وقاية",
+     "فشل خارجي"
     ],
     "a": 3,
-    "why": "غياب الفحص قبل التسليم ينقل التركيز إلى تصميم العملية والوقاية."
+    "why": "الفشل الخارجي يظهر بعد وصول المنتج للعميل، ويشمل الضمان والمطالبات والسمعة.",
+    "whyopt": [
+     "خطأ: الداخلي يُكتشف قبل الشحن.",
+     "خطأ: التقييم فحص لا فشل.",
+     "خطأ: الوقاية منع لا فشل.",
+     "صحيح: بعد التسليم للعميل."
+    ]
+   },
+   {
+    "q": "الفحص والاختبار أثناء الإنتاج يُصنَّف:",
+    "opts": [
+     "تكلفة تقييم",
+     "تكلفة وقاية",
+     "فشل داخلي",
+     "فشل خارجي"
+    ],
+    "a": 0,
+    "why": "التقييم يقيس المطابقة بعد الإنتاج دون أن يمنع العيب نفسه.",
+    "whyopt": [
+     "صحيح: قياس المطابقة.",
+     "خطأ: الوقاية تسبق الإنتاج.",
+     "خطأ: الفشل الداخلي نتيجة العيب لا فحصه.",
+     "خطأ: الفشل الخارجي بعد التسليم."
+    ]
+   },
+   {
+    "q": "الكايزن (Kaizen) تعني:",
+    "opts": [
+     "إعادة هندسة جذرية لمرة واحدة",
+     "شراء نظام معلومات جديد",
+     "تخفيض عدد العاملين",
+     "تحسينات صغيرة مستمرة ينفذها من يقومون بالعمل"
+    ],
+    "a": 3,
+    "why": "الكايزن تحسين تدريجي يومي بمشاركة العاملين، بخلاف إعادة الهندسة التي تكون قفزة كبيرة.",
+    "whyopt": [
+     "خطأ: هذا وصف إعادة الهندسة.",
+     "خطأ: الكايزن لا يشترط نظامًا جديدًا.",
+     "خطأ: تخفيض العاملين ليس هدف الكايزن.",
+     "صحيح: تحسين صغير مستمر بمشاركة المنفذين."
+    ]
+   },
+   {
+    "q": "المقارنة المرجعية (Benchmarking) تعني:",
+    "opts": [
+     "نسخ إجراءات منافس حرفيًا",
+     "مقارنة الإيراد بالميزانية",
+     "قياس الأداء مقابل الأفضل في المجال لتحديد فجوة وهدف",
+     "تقييم أداء الموظفين"
+    ],
+    "a": 2,
+    "why": "المقارنة المرجعية تقيس الفجوة عن الأفضل وتستخدمها هدفًا للتحسين، لا للنسخ الحرفي.",
+    "whyopt": [
+     "خطأ: النسخ الحرفي ليس مقارنة مرجعية.",
+     "خطأ: مقارنة الإيراد بالميزانية تحليل انحرافات.",
+     "صحيح: قياس الفجوة مقابل الأفضل.",
+     "خطأ: تقييم الموظفين موضوع آخر."
+    ]
+   },
+   {
+    "q": "أي مما يلي يُعد هدرًا (Muda) في التفكير الرشيق؟",
+    "opts": [
+     "التحسين المستمر",
+     "الانتظار والتكدس وإعادة العمل",
+     "الفحص العشوائي",
+     "التدريب"
+    ],
+    "a": 1,
+    "why": "الهدر كل ما لا يضيف قيمة للعميل: انتظار، مخزون، نقل، حركة، عيوب، إنتاج زائد، معالجة زائدة.",
+    "whyopt": [
+     "خطأ: التحسين المستمر ليس هدرًا.",
+     "صحيح: انتظار وتكدس وإعادة عمل هدر.",
+     "خطأ: الفحص العشوائي أسلوب قياس.",
+     "خطأ: التدريب استثمار في القدرة."
+    ]
+   },
+   {
+    "q": "زمن الدورة الكامل لأمر إنتاج يساوي:",
+    "opts": [
+     "زمن المعالجة فقط",
+     "زمن المعالجة والانتظار والنقل والفحص معًا",
+     "زمن النقل فقط",
+     "زمن الفحص النهائي"
+    ],
+    "a": 1,
+    "why": "زمن الدورة يقاس من بداية الطلب حتى تسليمه، ويشمل كل وقت يقضيه الأمر في العملية.",
+    "whyopt": [
+     "خطأ: المعالجة جزء فقط.",
+     "صحيح: كل مراحل الوقت.",
+     "خطأ: النقل جزء فقط.",
+     "خطأ: الفحص جزء فقط."
+    ]
+   },
+   {
+    "q": "قانون ليتل: معدل الإنتاج ٤٠ وحدة في الساعة وزمن الدورة ٣ ساعات. ما حجم العمل تحت التنفيذ؟",
+    "opts": [
+     "٤٣ وحدة",
+     "١٣ وحدة",
+     "١٢٠ وحدة",
+     "٤٠ وحدة"
+    ],
+    "a": 2,
+    "why": "العمل تحت التنفيذ = معدل الإنتاج × زمن الدورة = ٤٠ × ٣ = ١٢٠.",
+    "whyopt": [
+     "خطأ: ٤٣ ناتج جمع لا ضرب.",
+     "خطأ: ١٣ ناتج طرح.",
+     "صحيح: ٤٠ × ٣ = ١٢٠.",
+     "خطأ: ٤٠ يتجاهل زمن الدورة."
+    ]
+   },
+   {
+    "q": "تكاليف الجودة ٣٨٠٬٠٠٠ والمبيعات ٩٬٥٠٠٬٠٠٠. ما تكاليف الجودة كنسبة من المبيعات؟",
+    "opts": [
+     "٢٥٪",
+     "٤٪",
+     "٠٫٤٪",
+     "٤٠٪"
+    ],
+    "a": 1,
+    "why": "٣٨٠٬٠٠٠ ÷ ٩٬٥٠٠٬٠٠٠ = ٤٪.",
+    "whyopt": [
+     "خطأ: ٢٥٪ لا تنتج عن القسمة.",
+     "صحيح: النسبة ٤٪.",
+     "خطأ: ٠٫٤٪ خطأ في موضع العلامة.",
+     "خطأ: ٤٠٪ مبالغة كبيرة."
+    ]
+   },
+   {
+    "q": "أي نشاط يُعد غير مضيف للقيمة؟",
+    "opts": [
+     "تخزين المنتج تام الصنع في انتظار الشحن",
+     "تجميع المكونات",
+     "معالجة الطلب حسب مواصفات العميل",
+     "الرد على استفسار العميل"
+    ],
+    "a": 0,
+    "why": "التخزين والانتظار لا يغيران المنتج ولا يضيفان قيمة يدفع العميل مقابلها.",
+    "whyopt": [
+     "صحيح: التخزين انتظار غير مضيف للقيمة.",
+     "خطأ: التجميع يغير المنتج ويضيف قيمة.",
+     "خطأ: المعالجة حسب المواصفات تضيف قيمة.",
+     "خطأ: الرد على العميل خدمة تضيف قيمة."
+    ]
+   },
+   {
+    "q": "لماذا يُعد الفشل الخارجي أغلى فئات الجودة عادةً؟",
+    "opts": [
+     "لأنه يُدفع نقدًا فقط",
+     "لأنه لا يُسجل في الدفاتر",
+     "لأنه يظهر في المخزون",
+     "لأنه يقع بعد التسليم فيضيف فقد السمعة والمطالبات وإعادة الشحن"
+    ],
+    "a": 3,
+    "why": "تكلفة الفشل الخارجي تشمل ما لا يظهر في الفشل الداخلي: سمعة، مطالبات، فقد عملاء.",
+    "whyopt": [
+     "خطأ: ليس نقديًا فقط.",
+     "خطأ: يُسجل تكلفة.",
+     "خطأ: لا علاقة بالمخزون.",
+     "صحيح: تكاليف مباشرة وغير مباشرة بعد التسليم."
+    ]
+   },
+   {
+    "q": "ما الأثر المتوقع لزيادة الإنفاق على الوقاية إلى حد معقول؟",
+    "opts": [
+     "ارتفاع إجمالي تكاليف الجودة دائمًا",
+     "عدم تغير الإجمالي",
+     "انخفاض إجمالي تكاليف الجودة لأن الفشل ينخفض أكثر",
+     "ارتفاع الفشل الخارجي"
+    ],
+    "a": 2,
+    "why": "زيادة الوقاية تقلل العيوب والفشل، فينخفض الإجمالي حتى نقطة يبدأ بعدها عائد الوقاية في التراجع.",
+    "whyopt": [
+     "خطأ: الإجمالي ينخفض عادةً في هذا النطاق.",
+     "خطأ: يتغير بانخفاض.",
+     "صحيح: انخفاض الفشل يفوق الزيادة في الوقاية.",
+     "خطأ: الوقاية تقلل الفشل الخارجي."
+    ]
    }
   ],
   "essay": [
@@ -984,92 +1236,344 @@
   ],
   "mcq": [
    {
-    "q": "A process has steps of 120, 90 and 150 units an hour. What is process capacity?",
+    "q": "A process has three steps with capacities of 120, 90 and 150 units per hour. What is the process capacity?",
     "opts": [
-     "360 units an hour",
-     "150 units an hour",
-     "120 units an hour",
-     "90 units an hour"
-    ],
-    "a": 3,
-    "why": "Process capacity is the slowest step, 90."
-   },
-   {
-    "q": "Where should the first investment go in that process?",
-    "opts": [
-     "Packing, because its cost per unit is highest",
-     "Assembly, because it is the bottleneck",
-     "Receiving, to raise inventory",
-     "Equally across all three steps"
+     "120 units per hour",
+     "90 units per hour",
+     "150 units per hour",
+     "360 units per hour"
     ],
     "a": 1,
-    "why": "Improving a non-bottleneck does not raise process output."
+    "why": "Process capacity is set by the slowest step (the bottleneck), which is 90.",
+    "whyopt": [
+     "Wrong: 120 is faster than the constraint.",
+     "Correct: the bottleneck sets output.",
+     "Wrong: 150 is the fastest step and does not govern.",
+     "Wrong: 360 is the sum of capacities, not process capacity."
+    ]
    },
    {
-    "q": "Cost of quality: prevention 80,000, appraisal 60,000, internal failure 90,000, external failure 150,000. What is the total?",
+    "q": "In that process, where should you invest first?",
     "opts": [
-     "240,000",
-     "300,000",
-     "420,000",
+     "The step with capacity 90",
+     "The step with capacity 120",
+     "The step with capacity 150",
+     "All three steps equally"
+    ],
+    "a": 0,
+    "why": "Improving the slowest step raises process output; improving others does not show up in output.",
+    "whyopt": [
+     "Correct: invest at the constraint.",
+     "Wrong: 120 is not the constraint now.",
+     "Wrong: 150 is not the constraint.",
+     "Wrong: spreading the investment wastes part of it."
+    ]
+   },
+   {
+    "q": "Costs of quality: prevention 80,000, appraisal 60,000, internal failure 90,000, external failure 150,000. What is the total?",
+    "opts": [
+     "230,000",
+     "140,000",
+     "530,000",
      "380,000"
     ],
     "a": 3,
-    "why": "80,000 + 60,000 + 90,000 + 150,000 = 380,000."
+    "why": "80,000 + 60,000 + 90,000 + 150,000 = 380,000.",
+    "whyopt": [
+     "Wrong: 230,000 leaves out a whole category.",
+     "Wrong: 140,000 sums only two categories.",
+     "Wrong: 530,000 does not come from the addition.",
+     "Correct: the sum of the four categories."
+    ]
    },
    {
     "q": "Why is prevention cheaper than failure?",
     "opts": [
-     "Because inspection replaces it",
-     "Because prevention needs no budget",
-     "Because the customer bears the cost",
-     "Because defect cost multiplies the further it travels from its source"
-    ],
-    "a": 3,
-    "why": "A defect fixed at design costs far less than one found by the customer."
-   },
-   {
-    "q": "What are the six sigma stages in order?",
-    "opts": [
-     "Plan, do, check, act",
-     "Define, measure, analyse, improve, control",
-     "Measure, control, analyse, define",
-     "Analyse, define, control, measure"
-    ],
-    "a": 1,
-    "why": "DMAIC: define, measure, analyse, improve, control."
-   },
-   {
-    "q": "First-pass yield is 92% and required output is 10,000 units. How many units are reworked?",
-    "opts": [
-     "1,000",
-     "920",
-     "800",
-     "80"
+     "Because prevention is mandatory",
+     "Because failure cannot be measured",
+     "Because failure combines rework, scrap, warranty and lost reputation",
+     "Because prevention is paid later"
     ],
     "a": 2,
-    "why": "10,000 × 8% = 800 units."
+    "why": "External failure carries direct and indirect costs (reputation, claims) that exceed the cost of preventing it.",
+    "whyopt": [
+     "Wrong: being mandatory is not an economic reason.",
+     "Wrong: failure is measured through rework and warranty.",
+     "Correct: failure costs are broad and larger.",
+     "Wrong: prevention is paid before production."
+    ]
    },
    {
-    "q": "Which is usually the largest component of cycle time in administrative processes?",
+    "q": "What is the order of the Six Sigma stages?",
     "opts": [
-     "Waiting time",
-     "Inspection time",
+     "Analyse, measure, define, control",
+     "Define, measure, analyse, improve, control",
+     "Improve, control, measure",
+     "Measure, control, define"
+    ],
+    "a": 1,
+    "why": "DMAIC starts by defining the problem and ends by controlling the gain so it does not slip back.",
+    "whyopt": [
+     "Wrong: analysis does not come before definition.",
+     "Correct: define, measure, analyse, improve, control.",
+     "Wrong: improvement is not first.",
+     "Wrong: control does not come before definition."
+    ]
+   },
+   {
+    "q": "First-pass yield is 92% and demand is 10,000 units. How many units need rework?",
+    "opts": [
+     "920 units",
+     "80 units",
+     "800 units",
+     "2,000 units"
+    ],
+    "a": 2,
+    "why": "The defect rate is 8% x 10,000 = 800 units.",
+    "whyopt": [
+     "Wrong: 920 is the yield rate itself, not the defect rate.",
+     "Wrong: 80 is 0.8%.",
+     "Correct: 8% of demand.",
+     "Wrong: 2,000 is 20%."
+    ]
+   },
+   {
+    "q": "What is usually the largest component of cycle time in administrative processes?",
+    "opts": [
+     "Actual processing time",
+     "Waiting time between steps",
      "Transport time",
-     "Processing time"
+     "Inspection time"
+    ],
+    "a": 1,
+    "why": "Waiting and queueing consume most of the cycle time in office work, while processing is a small share.",
+    "whyopt": [
+     "Wrong: actual processing is relatively short.",
+     "Correct: waiting is the largest component.",
+     "Wrong: transport is smaller than waiting.",
+     "Wrong: inspection is a small part."
+    ]
+   },
+   {
+    "q": "What is the core quality difference between a service and a product?",
+    "opts": [
+     "A service cannot be measured",
+     "Service quality is judged at the moment of delivery and cannot be inspected beforehand",
+     "A product needs no specification",
+     "A service is unaffected by its provider"
+    ],
+    "a": 1,
+    "why": "A service is intangible and consumed as it is delivered, so there is no chance to inspect it before the customer receives it.",
+    "whyopt": [
+     "Wrong: it is measured by wait time, complaints and similar indicators.",
+     "Correct: judgement is immediate and there is no prior inspection.",
+     "Wrong: a product does need specifications.",
+     "Wrong: the provider is part of service quality."
+    ]
+   },
+   {
+    "q": "Which item is a prevention cost?",
+    "opts": [
+     "Employee training, design review and supplier evaluation",
+     "Final inspection of the product",
+     "Rework",
+     "Warranty claims"
     ],
     "a": 0,
-    "why": "Waiting usually consumes most of the time, and cutting it gives the largest gain at the lowest cost."
+    "why": "Prevention stops a defect before it happens, and training, design and supplier evaluation are its tools.",
+    "whyopt": [
+     "Correct: stopping defects before they occur.",
+     "Wrong: final inspection is appraisal cost.",
+     "Wrong: rework is internal failure.",
+     "Wrong: warranty is external failure."
+    ]
    },
    {
-    "q": "What is the essential quality difference between a service and a product?",
+    "q": "Warranty claims and product recalls are classified as:",
     "opts": [
-     "A service needs no prevention",
-     "A service cannot be measured",
-     "A service has no defects",
-     "A service is produced and consumed at the same moment, so there is no inspection before delivery"
+     "Internal failure",
+     "Appraisal",
+     "Prevention",
+     "External failure"
     ],
     "a": 3,
-    "why": "The absence of pre-delivery inspection shifts the focus to process design and prevention."
+    "why": "External failure appears after the product reaches the customer and includes warranty, claims and reputation.",
+    "whyopt": [
+     "Wrong: internal failure is caught before shipment.",
+     "Wrong: appraisal is inspection, not failure.",
+     "Wrong: prevention prevents rather than fails.",
+     "Correct: after delivery to the customer."
+    ]
+   },
+   {
+    "q": "Inspection and testing during production is classified as:",
+    "opts": [
+     "Appraisal cost",
+     "Prevention cost",
+     "Internal failure",
+     "External failure"
+    ],
+    "a": 0,
+    "why": "Appraisal measures conformance after production without preventing the defect itself.",
+    "whyopt": [
+     "Correct: measuring conformance.",
+     "Wrong: prevention comes before production.",
+     "Wrong: internal failure is the defect outcome, not its inspection.",
+     "Wrong: external failure comes after delivery."
+    ]
+   },
+   {
+    "q": "Kaizen means:",
+    "opts": [
+     "A one-off radical re-engineering",
+     "Buying a new information system",
+     "Cutting headcount",
+     "Small continuous improvements made by the people doing the work"
+    ],
+    "a": 3,
+    "why": "Kaizen is daily incremental improvement with employee involvement, unlike re-engineering, which is a big leap.",
+    "whyopt": [
+     "Wrong: that describes re-engineering.",
+     "Wrong: Kaizen does not require a new system.",
+     "Wrong: cutting headcount is not the aim of Kaizen.",
+     "Correct: small continuous improvement by those who do the work."
+    ]
+   },
+   {
+    "q": "Benchmarking means:",
+    "opts": [
+     "Copying a competitor procedure word for word",
+     "Comparing revenue with budget",
+     "Measuring performance against the best in the field to set a gap and a target",
+     "Appraising employee performance"
+    ],
+    "a": 2,
+    "why": "Benchmarking quantifies the gap to the best and uses it as a target, not as a template to copy.",
+    "whyopt": [
+     "Wrong: literal copying is not benchmarking.",
+     "Wrong: revenue versus budget is variance analysis.",
+     "Correct: measuring the gap to the best.",
+     "Wrong: employee appraisal is a different topic."
+    ]
+   },
+   {
+    "q": "Which of these is waste (muda) in lean thinking?",
+    "opts": [
+     "Continuous improvement",
+     "Waiting, queueing and rework",
+     "Random inspection",
+     "Training"
+    ],
+    "a": 1,
+    "why": "Waste is anything that does not add customer value: waiting, inventory, transport, motion, defects, overproduction, overprocessing.",
+    "whyopt": [
+     "Wrong: continuous improvement is not waste.",
+     "Correct: waiting, queueing and rework are waste.",
+     "Wrong: random inspection is a measurement method.",
+     "Wrong: training builds capability."
+    ]
+   },
+   {
+    "q": "The full cycle time of a production order equals:",
+    "opts": [
+     "Processing time only",
+     "Processing plus waiting plus transport plus inspection time together",
+     "Transport time only",
+     "Final inspection time"
+    ],
+    "a": 1,
+    "why": "Cycle time runs from order start to delivery and includes every moment the order spends in the process.",
+    "whyopt": [
+     "Wrong: processing is only one part.",
+     "Correct: all stages of time.",
+     "Wrong: transport is only one part.",
+     "Wrong: inspection is only one part."
+    ]
+   },
+   {
+    "q": "Little law: throughput is 40 units per hour and cycle time is 3 hours. What is work in process?",
+    "opts": [
+     "43 units",
+     "13 units",
+     "120 units",
+     "40 units"
+    ],
+    "a": 2,
+    "why": "Work in process = throughput x cycle time = 40 x 3 = 120.",
+    "whyopt": [
+     "Wrong: 43 comes from adding, not multiplying.",
+     "Wrong: 13 comes from subtracting.",
+     "Correct: 40 x 3 = 120.",
+     "Wrong: 40 ignores cycle time."
+    ]
+   },
+   {
+    "q": "Cost of quality is 380,000 and sales are 9,500,000. What is cost of quality as a share of sales?",
+    "opts": [
+     "25%",
+     "4%",
+     "0.4%",
+     "40%"
+    ],
+    "a": 1,
+    "why": "380,000 / 9,500,000 = 4%.",
+    "whyopt": [
+     "Wrong: 25% does not come from the division.",
+     "Correct: the ratio is 4%.",
+     "Wrong: 0.4% misplaces the decimal point.",
+     "Wrong: 40% is far too high."
+    ]
+   },
+   {
+    "q": "Which activity is non-value-added?",
+    "opts": [
+     "Storing finished product while waiting for shipment",
+     "Assembling components",
+     "Processing an order to the customer specification",
+     "Answering a customer question"
+    ],
+    "a": 0,
+    "why": "Storage and waiting change nothing about the product and add no value the customer pays for.",
+    "whyopt": [
+     "Correct: storage is waiting that adds no value.",
+     "Wrong: assembly changes the product and adds value.",
+     "Wrong: processing to specification adds value.",
+     "Wrong: answering the customer is a value-adding service."
+    ]
+   },
+   {
+    "q": "Why is external failure usually the most expensive cost of quality category?",
+    "opts": [
+     "Because it is paid only in cash",
+     "Because it is not recorded in the books",
+     "Because it shows up in inventory",
+     "Because it happens after delivery and adds lost reputation, claims and reshipment"
+    ],
+    "a": 3,
+    "why": "External failure includes costs internal failure does not: reputation, claims and lost customers.",
+    "whyopt": [
+     "Wrong: it is not cash only.",
+     "Wrong: it is recorded as a cost.",
+     "Wrong: it has nothing to do with inventory.",
+     "Correct: direct and indirect costs after delivery."
+    ]
+   },
+   {
+    "q": "What is the expected effect of raising prevention spending to a reasonable level?",
+    "opts": [
+     "Total cost of quality always rises",
+     "The total does not change",
+     "Total cost of quality falls because failure falls by more",
+     "External failure rises"
+    ],
+    "a": 2,
+    "why": "More prevention cuts defects and failure, so the total falls until the return on further prevention starts to diminish.",
+    "whyopt": [
+     "Wrong: in that range the total falls.",
+     "Wrong: it changes, downward.",
+     "Correct: the drop in failure outweighs the added prevention.",
+     "Wrong: prevention reduces external failure."
+    ]
    }
   ],
   "essay": [
