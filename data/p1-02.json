@@ -1021,92 +1021,344 @@
   ],
   "mcq": [
    {
-    "q": "بيع بسعر ١٢٠,٠٠٠ مع آلة وتركيب وضمان أسعارها المستقلة ١١٠,٠٠٠ و١٥,٠٠٠ و٢٥,٠٠٠. ما المبلغ المخصص للآلة؟",
+    "q": "بيع بسعر ١٢٠٬٠٠٠ يشمل آلة وتركيبًا وضمانًا، وأسعارها المستقلة ١١٠٬٠٠٠ و١٥٬٠٠٠ و٢٥٬٠٠٠. ما المبلغ المخصص للآلة؟",
     "opts": [
-     "١١٠,٠٠٠",
-     "٨٨,٠٠٠",
-     "٩٦,٠٠٠",
-     "٨٠,٠٠٠"
-    ],
-    "a": 1,
-    "why": "إجمالي الأسعار المستقلة ١٥٠,٠٠٠، ونسبة الآلة ١١٠ ÷ ١٥٠، فيكون ١٢٠,٠٠٠ × (١١٠ ÷ ١٥٠) = ٨٨,٠٠٠. التخصيص بنسبة التكلفة أو بالسعر الإجمالي خطأ."
-   },
-   {
-    "q": "من بيع الضمان الممتد ٢٠,٠٠٠ لسنتين، كم يُعترف به إيرادًا في السنة الأولى؟",
-    "opts": [
-     "١٠,٠٠٠",
-     "صفر",
-     "٢٠,٠٠٠",
-     "١٢,٠٠٠"
-    ],
-    "a": 0,
-    "why": "الضمان الممتد التزام أداء يُنفذ على مدى سنتين، فيُعترف بـ١٠,٠٠٠ كل سنة. الاعتراف الكامل عند البيع يخالف الوفاء بالالتزام على مدى الفترة."
-   },
-   {
-    "q": "مخزون تكلفته ٦٠,٠٠٠ وصافي قيمته القابلة للتحقق ٥٢,٠٠٠. ما المعالجة الصحيحة؟",
-    "opts": [
-     "يُعرض بـ٦٠,٠٠٠ ويُعترف إيراد مؤجل",
-     "يُعرض بـ٥٢,٠٠٠ وتُعترف خسارة ٨,٠٠٠",
-     "يُعاد تقييمه بالقيمة العادلة",
-     "يُعرض بالتكلفة ويُفصح عن الفرق"
-    ],
-    "a": 1,
-    "why": "المخزون يُقاس بالأقل بين التكلفة وصافي القيمة القابلة للتحقق، فالفرق ٨,٠٠٠ خسارة في قائمة الدخل ويُعرض المخزون بـ٥٢,٠٠٠."
-   },
-   {
-    "q": "سندات اسمية ١,٠٠٠,٠٠٠ صدرت بـ٩٦٠,٠٠٠ لعمر ٥ سنوات وقسيمة ٥٪. ما مصروف الفائدة للسنة الأولى بإطفاء القسط الثابت؟",
-    "opts": [
-     "٥٨,٠٠٠",
-     "٤٠,٠٠٠",
-     "٤٢,٠٠٠",
-     "٥٠,٠٠٠"
-    ],
-    "a": 0,
-    "why": "القسيمة ٥٠,٠٠٠ + إطفاء الخصم ٨,٠٠٠ = ٥٨,٠٠٠. إغفال الإطفاء يعطي ٥٠,٠٠٠ وهو الخطأ الشائع."
-   },
-   {
-    "q": "آلة تكلفتها ٣٠٠,٠٠٠ وقيمتها المتبقية ٢٠,٠٠٠ وعمرها ١٠ سنوات. الإهلاك السنوي بالقسط الثابت:",
-    "opts": [
-     "٢٨,٠٠٠",
-     "٣٢,٠٠٠",
-     "٢٠,٠٠٠",
-     "٣٠,٠٠٠"
-    ],
-    "a": 0,
-    "why": "(٣٠٠,٠٠٠ − ٢٠,٠٠٠) ÷ ١٠ = ٢٨,٠٠٠. إهمال القيمة المتبقية يعطي ٣٠,٠٠٠ وهو خطأ."
-   },
-   {
-    "q": "أي مما يلي يُعالج داخل حقوق الملكية ولا يمر بقائمة الدخل؟",
-    "opts": [
-     "مصروف فائدة",
-     "خسارة انخفاض قيمة شهرة",
-     "بيع أسهم خزينة بفرق عن تكلفتها",
-     "ربح بيع آلة"
+     "٩٦٬٠٠٠",
+     "١١٠٬٠٠٠",
+     "٨٨٬٠٠٠",
+     "١٢٠٬٠٠٠"
     ],
     "a": 2,
-    "why": "الأسهم الخزينة معاملة مع المالكين، والفرق عند بيعها يُسجل في حقوق الملكية ولا يُعترف بربح أو خسارة. الباقي يمر بقائمة الدخل."
+    "why": "مجموع الأسعار المستقلة ١٥٠٬٠٠٠، ونصيب الآلة = ١٢٠٬٠٠٠ × (١١٠٬٠٠٠ ÷ ١٥٠٬٠٠٠) = ٨٨٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٩٦٬٠٠٠ ناتج عن قسمة خاطئة وليست النسبة الصحيحة.",
+     "خطأ: ١١٠٬٠٠٠ هو السعر المستقل وليس المبلغ المخصص من العقد.",
+     "صحيح: التخصيص بنسبة السعر المستقل إلى مجموع الأسعار المستقلة.",
+     "خطأ: ١٢٠٬٠٠٠ هو سعر العقد كله قبل التخصيص."
+    ]
    },
    {
-    "q": "عكس انخفاض قيمة المخزون بعد ارتفاع صافي القيمة القابلة للتحقق:",
+    "q": "من بيع ضمان ممتد ٢٤٬٠٠٠ لأربع سنوات، كم يُعترف به إيرادًا في السنة الأولى؟",
     "opts": [
-     "مسموح في IFRS وممنوع في U.S. GAAP",
-     "مسموح في IFRS وU.S. GAAP",
-     "ممنوع في الاثنين",
-     "مسموح في U.S. GAAP فقط"
+     "٢٤٬٠٠٠",
+     "٦٬٠٠٠",
+     "١٢٬٠٠٠",
+     "صفر"
+    ],
+    "a": 1,
+    "why": "يُعترف بالإيراد على مدى مدة الالتزام: ٢٤٬٠٠٠ ÷ ٤ = ٦٬٠٠٠ سنويًا.",
+    "whyopt": [
+     "خطأ: الاعتراف الكامل يخالف توزيع الالتزام على الزمن.",
+     "صحيح: التوزيع على مدة الضمان بالسوية.",
+     "خطأ: ١٢٬٠٠٠ تعني سنتين لا سنة.",
+     "خطأ: الالتزام بدأ فعليًا فالإيراد يبدأ من السنة الأولى."
+    ]
+   },
+   {
+    "q": "مخزون تكلفته ٦٠٬٠٠٠ وصافي قيمته القابلة للتحقق ٥٢٬٠٠٠. المعالجة الصحيحة:",
+    "opts": [
+     "يُقيَّم بـ٥٢٬٠٠٠ ويُعترف بخسارة ٨٬٠٠٠",
+     "يُقيَّم بالتكلفة ٦٠٬٠٠٠",
+     "يُقيَّم بالقيمة العادلة ٦٠٬٠٠٠",
+     "يُؤجل الاعتراف بالخسارة"
     ],
     "a": 0,
-    "why": "IFRS يسمح بالعكس بحدود التكلفة الأصلية، بينما U.S. GAAP يمنع عكس انخفاض قيمة المخزون بعد تخفيضه."
+    "why": "المخزون يُقاس بالأقل بين التكلفة وصافي القيمة القابلة للتحقق، فالخسارة ٨٬٠٠٠ تُعترف فورًا.",
+    "whyopt": [
+     "صحيح: الأقل بين التكلفة وصافي القيمة القابلة للتحقق.",
+     "خطأ: التكلفة أعلى من صافي القيمة القابلة للتحقق.",
+     "خطأ: القيمة العادلة ليست أساس قياس المخزون.",
+     "خطأ: تأجيل الخسارة يخالف مبدأ الحيطة."
+    ]
+   },
+   {
+    "q": "سندات اسمية ١٬٠٠٠٬٠٠٠ صدرت بـ٩٦٠٬٠٠٠ لعمر ٥ سنوات وقسيمة ٥٪ مدفوعة سنويًا، والخصم يُطفأ بالقسط الثابت. ما مصروف الفائدة في السنة الأولى؟",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٥٨٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "القسيمة ٥٠٬٠٠٠ + إطفاء الخصم (٤٠٬٠٠٠ ÷ ٥ = ٨٬٠٠٠) = ٥٨٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٥٠٬٠٠٠ هي القسيمة وحدها دون إطفاء الخصم.",
+     "خطأ: ٤٠٬٠٠٠ هو إجمالي الخصم لا مصروف سنة.",
+     "خطأ: ٦٠٬٠٠٠ لا ينتج عن أي معالجة صحيحة.",
+     "صحيح: القسيمة النقدية مضافًا إليها إطفاء الخصم."
+    ]
+   },
+   {
+    "q": "آلة تكلفتها ٣٠٠٬٠٠٠ وقيمتها المتبقية ٢٠٬٠٠٠ وعمرها ١٠ سنوات. الإهلاك السنوي بالقسط الثابت:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٢٨٬٠٠٠",
+     "٣٢٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "(٣٠٠٬٠٠٠ − ٢٠٬٠٠٠) ÷ ١٠ = ٢٨٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٣٠٬٠٠٠ يهمل القيمة المتبقية.",
+     "خطأ: ٢٠٬٠٠٠ هي القيمة المتبقية نفسها.",
+     "صحيح: تُخصم القيمة المتبقية قبل القسمة.",
+     "خطأ: ٣٢٬٠٠٠ يضيف القيمة المتبقية بدل خصمها."
+    ]
+   },
+   {
+    "q": "أي بند يُعالج داخل حقوق الملكية ولا يمر بقائمة الدخل؟",
+    "opts": [
+     "مصروف الإهلاك",
+     "خسارة انخفاض المخزون",
+     "مصروف الضمان",
+     "إعادة قياس التزامات المعاشات في الدخل الشامل الآخر"
+    ],
+    "a": 3,
+    "why": "إعادة قياس خطط المعاشات تُعرض في الدخل الشامل الآخر وفق المعايير الدولية.",
+    "whyopt": [
+     "خطأ: الإهلاك مصروف في الأرباح والخسائر.",
+     "خطأ: خسارة المخزون في الأرباح والخسائر.",
+     "خطأ: مصروف الضمان في الأرباح والخسائر.",
+     "صحيح: بند يمر بالدخل الشامل الآخر مباشرة."
+    ]
+   },
+   {
+    "q": "عكس انخفاض قيمة المخزون بعد ارتفاع صافي القيمة القابلة للتحقق يُعترف به:",
+    "opts": [
+     "كإيراد بيع",
+     "في حقوق الملكية مباشرة",
+     "كخفض لمصروف انخفاض القيمة بحد لا يتجاوز الخسارة المعترف بها سابقًا",
+     "لا يُعترف به أبدًا"
+    ],
+    "a": 2,
+    "why": "عكس الانخفاض مسموح بحد الخسارة المعترف بها سابقًا، ولا يرفع القيمة فوق التكلفة.",
+    "whyopt": [
+     "خطأ: ليس إيراد بيع.",
+     "خطأ: يمر بالأرباح والخسائر لا بحقوق الملكية.",
+     "صحيح: الحد هو الخسارة السابقة، ولا تجاوز للتكلفة.",
+     "خطأ: العكس مسموح بشرط الحد."
+    ]
    },
    {
     "q": "عقد بيع يتضمن تركيبًا غير روتيني. متى يُعترف بإيراد الآلة؟",
     "opts": [
-     "بعد إتمام التركيب",
-     "عند توقيع العقد",
      "عند الشحن",
-     "عند التحصيل"
+     "عند توقيع العقد",
+     "بعد إتمام التركيب وقبول العميل",
+     "عند التحصيل النقدي"
+    ],
+    "a": 2,
+    "why": "التركيب غير الروتيني جزء من الالتزام، فلا يتحقق الأداء قبل إتمامه.",
+    "whyopt": [
+     "خطأ: الشحن قبل التركيب لا يكمل الالتزام.",
+     "خطأ: التوقيع ليس تنفيذًا.",
+     "صحيح: الالتزام يشمل التركيب والقبول.",
+     "خطأ: التحصيل ليس شرطًا للاعتراف."
+    ]
+   },
+   {
+    "q": "تكلفة الحصول على عقد تُرسمل إذا كانت:",
+    "opts": [
+     "مدفوعة نقدًا فقط",
+     "متزايدة ومتوقع استردادها",
+     "إدارية عامة",
+     "مرتبطة بعقد سابق منتهٍ"
+    ],
+    "a": 1,
+    "why": "تُرسمل التكاليف التزايدية للحصول على العقد إذا كان استردادها متوقعًا، وتُطفأ على مدة العقد.",
+    "whyopt": [
+     "خطأ: الدفع النقدي ليس معيارًا.",
+     "صحيح: شرطا التزايد والاسترداد المتوقع.",
+     "خطأ: التكاليف الإدارية تُحمّل كمصروف.",
+     "خطأ: عقد منتهٍ لا ينتج أصلًا قابلًا للاسترداد."
+    ]
+   },
+   {
+    "q": "سعر البيع المتوقع ٩٠٬٠٠٠ وتكاليف الإتمام والبيع ١٢٬٠٠٠ والتكلفة ٧٥٬٠٠٠. صافي القيمة القابلة للتحقق:",
+    "opts": [
+     "٧٨٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "٦٣٬٠٠٠"
     ],
     "a": 0,
-    "why": "التركيب غير الروتيني التزام أداء منفصل ولا تنتقل السيطرة على الآلة قبل إتمامه، فيُؤجل الإيراد إلى ما بعد التركيب."
+    "why": "٩٠٬٠٠٠ − ١٢٬٠٠٠ = ٧٨٬٠٠٠، وهي أعلى من التكلفة فلا خسارة.",
+    "whyopt": [
+     "صحيح: سعر البيع ناقص تكاليف الإتمام والبيع.",
+     "خطأ: ٩٠٬٠٠٠ قبل خصم التكاليف.",
+     "خطأ: ٧٥٬٠٠٠ هي التكلفة لا صافي القيمة.",
+     "خطأ: ٦٣٬٠٠٠ تخصم التكلفة أيضًا وهو خطأ."
+    ]
+   },
+   {
+    "q": "متى يُعترف بالالتزام المحتمل في القوائم؟",
+    "opts": [
+     "كلما رُفع دعوى قضائية",
+     "عندما يكون محتملًا وقابلًا للتقدير بشكل موثوق",
+     "عندما يكون ممكنًا فقط",
+     "لا يُعترف به أبدًا"
+    ],
+    "a": 1,
+    "why": "شرطا الاعتراف: احتمال أكثر من ممكن (محتمل) وتقدير موثوق؛ وإلا فيُفصح عنه فقط.",
+    "whyopt": [
+     "خطأ: رفع الدعوى وحده لا يكفي.",
+     "صحيح: الاحتمال والتقدير الموثوق شرطان معًا.",
+     "خطأ: الاحتمال الممكن يُفصح عنه لا يُعترف به.",
+     "خطأ: الاعتراف مطلوب عند تحقق الشرطين."
+    ]
+   },
+   {
+    "q": "أصل ثابت قيمته الدفترية ٥٠٠٬٠٠٠، والقيمة العادلة ناقص تكاليف البيع ٤٦٠٬٠٠٠، والقيمة الاستخدامية ٤٨٠٬٠٠٠. القيمة القابلة للاسترداد:",
+    "opts": [
+     "٤٨٠٬٠٠٠",
+     "٤٦٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٩٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "القيمة القابلة للاسترداد هي الأعلى بين الاثنين = ٤٨٠٬٠٠٠، والخسارة ٢٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الأعلى بين القيمتين.",
+     "خطأ: ٤٦٠٬٠٠٠ هي الأقل لا الأعلى.",
+     "خطأ: ٥٠٠٬٠٠٠ هي القيمة الدفترية.",
+     "خطأ: ٩٤٠٬٠٠٠ جمع لا معنى له."
+    ]
+   },
+   {
+    "q": "متى يُعترف بالإيراد في بيع بشرط إعادة الشراء بسعر محدد؟",
+    "opts": [
+     "يُعترف كاملًا عند التسليم",
+     "يُعترف بنصفه",
+     "يُعترف عند التحصيل",
+     "لا يُعترف بالإيراد ويُعالج كتمويل"
+    ],
+    "a": 3,
+    "why": "الشرط يمنع انتقال السيطرة فعليًا، فالمعاملة تمويل بضمان الأصل.",
+    "whyopt": [
+     "خطأ: التسليم لا ينقل السيطرة مع شرط إعادة الشراء.",
+     "خطأ: لا اعتراف جزئي هنا.",
+     "خطأ: التحصيل لا يغيّر طبيعة المعاملة.",
+     "صحيح: لا انتقال سيطرة فيُعالج تمويلًا."
+    ]
+   },
+   {
+    "q": "مصروف الاستهلاك في سنة شراء أصل في أول أكتوبر وسياسة الاستهلاك سنوية كاملة في سنة الشراء:",
+    "opts": [
+     "يُحمَّل بربع القسط",
+     "لا يُحمَّل شيء",
+     "يُحمَّل بكامل القسط السنوي حسب السياسة المعلنة",
+     "يُحمَّل بثلاثة أرباع"
+    ],
+    "a": 2,
+    "why": "السياسة المعلنة تحكم؛ إذا نصّت على قسط كامل في سنة الشراء فيُحمَّل كاملًا، ويجب الإفصاح عنها.",
+    "whyopt": [
+     "خطأ: التوزيع الزمني يخالف السياسة المعلنة.",
+     "خطأ: الأصل مستخدم فيُستهلك.",
+     "صحيح: السياسة المعلنة هي المرجع.",
+     "خطأ: ثلاثة أرباع تفترض سياسة زمنية لم تُعلن."
+    ]
+   },
+   {
+    "q": "أي مما يلي يمثل التزام أداء منفصل يجب تخصيص سعر له؟",
+    "opts": [
+     "تدريب مجاني إلزامي قبل التشغيل جزء من التزام البيع",
+     "تكلفة شحن عادية",
+     "خدمة تركيب منفصلة يمكن للعميل شراؤها من طرف آخر",
+     "ضريبة القيمة المضافة"
+    ],
+    "a": 2,
+    "why": "معيار الفصل هو أن يستطيع العميل الانتفاع بالبند منفردًا أو مع موارد متاحة.",
+    "whyopt": [
+     "خطأ: التدريب الجزء غير المنفصل لا يُخصَّص له سعر مستقل.",
+     "خطأ: الشحن العادي نشاط تنفيذي لا التزام منفصل.",
+     "صحيح: قابلية الانتفاع المنفصل تحقق شرط الالتزام المستقل.",
+     "خطأ: الضريبة ليست إيرادًا ولا تدخل في التخصيص."
+    ]
+   },
+   {
+    "q": "أصل بيولوجي أو سلعة تُقاس بالقيمة العادلة ناقص تكاليف البيع. أي تغيير يُعترف به؟",
+    "opts": [
+     "في حقوق الملكية فقط",
+     "يُؤجل حتى البيع",
+     "لا يُعترف به",
+     "في الأرباح والخسائر عند حدوثه"
+    ],
+    "a": 3,
+    "why": "الأصول المقاسة بالقيمة العادلة ناقص تكاليف البيع يُعترف بتغيرها في الأرباح والخسائر.",
+    "whyopt": [
+     "خطأ: ليس في حقوق الملكية مباشرة.",
+     "خطأ: التأجيل يخالف أساس القيمة العادلة.",
+     "خطأ: التغير يُعترف به.",
+     "صحيح: التغير يُعترف به فورًا في النتيجة."
+    ]
+   },
+   {
+    "q": "تكلفة أصل مؤهلة للرسملة، والفائدة على القرض المرتبط ١٢٠٬٠٠٠، ومتوسط الاستثمار المتراكم ١٬٠٠٠٬٠٠٠ خلال ستة أشهر، ومعدل الرسملة ١٠٪. الفائدة القابلة للرسملة:",
+    "opts": [
+     "١٢٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٦٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "١٬٠٠٠٬٠٠٠ × ١٠٪ × ٦ ÷ ١٢ = ٥٠٬٠٠٠، ولا تتجاوز الفائدة الفعلية ١٢٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٢٠٬٠٠٠ هي الفائدة الفعلية كاملة.",
+     "خطأ: ١٠٠٬٠٠٠ لسنة كاملة لا ستة أشهر.",
+     "صحيح: تطبيق المعدل على المدة الفعلية.",
+     "خطأ: ٦٠٬٠٠٠ تستخدم مدة خاطئة."
+    ]
+   },
+   {
+    "q": "في حالة بيع بالتقسيط مع مخاطرة تحصيل كبيرة، المعالجة الأقرب للمعايير:",
+    "opts": [
+     "تأجيل الإيراد حتى التحصيل الكامل",
+     "الاعتراف بالإيراد عند انتقال السيطرة مع تقييم خسائر ائتمانية متوقعة",
+     "الاعتراف عند التوقيع فقط",
+     "عدم الاعتراف إطلاقًا"
+    ],
+    "a": 1,
+    "why": "المعايير تفصل بين الإيراد ومخاطرة الائتمان: الإيراد يُعترف عند انتقال السيطرة، والمخاطرة تُقاس كمخصص.",
+    "whyopt": [
+     "خطأ: التأجيل حتى التحصيل يخالف أساس انتقال السيطرة.",
+     "صحيح: فصل الاعتراف عن مخاطرة التحصيل.",
+     "خطأ: التوقيع ليس انتقالًا.",
+     "خطأ: عدم الاعتراف غير مبرر."
+    ]
+   },
+   {
+    "q": "أي بند يُصنَّف أصلًا غير ملموس بعمر غير محدد؟",
+    "opts": [
+     "شهرة مكتسبة في اندماج",
+     "برنامج حاسوب بترخيص خمس سنوات",
+     "علامة تجارية مسجلة لمدة عشر سنوات",
+     "براءة اختراع لعشرين سنة"
+    ],
+    "a": 0,
+    "why": "الشهرة المكتسبة في اندماج عمرها غير محدد ولا تُطفأ، بل تُختبر سنويًا للانخفاض.",
+    "whyopt": [
+     "صحيح: الشهرة غير محددة العمر وتُختبر للانخفاض سنويًا.",
+     "خطأ: البرنامج عمره محدد بالترخيص.",
+     "خطأ: العلامة المسجلة محددة المدة.",
+     "خطأ: البراءة محددة بعشرين سنة."
+    ]
+   },
+   {
+    "q": "أي مما يلي يوصف بأنه تعديل في التقدير المحاسبي لا في السياسة؟",
+    "opts": [
+     "الانتقال من FIFO إلى المتوسط المرجح",
+     "تغيير طريقة الاعتراف بالإيراد",
+     "تغيير أساس قياس المخزون",
+     "تغيير العمر الإنتاجي لأصل"
+    ],
+    "a": 3,
+    "why": "العمر الإنتاجي تقدير يُعالج بأثر مستقبلي، أما تغيير الطريقة أو الأساس فسياسة تُعالج بأثر رجعي.",
+    "whyopt": [
+     "خطأ: تغيير طريقة التكلفة سياسة محاسبية.",
+     "خطأ: تغيير أساس الاعتراف سياسة.",
+     "خطأ: تغيير أساس القياس سياسة.",
+     "صحيح: تعديل تقدير بأثر مستقبلي."
+    ]
    }
   ],
   "essay": [
@@ -1199,70 +1451,344 @@
   ],
   "mcq": [
    {
-    "q": "A sale for 120,000 includes a machine, installation and warranty with standalone prices of 110,000, 15,000 and 25,000. How much is allocated to the machine?",
+    "q": "A 120,000 sale bundles a machine, installation and a warranty, with standalone prices of 110,000, 15,000 and 25,000. How much is allocated to the machine?",
     "opts": [
-     "88,000",
+     "96,000",
      "110,000",
-     "80,000",
-     "96,000"
+     "88,000",
+     "120,000"
     ],
-    "a": 0,
-    "why": "Total standalone price is 150,000, so the machine takes 110 ÷ 150 of 120,000 = 88,000. Allocating by cost or by the total price is wrong."
+    "a": 2,
+    "why": "Standalone prices total 150,000, so the machine gets 120,000 × (110,000 ÷ 150,000) = 88,000.",
+    "whyopt": [
+     "Wrong: 96,000 comes from a miscalculation.",
+     "Wrong: 110,000 is the standalone price, not the allocated amount.",
+     "Correct: allocation by standalone price over the total.",
+     "Wrong: 120,000 is the whole contract price."
+    ]
    },
    {
-    "q": "Of a 20,000 extended warranty covering two years, how much is revenue in year one?",
+    "q": "A 24,000 extended warranty sold for four years: how much revenue in year one?",
     "opts": [
+     "24,000",
+     "6,000",
      "12,000",
-     "10,000",
-     "nil",
-     "20,000"
+     "Zero"
     ],
     "a": 1,
-    "why": "The warranty is satisfied over two years, so 10,000 a year. Recognising it all at sale ignores the unfulfilled obligation."
+    "why": "Revenue is recognized over the obligation: 24,000 ÷ 4 = 6,000 a year.",
+    "whyopt": [
+     "Wrong: full recognition ignores the time pattern.",
+     "Correct: spread evenly over the warranty period.",
+     "Wrong: 12,000 is two years, not one.",
+     "Wrong: the obligation has started, so revenue begins in year one."
+    ]
    },
    {
-    "q": "Inventory costs 60,000 with an NRV of 52,000. The correct treatment is:",
+    "q": "Inventory costing 60,000 has a net realizable value of 52,000. Correct treatment?",
     "opts": [
-     "Revalue to fair value",
-     "Carry at 60,000 with deferred revenue",
-     "Carry at cost and disclose the difference",
-     "Carry at 52,000 and recognise an 8,000 loss"
+     "Carry at 52,000 and recognize an 8,000 loss",
+     "Carry at cost of 60,000",
+     "Carry at fair value of 60,000",
+     "Defer the loss"
+    ],
+    "a": 0,
+    "why": "Inventory is measured at the lower of cost and net realizable value, so the 8,000 loss is immediate.",
+    "whyopt": [
+     "Correct: the lower of the two amounts.",
+     "Wrong: cost exceeds net realizable value.",
+     "Wrong: fair value is not the measurement basis.",
+     "Wrong: deferral breaches prudence."
+    ]
+   },
+   {
+    "q": "Bonds with a face value of 1,000,000 were issued at 960,000 for five years with a 5% annual coupon, discount amortized straight line. First-year interest expense?",
+    "opts": [
+     "50,000",
+     "40,000",
+     "60,000",
+     "58,000"
     ],
     "a": 3,
-    "why": "Inventory is the lower of cost and NRV, so the 8,000 difference is a loss in profit or loss and inventory is shown at 52,000."
+    "why": "Coupon 50,000 plus discount amortization (40,000 ÷ 5 = 8,000) = 58,000.",
+    "whyopt": [
+     "Wrong: 50,000 is the coupon alone.",
+     "Wrong: 40,000 is the whole discount.",
+     "Wrong: 60,000 follows no valid method.",
+     "Correct: coupon plus discount amortization."
+    ]
    },
    {
-    "q": "Bonds of 1,000,000 were issued for 960,000 over five years at a 5% coupon. First-year interest expense on a straight-line basis is:",
+    "q": "A machine costs 300,000 with a 20,000 residual value and a ten-year life. Straight-line depreciation?",
     "opts": [
-     "42,000",
-     "58,000",
-     "40,000",
-     "50,000"
+     "30,000",
+     "20,000",
+     "28,000",
+     "32,000"
+    ],
+    "a": 2,
+    "why": "(300,000 − 20,000) ÷ 10 = 28,000.",
+    "whyopt": [
+     "Wrong: 30,000 ignores the residual value.",
+     "Wrong: 20,000 is the residual value itself.",
+     "Correct: residual value is deducted first.",
+     "Wrong: 32,000 adds it instead of deducting."
+    ]
+   },
+   {
+    "q": "Which item is taken to equity and never through profit or loss?",
+    "opts": [
+     "Depreciation",
+     "Inventory write-down",
+     "Warranty expense",
+     "Remeasurement of pension obligations in other comprehensive income"
+    ],
+    "a": 3,
+    "why": "Pension remeasurements are presented in OCI under IFRS.",
+    "whyopt": [
+     "Wrong: depreciation is in profit or loss.",
+     "Wrong: write-downs are in profit or loss.",
+     "Wrong: warranty expense is in profit or loss.",
+     "Correct: an item routed through OCI."
+    ]
+   },
+   {
+    "q": "A reversal of an inventory write-down after net realizable value rises is recognized:",
+    "opts": [
+     "As sales revenue",
+     "Directly in equity",
+     "As a reduction of the write-down expense, capped at the loss previously recognized",
+     "Never"
+    ],
+    "a": 2,
+    "why": "The reversal is capped at the prior loss and cannot lift inventory above cost.",
+    "whyopt": [
+     "Wrong: it is not sales revenue.",
+     "Wrong: it runs through profit or loss.",
+     "Correct: capped at the previous loss, never above cost.",
+     "Wrong: reversal is permitted within the cap."
+    ]
+   },
+   {
+    "q": "A sale includes non-routine installation. When is machine revenue recognized?",
+    "opts": [
+     "On shipment",
+     "On contract signing",
+     "After installation is complete and accepted by the customer",
+     "On cash collection"
+    ],
+    "a": 2,
+    "why": "Non-routine installation is part of the obligation, so performance is incomplete before it.",
+    "whyopt": [
+     "Wrong: shipment before installation does not complete it.",
+     "Wrong: signing is not performance.",
+     "Correct: the obligation includes installation and acceptance.",
+     "Wrong: collection is not the recognition trigger."
+    ]
+   },
+   {
+    "q": "Costs to obtain a contract are capitalized when they are:",
+    "opts": [
+     "Paid in cash only",
+     "Incremental and expected to be recovered",
+     "General administrative costs",
+     "Related to a completed contract"
     ],
     "a": 1,
-    "why": "The 50,000 coupon plus 8,000 of discount amortisation gives 58,000. Ignoring amortisation gives 50,000, a common error."
+    "why": "Incremental costs of obtaining a contract are capitalized where recovery is expected and amortized over its term.",
+    "whyopt": [
+     "Wrong: cash payment is not the test.",
+     "Correct: both conditions must hold.",
+     "Wrong: administrative costs are expensed.",
+     "Wrong: a completed contract yields no recoverable asset."
+    ]
    },
    {
-    "q": "A machine costs 300,000 with a 20,000 residual value and a ten-year life. Straight-line depreciation is:",
+    "q": "Expected selling price 90,000, costs to complete and sell 12,000, cost 75,000. Net realizable value?",
     "opts": [
-     "28,000",
-     "32,000",
-     "20,000",
-     "30,000"
+     "78,000",
+     "90,000",
+     "75,000",
+     "63,000"
     ],
     "a": 0,
-    "why": "(300,000 − 20,000) ÷ 10 = 28,000. Ignoring the residual value gives 30,000."
+    "why": "90,000 − 12,000 = 78,000, above cost, so no loss.",
+    "whyopt": [
+     "Correct: price less costs to complete and sell.",
+     "Wrong: 90,000 is before those costs.",
+     "Wrong: 75,000 is cost.",
+     "Wrong: 63,000 wrongly deducts cost as well."
+    ]
    },
    {
-    "q": "Which item is recorded in equity and never in profit or loss?",
+    "q": "When is a provision recognized in the statements?",
     "opts": [
-     "Goodwill impairment",
-     "Resale of treasury shares at a premium",
-     "Interest expense",
-     "Gain on disposal of a machine"
+     "Whenever a lawsuit is filed",
+     "When it is probable and can be reliably estimated",
+     "When it is merely possible",
+     "Never"
     ],
     "a": 1,
-    "why": "Treasury share transactions are with owners, so any difference goes to equity. The others pass through profit or loss."
+    "why": "Recognition needs both probability and reliable estimation; otherwise disclosure only.",
+    "whyopt": [
+     "Wrong: a filed claim alone is not enough.",
+     "Correct: both conditions together.",
+     "Wrong: a possible obligation is disclosed, not recognized.",
+     "Wrong: recognition is required when the conditions hold."
+    ]
+   },
+   {
+    "q": "An asset has a carrying amount of 500,000, fair value less costs of disposal 460,000 and value in use 480,000. Recoverable amount?",
+    "opts": [
+     "480,000",
+     "460,000",
+     "500,000",
+     "940,000"
+    ],
+    "a": 0,
+    "why": "Recoverable amount is the higher of the two, 480,000, giving a 20,000 impairment.",
+    "whyopt": [
+     "Correct: the higher of the two amounts.",
+     "Wrong: 460,000 is the lower one.",
+     "Wrong: 500,000 is the carrying amount.",
+     "Wrong: 940,000 is a meaningless sum."
+    ]
+   },
+   {
+    "q": "How is revenue treated in a sale with a fixed-price buyback commitment?",
+    "opts": [
+     "Recognize revenue in full on delivery",
+     "Recognize half",
+     "Recognize on collection",
+     "No revenue; treat it as a financing arrangement"
+    ],
+    "a": 3,
+    "why": "Control does not pass, so the arrangement is financing secured by the asset.",
+    "whyopt": [
+     "Wrong: delivery does not transfer control here.",
+     "Wrong: there is no partial recognition.",
+     "Wrong: collection does not change the substance.",
+     "Correct: no transfer of control, so financing."
+    ]
+   },
+   {
+    "q": "A policy charges a full year of depreciation in the year of purchase. An asset bought on 1 October:",
+    "opts": [
+     "One quarter of the charge",
+     "No charge",
+     "Full annual charge, as the disclosed policy requires",
+     "Three quarters of the charge"
+    ],
+    "a": 2,
+    "why": "The disclosed policy governs; a full-year convention means a full charge, and it must be disclosed.",
+    "whyopt": [
+     "Wrong: pro-rating contradicts the stated policy.",
+     "Wrong: the asset is in use.",
+     "Correct: the stated policy is the reference.",
+     "Wrong: three quarters assumes an undisclosed convention."
+    ]
+   },
+   {
+    "q": "Which of these is a distinct performance obligation needing an allocated price?",
+    "opts": [
+     "Mandatory pre-use training that is part of the sale",
+     "Ordinary shipping cost",
+     "A separate installation service the customer could buy elsewhere",
+     "Value added tax"
+    ],
+    "a": 2,
+    "why": "The test is whether the customer can benefit from the item on its own or with available resources.",
+    "whyopt": [
+     "Wrong: inseparable training is not distinct.",
+     "Wrong: ordinary shipping is a fulfilment activity.",
+     "Correct: distinct benefit makes it a separate obligation.",
+     "Wrong: tax is not revenue and is not allocated."
+    ]
+   },
+   {
+    "q": "A biological asset measured at fair value less costs to sell: how is a change recognized?",
+    "opts": [
+     "In equity only",
+     "Deferred until sale",
+     "Not recognized",
+     "In profit or loss as it arises"
+    ],
+    "a": 3,
+    "why": "Fair value changes on such assets are recognized in profit or loss when they occur.",
+    "whyopt": [
+     "Wrong: not routed directly to equity.",
+     "Wrong: deferral contradicts fair value measurement.",
+     "Wrong: the change is recognized.",
+     "Correct: recognized immediately in profit or loss."
+    ]
+   },
+   {
+    "q": "Qualifying asset: interest on the related loan is 120,000, average accumulated expenditure over six months is 1,000,000 and the capitalization rate is 10%. Interest capitalizable?",
+    "opts": [
+     "120,000",
+     "100,000",
+     "50,000",
+     "60,000"
+    ],
+    "a": 2,
+    "why": "1,000,000 × 10% × 6 ÷ 12 = 50,000, within the actual interest of 120,000.",
+    "whyopt": [
+     "Wrong: 120,000 is the whole actual interest.",
+     "Wrong: 100,000 is a full year.",
+     "Correct: rate applied to the actual period.",
+     "Wrong: 60,000 uses the wrong period."
+    ]
+   },
+   {
+    "q": "For an instalment sale with significant collection risk, the closest treatment under current standards is:",
+    "opts": [
+     "Defer revenue until full collection",
+     "Recognize revenue on transfer of control with expected credit losses measured",
+     "Recognize on signing only",
+     "Do not recognize at all"
+    ],
+    "a": 1,
+    "why": "Revenue recognition is separated from credit risk: revenue on transfer of control, risk through an allowance.",
+    "whyopt": [
+     "Wrong: deferral until collection contradicts control transfer.",
+     "Correct: recognition separated from credit risk.",
+     "Wrong: signing is not a transfer.",
+     "Wrong: non-recognition is unjustified."
+    ]
+   },
+   {
+    "q": "Which is an intangible asset with an indefinite life?",
+    "opts": [
+     "Goodwill acquired in a business combination",
+     "Software licensed for five years",
+     "A trademark registered for ten years",
+     "A patent lasting twenty years"
+    ],
+    "a": 0,
+    "why": "Acquired goodwill has an indefinite life, is not amortized and is tested annually for impairment.",
+    "whyopt": [
+     "Correct: indefinite life, tested annually.",
+     "Wrong: software life is limited by the licence.",
+     "Wrong: the registration fixes the period.",
+     "Wrong: the patent term is fixed."
+    ]
+   },
+   {
+    "q": "Which is a change in accounting estimate rather than a policy?",
+    "opts": [
+     "Moving from FIFO to weighted average",
+     "Changing revenue recognition method",
+     "Changing the inventory measurement basis",
+     "Changing the useful life of an asset"
+    ],
+    "a": 3,
+    "why": "Useful life is an estimate applied prospectively; method and basis changes are policies applied retrospectively.",
+    "whyopt": [
+     "Wrong: a cost method change is a policy.",
+     "Wrong: a recognition basis change is a policy.",
+     "Wrong: a measurement basis change is a policy.",
+     "Correct: an estimate, applied prospectively."
+    ]
    }
   ],
   "essay": [
