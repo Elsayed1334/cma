@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محاكي امتحان CMA بالوقت — إتقان CMA</title>
+<meta name="description" content="Timed CMA exam simulator: 100 multiple-choice questions in three hours, a CBQ set in one hour, and the 50% gate, drawn from the full question bank.">
+<link rel="canonical" href="https://cma.itqan-ifrs.com/simulator.html">
+<meta property="og:title" content="محاكي امتحان CMA بالوقت — إتقان CMA"><meta property="og:description" content="Timed CMA exam simulator: 100 multiple-choice questions in three hours, a CBQ set in one hour, and the 50% gate, drawn from the full question bank."><meta property="og:type" content="article">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/explain.css?v=2">
+</head><body>
+<header class="top"><div class="nav">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt="CMA"><span class="ar">إتقان CMA</span><span class="en">Itqan CMA</span></a>
+<span class="sp"></span>
+<a class="l" href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a>
+<a class="l" href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a>
+<a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>
+<a class="l" href="exams.html"><span class="ar">امتحانات</span><span class="en">Exams</span></a>
+<a class="l" href="simulator.html"><span class="ar">محاكي بالوقت</span><span class="en">Simulator</span></a>
+<button class="lang" id="lg" type="button">English</button>
+</div></header>
+<main>
+<style>
+.simwrap{max-width:900px}
+.simbig{font-size:26px;font-weight:800;margin:6px 0}
+.simok{color:#0b6b4f;font-weight:700}
+.simno{color:#a3221b;font-weight:700}
+.simnote{color:#8a6d00;font-weight:700}
+.simb{font:inherit;font-weight:800;padding:10px 18px;border-radius:10px;border:1px solid #0b6b4f;background:#0b6b4f;color:#fff;cursor:pointer;margin:6px 8px 6px 0}
+.simb:hover{opacity:.92}
+.simq{padding:14px 0;border-bottom:1px solid #e6edf3}
+.simqn{font-weight:700;margin:0 0 6px}
+.simo{display:block;padding:4px 0;cursor:pointer}
+.simmk{color:#6b7a8d;font-weight:700;font-size:13px}
+.simtype{font-size:13px;color:#6b7a8d;font-weight:700;margin:8px 0 2px}
+.simta,.simin{width:100%;font:inherit;padding:8px;border:1px solid #cfd8e3;border-radius:8px;box-sizing:border-box}
+.simin{width:110px}
+.simcase{background:#f6f9fc;border:1px solid #e0e8f0;border-radius:12px;padding:14px;margin:10px 0 18px;line-height:1.85}
+.simans{white-space:pre-wrap;background:#f6f9fc;border:1px solid #e0e8f0;border-radius:8px;padding:10px;margin:4px 0 10px;font:inherit}
+.simlist{margin:6px 0 0 1.1em;padding:0}
+.simlist li{margin:0 0 4px}
+#clock{font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+.simbar{position:sticky;top:0;background:#fff;border-bottom:1px solid #e6edf3;padding:10px 0;display:flex;gap:14px;align-items:center;flex-wrap:wrap;z-index:5}
+</style><div class="simwrap"><h1><span class="ar">محاكي الامتحان بالوقت</span><span class="en">Timed exam simulator</span></h1><p class="sub"><span class="ar">نفس ترتيب الامتحان الحقيقي: ١٠٠ سؤال اختيار من متعدد في ٣ ساعات، ثم مجموعة CBQ في ساعة، وقسم CBQ لا يفتح إلا إذا جبت ٥٠٪ في القسم الأول. الأسئلة تُسحب عشوائيًا من بنك الموقع كاملًا، والتصحيح آلي في القسم الأول.</span><span class="en">The same order as the real exam: 100 multiple-choice questions in three hours, then one CBQ set in one hour, with the CBQ section locked below 50% on section one. Questions are drawn at random from the whole site bank, and section one is marked automatically.</span></p><section class="sec" id="start"><h2><span class="ar">ابدأ المحاكاة</span><span class="en">Start the simulation</span></h2><p><span class="ar">اختر الجزء. الوقت يبدأ أول ما تضغط، ومفيش إيقاف مؤقت.</span><span class="en">Choose the part. The clock starts as soon as you press, and there is no pause.</span></p><p><button class="simb" id="p1"><span class="ar">الجزء الأول — ١٠٠ سؤال / ٣ ساعات</span><span class="en">Part 1 — 100 questions / 3 hours</span></button><button class="simb" id="p2"><span class="ar">الجزء الثاني — ١٠٠ سؤال / ٣ ساعات</span><span class="en">Part 2 — 100 questions / 3 hours</span></button></p><p class="fine"><span class="ar">قبل ما تبدأ: آلة حاسبة وورقة فقط. أي سؤال ياخد أكثر من ٣ دقائق علّمه وارجع له، ولا تترك سؤالًا فارغًا.</span><span class="en">Before you start: a calculator and paper only. Flag any question over three minutes and return to it, and never leave a blank.</span></p></section><div class="simbar" id="bar"><span id="partLabel"></span><span id="clock">03:00:00</span><span id="progress"></span></div><section class="sec" id="mcqWrap" style="display:none"><div id="mcqList"></div><p><button class="simb" id="endMcq"><span class="ar">أنهي القسم الأول واعرض النتيجة</span><span class="en">Finish section one and see the result</span></button></p></section><section class="sec" id="cbqWrap" style="display:none"><div id="cbqBody"></div></section><section class="sec" id="result" style="display:none"></section><p class="fine"><span class="ar">بنك الأسئلة: <a href="assets/bank-p1.js">الجزء الأول</a> و<a href="assets/bank-p2.js">الجزء الثاني</a>، والحالات: <a href="assets/cbq.js">CBQ</a>. كلها من تأليف الموقع على المنهج الرسمي.</span><span class="en">Question bank: <a href="assets/bank-p1.js">Part 1</a> and <a href="assets/bank-p2.js">Part 2</a>; cases: <a href="assets/cbq.js">CBQ</a>. All written for this site from the official outline.</span></p></div><script src="assets/bank-p1.js"></script><script src="assets/bank-p2.js"></script><script src="assets/cbq.js"></script><script src="assets/simulator.js?v=1"></script></main>
+<footer><div class="in">
+<p><b><span class="ar">إتقان CMA</span><span class="en">Itqan CMA</span></b> — <span class="ar">موقع مجاني لدراسة شهادة CMA: شرح، أمثلة بالأرقام، أسئلة، وامتحانات.</span><span class="en">A free CMA study site: explanations, worked numbers, questions and full exams.</span></p>
+<p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap"><a href="index.html"><span class="ar">إتقان CMA</span><span class="en">Itqan CMA</span></a><a href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a><a href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a><a href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a><a href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a><a href="simulator.html"><span class="ar">محاكي الامتحان</span><span class="en">Exam simulator</span></a><a href="registration.html"><span class="ar">التسجيل والرسوم</span><span class="en">Registration and fees</span></a><a href="formulas.html"><span class="ar">المعادلات</span><span class="en">Formulas</span></a><a href="https://www.itqan-ifrs.com/"><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></a><a href="https://zomala.itqan-ifrs.com/"><span class="ar">إتقان SOCPA</span><span class="en">Itqan SOCPA</span></a><a href="https://mizan.itqan-ifrs.com/"><span class="ar">ميزان</span><span class="en">Mizan</span></a><a href="https://sites.itqan-ifrs.com/"><span class="ar">شبكة إتقان</span><span class="en">Itqan network</span></a></p><p class="fine"><span class="ar">من إعداد <a href="index.html" style="color:inherit;text-decoration:underline">إتقان CMA</a> — المحاسب: السيد إبراهيم. المحتوى من تأليفنا ومبني على منهج CMA الرسمي، وليس منقولًا من كتب محمية الحقوق.</span><span class="en">Prepared by <a href="index.html" style="color:inherit;text-decoration:underline">Itqan CMA</a> — Accountant: Elsayed Ibrahim. Original content built on the official CMA content outline; no copyrighted textbooks reproduced.</span></p>
+</div></footer>
+<script>
+(function(){
+  var K='cma-lang';
+  function setLang(l){
+    document.documentElement.lang=l;
+    document.documentElement.dir = l==='ar' ? 'rtl' : 'ltr';
+    var b=document.getElementById('lg');
+    if(b) b.textContent = l==='ar' ? 'English' : 'العربية';
+    try{localStorage.setItem(K,l)}catch(e){}
+  }
+  var saved='ar'; try{saved=localStorage.getItem(K)||'ar'}catch(e){}
+  setLang(saved);
+  document.addEventListener('click',function(e){
+    if(e.target && e.target.id==='lg'){ setLang(document.documentElement.lang==='ar'?'en':'ar'); }
+  });
+})();
+</script>
+</body></html>

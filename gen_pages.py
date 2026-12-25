@@ -29,7 +29,8 @@ def gen_index():
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٢ أسبوعًا</span><span class="en">12-week study plan</span></a>'
                 '<a class="chip" href="exams.html"><span class="ar">الامتحانات الكاملة</span><span class="en">Full exams</span></a>'
                 '<a class="chip" href="registration.html"><span class="ar">التسجيل والرسوم</span><span class="en">Registration and fees</span></a>'
-                '<a class="chip" href="formulas.html"><span class="ar">كل المعادلات</span><span class="en">All formulas</span></a></div>')
+                '<a class="chip" href="formulas.html"><span class="ar">كل المعادلات</span><span class="en">All formulas</span></a>'
+                '<a class="chip" href="simulator.html"><span class="ar">محاكي الامتحان بالوقت</span><span class="en">Timed exam simulator</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الجزئان</span><span class="en">The two parts</span></h2><div class="grid">')
     for p in PARTS:
         nt = len([t for s in p['sections'] for t in s['topics']])
@@ -263,7 +264,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cma.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/plan.html', '/exams.html', '/registration.html', '/formulas.html']
+    urls = ['/', '/part1.html', '/part2.html', '/plan.html', '/exams.html', '/registration.html', '/formulas.html', '/simulator.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
@@ -443,7 +444,66 @@ def gen_formulas():
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     print('formulas.html + pdf', os.path.getsize(pdf) if os.path.exists(pdf) else 0)
 
+
+# ---------- simulator ----------
+SIM_CSS = """<style>
+.simwrap{max-width:900px}
+.simbig{font-size:26px;font-weight:800;margin:6px 0}
+.simok{color:#0b6b4f;font-weight:700}
+.simno{color:#a3221b;font-weight:700}
+.simnote{color:#8a6d00;font-weight:700}
+.simb{font:inherit;font-weight:800;padding:10px 18px;border-radius:10px;border:1px solid #0b6b4f;background:#0b6b4f;color:#fff;cursor:pointer;margin:6px 8px 6px 0}
+.simb:hover{opacity:.92}
+.simq{padding:14px 0;border-bottom:1px solid #e6edf3}
+.simqn{font-weight:700;margin:0 0 6px}
+.simo{display:block;padding:4px 0;cursor:pointer}
+.simmk{color:#6b7a8d;font-weight:700;font-size:13px}
+.simtype{font-size:13px;color:#6b7a8d;font-weight:700;margin:8px 0 2px}
+.simta,.simin{width:100%;font:inherit;padding:8px;border:1px solid #cfd8e3;border-radius:8px;box-sizing:border-box}
+.simin{width:110px}
+.simcase{background:#f6f9fc;border:1px solid #e0e8f0;border-radius:12px;padding:14px;margin:10px 0 18px;line-height:1.85}
+.simans{white-space:pre-wrap;background:#f6f9fc;border:1px solid #e0e8f0;border-radius:8px;padding:10px;margin:4px 0 10px;font:inherit}
+.simlist{margin:6px 0 0 1.1em;padding:0}
+.simlist li{margin:0 0 4px}
+#clock{font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+.simbar{position:sticky;top:0;background:#fff;border-bottom:1px solid #e6edf3;padding:10px 0;display:flex;gap:14px;align-items:center;flex-wrap:wrap;z-index:5}
+</style>"""
+
+
+def gen_simulator():
+    body = [SIM_CSS,
+            '<div class="simwrap">',
+            '<h1><span class="ar">محاكي الامتحان بالوقت</span><span class="en">Timed exam simulator</span></h1>',
+            '<p class="sub"><span class="ar">نفس ترتيب الامتحان الحقيقي: ١٠٠ سؤال اختيار من متعدد في ٣ ساعات، ثم مجموعة CBQ في ساعة، وقسم CBQ لا يفتح إلا إذا جبت ٥٠٪ في القسم الأول. الأسئلة تُسحب عشوائيًا من بنك الموقع كاملًا، والتصحيح آلي في القسم الأول.</span>'
+            '<span class="en">The same order as the real exam: 100 multiple-choice questions in three hours, then one CBQ set in one hour, with the CBQ section locked below 50% on section one. Questions are drawn at random from the whole site bank, and section one is marked automatically.</span></p>',
+            '<section class="sec" id="start">',
+            '<h2><span class="ar">ابدأ المحاكاة</span><span class="en">Start the simulation</span></h2>',
+            '<p><span class="ar">اختر الجزء. الوقت يبدأ أول ما تضغط، ومفيش إيقاف مؤقت.</span><span class="en">Choose the part. The clock starts as soon as you press, and there is no pause.</span></p>',
+            '<p><button class="simb" id="p1"><span class="ar">الجزء الأول — ١٠٠ سؤال / ٣ ساعات</span><span class="en">Part 1 — 100 questions / 3 hours</span></button>'
+            '<button class="simb" id="p2"><span class="ar">الجزء الثاني — ١٠٠ سؤال / ٣ ساعات</span><span class="en">Part 2 — 100 questions / 3 hours</span></button></p>',
+            '<p class="fine"><span class="ar">قبل ما تبدأ: آلة حاسبة وورقة فقط. أي سؤال ياخد أكثر من ٣ دقائق علّمه وارجع له، ولا تترك سؤالًا فارغًا.</span>'
+            '<span class="en">Before you start: a calculator and paper only. Flag any question over three minutes and return to it, and never leave a blank.</span></p>',
+            '</section>',
+            '<div class="simbar" id="bar"><span id="partLabel"></span><span id="clock">03:00:00</span><span id="progress"></span></div>',
+            '<section class="sec" id="mcqWrap" style="display:none"><div id="mcqList"></div>'
+            '<p><button class="simb" id="endMcq"><span class="ar">أنهي القسم الأول واعرض النتيجة</span><span class="en">Finish section one and see the result</span></button></p></section>',
+            '<section class="sec" id="cbqWrap" style="display:none"><div id="cbqBody"></div></section>',
+            '<section class="sec" id="result" style="display:none"></section>',
+            '<p class="fine"><span class="ar">بنك الأسئلة: <a href="assets/bank-p1.js">الجزء الأول</a> و<a href="assets/bank-p2.js">الجزء الثاني</a>، والحالات: <a href="assets/cbq.js">CBQ</a>. كلها من تأليف الموقع على المنهج الرسمي.</span>'
+            '<span class="en">Question bank: <a href="assets/bank-p1.js">Part 1</a> and <a href="assets/bank-p2.js">Part 2</a>; cases: <a href="assets/cbq.js">CBQ</a>. All written for this site from the official outline.</span></p>',
+            '</div>',
+            '<script src="assets/bank-p1.js"></script>',
+            '<script src="assets/bank-p2.js"></script>',
+            '<script src="assets/cbq.js"></script>',
+            '<script src="assets/simulator.js?v=1"></script>']
+    open(os.path.join(ROOT, 'simulator.html'), 'w', encoding='utf-8').write(
+        B.page('محاكي امتحان CMA بالوقت — إتقان CMA',
+               'Timed CMA exam simulator: 100 multiple-choice questions in three hours, a CBQ set in one hour, and the 50% gate, drawn from the full question bank.',
+               SITE + '/simulator.html', ''.join(body)))
+    print('simulator.html')
+
+
 if __name__ == '__main__':
     gen_index()
     for p in PARTS: gen_part(p)
-    gen_plan(); gen_exams(); gen_registration(); gen_formulas(); gen_misc()
+    gen_plan(); gen_exams(); gen_registration(); gen_formulas(); gen_misc(); gen_simulator()
