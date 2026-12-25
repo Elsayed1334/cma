@@ -887,92 +887,344 @@
   ],
   "mcq": [
    {
-    "q": "أي بند لا يدخل في التدفقات النقدية ذات الصلة؟",
+    "q": "أي بند لا يدخل في التدفقات النقدية ذات الصلة بالمشروع؟",
     "opts": [
-     "تكلفة فرصة مبنى مملوك",
-     "زيادة رأس المال العامل",
+     "تكلفة المواد الإضافية",
+     "قيمة بيع الأصل القديم",
      "دراسة جدوى دُفعت قبل القرار",
-     "درع ضريبي للاستهلاك"
+     "الزيادة في رأس المال العامل"
     ],
     "a": 2,
-    "why": "التكلفة الغارقة دُفعت في كل الأحوال ولا تتغير بالقرار."
+    "why": "دراسة الجدوى تكلفة غارقة دُفعت في كل الأحوال، فلا تتغير بالقرار ولا تدخل التدفقات.",
+    "whyopt": [
+     "خطأ: المواد الإضافية تدفق مستقبلي.",
+     "خطأ: بيع القديم تدفق داخل.",
+     "صحيح: تكلفة غارقة ماضية.",
+     "خطأ: رأس المال العامل تدفق خارج."
+    ]
    },
    {
-    "q": "أصل بـ ٤٠٠٬٠٠٠ يُستهلك ٥ سنوات بلا قيمة إنقاذ، والضريبة ٢٥٪. الدرع الضريبي السنوي؟",
+    "q": "أصل بـ٤٠٠٬٠٠٠ يُستهلك ٥ سنوات بلا قيمة إنقاذ والضريبة ٢٥٪. ما الدرع الضريبي السنوي؟",
     "opts": [
      "٨٠٬٠٠٠",
      "٢٠٬٠٠٠",
      "١٠٠٬٠٠٠",
-     "٥٬٠٠٠"
+     "٤٠٠٬٠٠٠"
     ],
     "a": 1,
-    "why": "الاستهلاك ٨٠٬٠٠٠ × ٢٥٪ = ٢٠٬٠٠٠."
+    "why": "الاستهلاك السنوي ٨٠٬٠٠٠ × ٢٥٪ = ٢٠٬٠٠٠ درع ضريبي نقدي.",
+    "whyopt": [
+     "خطأ: ٨٠٬٠٠٠ هو الاستهلاك لا الدرع.",
+     "صحيح: الاستهلاك × الضريبة.",
+     "خطأ: ١٠٠٬٠٠٠ لا ينتج عن الحساب.",
+     "خطأ: ٤٠٠٬٠٠٠ هو تكلفة الأصل."
+    ]
    },
    {
-    "q": "مشروع استثماره ٢٠٠٬٠٠٠ وصافي قيمته الحالية ٦٠٬٠٠٠. مؤشر الربحية؟",
+    "q": "مشروع استثماره ٢٠٠٬٠٠٠ وصافي قيمته الحالية ٦٠٬٠٠٠. ما مؤشر الربحية؟",
     "opts": [
+     "١٫٣٠",
      "٠٫٣٠",
-     "٠٫٢٣",
      "٣٫٣٣",
-     "١٫٣٠"
+     "١٫٦٠"
     ],
     "a": 0,
-    "why": "٦٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠ = ٠٫٣٠."
+    "why": "(٢٠٠٬٠٠٠ + ٦٠٬٠٠٠) ÷ ٢٠٠٬٠٠٠ = ١٫٣٠.",
+    "whyopt": [
+     "صحيح: القيمة الحالية ÷ الاستثمار.",
+     "خطأ: ٠٫٣٠ هو الصافي منسوبًا للاستثمار.",
+     "خطأ: ٣٫٣٣ مقلوب النسبة.",
+     "خطأ: ١٫٦٠ لا ينتج عن الحساب."
+    ]
    },
    {
     "q": "مع سقف رأس مال، كيف تُرتّب المشاريع المستقلة؟",
     "opts": [
-     "بحجم صافي القيمة الحالية",
-     "بفترة الاسترداد",
+     "بمعدل العائد الداخلي دائمًا",
      "بحجم الاستثمار",
-     "بمؤشر الربحية"
+     "بفترة الاسترداد",
+     "بمؤشر الربحية تنازليًا حتى استهلاك السقف"
     ],
     "a": 3,
-    "why": "المؤشر يقيس العائد على القيد النادر وهو رأس المال."
+    "why": "عند نقص رأس المال يُختار المزيج الذي يعطي أكبر قيمة حالية لكل ريال مستثمر، وهو ترتيب مؤشر الربحية.",
+    "whyopt": [
+     "خطأ: IRR لا يراعي الحجم.",
+     "خطأ: الحجم لا يعني أعلى قيمة.",
+     "خطأ: الاسترداد يتجاهل التدفقات بعد الفترة.",
+     "صحيح: مؤشر الربحية يحقق أعلى قيمة لكل ريال."
+    ]
    },
    {
     "q": "لماذا يُفضّل الاستهلاك المعجّل في قرارات الاستثمار؟",
     "opts": [
-     "لأنه يزيد مجموع الاستهلاك",
-     "لأنه يخفض الضريبة النهائية",
-     "لأنه يقدّم الدرع الضريبي فيقلل الضريبة مبكرًا",
-     "لأنه يرفع قيمة الأصل الدفترية"
+     "لأنه يزيد إجمالي الاستهلاك",
+     "لأنه يخفض الضريبة الكلية",
+     "لأنه يقدم الدرع الضريبي في السنوات الأولى فترتفع القيمة الحالية",
+     "لأنه يلغي الحاجة للتدفقات"
     ],
     "a": 2,
-    "why": "المجموع واحد لكن التوقيت أقرب فترتفع القيمة الحالية."
+    "why": "الإجمالي لا يتغير، لكن تقديم الوفر الضريبي يرفع قيمته الحالية لأن الخصم يقلل التدفقات البعيدة.",
+    "whyopt": [
+     "خطأ: الإجمالي لا يزيد.",
+     "خطأ: الضريبة الكلية على العمر لا تتغير.",
+     "صحيح: تقديم الوفر يرفع القيمة الحالية.",
+     "خطأ: التدفقات تبقى ضرورية."
+    ]
    },
    {
     "q": "ما معالجة قيمة بيع أصل في نهاية عمر المشروع؟",
     "opts": [
-     "تُدخل بالقيمة الدفترية",
-     "تُدخل بالسعر السوقي بعد ضريبة الربح أو الخسارة من البيع",
-     "لا تُدخل لأنها غير تشغيلية",
-     "تُدخل بمجموع الاستهلاك"
-    ],
-    "a": 1,
-    "why": "النقد المستلم هو السعر السوقي، وضريبته أثر نقدي."
-   },
-   {
-    "q": "استخدام منتج جديد لمبنى مملوك كانت ستُؤجَّر بـ ٥٠٬٠٠٠ سنويًا. كيف يُعالج؟",
-    "opts": [
-     "تكلفة فرصة ٥٠٬٠٠٠ تُضاف سنويًا",
-     "لا يُعالج لأنه مملوك",
-     "تكلفة غارقة تُستبعد",
-     "يُعالج بالقيمة الدفترية"
-    ],
-    "a": 0,
-    "why": "المشروع يمنع بديلًا حقيقيًا فيُحسب كتكلفة."
-   },
-   {
-    "q": "ما الغرض الأساسي من المراجعة اللاحقة؟",
-    "opts": [
-     "معاقبة من بالغ في التقدير",
-     "إعادة تقييم المشروع بالقيمة الحالية",
-     "تعديل القوائم السابقة",
-     "تحسين التقديرات القادمة"
+     "تدفق داخل بلا ضريبة دائمًا",
+     "بند غير نقدي",
+     "يُستبعد لأنه في نهاية العمر",
+     "تدفق نقدي داخل بعد الضريبة على الفرق بين السعر والقيمة الدفترية"
     ],
     "a": 3,
-    "why": "الغرض تعلّم تنظيمي، والعقاب يُنتج انحيازًا في التقدير."
+    "why": "البيع نقد حقيقي في نهاية العمر، ويُضاف إليه أو يُخصم منه أثر ضريبي بحسب الفرق عن القيمة الدفترية.",
+    "whyopt": [
+     "خطأ: الضريبة تدخل عند وجود ربح أو خسارة.",
+     "خطأ: البيع نقدي.",
+     "خطأ: لا يُستبعد.",
+     "صحيح: نقد بعد أثر ضريبي."
+    ]
+   },
+   {
+    "q": "استخدام منتج جديد لمبنى مملوك كانت ستُؤجَّر بـ٥٠٬٠٠٠ سنويًا. كيف يُعالج؟",
+    "opts": [
+     "يُهمل لأن المبنى مملوك",
+     "يُحتسب كتكلفة غارقة",
+     "تكلفة فرصة ٥٠٬٠٠٠ تُحتسب تدفقًا خارجًا",
+     "يُضاف إلى الإيراد"
+    ],
+    "a": 2,
+    "why": "الإيجار الضائع منفعة بديلة تُفقد بسبب المشروع، فتُحتسب تكلفة فرصة سنوية.",
+    "whyopt": [
+     "خطأ: الملكية لا تلغي التكلفة الفرصية.",
+     "خطأ: ليست غارقة.",
+     "صحيح: منفعة بديلة مفقودة.",
+     "خطأ: ليست إيرادًا."
+    ]
+   },
+   {
+    "q": "ما الغرض الأساسي من المراجعة اللاحقة (Post-audit)؟",
+    "opts": [
+     "معاقبة مدير المشروع",
+     "إعادة تقييم الأصول",
+     "مقارنة النتائج الفعلية بالتقديرات وتصحيح أسباب الانحراف لتحسين القرارات القادمة",
+     "حساب الضريبة"
+    ],
+    "a": 2,
+    "why": "المراجعة اللاحقة أداة تعلم وتحسين دقة التقديرات، وليست محاكمة شخصية.",
+    "whyopt": [
+     "خطأ: العقاب ليس الغرض.",
+     "خطأ: لا تعيد تقييم الأصول.",
+     "صحيح: تحسين التقديرات مستقبلًا.",
+     "خطأ: لا تحسب الضريبة."
+    ]
+   },
+   {
+    "q": "ما الترتيب المنطقي لمراحل القرار الرأسمالي؟",
+    "opts": [
+     "التنفيذ ثم التقييم ثم التحديد",
+     "تحديد الفرصة ثم تقدير التدفقات ثم التقييم ثم الاعتماد ثم التنفيذ ثم المراجعة اللاحقة",
+     "الاعتماد ثم تقدير التدفقات ثم التحديد",
+     "المراجعة اللاحقة ثم التقييم"
+    ],
+    "a": 1,
+    "why": "العملية تبدأ بتحديد الفرصة وتنتهي بمراجعة لاحقة بعد التنفيذ، وبينهما تقدير وتقييم واعتماد.",
+    "whyopt": [
+     "خطأ: التنفيذ لا يسبق التقييم.",
+     "صحيح: من الفرصة إلى المراجعة اللاحقة.",
+     "خطأ: الاعتماد لا يسبق التقدير.",
+     "خطأ: المراجعة في النهاية."
+    ]
+   },
+   {
+    "q": "أي تدفق يُعد ذا صلة بالمشروع؟",
+    "opts": [
+     "التدفق الإضافي بعد الضريبة المنسوب إلى المشروع",
+     "التدفق الكلي للشركة قبل المشروع",
+     "التكلفة الموزعة من الإدارة العامة",
+     "المصروف الماضي على التصميم"
+    ],
+    "a": 0,
+    "why": "الصلة تقتضي أن يكون التدفق إضافيًا نتيجة القرار وبعد الضريبة، لا موزعًا ولا ماضيًا.",
+    "whyopt": [
+     "صحيح: إضافي وبعد الضريبة.",
+     "خطأ: التدفق الكلي قبل المشروع ليس إضافيًا.",
+     "خطأ: التوزيع الإداري لا يتغير بالقرار.",
+     "خطأ: المصروف الماضي غارق."
+    ]
+   },
+   {
+    "q": "كيف يؤثر الاستهلاك على التدفقات النقدية؟",
+    "opts": [
+     "تدفق خارج نقدي",
+     "ليس تدفقًا لكنه يخفض الضريبة فيخلق وفرًا نقديًا",
+     "تدفق داخل نقدي",
+     "لا أثر له"
+    ],
+    "a": 1,
+    "why": "الاستهلاك قيد غير نقدي، لكن خصمه من الوعاء الضريبي ينتج وفرًا نقديًا يساوي الاستهلاك × الضريبة.",
+    "whyopt": [
+     "خطأ: لا يخرج نقدًا.",
+     "صحيح: غير نقدي لكنه يخفض الضريبة.",
+     "خطأ: لا يدخل نقدًا.",
+     "خطأ: له أثر ضريبي."
+    ]
+   },
+   {
+    "q": "كيف يُعالج رأس المال العامل في تقييم المشروع؟",
+    "opts": [
+     "يُحتسب تدفقًا خارجًا في البداية ويُسترد في نهاية عمر المشروع",
+     "يُهمل لأنه يعود",
+     "يُحتسب إيرادًا",
+     "يُستهلك على العمر"
+    ],
+    "a": 0,
+    "why": "الزيادة في رأس المال العامل تُجمَّد أثناء المشروع وتُسترد عند انتهائه، فيجب احتساب الطرفين.",
+    "whyopt": [
+     "صحيح: خارج في البداية وداخل في النهاية.",
+     "خطأ: تجميده له تكلفة زمنية.",
+     "خطأ: ليس إيرادًا.",
+     "خطأ: لا يُستهلك."
+    ]
+   },
+   {
+    "q": "أي بند يُعد تكلفة غارقة في قرار رأسمالي؟",
+    "opts": [
+     "تكلفة تركيب المعدات",
+     "زيادة المخزون للمشروع",
+     "تدريب العاملين الجدد",
+     "مبلغ أُنفق على تصميم أولي في السنة الماضية"
+    ],
+    "a": 3,
+    "why": "المبلغ الماضي على التصميم لا يمكن استرداده ولا يتغير بالقرار، فهو غارق.",
+    "whyopt": [
+     "خطأ: التركيب تدفق مستقبلي.",
+     "خطأ: المخزون تدفق مستقبلي.",
+     "خطأ: التدريب تدفق مستقبلي.",
+     "صحيح: ماضٍ لا يتغير بالقرار."
+    ]
+   },
+   {
+    "q": "لماذا تُستبعد فوائد التمويل من التدفقات النقدية للمشروع؟",
+    "opts": [
+     "لأن الفوائد غير نقدية",
+     "لأنها تُدفع بعد نهاية المشروع",
+     "لأن أثر التمويل مدمج في معدل الخصم، واحتسابه مرتين يضلل",
+     "لأنها تكلفة غارقة"
+    ],
+    "a": 2,
+    "why": "معدل الخصم يعكس تكلفة رأس المال، فإضافة الفوائد للتدفقات تحتسب تكلفة التمويل مرتين.",
+    "whyopt": [
+     "خطأ: الفوائد نقدية.",
+     "خطأ: تُدفع خلال العمر.",
+     "صحيح: ازدواج احتساب التمويل.",
+     "خطأ: ليست غارقة."
+    ]
+   },
+   {
+    "q": "معدات ٥٠٠٬٠٠٠ ورأس مال عامل ٨٠٬٠٠٠ وحصيلة بيع أصل قديم ٣٠٬٠٠٠. ما التكلفة الأولية؟",
+    "opts": [
+     "٦١٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٥٥٠٬٠٠٠",
+     "٥٣٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "٥٠٠٬٠٠٠ + ٨٠٬٠٠٠ − ٣٠٬٠٠٠ = ٥٥٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٦١٠٬٠٠٠ جمع الحصيلة بدل طرحها.",
+     "خطأ: ٥٠٠٬٠٠٠ أهمل رأس المال العامل.",
+     "صحيح: التكلفة ورأس المال ناقص الحصيلة.",
+     "خطأ: ٥٣٠٬٠٠٠ أهمل رأس المال العامل."
+    ]
+   },
+   {
+    "q": "أصل قيمته الدفترية صفر ويُباع بـ٥٠٬٠٠٠ والضريبة ٢٥٪. ما التدفق بعد الضريبة؟",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "١٢٬٥٠٠",
+     "٦٢٬٥٠٠",
+     "٣٧٬٥٠٠"
+    ],
+    "a": 3,
+    "why": "الربح ٥٠٬٠٠٠ كامل، والضريبة ١٢٬٥٠٠، فالصافي ٣٧٬٥٠٠.",
+    "whyopt": [
+     "خطأ: ٥٠٬٠٠٠ قبل الضريبة.",
+     "خطأ: ١٢٬٥٠٠ هي الضريبة.",
+     "خطأ: ٦٢٬٥٠٠ جمع لا طرح.",
+     "صحيح: البيع ناقص الضريبة على الربح."
+    ]
+   },
+   {
+    "q": "أصل قيمته الدفترية ١٠٠٬٠٠٠ ويُباع بـ١٤٠٬٠٠٠ والضريبة ٣٠٪. ما التدفق بعد الضريبة؟",
+    "opts": [
+     "١٤٠٬٠٠٠",
+     "١١٢٬٠٠٠",
+     "١٢٨٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "الربح ٤٠٬٠٠٠ وضريبته ١٢٬٠٠٠، فالصافي ١٤٠٬٠٠٠ − ١٢٬٠٠٠ = ١٢٨٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٤٠٬٠٠٠ قبل الضريبة.",
+     "خطأ: ١١٢٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: السعر ناقص ضريبة الربح.",
+     "خطأ: ١٠٠٬٠٠٠ هي القيمة الدفترية."
+    ]
+   },
+   {
+    "q": "أي معيار ترتيب أنسب عند وجود قيد على رأس المال؟",
+    "opts": [
+     "معدل العائد الداخلي لأنه نسبة",
+     "مؤشر الربحية لأنه يقيس القيمة لكل ريال مستثمر",
+     "فترة الاسترداد لأنها أسرع",
+     "حجم صافي القيمة الحالية وحده"
+    ],
+    "a": 1,
+    "why": "تحت القيد يُستهدف أعلى قيمة مقابل رأس المال المحدود، وهو ما يعبر عنه مؤشر الربحية.",
+    "whyopt": [
+     "خطأ: IRR لا يراعي الحجم.",
+     "صحيح: القيمة لكل ريال مستثمر.",
+     "خطأ: الاسترداد يتجاهل التدفقات اللاحقة.",
+     "خطأ: NPV وحده يتجاهل حجم الاستثمار."
+    ]
+   },
+   {
+    "q": "كشفت المراجعة اللاحقة أن التدفقات الفعلية أقل من التقدير. ما التصرف السليم؟",
+    "opts": [
+     "تحليل أسباب الانحراف وتصحيح منهجية التقدير لا معاقبة المدير تلقائيًا",
+     "إلغاء المشروع",
+     "تعديل التقديرات القديمة",
+     "إهمال النتيجة"
+    ],
+    "a": 0,
+    "why": "الغرض هو التعلم وتحسين الافتراضات، وقد يكون الانحراف لأسباب خارجة عن سيطرة المدير.",
+    "whyopt": [
+     "صحيح: تحليل الأسباب وتحسين التقدير.",
+     "خطأ: الإلغاء قرار منفصل.",
+     "خطأ: تعديل الماضي لا يفيد.",
+     "خطأ: الإهمال يلغي فائدة المراجعة."
+    ]
+   },
+   {
+    "q": "لماذا يُسترد رأس المال العامل في نهاية المشروع؟",
+    "opts": [
+     "لأنه إيراد إضافي",
+     "لأنه وفر ضريبي",
+     "لأنه استهلاك مؤجل",
+     "لأنه لم يُستهلك، بل عاد نقدًا بعد تصفية المخزون والمدينين"
+    ],
+    "a": 3,
+    "why": "المبالغ المجمدة في المخزون والمدينين تُحرَّر عند انتهاء المشروع فتصبح تدفقًا داخلًا.",
+    "whyopt": [
+     "خطأ: ليس إيرادًا جديدًا.",
+     "خطأ: ليس وفرًا ضريبيًا.",
+     "خطأ: لا علاقة بالاستهلاك.",
+     "صحيح: تحرير النقد المجمد."
+    ]
    }
   ],
   "essay": [
@@ -1054,92 +1306,344 @@
   ],
   "mcq": [
    {
-    "q": "Which item is excluded from relevant cash flows?",
+    "q": "Which item is excluded from the project relevant cash flows?",
     "opts": [
-     "The opportunity cost of an owned building",
-     "An increase in working capital",
+     "The incremental material cost",
+     "The sale value of the old asset",
      "A feasibility study paid before the decision",
-     "The depreciation tax shield"
+     "The increase in working capital"
     ],
     "a": 2,
-    "why": "A sunk cost is paid either way and does not change with the decision."
+    "why": "The feasibility study is a sunk cost already paid either way, so it does not change with the decision and is excluded.",
+    "whyopt": [
+     "Wrong: incremental materials are a future flow.",
+     "Wrong: the old asset sale is an inflow.",
+     "Correct: a past sunk cost.",
+     "Wrong: working capital is an outflow."
+    ]
    },
    {
-    "q": "An asset of 400,000 depreciated over five years with no residual value and 25% tax. Annual tax shield?",
+    "q": "An asset of 400,000 is depreciated over five years with no salvage and the tax rate is 25%. What is the annual tax shield?",
     "opts": [
      "80,000",
      "20,000",
      "100,000",
-     "5,000"
+     "400,000"
     ],
     "a": 1,
-    "why": "Depreciation is 80,000 × 25% = 20,000."
+    "why": "Annual depreciation of 80,000 x 25% = 20,000 of cash tax shield.",
+    "whyopt": [
+     "Wrong: 80,000 is the depreciation, not the shield.",
+     "Correct: depreciation times the tax rate.",
+     "Wrong: 100,000 does not come from the calculation.",
+     "Wrong: 400,000 is the asset cost."
+    ]
    },
    {
-    "q": "A project invests 200,000 with an NPV of 60,000. Profitability index?",
+    "q": "A project costs 200,000 and has an NPV of 60,000. What is the profitability index?",
     "opts": [
+     "1.30",
      "0.30",
-     "0.23",
      "3.33",
-     "1.30"
+     "1.60"
     ],
     "a": 0,
-    "why": "60,000 ÷ 200,000 = 0.30."
+    "why": "(200,000 + 60,000) / 200,000 = 1.30.",
+    "whyopt": [
+     "Correct: present value over the investment.",
+     "Wrong: 0.30 is the NPV relative to the investment.",
+     "Wrong: 3.33 is the inverse ratio.",
+     "Wrong: 1.60 does not come from the calculation."
+    ]
    },
    {
-    "q": "With a capital cap, how are independent projects ranked?",
+    "q": "With a capital ceiling, how are independent projects ranked?",
     "opts": [
-     "By absolute NPV",
-     "By payback",
-     "By size of investment",
-     "By profitability index"
+     "Always by IRR",
+     "By investment size",
+     "By payback period",
+     "By profitability index in descending order until the ceiling is used"
     ],
     "a": 3,
-    "why": "The index measures return on the scarce constraint, capital."
+    "why": "Under a capital constraint the best mix is the one giving the most present value per currency invested, which is the index ranking.",
+    "whyopt": [
+     "Wrong: IRR ignores size.",
+     "Wrong: size does not mean more value.",
+     "Wrong: payback ignores later flows.",
+     "Correct: the index maximises value per currency."
+    ]
    },
    {
     "q": "Why is accelerated depreciation preferred in investment decisions?",
     "opts": [
-     "It raises total depreciation",
-     "It lowers the final tax bill",
-     "It brings the tax shield forward, cutting tax sooner",
-     "It raises the asset book value"
+     "Because it increases total depreciation",
+     "Because it lowers total tax",
+     "Because it brings the tax shield forward and raises present value",
+     "Because it removes the need for cash flows"
     ],
     "a": 2,
-    "why": "The total is the same but earlier cash raises present value."
+    "why": "The total does not change, but earlier tax savings are worth more once discounted.",
+    "whyopt": [
+     "Wrong: the total does not increase.",
+     "Wrong: total tax over the life is unchanged.",
+     "Correct: earlier savings raise present value.",
+     "Wrong: cash flows are still needed."
+    ]
    },
    {
-    "q": "How is the sale of an asset at the end of a project treated?",
+    "q": "How is the sale value of an asset at the end of the project treated?",
     "opts": [
-     "At book value",
-     "At market price after tax on the gain or loss",
-     "Excluded as non-operating",
-     "At accumulated depreciation"
-    ],
-    "a": 1,
-    "why": "Cash received is the market price and its tax is a cash effect."
-   },
-   {
-    "q": "A new product uses an owned building that could be rented for 50,000 a year. How is it treated?",
-    "opts": [
-     "A 50,000 annual opportunity cost",
-     "Nothing, because it is owned",
-     "A sunk cost, excluded",
-     "At book value"
-    ],
-    "a": 0,
-    "why": "The project blocks a real alternative, so it is a cost."
-   },
-   {
-    "q": "What is the main purpose of the post-audit?",
-    "opts": [
-     "Punishing those who overestimated",
-     "Re-evaluating the project at present value",
-     "Restating prior statements",
-     "Improving future estimates"
+     "As an inflow with no tax ever",
+     "As a non-cash item",
+     "It is excluded because it is at the end",
+     "As a cash inflow after tax on the difference between the price and book value"
     ],
     "a": 3,
-    "why": "Its purpose is organizational learning, and blame creates estimate bias."
+    "why": "The sale is real cash at the end of the life, adjusted for the tax on the gain or loss against book value.",
+    "whyopt": [
+     "Wrong: tax applies to a gain or loss.",
+     "Wrong: a sale is cash.",
+     "Wrong: it is not excluded.",
+     "Correct: cash after the tax effect."
+    ]
+   },
+   {
+    "q": "A new product uses a company-owned building that could be rented for 50,000 a year. How is that treated?",
+    "opts": [
+     "It is ignored because the building is owned",
+     "It is treated as a sunk cost",
+     "As a 50,000 opportunity cost counted as a cash outflow",
+     "It is added to revenue"
+    ],
+    "a": 2,
+    "why": "The forgone rent is an alternative benefit lost because of the project, so it is an annual opportunity cost.",
+    "whyopt": [
+     "Wrong: ownership does not remove the opportunity cost.",
+     "Wrong: it is not sunk.",
+     "Correct: a forgone alternative benefit.",
+     "Wrong: it is not revenue."
+    ]
+   },
+   {
+    "q": "What is the main purpose of a post-audit?",
+    "opts": [
+     "Punishing the project manager",
+     "Revaluing assets",
+     "Comparing actual results with estimates and correcting the causes of variance to improve future decisions",
+     "Computing tax"
+    ],
+    "a": 2,
+    "why": "A post-audit is a learning tool that improves estimate accuracy rather than a personal trial.",
+    "whyopt": [
+     "Wrong: punishment is not the purpose.",
+     "Wrong: it does not revalue assets.",
+     "Correct: improving future estimates.",
+     "Wrong: it does not compute tax."
+    ]
+   },
+   {
+    "q": "What is the logical order of the capital budgeting stages?",
+    "opts": [
+     "Implement, evaluate, identify",
+     "Identify the opportunity, estimate cash flows, evaluate, approve, implement, post-audit",
+     "Approve, estimate cash flows, identify",
+     "Post-audit, evaluate"
+    ],
+    "a": 1,
+    "why": "The process runs from identifying the opportunity to a post-audit after implementation, with estimate, evaluation and approval in between.",
+    "whyopt": [
+     "Wrong: implementation does not precede evaluation.",
+     "Correct: from opportunity to post-audit.",
+     "Wrong: approval does not precede estimation.",
+     "Wrong: the post-audit comes last."
+    ]
+   },
+   {
+    "q": "Which cash flow is relevant to a project?",
+    "opts": [
+     "The incremental after-tax flow attributable to the project",
+     "The total company flow before the project",
+     "The cost allocated from head office",
+     "The past design spend"
+    ],
+    "a": 0,
+    "why": "Relevance requires the flow to be incremental to the decision and after tax, not allocated or past.",
+    "whyopt": [
+     "Correct: incremental and after tax.",
+     "Wrong: the total before the project is not incremental.",
+     "Wrong: head office allocation does not change with the decision.",
+     "Wrong: past spend is sunk."
+    ]
+   },
+   {
+    "q": "How does depreciation affect cash flows?",
+    "opts": [
+     "It is a cash outflow",
+     "It is not a cash flow but it lowers tax, creating a cash saving",
+     "It is a cash inflow",
+     "It has no effect"
+    ],
+    "a": 1,
+    "why": "Depreciation is a non-cash entry, but deducting it from taxable income produces a cash saving of depreciation times the tax rate.",
+    "whyopt": [
+     "Wrong: no cash leaves.",
+     "Correct: non-cash but tax reducing.",
+     "Wrong: no cash comes in.",
+     "Wrong: it has a tax effect."
+    ]
+   },
+   {
+    "q": "How is working capital treated in project appraisal?",
+    "opts": [
+     "As an outflow at the start and a recovery at the end of the project life",
+     "Ignored because it comes back",
+     "Treated as revenue",
+     "Depreciated over the life"
+    ],
+    "a": 0,
+    "why": "The increase in working capital is tied up during the project and recovered at the end, so both ends must be counted.",
+    "whyopt": [
+     "Correct: out at the start, in at the end.",
+     "Wrong: tying it up has a time cost.",
+     "Wrong: it is not revenue.",
+     "Wrong: it is not depreciated."
+    ]
+   },
+   {
+    "q": "Which item is a sunk cost in a capital decision?",
+    "opts": [
+     "The cost of installing the equipment",
+     "The inventory increase for the project",
+     "Training new staff",
+     "An amount spent on preliminary design last year"
+    ],
+    "a": 3,
+    "why": "Past design spending cannot be recovered and does not change with the decision, so it is sunk.",
+    "whyopt": [
+     "Wrong: installation is a future flow.",
+     "Wrong: inventory is a future flow.",
+     "Wrong: training is a future flow.",
+     "Correct: past and unchanged by the decision."
+    ]
+   },
+   {
+    "q": "Why are financing interest costs excluded from project cash flows?",
+    "opts": [
+     "Because interest is non-cash",
+     "Because it is paid after the project ends",
+     "Because the financing effect is already in the discount rate, and counting it twice misleads",
+     "Because it is a sunk cost"
+    ],
+    "a": 2,
+    "why": "The discount rate reflects the cost of capital, so adding interest to the flows counts financing twice.",
+    "whyopt": [
+     "Wrong: interest is cash.",
+     "Wrong: it is paid during the life.",
+     "Correct: double counting the financing.",
+     "Wrong: it is not sunk."
+    ]
+   },
+   {
+    "q": "Equipment 500,000, working capital 80,000 and proceeds from an old asset 30,000. What is the initial cost?",
+    "opts": [
+     "610,000",
+     "500,000",
+     "550,000",
+     "530,000"
+    ],
+    "a": 2,
+    "why": "500,000 + 80,000 - 30,000 = 550,000.",
+    "whyopt": [
+     "Wrong: 610,000 adds the proceeds instead of deducting them.",
+     "Wrong: 500,000 ignores working capital.",
+     "Correct: equipment and working capital less proceeds.",
+     "Wrong: 530,000 ignores working capital."
+    ]
+   },
+   {
+    "q": "An asset has a book value of zero and sells for 50,000 with a 25% tax rate. What is the after-tax flow?",
+    "opts": [
+     "50,000",
+     "12,500",
+     "62,500",
+     "37,500"
+    ],
+    "a": 3,
+    "why": "The whole 50,000 is a gain, so tax is 12,500 and the net is 37,500.",
+    "whyopt": [
+     "Wrong: 50,000 is before tax.",
+     "Wrong: 12,500 is the tax.",
+     "Wrong: 62,500 adds instead of deducting.",
+     "Correct: sale less tax on the gain."
+    ]
+   },
+   {
+    "q": "An asset has a book value of 100,000 and sells for 140,000 with a 30% tax rate. What is the after-tax flow?",
+    "opts": [
+     "140,000",
+     "112,000",
+     "128,000",
+     "100,000"
+    ],
+    "a": 2,
+    "why": "The gain is 40,000 with tax of 12,000, so 140,000 - 12,000 = 128,000.",
+    "whyopt": [
+     "Wrong: 140,000 is before tax.",
+     "Wrong: 112,000 does not come from the calculation.",
+     "Correct: price less tax on the gain.",
+     "Wrong: 100,000 is the book value."
+    ]
+   },
+   {
+    "q": "Which ranking measure is best when capital is constrained?",
+    "opts": [
+     "IRR, because it is a percentage",
+     "Profitability index, because it measures value per currency invested",
+     "Payback, because it is quick",
+     "NPV alone"
+    ],
+    "a": 1,
+    "why": "Under a constraint the aim is the most value from limited capital, which is what the profitability index expresses.",
+    "whyopt": [
+     "Wrong: IRR ignores size.",
+     "Correct: value per currency invested.",
+     "Wrong: payback ignores later flows.",
+     "Wrong: NPV alone ignores investment size."
+    ]
+   },
+   {
+    "q": "A post-audit finds actual cash flows below estimate. What is the sound response?",
+    "opts": [
+     "Analyse the causes of variance and fix the estimation method rather than automatically blaming the manager",
+     "Cancel the project",
+     "Restate the old estimates",
+     "Ignore the result"
+    ],
+    "a": 0,
+    "why": "The aim is learning and better assumptions, and the variance may be outside the manager control.",
+    "whyopt": [
+     "Correct: analyse causes and improve estimation.",
+     "Wrong: cancellation is a separate decision.",
+     "Wrong: restating the past does not help.",
+     "Wrong: ignoring it removes the value of the audit."
+    ]
+   },
+   {
+    "q": "Why is working capital recovered at the end of the project?",
+    "opts": [
+     "Because it is extra revenue",
+     "Because it is a tax saving",
+     "Because it is deferred depreciation",
+     "Because it was not consumed; it returns as cash once inventory and receivables are settled"
+    ],
+    "a": 3,
+    "why": "Cash tied up in inventory and receivables is released when the project ends, so it becomes an inflow.",
+    "whyopt": [
+     "Wrong: it is not new revenue.",
+     "Wrong: it is not a tax saving.",
+     "Wrong: depreciation is unrelated.",
+     "Correct: release of tied-up cash."
+    ]
    }
   ],
   "essay": [
