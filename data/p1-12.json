@@ -816,92 +816,344 @@
   ],
   "mcq": [
    {
-    "q": "أعلى نشاط ٨٬٠٠٠ ساعة بتكلفة ١٠٠٬٠٠٠ وأدنى نشاط ٥٬٠٠٠ ساعة بتكلفة ٧٦٬٠٠٠. ما المعدل المتغير؟",
+    "q": "أعلى مستوى نشاط ١٠٬٠٠٠ وحدة بتكلفة ٩٠٬٠٠٠، وأدنى مستوى ٦٬٠٠٠ وحدة بتكلفة ٧٠٬٠٠٠. ما التكلفة المتغيرة للوحدة بطريقة الأعلى والأدنى؟",
     "opts": [
-     "٥ لكل ساعة",
-     "٨ لكل ساعة",
-     "١٢ لكل ساعة",
-     "١٠ لكل ساعة"
+     "٧",
+     "٥",
+     "٩",
+     "٢٠٬٠٠٠"
     ],
     "a": 1,
-    "why": "(١٠٠٬٠٠٠ − ٧٦٬٠٠٠) ÷ (٨٬٠٠٠ − ٥٬٠٠٠) = ٢٤٬٠٠٠ ÷ ٣٬٠٠٠ = ٨، والثابت ٣٦٬٠٠٠."
+    "why": "(٩٠٬٠٠٠ − ٧٠٬٠٠٠) ÷ (١٠٬٠٠٠ − ٦٬٠٠٠) = ٢٠٬٠٠٠ ÷ ٤٬٠٠٠ = ٥.",
+    "whyopt": [
+     "خطأ: ٧ متوسط عند مستوى واحد.",
+     "صحيح: فرق التكلفة على فرق الحجم.",
+     "خطأ: ٩ لا ينتج عن الحساب.",
+     "خطأ: ٢٠٬٠٠٠ هو فرق التكلفة لا المعدل."
+    ]
    },
    {
-    "q": "إنتاج ١٠٬٠٠٠ ومبيعات ٨٬٠٠٠ وتكلفة متغيرة ٢٠ للوحدة وثابتة صناعية ٢٠٠٬٠٠٠. ما الفرق بين ربح التكلفة الكاملة والمتغيرة؟",
+    "q": "بنفس المعطيات، ما التكلفة الثابتة؟",
     "opts": [
-     "٤٠٬٠٠٠ لصالح المتغيرة",
-     "٤٠٬٠٠٠ لصالح الكاملة",
-     "صفر",
-     "٢٠٠٬٠٠٠"
+     "٤٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٬٠٠٠ − (٥ × ١٠٬٠٠٠) = ٤٠٬٠٠٠، والتحقق: ٧٠٬٠٠٠ − (٥ × ٦٬٠٠٠) = ٤٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الحد الثابت من معادلة التكلفة.",
+     "خطأ: ٥٠٬٠٠٠ لا يتحقق عند المستويين.",
+     "خطأ: ٩٠٬٠٠٠ التكلفة عند أعلى مستوى.",
+     "خطأ: ٢٠٬٠٠٠ فرق التكلفة."
+    ]
+   },
+   {
+    "q": "أي مما يلي تكلفة مختلطة (Mixed cost)؟",
+    "opts": [
+     "إيجار ثابت شهري",
+     "مواد مباشرة",
+     "عمولة بيع بنسبة من المبيعات",
+     "فاتورة كهرباء بجزء ثابت وجزء حسب الاستهلاك"
+    ],
+    "a": 3,
+    "why": "المختلطة تحتوي عنصرًا ثابتًا وعنصرًا متغيرًا، كالكهرباء والهاتف.",
+    "whyopt": [
+     "خطأ: الإيجار ثابت.",
+     "خطأ: المواد متغيرة.",
+     "خطأ: العمولة متغيرة.",
+     "صحيح: جزء ثابت وجزء متغير."
+    ]
+   },
+   {
+    "q": "التكلفة الحدية (Marginal cost) تمثل:",
+    "opts": [
+     "متوسط التكلفة الكلية",
+     "التكلفة الثابتة للوحدة",
+     "تكلفة الوحدة الإضافية",
+     "التكلفة الغارقة"
+    ],
+    "a": 2,
+    "why": "التكلفة الحدية هي تكلفة إنتاج وحدة إضافية، وهي أساس القرارات قصيرة الأجل.",
+    "whyopt": [
+     "خطأ: المتوسط يقسم الكلي على الحجم.",
+     "خطأ: الثابتة للوحدة تنخفض بالحجم.",
+     "صحيح: تكلفة الوحدة الإضافية.",
+     "خطأ: الغارقة تكلفة ماضية."
+    ]
+   },
+   {
+    "q": "أي مما يلي يُعد تكلفة منتج لا تكلفة فترة؟",
+    "opts": [
+     "رواتب الإدارة",
+     "مواد مباشرة",
+     "مصروف التسويق",
+     "عمولة بيع"
     ],
     "a": 1,
-    "why": "٢٬٠٠٠ وحدة في المخزون × ٢٠ ثابتة للوحدة = ٤٠٬٠٠٠، وربح الكاملة أعلى لأن الثابتة احتُجزت في المخزون."
+    "why": "تكاليف المنتج تُرسمل في المخزون، وتكاليف الفترة تُحمّل على النتيجة فورًا.",
+    "whyopt": [
+     "خطأ: الإدارة تكلفة فترة.",
+     "صحيح: تُرسمل في المخزون.",
+     "خطأ: التسويق تكلفة فترة.",
+     "خطأ: العمولة تكلفة فترة."
+    ]
    },
    {
-    "q": "أي تكلفة تُعد تكلفة فترة؟",
+    "q": "تكاليف التحويل (Conversion costs) تساوي:",
     "opts": [
-     "مصاريف البيع والإدارة",
-     "العمالة المباشرة",
+     "المواد + العمل المباشر",
+     "المواد + التكاليف غير المباشرة",
+     "العمل المباشر + التكاليف الصناعية غير المباشرة",
+     "التكاليف الثابتة فقط"
+    ],
+    "a": 2,
+    "why": "تكاليف التحويل هي تكلفة تحويل المادة إلى منتج: عمل مباشر وتكاليف صناعية غير مباشرة.",
+    "whyopt": [
+     "خطأ: هذه التكلفة الأولية.",
+     "خطأ: لا تشمل المواد.",
+     "صحيح: عمل مباشر + غير مباشرة صناعية.",
+     "خطأ: ليست الثابتة فقط."
+    ]
+   },
+   {
+    "q": "التكلفة الأولية (Prime cost) تساوي:",
+    "opts": [
+     "المواد + التكاليف غير المباشرة",
+     "المواد المباشرة + العمل المباشر",
+     "العمل + التكاليف غير المباشرة",
+     "كل التكاليف الصناعية"
+    ],
+    "a": 1,
+    "why": "التكلفة الأولية هي مجموع المواد المباشرة والعمل المباشر.",
+    "whyopt": [
+     "خطأ: لا تشمل غير المباشرة.",
+     "صحيح: مواد مباشرة + عمل مباشر.",
+     "خطأ: هذا جزء من التحويل.",
+     "خطأ: ليست كل التكاليف."
+    ]
+   },
+   {
+    "q": "التكلفة الغارقة (Sunk cost) في قرار:",
+    "opts": [
+     "تُحتسب دائمًا",
+     "لا تُحتسب لأنها دُفعت ولا تتغير بالقرار",
+     "تُحتسب بنصف قيمتها",
+     "تُحتسب في التكلفة الحدية"
+    ],
+    "a": 1,
+    "why": "الغارقة ماضية ولا تتغير بقرار القبول أو الرفض، فلا تدخل التحليل.",
+    "whyopt": [
+     "خطأ: إدخالها خطأ تحليلي.",
+     "صحيح: لا تتغير بالقرار.",
+     "خطأ: لا تنصيف.",
+     "خطأ: الحدية تكلفة مستقبلية."
+    ]
+   },
+   {
+    "q": "تكلفة الفرصة في القرار هي:",
+    "opts": [
+     "منفعة البديل المتنازل عنه",
+     "تكلفة دُفعت سابقًا",
+     "تكلفة ثابتة دائمة",
+     "تكلفة غير قابلة للقياس دائمًا"
+    ],
+    "a": 0,
+    "why": "تكلفة الفرصة هي قيمة أفضل بديل يُترك، وتُحتسب في القرارات الاقتصادية.",
+    "whyopt": [
+     "صحيح: منفعة البديل المتروك.",
+     "خطأ: هذه الغارقة.",
+     "خطأ: ليست ثابتة دائمة.",
+     "خطأ: يمكن تقديرها."
+    ]
+   },
+   {
+    "q": "التكلفة الثابتة للوحدة مع زيادة الإنتاج:",
+    "opts": [
+     "تزيد",
+     "تبقى ثابتة",
+     "تصبح صفرًا",
+     "تنخفض"
+    ],
+    "a": 3,
+    "why": "الثابتة الإجمالية ثابتة، فالقسمة على حجم أكبر تعطي نصيبًا أقل للوحدة.",
+    "whyopt": [
+     "خطأ: الزيادة تحدث في المتغيرة.",
+     "خطأ: الثبات للإجمالي لا للوحدة.",
+     "خطأ: لا تصبح صفرًا إلا نظريًا.",
+     "صحيح: الإجمالي ثابت والنصيب ينخفض."
+    ]
+   },
+   {
+    "q": "أي مما يلي تكلفة متدرجة (Step cost)؟",
+    "opts": [
+     "إضافة مشرف لكل ٢٠ عاملًا",
      "المواد المباشرة",
-     "التكاليف الصناعية المتغيرة"
+     "إيجار المصنع السنوي",
+     "عمولة بنسبة ثابتة"
     ],
     "a": 0,
-    "why": "تكلفة المنتج تشمل المواد والعمالة والتكاليف الصناعية، أما مصاريف البيع والإدارة فتُصرف في الفترة."
+    "why": "التكلفة المتدرجة تثبت داخل نطاق ثم تقفز عند تجاوزه، كمشرف لكل مجموعة عمال.",
+    "whyopt": [
+     "صحيح: قفزة عند حدود النطاق.",
+     "خطأ: المواد متغيرة.",
+     "خطأ: الإيجار ثابت.",
+     "خطأ: العمولة متغيرة."
+    ]
    },
    {
-    "q": "التحميل الناقص للتكاليف غير المباشرة يعني:",
+    "q": "عند ٨٬٠٠٠ وحدة: تكلفة ثابتة ٤٠٬٠٠٠ ومتغيرة ٦ للوحدة. ما التكلفة الكلية للوحدة؟",
     "opts": [
-     "تحميل أقل من الفعلي فيزيد تكلفة المبيعات",
-     "لا أثر له",
-     "إلغاء التحميل",
-     "تحميل أكثر من الفعلي"
+     "٦",
+     "٥",
+     "٤٦",
+     "١١"
+    ],
+    "a": 3,
+    "why": "الثابتة للوحدة = ٤٠٬٠٠٠ ÷ ٨٬٠٠٠ = ٥، والمتغيرة ٦، والإجمالي ١١.",
+    "whyopt": [
+     "خطأ: ٦ هي المتغيرة فقط.",
+     "خطأ: ٥ هي الثابتة للوحدة فقط.",
+     "خطأ: ٤٦ رقم غير صحيح.",
+     "صحيح: ٥ + ٦ = ١١."
+    ]
+   },
+   {
+    "q": "أي مما يلي يوضح أن التكلفة متغيرة؟",
+    "opts": [
+     "تتغير للوحدة وثابتة في مجموعها",
+     "ثابتة دائمًا",
+     "تتغير في مجموعها طرديًا مع حجم النشاط وثابتة للوحدة",
+     "تتغير عشوائيًا"
+    ],
+    "a": 2,
+    "why": "المتغيرة ثابتة للوحدة ومتغيرة في مجموعها، وهذا عكس الثابتة.",
+    "whyopt": [
+     "خطأ: هذا تعريف الثابتة.",
+     "خطأ: الثابتة فقط ثابتة.",
+     "صحيح: متغيرة إجمالًا وثابتة للوحدة.",
+     "خطأ: ليست عشوائية."
+    ]
+   },
+   {
+    "q": "طريقة الأعلى والأدنى تُعاب بأنها:",
+    "opts": [
+     "تحتاج بيانات كثيرة",
+     "تستخدم نقطتين فقط وقد تتأثر بالقيم الشاذة",
+     "لا تصلح للتكاليف المختلطة",
+     "تعطي نتائج دقيقة دائمًا"
+    ],
+    "a": 1,
+    "why": "الاعتماد على نقطتين يجعل النتيجة حساسة للقيم الشاذة، بخلاف الانحدار الذي يستخدم كل البيانات.",
+    "whyopt": [
+     "خطأ: تحتاج بيانات قليلة.",
+     "صحيح: نقطتان فقط وحساسية للشواذ.",
+     "خطأ: تصلح للمختلطة.",
+     "خطأ: ليست دقيقة دائمًا."
+    ]
+   },
+   {
+    "q": "تكلفة ٥٠٬٠٠٠ عند ١٠٬٠٠٠ وحدة و٧٠٬٠٠٠ عند ١٥٬٠٠٠ وحدة. التكلفة المتغيرة للوحدة:",
+    "opts": [
+     "٥",
+     "٤",
+     "٣٫٣٣",
+     "٢٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "(٧٠٬٠٠٠ − ٥٠٬٠٠٠) ÷ ٥٬٠٠٠ = ٤.",
+    "whyopt": [
+     "خطأ: ٥ متوسط عند ١٠٬٠٠٠.",
+     "صحيح: ٢٠٬٠٠٠ ÷ ٥٬٠٠٠ = ٤.",
+     "خطأ: ٣٫٣٣ قسمة خاطئة.",
+     "خطأ: ٢٠٬٠٠٠ فرق التكلفة."
+    ]
+   },
+   {
+    "q": "أي مما يلي مثال على تكلفة مباشرة لمنتج؟",
+    "opts": [
+     "إيجار المصنع",
+     "راتب مدير المصنع",
+     "الخشب المستخدم في صناعة كرسي",
+     "تأمين المصنع"
+    ],
+    "a": 2,
+    "why": "المباشرة تُتتبع للوحدة بسهولة، والخشب كذلك.",
+    "whyopt": [
+     "خطأ: الإيجار غير مباشر.",
+     "خطأ: راتب المدير غير مباشر.",
+     "صحيح: يُتتبع للوحدة.",
+     "خطأ: التأمين غير مباشر."
+    ]
+   },
+   {
+    "q": "في المدى الملائم، أي عبارة صحيحة عن التكلفة الثابتة؟",
+    "opts": [
+     "تتغير مع كل وحدة",
+     "تبقى ثابتة إجمالًا وقد تتغير عند تجاوز المدى",
+     "تنخفض إجمالًا مع زيادة الإنتاج",
+     "تساوي صفرًا عند التعادل"
+    ],
+    "a": 1,
+    "why": "الثبات داخل المدى الملائم فقط، وقفزة محتملة خارجه.",
+    "whyopt": [
+     "خطأ: لا تتغير مع كل وحدة.",
+     "صحيح: ثبات داخل المدى وقفزة خارجه.",
+     "خطأ: لا تنخفض إجمالًا.",
+     "خطأ: لا تساوي صفرًا عند التعادل."
+    ]
+   },
+   {
+    "q": "تكلفة إجمالية ١٢٠٬٠٠٠ عند ٢٠٬٠٠٠ وحدة منها ثابتة ٤٠٬٠٠٠. ما التكلفة المتغيرة للوحدة؟",
+    "opts": [
+     "٤",
+     "٦",
+     "٢",
+     "٨٠٬٠٠٠"
     ],
     "a": 0,
-    "why": "التحميل الناقص يعني أن المحمّل أقل من الفعلي، فيُضاف الفرق إلى تكلفة المبيعات ويخفض الربح."
+    "why": "(١٢٠٬٠٠٠ − ٤٠٬٠٠٠) ÷ ٢٠٬٠٠٠ = ٤.",
+    "whyopt": [
+     "صحيح: المتغيرة الإجمالية ÷ الحجم.",
+     "خطأ: ٦ متوسط التكلفة الكلية.",
+     "خطأ: ٢ لا ينتج عن الحساب.",
+     "خطأ: ٨٠٬٠٠٠ هي المتغيرة الإجمالية."
+    ]
    },
    {
-    "q": "ما شرط صحة توقع التكلفة بمعادلة الأعلى والأدنى؟",
+    "q": "أي مما يلي يفسر استخدام التكلفة المعيارية؟",
     "opts": [
-     "أن تكون البيانات شهرية",
-     "أن يكون هناك مخزون",
-     "أن تكون التكلفة ثابتة تمامًا",
-     "أن يكون النشاط داخل المدى الملائم"
+     "إلغاء الحاجة للمحاسبة",
+     "تحديد سعر السهم",
+     "حساب الضريبة فقط",
+     "توفير أساس للرقابة وقياس الانحرافات وتقييم المخزون"
     ],
     "a": 3,
-    "why": "المعادلة تعكس سلوك التكلفة داخل المدى الذي بُنيت عليه؛ خارج المدى قد تظهر تكاليف ثابتة جديدة فيفشل التوقع."
+    "why": "المعيارية تعطي أساسًا للمقارنة والرقابة وتقييم المخزون.",
+    "whyopt": [
+     "خطأ: لا تلغي المحاسبة.",
+     "خطأ: لا تحدد سعر السهم.",
+     "خطأ: ليست للضريبة فقط.",
+     "صحيح: أساس للرقابة والتقييم."
+    ]
    },
    {
-    "q": "عند تساوي الإنتاج والمبيعات فإن الربح في التكلفة الكاملة والمتغيرة:",
+    "q": "تكلفة إجمالية ٩٠٬٠٠٠ عند ١٢٬٠٠٠ وحدة، منها ثابتة ٣٦٬٠٠٠. ما التكلفة المتغيرة للوحدة؟",
     "opts": [
-     "يكون أعلى في المتغيرة",
-     "يكون سالبًا",
-     "يختلف بفارق الثابتة",
-     "يتساوى"
-    ],
-    "a": 3,
-    "why": "لا يتغير المخزون فلا تُحتجز ثابتة ولا تُصرف ثابتة سابقة، فيتساوى الربحان."
-   },
-   {
-    "q": "في تخصيص التكلفة المشتركة، الأفضل استخدام:",
-    "opts": [
-     "ساعات العمل",
-     "الكميات المنتجة",
-     "صافي القيمة القابلة للتحقق",
-     "التكلفة المعيارية"
+     "٧٫٥",
+     "٣",
+     "٤٫٥",
+     "٥٤٬٠٠٠"
     ],
     "a": 2,
-    "why": "صافي القيمة القابلة للتحقق يعكس المنفعة الاقتصادية لكل منتج، بخلاف الكميات التي تُحمّل منتجًا رخيصًا تكلفة لا يستحقها."
-   },
-   {
-    "q": "قرار التصنيع الإضافي بعد نقطة الانفصال يُبنى على:",
-    "opts": [
-     "التكلفة الكلية للمنتج",
-     "سعر السوق فقط",
-     "الإيراد الإضافي مقابل التكلفة الإضافية",
-     "التكلفة المشتركة المخصصة"
-    ],
-    "a": 2,
-    "why": "التكلفة المشتركة غارقة في هذه المرحلة، فالقرار يعتمد على الإيراد الإضافي والتكلفة الإضافية فقط."
+    "why": "(٩٠٬٠٠٠ − ٣٦٬٠٠٠) ÷ ١٢٬٠٠٠ = ٤٫٥.",
+    "whyopt": [
+     "خطأ: ٧٫٥ هو متوسط التكلفة الكلية للوحدة.",
+     "خطأ: ٣ هو الثابتة للوحدة.",
+     "صحيح: المتغيرة الإجمالية على الحجم.",
+     "خطأ: ٥٤٬٠٠٠ هي المتغيرة الإجمالية."
+    ]
    }
   ],
   "essay": [
@@ -989,92 +1241,344 @@
   ],
   "mcq": [
    {
-    "q": "High activity of 8,000 hours costs 100,000 and low activity of 5,000 hours costs 76,000. The variable rate is:",
+    "q": "Highest activity 10,000 units at 90,000 cost; lowest 6,000 units at 70,000. Unit variable cost under high-low?",
     "opts": [
-     "12 per hour",
-     "5 per hour",
-     "8 per hour",
-     "10 per hour"
-    ],
-    "a": 2,
-    "why": "(100,000 − 76,000) ÷ (8,000 − 5,000) = 24,000 ÷ 3,000 = 8, with fixed cost of 36,000."
-   },
-   {
-    "q": "Production 10,000, sales 8,000, variable cost 20 and fixed production cost 200,000. The profit difference between absorption and variable costing is:",
-    "opts": [
-     "40,000 in favour of variable",
-     "40,000 in favour of absorption",
-     "200,000",
-     "nil"
+     "7",
+     "5",
+     "9",
+     "20,000"
     ],
     "a": 1,
-    "why": "2,000 units in inventory × 20 fixed cost per unit = 40,000, with absorption profit higher because fixed cost was held in inventory."
+    "why": "(90,000 − 70,000) ÷ (10,000 − 6,000) = 20,000 ÷ 4,000 = 5.",
+    "whyopt": [
+     "Wrong: 7 is the average at one level.",
+     "Correct: cost difference over volume difference.",
+     "Wrong: 9 does not follow.",
+     "Wrong: 20,000 is the cost difference."
+    ]
    },
    {
-    "q": "Which is a period cost?",
+    "q": "With the same data, what is total fixed cost?",
     "opts": [
-     "Direct labour",
+     "40,000",
+     "50,000",
+     "90,000",
+     "20,000"
+    ],
+    "a": 0,
+    "why": "90,000 − (5 × 10,000) = 40,000, and 70,000 − (5 × 6,000) = 40,000 confirms it.",
+    "whyopt": [
+     "Correct: the constant in the cost equation.",
+     "Wrong: 50,000 does not hold at both levels.",
+     "Wrong: 90,000 is total cost at the high point.",
+     "Wrong: 20,000 is the cost difference."
+    ]
+   },
+   {
+    "q": "Which is a mixed cost?",
+    "opts": [
+     "A fixed monthly rent",
      "Direct materials",
-     "Selling and administration",
-     "Variable production overhead"
-    ],
-    "a": 2,
-    "why": "Product cost covers materials, labour and production overhead; selling and administration is expensed in the period."
-   },
-   {
-    "q": "Under-absorption of overhead means:",
-    "opts": [
-     "More than actual was applied",
-     "Less than actual was applied, raising cost of sales",
-     "No application",
-     "No effect"
-    ],
-    "a": 1,
-    "why": "Under-absorption means applied is below actual, so the difference is added to cost of sales and reduces profit."
-   },
-   {
-    "q": "A high-low forecast is valid only when:",
-    "opts": [
-     "Data are monthly",
-     "There is inventory",
-     "Cost is entirely fixed",
-     "Activity is within the relevant range"
+     "A sales commission as a percentage",
+     "An electricity bill with a fixed charge plus usage"
     ],
     "a": 3,
-    "why": "The equation reflects behaviour within the range it was built on; outside it new fixed costs appear and the forecast fails."
+    "why": "A mixed cost has both a fixed and a variable element, like electricity and telephone.",
+    "whyopt": [
+     "Wrong: rent is fixed.",
+     "Wrong: materials are variable.",
+     "Wrong: commissions are variable.",
+     "Correct: fixed part plus variable part."
+    ]
    },
    {
-    "q": "When production equals sales, absorption and variable profit:",
+    "q": "Marginal cost is:",
     "opts": [
-     "Are higher under variable",
-     "Are negative",
-     "Are equal",
-     "Differ by fixed cost"
+     "Average total cost",
+     "Fixed cost per unit",
+     "The cost of one additional unit",
+     "A sunk cost"
     ],
     "a": 2,
-    "why": "Inventory does not change, so no fixed cost is held or released, and the two profits are equal."
+    "why": "Marginal cost is the cost of producing one more unit, the basis for short-term decisions.",
+    "whyopt": [
+     "Wrong: average divides total by volume.",
+     "Wrong: fixed cost per unit falls with volume.",
+     "Correct: the incremental unit cost.",
+     "Wrong: a sunk cost is past."
+    ]
    },
    {
-    "q": "Joint cost allocation is best based on:",
+    "q": "Which is a product cost rather than a period cost?",
     "opts": [
-     "Labour hours",
-     "Standard cost",
-     "Net realisable value",
-     "Units produced"
+     "Administrative salaries",
+     "Direct material",
+     "Marketing expense",
+     "Sales commission"
     ],
-    "a": 2,
-    "why": "Net realisable value reflects each product’s economic benefit, unlike volume which loads a cheap product with cost it does not deserve."
+    "a": 1,
+    "why": "Product costs are capitalized in inventory; period costs hit profit immediately.",
+    "whyopt": [
+     "Wrong: administration is a period cost.",
+     "Correct: capitalized in inventory.",
+     "Wrong: marketing is a period cost.",
+     "Wrong: commissions are period costs."
+    ]
    },
    {
-    "q": "A further processing decision after split-off is based on:",
+    "q": "Conversion costs equal:",
     "opts": [
-     "The allocated joint cost",
-     "Market price alone",
-     "Incremental revenue against incremental cost",
-     "Total product cost"
+     "Material plus direct labour",
+     "Material plus overhead",
+     "Direct labour plus manufacturing overhead",
+     "Fixed costs only"
     ],
     "a": 2,
-    "why": "Joint cost is sunk at that point, so only the incremental revenue and incremental cost are relevant."
+    "why": "Conversion costs convert material into product: direct labour and manufacturing overhead.",
+    "whyopt": [
+     "Wrong: that is prime cost.",
+     "Wrong: it excludes labour.",
+     "Correct: labour plus overhead.",
+     "Wrong: not fixed costs only."
+    ]
+   },
+   {
+    "q": "Prime cost equals:",
+    "opts": [
+     "Material plus overhead",
+     "Direct material plus direct labour",
+     "Labour plus overhead",
+     "All manufacturing costs"
+    ],
+    "a": 1,
+    "why": "Prime cost is direct material plus direct labour.",
+    "whyopt": [
+     "Wrong: overhead is excluded.",
+     "Correct: material plus labour.",
+     "Wrong: that is part of conversion.",
+     "Wrong: not all manufacturing costs."
+    ]
+   },
+   {
+    "q": "A sunk cost in a decision:",
+    "opts": [
+     "Is always included",
+     "Is excluded because it is paid and unchanged by the decision",
+     "Is included at half",
+     "Is part of marginal cost"
+    ],
+    "a": 1,
+    "why": "A sunk cost is past and unaffected by accept or reject, so it stays out of the analysis.",
+    "whyopt": [
+     "Wrong: including it is an analytical error.",
+     "Correct: unchanged by the decision.",
+     "Wrong: no halving.",
+     "Wrong: marginal cost is forward looking."
+    ]
+   },
+   {
+    "q": "Opportunity cost in a decision is:",
+    "opts": [
+     "The benefit of the alternative given up",
+     "A cost already paid",
+     "A permanent fixed cost",
+     "Always unmeasurable"
+    ],
+    "a": 0,
+    "why": "Opportunity cost is the value of the best alternative forgone and belongs in the decision.",
+    "whyopt": [
+     "Correct: the benefit of the forgone alternative.",
+     "Wrong: that is a sunk cost.",
+     "Wrong: it is not a permanent fixed cost.",
+     "Wrong: it can be estimated."
+    ]
+   },
+   {
+    "q": "As output rises, fixed cost per unit:",
+    "opts": [
+     "Rises",
+     "Stays the same",
+     "Becomes zero",
+     "Falls"
+    ],
+    "a": 3,
+    "why": "Total fixed cost is constant, so dividing by a larger volume gives a lower per-unit share.",
+    "whyopt": [
+     "Wrong: variable cost per unit is the constant one.",
+     "Wrong: the total is constant, not the per-unit amount.",
+     "Wrong: only theoretically zero.",
+     "Correct: constant total divided by more units."
+    ]
+   },
+   {
+    "q": "Which is a step cost?",
+    "opts": [
+     "Adding one supervisor per 20 workers",
+     "Direct materials",
+     "Annual factory rent",
+     "A percentage commission"
+    ],
+    "a": 0,
+    "why": "A step cost holds within a range then jumps when the range is exceeded.",
+    "whyopt": [
+     "Correct: a jump at each range boundary.",
+     "Wrong: materials are variable.",
+     "Wrong: rent is fixed.",
+     "Wrong: commissions are variable."
+    ]
+   },
+   {
+    "q": "At 8,000 units fixed cost is 40,000 and variable cost is 6 per unit. Total unit cost?",
+    "opts": [
+     "6",
+     "5",
+     "46",
+     "11"
+    ],
+    "a": 3,
+    "why": "Fixed per unit = 40,000 ÷ 8,000 = 5, plus 6 = 11.",
+    "whyopt": [
+     "Wrong: 6 is variable only.",
+     "Wrong: 5 is fixed per unit only.",
+     "Wrong: 46 is not correct.",
+     "Correct: 5 + 6 = 11."
+    ]
+   },
+   {
+    "q": "Which shows that a cost is variable?",
+    "opts": [
+     "It changes per unit and is constant in total",
+     "It is always constant",
+     "It changes in total with activity and is constant per unit",
+     "It changes randomly"
+    ],
+    "a": 2,
+    "why": "Variable cost is constant per unit and varies in total, the reverse of fixed cost.",
+    "whyopt": [
+     "Wrong: that describes fixed cost.",
+     "Wrong: only fixed cost is constant.",
+     "Correct: variable in total, constant per unit.",
+     "Wrong: it is not random."
+    ]
+   },
+   {
+    "q": "A weakness of the high-low method is that it:",
+    "opts": [
+     "Needs a lot of data",
+     "Uses only two points and can be distorted by outliers",
+     "Cannot handle mixed costs",
+     "Is always exact"
+    ],
+    "a": 1,
+    "why": "Relying on two points makes it sensitive to outliers, unlike regression which uses all the data.",
+    "whyopt": [
+     "Wrong: it needs little data.",
+     "Correct: two points and outlier sensitivity.",
+     "Wrong: it handles mixed costs.",
+     "Wrong: it is not always exact."
+    ]
+   },
+   {
+    "q": "Cost is 50,000 at 10,000 units and 70,000 at 15,000 units. Unit variable cost?",
+    "opts": [
+     "5",
+     "4",
+     "3.33",
+     "20,000"
+    ],
+    "a": 1,
+    "why": "(70,000 − 50,000) ÷ 5,000 = 4.",
+    "whyopt": [
+     "Wrong: 5 is the average at 10,000.",
+     "Correct: 20,000 ÷ 5,000 = 4.",
+     "Wrong: 3.33 is a wrong division.",
+     "Wrong: 20,000 is the cost difference."
+    ]
+   },
+   {
+    "q": "Which is a direct cost of a product?",
+    "opts": [
+     "Factory rent",
+     "The plant manager salary",
+     "The wood used to make a chair",
+     "Factory insurance"
+    ],
+    "a": 2,
+    "why": "Direct costs are traceable to the unit, as the wood is.",
+    "whyopt": [
+     "Wrong: rent is indirect.",
+     "Wrong: the manager salary is indirect.",
+     "Correct: traceable to the unit.",
+     "Wrong: insurance is indirect."
+    ]
+   },
+   {
+    "q": "Within the relevant range, which statement about fixed cost is true?",
+    "opts": [
+     "It changes with every unit",
+     "It stays constant in total and may change beyond the range",
+     "It falls in total as output rises",
+     "It is zero at break-even"
+    ],
+    "a": 1,
+    "why": "Fixed cost is constant only within the relevant range and may step up beyond it.",
+    "whyopt": [
+     "Wrong: it does not change per unit.",
+     "Correct: constant within the range, stepping beyond it.",
+     "Wrong: it does not fall in total.",
+     "Wrong: it is not zero at break-even."
+    ]
+   },
+   {
+    "q": "Total cost is 120,000 at 20,000 units including 40,000 fixed. Unit variable cost?",
+    "opts": [
+     "4",
+     "6",
+     "2",
+     "80,000"
+    ],
+    "a": 0,
+    "why": "(120,000 − 40,000) ÷ 20,000 = 4.",
+    "whyopt": [
+     "Correct: variable total divided by volume.",
+     "Wrong: 6 is the average total unit cost.",
+     "Wrong: 2 does not follow.",
+     "Wrong: 80,000 is total variable cost."
+    ]
+   },
+   {
+    "q": "Why are standard costs used?",
+    "opts": [
+     "To remove the need for bookkeeping",
+     "To set the share price",
+     "For tax only",
+     "To provide a basis for control, variance measurement and inventory valuation"
+    ],
+    "a": 3,
+    "why": "Standards provide a comparison basis for control and valuation.",
+    "whyopt": [
+     "Wrong: bookkeeping is still needed.",
+     "Wrong: they do not set the share price.",
+     "Wrong: not for tax only.",
+     "Correct: a basis for control and valuation."
+    ]
+   },
+   {
+    "q": "Total cost is 90,000 at 12,000 units including 36,000 fixed. Unit variable cost?",
+    "opts": [
+     "7.5",
+     "3",
+     "4.5",
+     "54,000"
+    ],
+    "a": 2,
+    "why": "(90,000 − 36,000) ÷ 12,000 = 4.5.",
+    "whyopt": [
+     "Wrong: 7.5 is average total unit cost.",
+     "Wrong: 3 is fixed cost per unit.",
+     "Correct: total variable cost over volume.",
+     "Wrong: 54,000 is total variable cost."
+    ]
    }
   ],
   "essay": [

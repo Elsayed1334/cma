@@ -949,92 +949,344 @@
   ],
   "mcq": [
    {
-    "q": "أمر تشغيل بمواد ٢٠٬٠٠٠ وعمالة ١٥٬٠٠٠ وتحميل ١٥٠٪ من العمالة. ما تكلفة الأمر؟",
+    "q": "نظام تكلفة أوامر التشغيل يناسب:",
     "opts": [
-     "٥٧٬٥٠٠",
-     "٣٥٬٠٠٠",
-     "٥٠٬٠٠٠",
-     "٤٢٬٥٠٠"
-    ],
-    "a": 0,
-    "why": "٢٠٬٠٠٠ + ١٥٬٠٠٠ + (١٥٬٠٠٠ × ١٫٥ = ٢٢٬٥٠٠) = ٥٧٬٥٠٠."
-   },
-   {
-    "q": "المحمّل ٣٧٬٥٠٠ والفعلي ٣٠٬٠٠٠. ما المعالجة؟",
-    "opts": [
-     "يُرحّل للأصول",
-     "تحميل ناقص ٧٬٥٠٠ يُضاف لتكلفة المبيعات",
-     "يُغلق في حقوق الملكية",
-     "تحميل زائد ٧٬٥٠٠ يُخصم من تكلفة المبيعات"
-    ],
-    "a": 3,
-    "why": "المحمّل أكبر من الفعلي = تحميل زائد، فيُخصم من تكلفة المبيعات ويخفضها. الناقص هو العكس."
-   },
-   {
-    "q": "في ABC، ما معدل نشاط الإعداد إذا كانت تكلفته ١٥٠٬٠٠٠ وعدد الإعدادات ٢٥٠؟",
-    "opts": [
-     "٧٥٠ لكل إعداد",
-     "١٥٠ لكل إعداد",
-     "٦٠٠ لكل إعداد",
-     "٥٠٠ لكل إعداد"
+     "الإنتاج المستمر لمنتج واحد",
+     "الخدمات فقط",
+     "الإنتاج حسب طلب العميل بكميات مختلفة",
+     "المنشآت التي لا مخزون لها"
     ],
     "a": 2,
-    "why": "١٥٠٬٠٠٠ ÷ ٢٥٠ = ٦٠٠، ويُحمّل المنتج بعدد إعداداته الفعلي."
+    "why": "أوامر التشغيل تُجمع التكاليف لكل أمر مستقل، وهو ما يناسب الإنتاج حسب الطلب.",
+    "whyopt": [
+     "خطأ: الإنتاج المستمر يناسب التكلفة على المراحل.",
+     "خطأ: ليس مقصورًا على الخدمات.",
+     "صحيح: تجميع لكل أمر.",
+     "خطأ: لا علاقة بالمخزون."
+    ]
    },
    {
-    "q": "متى يعطي التحميل التقليدي نفس نتيجة ABC؟",
+    "q": "أمر تشغيل استهلك مواد ٤٠٬٠٠٠ وعملًا مباشرًا ٢٥٬٠٠٠، ومعدل التحميل ١٥٠٪ من العمل المباشر. ما إجمالي تكلفة الأمر؟",
     "opts": [
-     "عندما تستهلك المنتجات الأنشطة بالنسب نفسها",
-     "عندما تختلف كثافة الأنشطة بين المنتجات",
-     "دائمًا",
-     "عندما يكون هناك منتج واحد فقط"
-    ],
-    "a": 0,
-    "why": "الاختلاف ينشأ من اختلاف كثافة استهلاك الأنشطة. مع التماثل يتساوى التحميلان، ولهذا لا يفيد ABC في البيئات البسيطة."
-   },
-   {
-    "q": "أي مما يلي يُعد محرك تكلفة مناسبًا لتكاليف إعداد الآلات؟",
-    "opts": [
-     "قيمة المواد",
-     "عدد الإعدادات",
-     "عدد العملاء",
-     "عدد العاملين"
+     "٦٥٬٠٠٠",
+     "١٠٢٬٥٠٠",
+     "٤٠٬٠٠٠",
+     "١١٥٬٠٠٠"
     ],
     "a": 1,
-    "why": "المحرك يجب أن يعكس سبب التكلفة، وعدد الإعدادات هو السبب المباشر لتكاليف الإعداد."
+    "why": "٤٠٬٠٠٠ + ٢٥٬٠٠٠ + (٢٥٬٠٠٠ × ١٥٠٪ = ٣٧٬٥٠٠) = ١٠٢٬٥٠٠.",
+    "whyopt": [
+     "خطأ: ٦٥٬٠٠٠ يتجاهل التحميل.",
+     "صحيح: مواد + عمل + تكاليف محمّلة.",
+     "خطأ: ٤٠٬٠٠٠ المواد فقط.",
+     "خطأ: ١١٥٬٠٠٠ تحميل خاطئ."
+    ]
    },
    {
-    "q": "ما أثر ABC عادةً على المنتجات منخفضة الحجم عالية التعقيد؟",
+    "q": "التكاليف المحمّلة ٣٧٬٥٠٠ والفعلية ٣٥٬٠٠٠. الحكم:",
     "opts": [
-     "إلغاء تكلفتها",
-     "لا أثر",
-     "تخفيض تكلفتها",
-     "زيادة تكلفتها"
+     "تحميل زائد ٢٬٥٠٠ يُخفض تكلفة المبيعات",
+     "تحميل ناقص ٢٬٥٠٠ يُضاف للتكلفة",
+     "لا فرق",
+     "خطأ محاسبي"
+    ],
+    "a": 0,
+    "why": "المحمّل أكبر من الفعلي يعني تحميلًا زائدًا يُعاد إلى تكلفة المبيعات.",
+    "whyopt": [
+     "صحيح: الزائد يُخفض التكلفة.",
+     "خطأ: الناقص هو العكس.",
+     "خطأ: الفرق موجود.",
+     "خطأ: ليس خطأً بل فرق تحميل."
+    ]
+   },
+   {
+    "q": "التكلفة على أساس الأنشطة تفيد عندما:",
+    "opts": [
+     "يكون المنتج واحدًا بسيطًا",
+     "تكون التكاليف المباشرة كل التكاليف",
+     "لا توجد تكاليف غير مباشرة",
+     "تتنوع المنتجات وتكون التكاليف غير المباشرة كبيرة"
     ],
     "a": 3,
-    "why": "هذه المنتجات تستهلك أنشطة كثيرة (إعدادات، أوامر شراء، فحوص) فتحملها ABC بتكلفة أعلى من التحميل التقليدي."
+    "why": "ABC تعالج تحيّز المعدل الواحد عندما تختلف المنتجات في استهلاك الأنشطة.",
+    "whyopt": [
+     "خطأ: المنتج الواحد لا يحتاجها.",
+     "خطأ: بلا غير مباشرة لا حاجة.",
+     "خطأ: نفس السبب.",
+     "صحيح: تنوع المنتجات وكبر غير المباشرة."
+    ]
    },
    {
-    "q": "تكلفة دورة الحياة تشمل:",
+    "q": "نشاط إعداد الآلات تكلفته ١٢٠٬٠٠٠ وعدد الإعدادات ٦٠٠. المنتج أ يحتاج ١٠٠ إعداد. ما نصيبه؟",
     "opts": [
-     "المواد والعمالة فقط",
-     "التكاليف غير المباشرة فقط",
-     "تكلفة الإنتاج فقط",
-     "التصميم والتطوير والإنتاج والتسويق والخدمة والتخلص"
-    ],
-    "a": 3,
-    "why": "دورة الحياة تجمع تكاليف المنتج كاملة من التصميم حتى التخلص، وكثير منها يُتخذ قراره في التصميم."
-   },
-   {
-    "q": "الوحدات المكافئة تُستخدم في:",
-    "opts": [
-     "ABC",
-     "تكلفة أوامر التشغيل",
-     "التكلفة المرحلية مع إنتاج غير مكتمل",
-     "تكلفة المشروع"
+     "١٢٠٬٠٠٠",
+     "١٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٦٠٬٠٠٠"
     ],
     "a": 2,
-    "why": "الوحدات المكافئة = المكتملة + (تحت التشغيل × نسبة الإتمام)، وتُستخدم في التكلفة المرحلية لقياس الإنتاج غير المكتمل."
+    "why": "معدل الإعداد = ١٢٠٬٠٠٠ ÷ ٦٠٠ = ٢٠٠، ونصيب أ = ٢٠٠ × ١٠٠ = ٢٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٢٠٬٠٠٠ هو إجمالي النشاط.",
+     "خطأ: ١٠٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: معدل النشاط مضروبًا في الاستهلاك.",
+     "خطأ: ٦٠٬٠٠٠ نصف التكلفة بلا أساس."
+    ]
+   },
+   {
+    "q": "أي مما يلي محرك تكلفة مناسب لنشاط الشراء؟",
+    "opts": [
+     "ساعات العمل المباشر",
+     "عدد الوحدات المنتجة",
+     "قيمة المخزون",
+     "عدد أوامر الشراء"
+    ],
+    "a": 3,
+    "why": "المحرك يجب أن يعبّر عن سبب التكلفة، وتكلفة الشراء تُسبَّب بأوامر الشراء.",
+    "whyopt": [
+     "خطأ: ساعات العمل لا تسبب تكلفة الشراء.",
+     "خطأ: الوحدات لا تسببها مباشرة.",
+     "خطأ: قيمة المخزون نتيجة لا سبب.",
+     "صحيح: عدد أوامر الشراء يعكس السبب."
+    ]
+   },
+   {
+    "q": "تكلفة دورة حياة المنتج تشمل:",
+    "opts": [
+     "الإنتاج فقط",
+     "التسويق فقط",
+     "البحث والتطوير والتصميم والإنتاج وخدمة ما بعد البيع",
+     "التكاليف المباشرة فقط"
+    ],
+    "a": 2,
+    "why": "دورة الحياة تجمع كل مراحل المنتج، وأغلب التكلفة تُحدد في مرحلة التصميم.",
+    "whyopt": [
+     "خطأ: الإنتاج جزء فقط.",
+     "خطأ: التسويق جزء.",
+     "صحيح: كل مراحل الدورة.",
+     "خطأ: أوسع من المباشرة."
+    ]
+   },
+   {
+    "q": "في نظام التكلفة العادية (Normal costing)، تُحمَّل التكاليف غير المباشرة على أساس:",
+    "opts": [
+     "التكاليف الفعلية للفترة",
+     "سعر السوق",
+     "معدل تحميل معياري مسبق",
+     "عدد الموظفين"
+    ],
+    "a": 2,
+    "why": "التكلفة العادية تستخدم معدلًا مسبقًا، بخلاف الفعلية التي تستخدم الفعلي.",
+    "whyopt": [
+     "خطأ: الفعلي هو نظام التكلفة الفعلية.",
+     "خطأ: سعر السوق لا علاقة له.",
+     "صحيح: معدل مسبق.",
+     "خطأ: عدد الموظفين ليس أساسًا."
+    ]
+   },
+   {
+    "q": "أي مما يلي سبب شائع لتحميل ناقص للتكاليف غير المباشرة؟",
+    "opts": [
+     "ارتفاع الإنتاج فوق المخطط",
+     "انخفاض الإنتاج الفعلي عن الطاقة المخططة",
+     "زيادة ساعات العمل",
+     "انخفاض التكاليف الفعلية"
+    ],
+    "a": 1,
+    "why": "انخفاض الحجم يعني تحميل تكاليف ثابتة أقل من الفعلية، فيظهر تحميل ناقص.",
+    "whyopt": [
+     "خطأ: ارتفاع الإنتاج يسبب تحميلًا زائدًا عادة.",
+     "صحيح: حجم أقل من المخطط.",
+     "خطأ: زيادة الساعات تزيد التحميل.",
+     "خطأ: انخفاض الفعلي يسبب تحميلًا زائدًا."
+    ]
+   },
+   {
+    "q": "ABC تُحسّن دقة التكلفة لأنها:",
+    "opts": [
+     "تستخدم محركات متعددة تعكس استهلاك الأنشطة فعليًا",
+     "توزع بالتساوي",
+     "تلغي التكاليف غير المباشرة",
+     "تعتمد على ساعات العمل فقط"
+    ],
+    "a": 0,
+    "why": "تعدد المحركات يعكس اختلاف استهلاك المنتجات للأنشطة.",
+    "whyopt": [
+     "صحيح: محركات متعددة.",
+     "خطأ: التوزيع بالتساوي أقل دقة.",
+     "خطأ: لا تلغي غير المباشرة.",
+     "خطأ: ساعات العمل وحدها هي النظام التقليدي."
+    ]
+   },
+   {
+    "q": "أي مما يلي يعد عيبًا لتطبيق ABC؟",
+    "opts": [
+     "دقته المنخفضة",
+     "تكلفة تنفيذه وجمع بيانات الأنشطة مرتفعة",
+     "عدم صلاحيته للمنشآت الصناعية",
+     "أنه يلغي التكاليف المباشرة"
+    ],
+    "a": 1,
+    "why": "ABC يحتاج بيانات أنشطة تفصيلية ونظامًا يتحمل تكلفة الجمع والتحليل.",
+    "whyopt": [
+     "خطأ: دقته أعلى عادة.",
+     "صحيح: تكلفة تنفيذ وجمع بيانات.",
+     "خطأ: يصلح للصناعية.",
+     "خطأ: لا يلغي المباشرة."
+    ]
+   },
+   {
+    "q": "أمر تشغيل بيع بـ١٠٠٬٠٠٠ وتكلفته ٧٥٬٠٠٠. ما إجمالي الربح؟",
+    "opts": [
+     "٢٥٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٣٣٫٣٪ فقط"
+    ],
+    "a": 0,
+    "why": "١٠٠٬٠٠٠ − ٧٥٬٠٠٠ = ٢٥٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الإيراد ناقص التكلفة.",
+     "خطأ: ٧٥٬٠٠٠ هي التكلفة.",
+     "خطأ: ١٠٠٬٠٠٠ الإيراد.",
+     "خطأ: النسبة ليست المبلغ."
+    ]
+   },
+   {
+    "q": "في نظام التكلفة على المراحل (Process costing)، تُحسب تكلفة الوحدة بـ:",
+    "opts": [
+     "تكاليف الأمر ÷ عدد الأوامر",
+     "الإيراد ÷ الوحدات",
+     "التكاليف الثابتة ÷ الساعات",
+     "تكاليف الفترة ÷ الوحدات المكافئة"
+    ],
+    "a": 3,
+    "why": "الوحدات المكافئة تعالج الإنتاج غير المكتمل لتعطي تكلفة وحدة دقيقة.",
+    "whyopt": [
+     "خطأ: الأوامر تخص نظامًا آخر.",
+     "خطأ: الإيراد لا يدخل في التكلفة.",
+     "خطأ: الساعات أساس تحميل لا تكلفة وحدة.",
+     "صحيح: الوحدات المكافئة أساس الحساب."
+    ]
+   },
+   {
+    "q": "الوحدات المكافئة تُستخدم لـ:",
+    "opts": [
+     "قياس الطاقة القصوى",
+     "تحديد سعر البيع",
+     "قياس الإنتاج غير المكتمل بما يعادل وحدات تامة",
+     "حساب الضريبة"
+    ],
+    "a": 2,
+    "why": "الوحدات المكافئة تحوّل الإنتاج تحت التشغيل إلى مكافئ وحدات تامة.",
+    "whyopt": [
+     "خطأ: الطاقة شيء آخر.",
+     "خطأ: لا تحدد السعر.",
+     "صحيح: مكافئ وحدات تامة.",
+     "خطأ: لا تحسب الضريبة."
+    ]
+   },
+   {
+    "q": "إذا كانت الطاقة المخططة ١٠٬٠٠٠ ساعة والفعلي ٨٬٠٠٠ ساعة بمعدل تحميل ١٠، فإن التكاليف المحمّلة:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "١٨٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "٨٬٠٠٠ × ١٠ = ٨٠٬٠٠٠، والطاقة المخططة تُستخدم لحساب المعدل لا للتحميل.",
+    "whyopt": [
+     "خطأ: ١٠٠٬٠٠٠ يستخدم الطاقة المخططة.",
+     "خطأ: ٢٠٬٠٠٠ هو فرق غير محمّل.",
+     "صحيح: الساعات الفعلية × المعدل.",
+     "خطأ: ١٨٠٬٠٠٠ جمع لا معنى له."
+    ]
+   },
+   {
+    "q": "أي مما يلي يقلل تحيّز التكاليف في نظام المعدل الواحد؟",
+    "opts": [
+     "زيادة الإنتاج فقط",
+     "خفض التكاليف الثابتة",
+     "استخدام الوحدات فقط كأساس",
+     "استخدام معدلات أقسام أو أنشطة متعددة"
+    ],
+    "a": 3,
+    "why": "تعدد المعدلات يعكس اختلاف استهلاك الأقسام والأنشطة.",
+    "whyopt": [
+     "خطأ: زيادة الإنتاج لا تعالج التحيز.",
+     "خطأ: خفض الثابتة لا يعالج التوزيع.",
+     "خطأ: الوحدات وحدها أساس ضعيف.",
+     "صحيح: معدلات متعددة."
+    ]
+   },
+   {
+    "q": "تكلفة إعداد الآلات تُصنَّف كـ:",
+    "opts": [
+     "تكلفة مباشرة للوحدة",
+     "تكلفة فترة",
+     "تكلفة غير مباشرة على مستوى الدفعة",
+     "تكلفة رأسمالية"
+    ],
+    "a": 2,
+    "why": "الإعداد يحدث لكل دفعة، فهو تكلفة على مستوى الدفعة تُوزع على وحداتها.",
+    "whyopt": [
+     "خطأ: ليست مباشرة للوحدة.",
+     "خطأ: ليست تكلفة فترة.",
+     "صحيح: تكلفة على مستوى الدفعة.",
+     "خطأ: ليست رأسمالية."
+    ]
+   },
+   {
+    "q": "ABC تُظهر أن منتجًا يبدو مربحًا في النظام التقليدي قد يكون:",
+    "opts": [
+     "أكثر ربحية دائمًا",
+     "خاسرًا لأنه يستهلك أنشطة مكلفة أكثر",
+     "بلا تكلفة",
+     "غير قابل للقياس"
+    ],
+    "a": 1,
+    "why": "المعدل الواحد يُخفّض تكلفة المنتجات ذات الحجم الصغير والتعقيد العالي.",
+    "whyopt": [
+     "خطأ: ليس أكثر ربحية دائمًا.",
+     "صحيح: استهلاك أنشطة مكلفة.",
+     "خطأ: له تكلفة.",
+     "خطأ: قابل للقياس."
+    ]
+   },
+   {
+    "q": "في نظام التكلفة الفعلية، تُسجّل التكاليف غير المباشرة على الإنتاج بـ:",
+    "opts": [
+     "التكاليف الفعلية للفترة",
+     "معدل مسبق",
+     "سعر السوق",
+     "متوسط القطاع"
+    ],
+    "a": 0,
+    "why": "النظام الفعلي يستخدم الفعلي، ولذلك يتأخر في توفير التكلفة أثناء الفترة.",
+    "whyopt": [
+     "صحيح: الفعلي للفترة.",
+     "خطأ: المسبق هو النظام العادي.",
+     "خطأ: سعر السوق لا علاقة له.",
+     "خطأ: متوسط القطاع ليس أساسًا."
+    ]
+   },
+   {
+    "q": "لماذا يُفضّل معدل التحميل المسبق في التكلفة العادية؟",
+    "opts": [
+     "لأنه أدق دائمًا",
+     "لأنه يلغي الحاجة للتسويات",
+     "لأنه يخفض التكاليف الفعلية",
+     "لأنه يوفر تكلفة في الوقت المناسب بلا انتظار إغلاق الفترة"
+    ],
+    "a": 3,
+    "why": "المعدل المسبق يسمح بحساب التكلفة فورًا، ويُسوّى الفرق في نهاية الفترة.",
+    "whyopt": [
+     "خطأ: الدقة تعتمد على التقدير.",
+     "خطأ: التسوية تبقى مطلوبة.",
+     "خطأ: لا يخفض التكاليف الفعلية.",
+     "صحيح: تكلفة فورية قبل إغلاق الفترة."
+    ]
    }
   ],
   "essay": [
@@ -1113,92 +1365,344 @@
   ],
   "mcq": [
    {
-    "q": "A job uses materials of 20,000 and labour of 15,000 with overhead at 150% of labour. The job cost is:",
+    "q": "Job order costing suits:",
     "opts": [
-     "35,000",
-     "57,500",
-     "50,000",
-     "42,500"
-    ],
-    "a": 1,
-    "why": "20,000 + 15,000 + (15,000 × 1.5 = 22,500) = 57,500."
-   },
-   {
-    "q": "Applied overhead is 37,500 against actual of 30,000. The treatment is:",
-    "opts": [
-     "Capitalised",
-     "Over-absorbed 7,500 deducted from cost of sales",
-     "Closed to equity",
-     "Under-absorbed 7,500 added to cost of sales"
-    ],
-    "a": 1,
-    "why": "Applied above actual is over-absorption, deducted from cost of sales; under-absorption is the reverse."
-   },
-   {
-    "q": "In ABC, the set-up rate with a pool cost of 150,000 and 250 set-ups is:",
-    "opts": [
-     "600 per set-up",
-     "150 per set-up",
-     "750 per set-up",
-     "500 per set-up"
-    ],
-    "a": 0,
-    "why": "150,000 ÷ 250 = 600, and each product is charged for its own number of set-ups."
-   },
-   {
-    "q": "Traditional costing matches ABC when:",
-    "opts": [
-     "Always",
-     "There is only one product",
-     "Products differ in activity intensity",
-     "Products consume activities in the same proportions"
-    ],
-    "a": 3,
-    "why": "The difference comes from differing activity intensity; with uniform consumption the two methods agree, which is why ABC adds little in simple settings."
-   },
-   {
-    "q": "Which is a suitable driver for machine set-up costs?",
-    "opts": [
-     "Number of set-ups",
-     "Number of employees",
-     "Number of customers",
-     "Material value"
-    ],
-    "a": 0,
-    "why": "The driver must reflect the cause, and set-up counts are the direct cause of set-up cost."
-   },
-   {
-    "q": "ABC usually has which effect on low-volume complex products?",
-    "opts": [
-     "No effect",
-     "Removes their cost",
-     "Raises their cost",
-     "Lowers their cost"
+     "Continuous production of one product",
+     "Services only",
+     "Production to customer order in varying quantities",
+     "Entities with no inventory"
     ],
     "a": 2,
-    "why": "They consume many activities such as set-ups, purchase orders and inspections, so ABC charges them more than a single rate does."
+    "why": "Job costing accumulates costs per separate job, which fits order-based production.",
+    "whyopt": [
+     "Wrong: continuous production suits process costing.",
+     "Wrong: it is not limited to services.",
+     "Correct: accumulation per job.",
+     "Wrong: inventory is unrelated."
+    ]
+   },
+   {
+    "q": "A job uses 40,000 of material and 25,000 of direct labour, with overhead applied at 150% of direct labour. Total job cost?",
+    "opts": [
+     "65,000",
+     "102,500",
+     "40,000",
+     "115,000"
+    ],
+    "a": 1,
+    "why": "40,000 + 25,000 + (25,000 × 150% = 37,500) = 102,500.",
+    "whyopt": [
+     "Wrong: 65,000 ignores overhead.",
+     "Correct: material plus labour plus applied overhead.",
+     "Wrong: 40,000 is material only.",
+     "Wrong: 115,000 uses a wrong application."
+    ]
+   },
+   {
+    "q": "Overhead applied is 37,500 and actual is 35,000. The result is:",
+    "opts": [
+     "2,500 over-applied, reducing cost of sales",
+     "2,500 under-applied, added to cost",
+     "No difference",
+     "An accounting error"
+    ],
+    "a": 0,
+    "why": "Applied above actual is over-application, returned against cost of sales.",
+    "whyopt": [
+     "Correct: over-applied reduces cost.",
+     "Wrong: under-applied is the opposite.",
+     "Wrong: a difference exists.",
+     "Wrong: it is a normal variance."
+    ]
+   },
+   {
+    "q": "Activity-based costing is most useful when:",
+    "opts": [
+     "There is one simple product",
+     "All costs are direct",
+     "There is no overhead",
+     "Products are diverse and overhead is large"
+    ],
+    "a": 3,
+    "why": "ABC corrects the bias of a single rate when products consume activities differently.",
+    "whyopt": [
+     "Wrong: a single product does not need it.",
+     "Wrong: no overhead means no allocation.",
+     "Wrong: same reason.",
+     "Correct: diverse products with large overhead."
+    ]
+   },
+   {
+    "q": "A setup activity costs 120,000 for 600 setups. Product A needs 100 setups. Its share?",
+    "opts": [
+     "120,000",
+     "10,000",
+     "20,000",
+     "60,000"
+    ],
+    "a": 2,
+    "why": "Setup rate = 120,000 ÷ 600 = 200, so A gets 200 × 100 = 20,000.",
+    "whyopt": [
+     "Wrong: 120,000 is the total activity cost.",
+     "Wrong: 10,000 does not follow.",
+     "Correct: activity rate times consumption.",
+     "Wrong: 60,000 is half the cost with no basis."
+    ]
+   },
+   {
+    "q": "Which is an appropriate cost driver for purchasing?",
+    "opts": [
+     "Direct labour hours",
+     "Units produced",
+     "Inventory value",
+     "Number of purchase orders"
+    ],
+    "a": 3,
+    "why": "The driver must express the cause of cost, and purchasing cost is driven by purchase orders.",
+    "whyopt": [
+     "Wrong: labour hours do not drive purchasing.",
+     "Wrong: units do not drive it directly.",
+     "Wrong: inventory value is a result.",
+     "Correct: purchase orders reflect the cause."
+    ]
    },
    {
     "q": "Life-cycle costing includes:",
     "opts": [
-     "Overhead only",
-     "Design, development, production, marketing, service and disposal",
-     "Production cost only",
-     "Materials and labour only"
+     "Production only",
+     "Marketing only",
+     "Research, design, production and after-sales service",
+     "Direct costs only"
     ],
-    "a": 1,
-    "why": "It collects the full product cost from design to disposal, much of which is committed at the design stage."
+    "a": 2,
+    "why": "Life-cycle costing spans all product stages, and most cost is committed at the design stage.",
+    "whyopt": [
+     "Wrong: production is only part.",
+     "Wrong: marketing is part.",
+     "Correct: all stages of the cycle.",
+     "Wrong: it is broader than direct costs."
+    ]
    },
    {
-    "q": "Equivalent units are used in:",
+    "q": "Under normal costing, overhead is applied using:",
     "opts": [
-     "Project costing",
-     "ABC",
-     "Job order costing",
-     "Process costing with work in progress"
+     "Actual costs for the period",
+     "The market price",
+     "A predetermined application rate",
+     "Headcount"
+    ],
+    "a": 2,
+    "why": "Normal costing uses a predetermined rate, unlike actual costing.",
+    "whyopt": [
+     "Wrong: actual is actual costing.",
+     "Wrong: market price is irrelevant.",
+     "Correct: a predetermined rate.",
+     "Wrong: headcount is not a basis."
+    ]
+   },
+   {
+    "q": "A common cause of under-applied overhead is:",
+    "opts": [
+     "Production above plan",
+     "Actual production below planned capacity",
+     "More labour hours",
+     "Lower actual costs"
+    ],
+    "a": 1,
+    "why": "Lower volume applies less fixed overhead than actual, producing under-application.",
+    "whyopt": [
+     "Wrong: higher output usually over-applies.",
+     "Correct: volume below plan.",
+     "Wrong: more hours increase application.",
+     "Wrong: lower actual cost over-applies."
+    ]
+   },
+   {
+    "q": "ABC improves cost accuracy because it:",
+    "opts": [
+     "Uses multiple drivers reflecting actual activity consumption",
+     "Allocates equally",
+     "Removes overhead",
+     "Uses labour hours only"
+    ],
+    "a": 0,
+    "why": "Multiple drivers reflect how products actually consume activities.",
+    "whyopt": [
+     "Correct: multiple drivers.",
+     "Wrong: equal allocation is less accurate.",
+     "Wrong: it does not remove overhead.",
+     "Wrong: labour hours alone is the traditional approach."
+    ]
+   },
+   {
+    "q": "A drawback of implementing ABC is:",
+    "opts": [
+     "Its low accuracy",
+     "The cost of implementation and activity data collection is high",
+     "It does not suit manufacturing",
+     "It removes direct costs"
+    ],
+    "a": 1,
+    "why": "ABC needs detailed activity data and a system to bear the collection cost.",
+    "whyopt": [
+     "Wrong: accuracy is usually higher.",
+     "Correct: cost of implementation and data.",
+     "Wrong: it suits manufacturing.",
+     "Wrong: it does not remove direct costs."
+    ]
+   },
+   {
+    "q": "A job sells for 100,000 and costs 75,000. Gross profit?",
+    "opts": [
+     "25,000",
+     "75,000",
+     "100,000",
+     "33.3% only"
+    ],
+    "a": 0,
+    "why": "100,000 − 75,000 = 25,000.",
+    "whyopt": [
+     "Correct: revenue less cost.",
+     "Wrong: 75,000 is cost.",
+     "Wrong: 100,000 is revenue.",
+     "Wrong: a percentage is not the amount."
+    ]
+   },
+   {
+    "q": "Under process costing, unit cost is computed as:",
+    "opts": [
+     "Job cost ÷ number of jobs",
+     "Revenue ÷ units",
+     "Fixed cost ÷ hours",
+     "Period cost ÷ equivalent units"
     ],
     "a": 3,
-    "why": "Equivalent units = completed units + (closing WIP × percentage complete), used in process costing to measure partial output."
+    "why": "Equivalent units handle partially completed output to give an accurate unit cost.",
+    "whyopt": [
+     "Wrong: jobs belong to another system.",
+     "Wrong: revenue is not cost.",
+     "Wrong: hours are an application base.",
+     "Correct: equivalent units are the basis."
+    ]
+   },
+   {
+    "q": "Equivalent units are used to:",
+    "opts": [
+     "Measure maximum capacity",
+     "Set selling prices",
+     "Express partially completed output as completed units",
+     "Compute tax"
+    ],
+    "a": 2,
+    "why": "Equivalent units convert work in process into an equivalent of completed units.",
+    "whyopt": [
+     "Wrong: capacity is different.",
+     "Wrong: they do not set prices.",
+     "Correct: equivalent completed units.",
+     "Wrong: they do not compute tax."
+    ]
+   },
+   {
+    "q": "Planned capacity is 10,000 hours, actual 8,000 hours and the application rate is 10. Overhead applied?",
+    "opts": [
+     "100,000",
+     "20,000",
+     "80,000",
+     "180,000"
+    ],
+    "a": 2,
+    "why": "8,000 × 10 = 80,000; planned capacity sets the rate, not the application.",
+    "whyopt": [
+     "Wrong: 100,000 uses planned capacity.",
+     "Wrong: 20,000 is the unapplied difference.",
+     "Correct: actual hours times the rate.",
+     "Wrong: 180,000 is meaningless."
+    ]
+   },
+   {
+    "q": "Which reduces cost distortion under a single plantwide rate?",
+    "opts": [
+     "Raising output only",
+     "Cutting fixed costs",
+     "Using units as the only base",
+     "Using departmental or activity rates"
+    ],
+    "a": 3,
+    "why": "Multiple rates reflect differences in how departments and activities consume cost.",
+    "whyopt": [
+     "Wrong: higher output does not fix distortion.",
+     "Wrong: cutting fixed cost does not fix allocation.",
+     "Wrong: units alone is a weak base.",
+     "Correct: multiple rates."
+    ]
+   },
+   {
+    "q": "Setup cost is classified as:",
+    "opts": [
+     "A direct unit cost",
+     "A period cost",
+     "A batch-level indirect cost",
+     "A capital cost"
+    ],
+    "a": 2,
+    "why": "Setups occur per batch, so they are batch-level costs allocated across the batch units.",
+    "whyopt": [
+     "Wrong: not a direct unit cost.",
+     "Wrong: not a period cost.",
+     "Correct: batch-level cost.",
+     "Wrong: not a capital cost."
+    ]
+   },
+   {
+    "q": "ABC often shows that a product appearing profitable under traditional costing is:",
+    "opts": [
+     "Always more profitable",
+     "Loss-making because it consumes costly activities",
+     "Costless",
+     "Not measurable"
+    ],
+    "a": 1,
+    "why": "A single rate under-costs low-volume, high-complexity products.",
+    "whyopt": [
+     "Wrong: not always more profitable.",
+     "Correct: it consumes costly activities.",
+     "Wrong: it has a cost.",
+     "Wrong: it is measurable."
+    ]
+   },
+   {
+    "q": "Under actual costing, overhead is recorded against production at:",
+    "opts": [
+     "Actual costs for the period",
+     "A predetermined rate",
+     "Market price",
+     "Industry average"
+    ],
+    "a": 0,
+    "why": "Actual costing uses actuals, which delays cost information until the period closes.",
+    "whyopt": [
+     "Correct: actual period cost.",
+     "Wrong: predetermined is normal costing.",
+     "Wrong: market price is irrelevant.",
+     "Wrong: an industry average is not a basis."
+    ]
+   },
+   {
+    "q": "Why is a predetermined overhead rate preferred in normal costing?",
+    "opts": [
+     "It is always more accurate",
+     "It removes the need for adjustments",
+     "It reduces actual costs",
+     "It gives timely cost without waiting for the period to close"
+    ],
+    "a": 3,
+    "why": "A predetermined rate allows immediate costing, with the difference disposed of at period end.",
+    "whyopt": [
+     "Wrong: accuracy depends on the estimate.",
+     "Wrong: adjustments are still needed.",
+     "Wrong: it does not reduce actual cost.",
+     "Correct: timely costing before close."
+    ]
    }
   ],
   "essay": [
