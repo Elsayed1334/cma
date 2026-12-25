@@ -783,90 +783,342 @@
    {
     "q": "تكلفة ٨٠ وهامش مطلوب ٢٥٪ من السعر. ما السعر؟",
     "opts": [
+     "١٠٦٫٦٧",
      "١٠٠",
-     "١٠٤",
-     "١١٠",
-     "١٠٦٫٦٧"
+     "١٠٥",
+     "٨٠"
+    ],
+    "a": 0,
+    "why": "٨٠ ÷ (١ − ٠٫٢٥) = ١٠٦٫٦٧، لأن الهامش نسبة من السعر لا من التكلفة.",
+    "whyopt": [
+     "صحيح: التكلفة ÷ (١ − نسبة الهامش).",
+     "خطأ: ١٠٠ ناتج هامش ٢٥٪ على التكلفة.",
+     "خطأ: ١٠٥ لا تنتج عن الحساب.",
+     "خطأ: ٨٠ هي التكلفة."
+    ]
+   },
+   {
+    "q": "تكلفة ٨٠ وإضافة ٢٥٪ على التكلفة. ما السعر؟",
+    "opts": [
+     "١٠٦٫٦٧",
+     "٩٦",
+     "١٠٥",
+     "١٠٠"
     ],
     "a": 3,
-    "why": "٨٠ ÷ ٠٫٧٥ = ١٠٦٫٦٧، وليس ١٠٠ الذي هو هامش على التكلفة."
+    "why": "٨٠ × ١٫٢٥ = ١٠٠، وهو هامش على التكلفة لا على السعر.",
+    "whyopt": [
+     "خطأ: ١٠٦٫٦٧ هامش على السعر.",
+     "خطأ: ٩٦ لا تنتج عن الحساب.",
+     "خطأ: ١٠٥ لا تنتج عن الحساب.",
+     "صحيح: التكلفة × (١ + نسبة الإضافة)."
+    ]
    },
    {
     "q": "سعر مقبول ١٢٠ وربح مطلوب ٢٤ وتكلفة حالية ١١٠. ما التكلفة المسموحة؟",
     "opts": [
      "١١٠",
-     "١٢٠",
+     "٩٦٠",
      "٩٦",
      "٨٦"
     ],
     "a": 2,
-    "why": "١٢٠ − ٢٤ = ٩٦، والفجوة ١٤ تُغلق بالتصميم."
+    "why": "التكلفة المسموحة = السعر المقبول − الربح المطلوب = ١٢٠ − ٢٤ = ٩٦، أي تخفيض ١٤ عن التكلفة الحالية.",
+    "whyopt": [
+     "خطأ: ١١٠ هي التكلفة الحالية.",
+     "خطأ: ٩٦٠ خطأ في موضع الفاصلة.",
+     "صحيح: السعر ناقص الربح المطلوب.",
+     "خطأ: ٨٦ لا تنتج عن الطرح."
+    ]
    },
    {
     "q": "خفض السعر ١٠٪ زاد الكمية ٢٥٪ والمساهمة للوحدة انخفضت من ٤٠ إلى ٣٠. ماذا حدث للمساهمة الكلية؟",
     "opts": [
-     "ارتفعت",
-     "انخفضت من ٤٠٠٬٠٠٠ إلى ٣٧٥٬٠٠٠",
+     "ارتفعت ٢٥٪",
+     "انخفضت ٦٫٢٥٪ لأن ٣٠ × ١٫٢٥ = ٣٧٫٥ مقابل ٤٠",
      "لم تتغير",
-     "انخفضت إلى ٢٥٠٬٠٠٠"
+     "ارتفعت ٦٫٢٥٪"
     ],
     "a": 1,
-    "why": "١٢٬٥٠٠ × ٣٠ = ٣٧٥٬٠٠٠، فالإيراد زاد والربح انخفض."
+    "why": "المساهمة الجديدة ٣٧٫٥ لكل وحدة أصلية مقابل ٤٠، أي انخفاض ٢٫٥ ÷ ٤٠ = ٦٫٢٥٪.",
+    "whyopt": [
+     "خطأ: زيادة الكمية لا تعني زيادة المساهمة.",
+     "صحيح: مقارنة المساهمة الكلية قبل وبعد.",
+     "خطأ: تغيرت بانخفاض.",
+     "خطأ: الاتجاه معاكس."
+    ]
    },
    {
     "q": "ما الفرق الجوهري بين التكلفة زائد هامش والتكلفة المستهدفة؟",
     "opts": [
-     "الثانية تبدأ من سعر السوق وتُغلق الفجوة بالتصميم",
-     "الثانية أدق حسابيًا",
-     "الأولى لا تحتاج تكلفة",
-     "الثانية لا تحتاج ربحًا"
+     "التكلفة المستهدفة تبدأ من سعر السوق وتستنبط التكلفة المسموحة، والتكلفة زائد هامش تبدأ من التكلفة",
+     "لا فرق بينهما",
+     "التكلفة زائد هامش أدق دائمًا",
+     "التكلفة المستهدفة تتجاهل السوق"
     ],
     "a": 0,
-    "why": "التكلفة المستهدفة تجعل التكلفة نتيجة تصميم لا نتيجة قياس."
+    "why": "التسعير على التكلفة يبدأ بما تنتجه الشركة، والتكلفة المستهدفة تبدأ بما يقبله السوق ثم تُلزم التصميم بتحقيق التكلفة.",
+    "whyopt": [
+     "صحيح: اتجاه الحساب مختلف.",
+     "خطأ: الفرق جوهري.",
+     "خطأ: الدقة تعتمد على السوق.",
+     "خطأ: المستهدفة تعتمد على السوق أكثر."
+    ]
    },
    {
-    "q": "متى يناسب سعر الاختراق؟",
+    "q": "متى يناسب سعر الاختراق (Penetration)؟",
     "opts": [
-     "في منتج مبتكر بمنافسة قليلة",
-     "عندما تكون التكلفة عالية",
-     "عندما يكون الطلب غير مرن",
-     "في سوق حساس للسعر مع وفورات حجم"
+     "عندما يكون المنتج جديدًا تمامًا وغير مقلد",
+     "عندما تكون المنافسة قوية والطلب حساسًا للسعر والمنتج قابلًا للتوسع السريع",
+     "عندما تكون الطاقة محدودة",
+     "عندما يكون الطلب غير حساس للسعر"
     ],
-    "a": 3,
-    "why": "الاختراق يبني حصة سريعة حيث يكون السعر عامل اختيار رئيسيًا."
+    "a": 1,
+    "why": "الاختراق يبني حصة سوقية بسرعة في سوق حساس للسعر وقابل للتوسع، مقابل هامش أدنى في البداية.",
+    "whyopt": [
+     "خطأ: المنتج الجديد غير المقلد يناسب الكشط.",
+     "صحيح: سوق حساس للسعر وقابل للتوسع.",
+     "خطأ: الطاقة المحدودة تناسب الكشط.",
+     "خطأ: عدم الحساسية يناسب الكشط."
+    ]
    },
    {
     "q": "ما شرط مشروعية التمييز السعري؟",
     "opts": [
-     "أن يكون السعر واحدًا للجميع",
-     "أن يكون الهامش متساويًا",
-     "فصل الشرائح ومنع إعادة البيع بينها",
-     "أن يكون الخصم معلنًا للجميع"
+     "ألا يستهدف إضعاف المنافسة وأن تكون الأسواق قابلة للفصل والتكلفة مبررة",
+     "أن يكون بين عملاء في السوق نفسه بلا مبرر",
+     "أن يكون بغرض إخراج المنافس",
+     "أن يكون سرًا"
     ],
-    "a": 2,
-    "why": "بدون الفصل يصبح التمييز إحساسًا بالغبن وإعادة بيع."
+    "a": 0,
+    "why": "التمييز المشروع يحتاج أسواقًا منفصلة وتكلفة تبرره وألا يكون غرضه الإضرار بالمنافسة.",
+    "whyopt": [
+     "صحيح: أسواق منفصلة وتكلفة مبررة وبلا إضعاف للمنافسة.",
+     "خطأ: التمييز بلا مبرر في السوق نفسه غير مشروع.",
+     "خطأ: إخراج المنافس غرض غير مشروع.",
+     "خطأ: السرية ليست شرطًا."
+    ]
    },
    {
     "q": "عطاء بمساهمة ١٠٠٬٠٠٠ واحتمال فوز ٤٠٪ مقابل ٥٠٬٠٠٠ باحتمال ٧٠٪. أيهما أفضل بالقيمة المتوقعة؟",
     "opts": [
-     "الثاني بـ٥٠٬٠٠٠",
-     "الأول بـ٤٠٬٠٠٠ مقابل ٣٥٬٠٠٠",
+     "الأول لأن قيمته المتوقعة ٤٠٬٠٠٠ مقابل ٣٥٬٠٠٠",
+     "الثاني لأن احتمال فوزه أعلى",
      "متساويان",
-     "لا يمكن الحساب"
+     "لا يمكن المقارنة"
     ],
-    "a": 1,
-    "why": "١٠٠٬٠٠٠ × ٠٫٤ = ٤٠٬٠٠٠، و٥٠٬٠٠٠ × ٠٫٧ = ٣٥٬٠٠٠."
+    "a": 0,
+    "why": "١٠٠٬٠٠٠ × ٠٫٤ = ٤٠٬٠٠٠، و٥٠٬٠٠٠ × ٠٫٧ = ٣٥٬٠٠٠، فالأول أعلى قيمة متوقعة.",
+    "whyopt": [
+     "صحيح: القيمة المتوقعة للعطاء الأول أعلى.",
+     "خطأ: ارتفاع الاحتمال لا يكفي.",
+     "خطأ: ٤٠٬٠٠٠ لا تساوي ٣٥٬٠٠٠.",
+     "خطأ: المقارنة ممكنة."
+    ]
    },
    {
     "q": "لماذا يكون الهامش الموحد خطأً في منتجات مختلفة القيمة؟",
     "opts": [
-     "لأنه يسعّر عالية القيمة بأقل من قيمتها والمنخفضة أعلى",
-     "لأنه يحتاج حاسبة",
-     "لأنه يُحسب سنويًا",
-     "لأنه يشمل الضريبة"
+     "لأن الهامش الموحد يخفض التكلفة",
+     "لأن القيمة لا تُقاس",
+     "لأن المنتجات متشابهة دائمًا",
+     "لأن القيمة المدركة تختلف فيُحصل من كل منتج ما يحتمله السوق لا نسبة واحدة"
+    ],
+    "a": 3,
+    "why": "السعر يعكس القيمة المدركة، وفرض نسبة واحدة يتجاهل تفاوت القيمة فيفقد الشركة هامشًا في المنتجات المرتفعة القيمة.",
+    "whyopt": [
+     "خطأ: الهامش لا يخفض التكلفة.",
+     "خطأ: القيمة تُقاس بأساليب بحث.",
+     "خطأ: المنتجات تختلف.",
+     "صحيح: القيمة المدركة تحكم السعر."
+    ]
+   },
+   {
+    "q": "ما أسلوب سعر الكشط (Skimming)؟",
+    "opts": [
+     "سعر منخفض دائم",
+     "سعر يساوي التكلفة",
+     "سعر مرتفع في البداية للمتبنين الأوائل ثم خفضه تدريجيًا",
+     "سعر موحد لكل الأسواق"
+    ],
+    "a": 2,
+    "why": "الكشط يحصد استعداد المتبنين الأوائل للدفع ثم يخفض السعر لجذب شرائح أوسع.",
+    "whyopt": [
+     "خطأ: السعر المنخفض هو الاختراق.",
+     "خطأ: السعر يساوي التكلفة ليس سياسة كشط.",
+     "صحيح: سعر مرتفع ثم انخفاض تدريجي.",
+     "خطأ: التوحيد ليس كشطًا."
+    ]
+   },
+   {
+    "q": "ما مرونة الطلب إذا انخفض السعر ١٠٪ فزادت الكمية ٢٥٪؟",
+    "opts": [
+     "٠٫٤ (طلب غير مرن)",
+     "١٠٪",
+     "١٫٥",
+     "٢٫٥ (طلب مرن)"
+    ],
+    "a": 3,
+    "why": "المرونة = نسبة تغير الكمية ÷ نسبة تغير السعر = ٢٥٪ ÷ ١٠٪ = ٢٫٥، وهي أكبر من ١ فالطلب مرن.",
+    "whyopt": [
+     "خطأ: ٠٫٤ مقلوب النسبة.",
+     "خطأ: ١٠٪ نسبة السعر فقط.",
+     "خطأ: ١٫٥ لا تنتج عن القسمة.",
+     "صحيح: نسبة الكمية ÷ نسبة السعر."
+    ]
+   },
+   {
+    "q": "سعر ارتفع ١٠٪ والكمية انخفضت ٢٠٪. ما المرونة؟",
+    "opts": [
+     "٠٫٥ (غير مرن)",
+     "١ (أحادي)",
+     "٢ (مرن)",
+     "٢٠"
+    ],
+    "a": 2,
+    "why": "٢٠٪ ÷ ١٠٪ = ٢ في القيمة المطلقة، فالطلب مرن والإيراد ينخفض عند رفع السعر.",
+    "whyopt": [
+     "خطأ: ٠٫٥ مقلوب النسبة.",
+     "خطأ: ١ تعني تغيرًا متساويًا.",
+     "صحيح: نسبة الكمية ÷ نسبة السعر.",
+     "خطأ: ٢٠ ليست نسبة."
+    ]
+   },
+   {
+    "q": "في طلب مرن، ما أثر رفع السعر على الإيراد؟",
+    "opts": [
+     "يرتفع",
+     "ينخفض لأن نسبة انخفاض الكمية أكبر من نسبة رفع السعر",
+     "لا يتغير",
+     "يتضاعف"
+    ],
+    "a": 1,
+    "why": "الطلب المرن يعني أن الكمية تفقد أكثر مما يكسبه السعر، فينخفض الإيراد الكلي.",
+    "whyopt": [
+     "خطأ: الرفع يخفض الإيراد في الطلب المرن.",
+     "صحيح: فقد الكمية أكبر من مكسب السعر.",
+     "خطأ: يتغير بانخفاض.",
+     "خطأ: لا يتضاعف."
+    ]
+   },
+   {
+    "q": "ما الانتقاد الأساسي للتسعير على أساس التكلفة زائد هامش؟",
+    "opts": [
+     "أنه يتجاهل الطلب والمنافسة ويصبح دائريًا عند تحديد الكمية",
+     "أنه صعب الحساب",
+     "أنه لا يحتاج تكاليف",
+     "أنه يزيد الحصة السوقية"
     ],
     "a": 0,
-    "why": "القيمة والمنافسة تختلفان، والهامش الموحد يتجاهل الاثنين."
+    "why": "التسعير على التكلفة لا ينظر للسوق، وحجم المبيعات نفسه يعتمد على السعر فيصير الحساب دائريًا.",
+    "whyopt": [
+     "صحيح: تجاهل السوق والدائرية.",
+     "خطأ: الحساب سهل.",
+     "خطأ: يحتاج تكاليف فعلًا.",
+     "خطأ: لا يزيد الحصة تلقائيًا."
+    ]
+   },
+   {
+    "q": "ما خطوات التكلفة المستهدفة؟",
+    "opts": [
+     "تحديد سعر السوق المقبول ثم خصم الربح المطلوب للوصول إلى التكلفة المسموحة ثم تصميم المنتج لتحقيقها",
+     "حساب التكلفة ثم إضافة هامش",
+     "تحديد السعر من المنافس ثم إضافة هامش",
+     "تحديد التكلفة من الموازنة فقط"
+    ],
+    "a": 0,
+    "why": "التكلفة المستهدفة تبدأ من السعر الذي يقبله السوق وتستنبط التكلفة المسموحة وتُلزم التصميم بها.",
+    "whyopt": [
+     "صحيح: من السعر إلى التكلفة المسموحة.",
+     "خطأ: هذا التسعير على التكلفة.",
+     "خطأ: إضافة هامش على سعر المنافس ليست المنهج.",
+     "خطأ: الموازنة ليست نقطة البداية."
+    ]
+   },
+   {
+    "q": "ما التسعير على القيمة؟",
+    "opts": [
+     "السعر يساوي التكلفة الكاملة",
+     "تحديد السعر وفق القيمة المدركة للعميل والبدائل المتاحة",
+     "السعر يساوي سعر المنافس دائمًا",
+     "السعر وفق الحصة السوقية"
+    ],
+    "a": 1,
+    "why": "التسعير على القيمة يبدأ من المنفعة المدركة والبدائل، لا من التكلفة الداخلية.",
+    "whyopt": [
+     "خطأ: التكلفة الكاملة أساس آخر.",
+     "صحيح: القيمة المدركة والبدائل.",
+     "خطأ: مساواة المنافس ليست قيمة.",
+     "خطأ: الحصة السوقية نتيجة لا أساس."
+    ]
+   },
+   {
+    "q": "أي مما يلي هدف تسعير مشروع؟",
+    "opts": [
+     "تعظيم الربح أو بناء الحصة السوقية أو البقاء",
+     "تحديد تكلفة المواد",
+     "اختيار المورد",
+     "تحديد عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "أهداف التسعير تشمل الربح والحصة والبقاء والجودة القيادية، وكلها توجّه قرار السعر.",
+    "whyopt": [
+     "صحيح: ربح أو حصة أو بقاء.",
+     "خطأ: تكلفة المواد مدخل.",
+     "خطأ: اختيار المورد قرار مشتريات.",
+     "خطأ: عدد الموظفين قرار تنظيمي."
+    ]
+   },
+   {
+    "q": "ما التسعير الإقصائي (Predatory pricing)؟",
+    "opts": [
+     "تسعير أقل من التكلفة لفتح سوق جديد لفترة",
+     "تسعير يساوي التكلفة",
+     "تسعير مرتفع للمتبنين الأوائل",
+     "تسعير أقل من التكلفة لإخراج المنافسين ثم رفع السعر، وهو ممارسة محظورة"
+    ],
+    "a": 3,
+    "why": "الإقصائي يستهدف إخراج المنافس بتحمل خسارة مؤقتة، ويُحظر لأنه يضر المنافسة، بخلاف التسعير الترويجي المؤقت المشروع.",
+    "whyopt": [
+     "خطأ: هذا تسعير اختراق لا إقصاء.",
+     "خطأ: التسعير عند التكلفة ليس إقصاءً.",
+     "خطأ: هذا كشط.",
+     "صحيح: إقصاء المنافس ممارسة محظورة."
+    ]
+   },
+   {
+    "q": "متى يناسب سعر الكشط؟",
+    "opts": [
+     "عندما يكون السوق حساسًا للسعر بشدة",
+     "عندما تكون المنافسة قوية",
+     "عندما يكون الطلب في البداية غير مرن والمنتج جديدًا وله ميزة وتكلفة تطوير عالية",
+     "عندما تكون الطاقة محدودة والطلب مرنًا"
+    ],
+    "a": 2,
+    "why": "الكشط ينجح حين يقبل المتبنون الأوائل سعرًا مرتفعًا، كما في المنتجات الجديدة ذات الميزة والتكلفة التطويرية العالية.",
+    "whyopt": [
+     "خطأ: الحساسية الشديدة تناسب الاختراق.",
+     "خطأ: المنافسة القوية تناسب الاختراق.",
+     "صحيح: طلب غير مرن وميزة واضحة.",
+     "خطأ: الطلب المرن لا يتحمل سعرًا مرتفعًا."
+    ]
+   },
+   {
+    "q": "منتج تكلفته المتغيرة ٤٠ وثابتة ٢٠ للوحدة على طاقة كاملة، وتوجد طاقة فائضة. ما أدنى سعر مقبول لطلب إضافي؟",
+    "opts": [
+     "٦٠ التكلفة الكاملة",
+     "٤٠ لأن الثابتة لا تتغير بالطلب الإضافي",
+     "٢٠ الثابتة فقط",
+     "لا يوجد حد أدنى"
+    ],
+    "a": 1,
+    "why": "مع وجود طاقة فائضة يكون الحد الأدنى هو التكلفة المتغيرة ٤٠، لأن الثابتة تُدفع سواء قُبل الطلب أم لا.",
+    "whyopt": [
+     "خطأ: التكلفة الكاملة تشمل ثابتًا لا يتغير.",
+     "صحيح: المتغيرة هي الحد الأدنى.",
+     "خطأ: الثابتة ليست حدًا أدنى.",
+     "خطأ: هناك حد أدنى واضح."
+    ]
    }
   ],
   "essay": [
@@ -946,92 +1198,344 @@
   ],
   "mcq": [
    {
-    "q": "Cost 80 and a 25% margin on price. What is the price?",
+    "q": "Cost is 80 and a 25% margin on price is required. What is the price?",
     "opts": [
+     "106.67",
      "100",
-     "104",
-     "110",
-     "106.67"
+     "105",
+     "80"
     ],
-    "a": 3,
-    "why": "80 ÷ 0.75 = 106.67, not 100 which is a markup on cost."
+    "a": 0,
+    "why": "80 / (1 - 0.25) = 106.67, because the margin is a share of price, not of cost.",
+    "whyopt": [
+     "Correct: cost over (1 - margin rate).",
+     "Wrong: 100 comes from a 25% markup on cost.",
+     "Wrong: 105 does not come from the calculation.",
+     "Wrong: 80 is the cost."
+    ]
    },
    {
-    "q": "A market price of 120, required profit 24 and current cost 110. What is the allowable cost?",
+    "q": "Cost is 80 and a 25% markup on cost is added. What is the price?",
+    "opts": [
+     "106.67",
+     "96",
+     "105",
+     "100"
+    ],
+    "a": 3,
+    "why": "80 x 1.25 = 100, a markup on cost rather than a margin on price.",
+    "whyopt": [
+     "Wrong: 106.67 is a margin on price.",
+     "Wrong: 96 does not come from the calculation.",
+     "Wrong: 105 does not come from the calculation.",
+     "Correct: cost times (1 + markup rate)."
+    ]
+   },
+   {
+    "q": "An acceptable price is 120, the required profit 24 and the current cost 110. What is the allowable cost?",
     "opts": [
      "110",
-     "120",
+     "960",
      "96",
      "86"
     ],
     "a": 2,
-    "why": "120 − 24 = 96, and the 14 gap is closed by design."
+    "why": "Allowable cost = 120 - 24 = 96, a 14 reduction from the current cost.",
+    "whyopt": [
+     "Wrong: 110 is the current cost.",
+     "Wrong: 960 misplaces the decimal point.",
+     "Correct: price less required profit.",
+     "Wrong: 86 does not come from the subtraction."
+    ]
    },
    {
-    "q": "A 10% price cut raised quantity 25% and unit contribution fell from 40 to 30. What happened to total contribution?",
+    "q": "A 10% price cut raised volume 25% while unit contribution fell from 40 to 30. What happened to total contribution?",
     "opts": [
-     "It rose",
-     "It fell from 400,000 to 375,000",
-     "It was unchanged",
-     "It fell to 250,000"
+     "It rose 25%",
+     "It fell 6.25%, because 30 x 1.25 = 37.5 against 40",
+     "It did not change",
+     "It rose 6.25%"
     ],
     "a": 1,
-    "why": "12,500 × 30 = 375,000, so revenue rose and profit fell."
+    "why": "The new contribution of 37.5 per original unit compares with 40, a fall of 2.5 / 40 = 6.25%.",
+    "whyopt": [
+     "Wrong: more volume does not mean more contribution.",
+     "Correct: comparing total contribution before and after.",
+     "Wrong: it changed, downward.",
+     "Wrong: the direction is reversed."
+    ]
    },
    {
-    "q": "What is the essential difference between cost-plus and target costing?",
+    "q": "What is the core difference between cost-plus and target costing?",
     "opts": [
-     "Target costing starts from the market price and closes the gap by design",
-     "Target costing is arithmetically more exact",
-     "Cost-plus needs no cost data",
-     "Target costing needs no profit"
+     "Target costing starts from the market price and derives the allowable cost, while cost-plus starts from cost",
+     "There is no difference",
+     "Cost-plus is always more accurate",
+     "Target costing ignores the market"
     ],
     "a": 0,
-    "why": "Target costing makes cost the result of design rather than of measurement."
+    "why": "Cost-based pricing starts from what the company produces, while target costing starts from what the market will pay and drives design to that cost.",
+    "whyopt": [
+     "Correct: the calculation runs in opposite directions.",
+     "Wrong: the difference is material.",
+     "Wrong: accuracy depends on the market.",
+     "Wrong: target costing relies on the market more."
+    ]
    },
    {
-    "q": "When does penetration pricing suit?",
+    "q": "When does penetration pricing fit?",
     "opts": [
-     "For an innovative product with little competition",
-     "When costs are high",
-     "When demand is inelastic",
-     "In a price-sensitive market with scale economies"
-    ],
-    "a": 3,
-    "why": "Penetration builds share quickly where price is a main choice factor."
-   },
-   {
-    "q": "What is the condition for legitimate price discrimination?",
-    "opts": [
-     "One price for everyone",
-     "An equal margin for all",
-     "Separating segments and preventing resale between them",
-     "Publishing the discount to all"
-    ],
-    "a": 2,
-    "why": "Without separation it becomes a sense of unfairness and resale."
-   },
-   {
-    "q": "A bid with contribution 100,000 at 40% probability against 50,000 at 70%. Which is better on expected value?",
-    "opts": [
-     "The second at 50,000",
-     "The first at 40,000 against 35,000",
-     "They are equal",
-     "It cannot be computed"
+     "When the product is entirely new and hard to copy",
+     "When competition is strong, demand is price sensitive and the product can scale quickly",
+     "When capacity is limited",
+     "When demand is insensitive to price"
     ],
     "a": 1,
-    "why": "100,000 × 0.4 = 40,000 and 50,000 × 0.7 = 35,000."
+    "why": "Penetration builds share quickly in a price-sensitive, scalable market, at a lower margin initially.",
+    "whyopt": [
+     "Wrong: a novel, hard-to-copy product suits skimming.",
+     "Correct: a price-sensitive, scalable market.",
+     "Wrong: limited capacity suits skimming.",
+     "Wrong: insensitivity suits skimming."
+    ]
+   },
+   {
+    "q": "What is required for lawful price discrimination?",
+    "opts": [
+     "That it does not aim to weaken competition, the markets can be separated and the cost difference justifies it",
+     "That it applies to customers in the same market with no reason",
+     "That its purpose is to drive out a competitor",
+     "That it is kept secret"
+    ],
+    "a": 0,
+    "why": "Lawful discrimination needs separable markets, a cost justification and no purpose of harming competition.",
+    "whyopt": [
+     "Correct: separable markets, cost justification, no harm to competition.",
+     "Wrong: unexplained discrimination in one market is not lawful.",
+     "Wrong: driving out a competitor is unlawful.",
+     "Wrong: secrecy is not a condition."
+    ]
+   },
+   {
+    "q": "One bid has a contribution of 100,000 with a 40% chance of winning, another 50,000 with a 70% chance. Which is better on expected value?",
+    "opts": [
+     "The first, at 40,000 against 35,000",
+     "The second, because its win chance is higher",
+     "They are equal",
+     "They cannot be compared"
+    ],
+    "a": 0,
+    "why": "100,000 x 0.4 = 40,000 and 50,000 x 0.7 = 35,000, so the first has the higher expected value.",
+    "whyopt": [
+     "Correct: the first bid has the higher expected value.",
+     "Wrong: a higher probability is not enough.",
+     "Wrong: 40,000 is not equal to 35,000.",
+     "Wrong: they can be compared."
+    ]
    },
    {
     "q": "Why is a uniform markup wrong across products of different value?",
     "opts": [
-     "Because it underprices high-value products and overprices low-value ones",
-     "Because it needs a calculator",
-     "Because it is annual",
-     "Because it includes tax"
+     "Because a uniform markup lowers cost",
+     "Because value cannot be measured",
+     "Because products are always similar",
+     "Because perceived value differs, so each product should earn what the market will bear rather than one fixed rate"
+    ],
+    "a": 3,
+    "why": "Price reflects perceived value, and forcing one rate ignores the spread in value and leaves margin on the table for high-value products.",
+    "whyopt": [
+     "Wrong: the margin does not lower cost.",
+     "Wrong: value is measured through research.",
+     "Wrong: products differ.",
+     "Correct: perceived value governs price."
+    ]
+   },
+   {
+    "q": "What is price skimming?",
+    "opts": [
+     "A permanently low price",
+     "A price equal to cost",
+     "A high initial price for early adopters, then gradual reduction",
+     "One price across all markets"
+    ],
+    "a": 2,
+    "why": "Skimming captures early adopters willingness to pay and then lowers the price to reach wider segments.",
+    "whyopt": [
+     "Wrong: a low price is penetration.",
+     "Wrong: pricing at cost is not skimming.",
+     "Correct: high first, then gradually lower.",
+     "Wrong: uniformity is not skimming."
+    ]
+   },
+   {
+    "q": "What is the elasticity of demand if a 10% price cut raises volume 25%?",
+    "opts": [
+     "0.4 (inelastic demand)",
+     "10%",
+     "1.5",
+     "2.5 (elastic demand)"
+    ],
+    "a": 3,
+    "why": "Elasticity = 25% / 10% = 2.5, above 1, so demand is elastic.",
+    "whyopt": [
+     "Wrong: 0.4 is the inverse ratio.",
+     "Wrong: 10% is the price change only.",
+     "Wrong: 1.5 does not come from the division.",
+     "Correct: quantity change over price change."
+    ]
+   },
+   {
+    "q": "Price rises 10% and volume falls 20%. What is the elasticity?",
+    "opts": [
+     "0.5 (inelastic)",
+     "1 (unitary)",
+     "2 (elastic)",
+     "20"
+    ],
+    "a": 2,
+    "why": "20% / 10% = 2 in absolute terms, so demand is elastic and revenue falls when price rises.",
+    "whyopt": [
+     "Wrong: 0.5 is the inverse ratio.",
+     "Wrong: 1 means proportional change.",
+     "Correct: quantity change over price change.",
+     "Wrong: 20 is not a ratio."
+    ]
+   },
+   {
+    "q": "With elastic demand, what does a price increase do to revenue?",
+    "opts": [
+     "It raises revenue",
+     "It lowers revenue, because the volume lost outweighs the higher price",
+     "It leaves revenue unchanged",
+     "It doubles revenue"
+    ],
+    "a": 1,
+    "why": "Elastic demand means volume is lost faster than price gains, so total revenue falls.",
+    "whyopt": [
+     "Wrong: an increase lowers revenue under elastic demand.",
+     "Correct: volume loss exceeds the price gain.",
+     "Wrong: it changes, downward.",
+     "Wrong: it does not double."
+    ]
+   },
+   {
+    "q": "What is the main criticism of cost-plus pricing?",
+    "opts": [
+     "It ignores demand and competition and becomes circular once volume depends on price",
+     "It is hard to compute",
+     "It needs no costs",
+     "It raises market share"
     ],
     "a": 0,
-    "why": "Value and competition differ, and a uniform margin ignores both."
+    "why": "Cost-based pricing ignores the market, and since volume depends on price the calculation turns circular.",
+    "whyopt": [
+     "Correct: ignoring the market and circularity.",
+     "Wrong: the calculation is simple.",
+     "Wrong: it does need costs.",
+     "Wrong: it does not automatically raise share."
+    ]
+   },
+   {
+    "q": "What are the steps of target costing?",
+    "opts": [
+     "Set the acceptable market price, deduct the required profit to get the allowable cost, then design the product to meet it",
+     "Compute cost then add a markup",
+     "Take the competitor price then add a markup",
+     "Set cost from the budget only"
+    ],
+    "a": 0,
+    "why": "Target costing starts from the price the market accepts, derives the allowable cost and makes design meet it.",
+    "whyopt": [
+     "Correct: from price to allowable cost.",
+     "Wrong: that is cost-plus pricing.",
+     "Wrong: adding a markup to a competitor price is not the method.",
+     "Wrong: the budget is not the starting point."
+    ]
+   },
+   {
+    "q": "What is value-based pricing?",
+    "opts": [
+     "Price equal to full cost",
+     "Setting price by the value the customer perceives and the available alternatives",
+     "Always matching the competitor price",
+     "Pricing by market share"
+    ],
+    "a": 1,
+    "why": "Value-based pricing starts from perceived benefit and alternatives rather than internal cost.",
+    "whyopt": [
+     "Wrong: full cost is a different basis.",
+     "Correct: perceived value and alternatives.",
+     "Wrong: matching a competitor is not value.",
+     "Wrong: market share is an outcome, not a basis."
+    ]
+   },
+   {
+    "q": "Which of these is a valid pricing objective?",
+    "opts": [
+     "Profit maximisation, building market share or survival",
+     "Setting the material cost",
+     "Choosing the supplier",
+     "Setting headcount"
+    ],
+    "a": 0,
+    "why": "Pricing objectives include profit, share, survival and quality leadership, and each guides the price decision.",
+    "whyopt": [
+     "Correct: profit, share or survival.",
+     "Wrong: material cost is an input.",
+     "Wrong: supplier choice is a purchasing decision.",
+     "Wrong: headcount is an organisational decision."
+    ]
+   },
+   {
+    "q": "What is predatory pricing?",
+    "opts": [
+     "Pricing below cost briefly to open a new market",
+     "Pricing at cost",
+     "Pricing high for early adopters",
+     "Pricing below cost to drive out rivals and then raise prices, a prohibited practice"
+    ],
+    "a": 3,
+    "why": "Predatory pricing aims to eliminate a rival by absorbing temporary losses and is prohibited as anti-competitive, unlike a temporary promotional price.",
+    "whyopt": [
+     "Wrong: that is penetration pricing, not predation.",
+     "Wrong: pricing at cost is not predation.",
+     "Wrong: that is skimming.",
+     "Correct: driving out a rival is prohibited."
+    ]
+   },
+   {
+    "q": "When does skimming fit?",
+    "opts": [
+     "When the market is highly price sensitive",
+     "When competition is strong",
+     "When early demand is inelastic, the product is new with a clear advantage and development cost is high",
+     "When capacity is limited and demand is elastic"
+    ],
+    "a": 2,
+    "why": "Skimming works when early adopters accept a high price, as with new differentiated products carrying high development cost.",
+    "whyopt": [
+     "Wrong: high sensitivity suits penetration.",
+     "Wrong: strong competition suits penetration.",
+     "Correct: inelastic demand and a clear advantage.",
+     "Wrong: elastic demand cannot bear a high price."
+    ]
+   },
+   {
+    "q": "A product has a variable cost of 40 and a fixed cost of 20 per unit at full capacity, and idle capacity exists. What is the minimum acceptable price for an additional order?",
+    "opts": [
+     "60, the full cost",
+     "40, because fixed cost does not change with the additional order",
+     "20, the fixed cost only",
+     "There is no minimum"
+    ],
+    "a": 1,
+    "why": "With idle capacity the floor is the variable cost of 40, since the fixed cost is paid whether the order is taken or not.",
+    "whyopt": [
+     "Wrong: full cost includes fixed cost that does not change.",
+     "Correct: variable cost is the floor.",
+     "Wrong: fixed cost is not the floor.",
+     "Wrong: there is a clear floor."
+    ]
    }
   ],
   "essay": [
