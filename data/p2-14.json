@@ -821,27 +821,39 @@
    {
     "q": "ما التعريف الأدق لمخاطرة الأعمال؟",
     "opts": [
-     "الخسارة المؤكدة",
-     "أثر عدم اليقين على الأهداف",
-     "خطأ الموظفين",
-     "تغير القوانين"
+     "خسارة مؤكدة الحدوث",
+     "عدم يقين قد ينتج عنه أثر سلبي أو إيجابي على تحقيق الأهداف",
+     "خطأ محاسبي",
+     "انخفاض الربح فقط"
     ],
     "a": 1,
-    "why": "المخاطرة عدم يقين بأثر، وليست خسارة واقعة."
+    "why": "المخاطرة عدم يقين حول نتيجة مستقبلية، وقد تكون فرصة أو تهديدًا، وتُقاس بالأثر والاحتمال.",
+    "whyopt": [
+     "خطأ: المؤكد ليس مخاطرة.",
+     "صحيح: عدم يقين بأثرين محتملين.",
+     "خطأ: الخطأ المحاسبي حالة منها.",
+     "خطأ: ليست انخفاض الربح فقط."
+    ]
    },
    {
     "q": "ما الفرق بين شهية المخاطر وتحمّل المخاطر؟",
     "opts": [
-     "الشهية ما تقبله الإدارة طوعًا والتحمّل أقصى خسارة تُستوعب",
-     "الشهية للمجلس والتحمّل للإدارة",
+     "الشهية مقدار المخاطرة المقبولة عمومًا، والتحمل مستوى التباين المسموح حول هدف محدد",
+     "الشهية تخص الأرباح والتحمل يخص الخسائر",
      "لا فرق بينهما",
-     "التحمّل أعلى دائمًا"
+     "التحمل تقره الإدارة والشهية يقيسها المراجع"
     ],
     "a": 0,
-    "why": "الشهية قرار والتحمّل حد مالي يُحسب من رأس المال والسيولة."
+    "why": "الشهية توجيه عام على مستوى المنشأة، والتحمل تعبير قابل للقياس حول هدف بعينه.",
+    "whyopt": [
+     "صحيح: شهية عامة وتحمل محدد.",
+     "خطأ: كلتاهما تخص الأهداف.",
+     "خطأ: الفرق جوهري.",
+     "خطأ: المجلس يقر الشهية."
+    ]
    },
    {
-    "q": "خطر أثره ٣٠٠٬٠٠٠ واحتماله ١٠٪ وضابط يخفض الاحتمال إلى ٤٪ بتكلفة ١٢٬٠٠٠. صافي منفعة الضابط؟",
+    "q": "خطر أثره ٣٠٠٬٠٠٠ واحتماله ١٠٪ وضابط يخفض الاحتمال إلى ٤٪ بتكلفة ١٢٬٠٠٠. ما صافي منفعة الضابط؟",
     "opts": [
      "١٨٬٠٠٠",
      "١٢٬٠٠٠",
@@ -849,62 +861,302 @@
      "٦٬٠٠٠"
     ],
     "a": 3,
-    "why": "الانخفاض = ٣٠٠٬٠٠٠ × ٦٪ = ١٨٬٠٠٠، وناقص ١٢٬٠٠٠ = ٦٬٠٠٠."
+    "why": "الكامنة ٣٠٬٠٠٠ والمتبقية ١٢٬٠٠٠، فالوفر ١٨٬٠٠٠ ناقص التكلفة ١٢٬٠٠٠ = ٦٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٨٬٠٠٠ قبل خصم التكلفة.",
+     "خطأ: ١٢٬٠٠٠ هي التكلفة.",
+     "خطأ: ٣٠٬٠٠٠ هي الخسارة الكامنة.",
+     "صحيح: الوفر ناقص تكلفة الضابط."
+    ]
    },
    {
     "q": "أي مخاطرة يناسبها التأمين أكثر؟",
     "opts": [
-     "أثر منخفض وتكرار مرتفع",
-     "أثر مرتفع وتكرار مرتفع",
-     "أثر مرتفع وتكرار منخفض",
-     "مخاطر استراتيجية"
+     "مخاطرة متكررة يوميًا وصغيرة",
+     "مخاطرة استراتيجية طويلة الأجل",
+     "مخاطرة منخفضة التكرار عالية الأثر وقابلة للقياس ومستقلة",
+     "مخاطرة السمعة"
     ],
     "a": 2,
-    "why": "التكرار المرتفع يجعل القسط أعلى من الخسارة المتوقعة بكثير."
+    "why": "التأمين يناسب المخاطر النادرة عالية الأثر التي يمكن قياسها وتجميعها، كالحريق والسرقة.",
+    "whyopt": [
+     "خطأ: المتكررة الصغيرة تُدار بالضوابط.",
+     "خطأ: الاستراتيجية لا تُؤمَّن عادةً.",
+     "صحيح: نادرة وعالية الأثر وقابلة للقياس.",
+     "خطأ: السمعة لا تُنقل للتأمين."
+    ]
    },
    {
     "q": "ماذا يخفض التنويع من المخاطرة؟",
     "opts": [
-     "المنتظمة فقط",
-     "غير المنتظمة فقط",
-     "الاثنين بالتساوي",
-     "لا شيء"
+     "المخاطرة المنتظمة للسوق",
+     "المخاطرة غير المنتظمة الخاصة بالأصول أو الأنشطة",
+     "مخاطرة التضخم",
+     "مخاطرة أسعار الفائدة"
     ],
     "a": 1,
-    "why": "المخاطرة المنتظمة خاصة بالسوق ولا تُزال بالتنويع."
+    "why": "توزيع الأنشطة على مصادر غير مترابطة يمحو المخاطر الخاصة، ويبقى التعرض للعوامل العامة.",
+    "whyopt": [
+     "خطأ: المنتظمة لا تُزال بالتنويع.",
+     "صحيح: الخاصة بكل أصل أو نشاط.",
+     "خطأ: التضخم عامل عام.",
+     "خطأ: الفائدة عامل عام."
+    ]
    },
    {
     "q": "ضابط داخلي لم يُختبر منذ سنتين. ما الحكم؟",
     "opts": [
-     "لا يُعد ضابطًا فعّالًا حتى يُختبر",
-     "ضابط فعّال لأنه موجود",
-     "ضابط زائد يجب حذفه",
-     "يُقبل بلا اختبار إن كان مكتوبًا"
+     "يُعد فعالًا لأنه قائم",
+     "يُلغى تلقائيًا",
+     "لا يمكن الاعتماد عليه قبل إعادة اختبار تشغيله",
+     "يُعد ضعيفًا بالضرورة"
     ],
-    "a": 0,
-    "why": "الضابط غير المُختبر قد يكون معطّلًا دون أن يلاحظ أحد."
+    "a": 2,
+    "why": "فعالية الضابط تُبنى على اختبار حديث؛ غياب الاختبار يعني عدم وجود دليل على التشغيل الفعلي.",
+    "whyopt": [
+     "خطأ: الوجود لا يثبت الفعالية.",
+     "خطأ: لا يُلغى تلقائيًا.",
+     "صحيح: يلزم اختبار حديث.",
+     "خطأ: الضعف يحتاج دليلًا لا مجرد غياب الاختبار."
+    ]
    },
    {
     "q": "ترتيب المخاطر بالخسارة المتوقعة وحدها يُخطئ في أي حالة؟",
     "opts": [
-     "المخاطر المتكررة الصغيرة",
-     "المخاطر التشغيلية",
-     "المخاطر المالية",
-     "المخاطر الكارثية ذات الاحتمال المنخفض"
+     "في المخاطر المتكررة الصغيرة",
+     "في المخاطر النادرة الكارثية التي قد لا تحتمل المنشأة أثرها",
+     "في المخاطر المؤكدة",
+     "في المخاطر التي أثرها صفر"
     ],
-    "a": 3,
-    "why": "الأثر الكارثي قد يهدد الاستمرارية رغم خسارة متوقعة منخفضة."
+    "a": 1,
+    "why": "الخسارة المتوقعة تخفي أحداثًا نادرة عالية الأثر قد تكون قاتلة، فتحتاج تقييمًا منفصلًا للسيناريو الكارثي.",
+    "whyopt": [
+     "خطأ: المتكررة الصغيرة لا تشكل خطرًا وجوديًا.",
+     "صحيح: الذيل الكارثي للمخاطر.",
+     "خطأ: المؤكد ليس مخاطرة.",
+     "خطأ: أثر صفر لا خطر."
+    ]
    },
    {
-    "q": "شركة تبيع وتشتري بنفس العملة الأجنبية. ما نوع التحوّط؟",
+    "q": "شركة تبيع وتشتري بنفس العملة الأجنبية. ما نوع التحوط؟",
     "opts": [
-     "تحوّط بمشتقّات",
-     "تأمين",
-     "تحوّط طبيعي",
-     "قبول"
+     "تحوط بمشتقات",
+     "تحوط طبيعي لأن الإيراد والتكلفة بعملة واحدة",
+     "تحوط بنسبة ١٠٠٪",
+     "لا تحوط ولا تعرض"
+    ],
+    "a": 1,
+    "why": "تطابق عملة الإيراد والتكلفة يجعل التعرض صافيًا صغيرًا، وهو تحوط طبيعي بلا أدوات مالية.",
+    "whyopt": [
+     "خطأ: لا حاجة لمشتقات.",
+     "صحيح: تطابق العملة تحوط طبيعي.",
+     "خطأ: النسبة الكاملة ليست المطلوبة.",
+     "خطأ: قد يبقى تعرض صافٍ."
+    ]
+   },
+   {
+    "q": "أي استجابات المخاطر تنقل المخاطرة لطرف آخر؟",
+    "opts": [
+     "التأمين والمشاركة التعاقدية",
+     "التجنب",
+     "التخفيف بالضوابط",
+     "القبول"
+    ],
+    "a": 0,
+    "why": "النقل أو المشاركة تحوّل الأثر المالي إلى طرف آخر مقابل علاوة أو شرط تعاقدي.",
+    "whyopt": [
+     "صحيح: نقل أو مشاركة.",
+     "خطأ: التجنب يلغي النشاط.",
+     "خطأ: التخفيف يقلل داخليًا.",
+     "خطأ: القبول يتحمل المخاطرة."
+    ]
+   },
+   {
+    "q": "ما المخاطرة المتبقية؟",
+    "opts": [
+     "المخاطرة قبل أي ضابط",
+     "المخاطرة التي تم نقلها",
+     "المخاطرة التي تم تجنبها",
+     "ما يتبقى بعد عمل الضوابط القائمة"
+    ],
+    "a": 3,
+    "why": "المتبقية هي صافي التعرض بعد الضوابط، وهي التي تُقارن بشهية المخاطر.",
+    "whyopt": [
+     "خطأ: قبل الضوابط هي الكامنة.",
+     "خطأ: المنقولة خرجت من المنشأة.",
+     "خطأ: المتجنبة لم تبق.",
+     "صحيح: بعد الضوابط."
+    ]
+   },
+   {
+    "q": "ما المخاطرة الكامنة؟",
+    "opts": [
+     "المخاطرة قبل احتساب أي ضوابط",
+     "المخاطرة بعد الضوابط",
+     "المخاطرة المحققة",
+     "المخاطرة المنقولة"
+    ],
+    "a": 0,
+    "why": "الكامنة تفترض غياب الضوابط، وتُستخدم لقياس أثر الضوابط بالمقارنة مع المتبقية.",
+    "whyopt": [
+     "صحيح: قبل الضوابط.",
+     "خطأ: بعد الضوابط هي المتبقية.",
+     "خطأ: المحققة خسارة فعلية.",
+     "خطأ: المنقولة خرجت."
+    ]
+   },
+   {
+    "q": "ما وظيفة مؤشر المخاطر الرئيسي (KRI)؟",
+    "opts": [
+     "قياس الربحية",
+     "تحديد سعر البيع",
+     "حساب الاهتلاك",
+     "إشارة مبكرة على تزايد التعرض قبل تحقق الخسارة"
+    ],
+    "a": 3,
+    "why": "مؤشر المخاطر يرصد تغيرات تنذر بتزايد التعرض، فيتيح التصرف قبل وقوع الحادثة.",
+    "whyopt": [
+     "خطأ: ليس مقياس ربحية.",
+     "خطأ: لا يحدد السعر.",
+     "خطأ: لا يحسب الاهتلاك.",
+     "صحيح: إنذار مبكر للتعرض."
+    ]
+   },
+   {
+    "q": "ما البنود التي يتضمنها سجل المخاطر؟",
+    "opts": [
+     "الإيرادات والمصروفات",
+     "السياسات المحاسبية",
+     "وصف المخاطرة والاحتمال والأثر والمالك والاستجابة والمتابعة",
+     "الموازنة الرأسمالية"
     ],
     "a": 2,
-    "why": "مطابقة عملة الإيراد والتكلفة تُغلق التعرّض بلا أدوات مالية."
+    "why": "السجل أداة تشغيلية تربط كل مخاطرة بمالك واستجابة وحالة متابعة مع تقييم الاحتمال والأثر.",
+    "whyopt": [
+     "خطأ: ليس سجلًا محاسبيًا.",
+     "خطأ: السياسات المحاسبية وثيقة أخرى.",
+     "صحيح: وصف وتقييم ومالك واستجابة ومتابعة.",
+     "خطأ: الموازنة أداة تخطيط."
+    ]
+   },
+   {
+    "q": "دخول منافس جديد بقوة إلى السوق يُصنف مخاطرة:",
+    "opts": [
+     "تشغيلية يومية",
+     "استراتيجية تهدد الحصة والربحية طويلة الأجل",
+     "امتثال",
+     "محاسبية"
+    ],
+    "a": 1,
+    "why": "المخاطر الاستراتيجية تخص السوق والمنافسة والنمو، وتؤثر في الأهداف طويلة الأجل.",
+    "whyopt": [
+     "خطأ: ليست تشغيلية يومية.",
+     "صحيح: مخاطرة استراتيجية.",
+     "خطأ: ليست مخاطرة امتثال.",
+     "خطأ: ليست محاسبية."
+    ]
+   },
+   {
+    "q": "من يملك المخاطرة في إطار إدارة المخاطر؟",
+    "opts": [
+     "إدارة المخاطر وحدها",
+     "شخص محدد مسؤول عن إدارتها والاستجابة لها ومتابعتها",
+     "المراجع الخارجي",
+     "لا أحد"
+    ],
+    "a": 1,
+    "why": "لكل مخاطرة مالك محدد مسؤول عن الاستجابة والمتابعة، وإلا بقيت الإدارة بلا مساءلة.",
+    "whyopt": [
+     "خطأ: إدارة المخاطر تنسق لا تملك كل شيء.",
+     "صحيح: مالك محدد مسؤول.",
+     "خطأ: المراجع يقيّم لا يملك.",
+     "خطأ: الملكية ضرورية."
+    ]
+   },
+   {
+    "q": "كيف تضيف إدارة المخاطر قيمة؟",
+    "opts": [
+     "بتجنب كل نشاط",
+     "بزيادة الضوابط دائمًا",
+     "بحماية الأهداف وتمكين المخاطرة المحسوبة الواعية لا بتجنب كل مخاطرة",
+     "بتقليل الإيراد"
+    ],
+    "a": 2,
+    "why": "الإدارة الفعالة تحمي القيمة وتسمح باغتنام الفرص ضمن حدود معروفة، أما التجنب الكامل فيمنع النمو.",
+    "whyopt": [
+     "خطأ: التجنب الكامل يعطل العمل.",
+     "خطأ: زيادة الضوابط بلا حدود مكلفة.",
+     "صحيح: حماية وتمكين.",
+     "خطأ: لا تهدف لتقليل الإيراد."
+    ]
+   },
+   {
+    "q": "ما الغرض من خريطة المخاطر (Heat map)؟",
+    "opts": [
+     "حساب الضريبة",
+     "عرض المخاطر بحسب الاحتمال والأثر لتحديد الأولويات بصريًا",
+     "تحديد سعر الصرف",
+     "قياس الإنتاجية"
+    ],
+    "a": 1,
+    "why": "الخريطة ترتب المخاطر في مصفوفة احتمال × أثر، فتكشف ما يحتاج استجابة عاجلة.",
+    "whyopt": [
+     "خطأ: لا تحسب الضريبة.",
+     "صحيح: مصفوفة احتمال وأثر.",
+     "خطأ: لا تحدد سعر الصرف.",
+     "خطأ: لا تقيس الإنتاجية."
+    ]
+   },
+   {
+    "q": "ضابط تكلفته ٩٠٬٠٠٠ ويخفض خسارة متوقعة ٧٠٬٠٠٠. ما القرار السليم؟",
+    "opts": [
+     "البحث عن بديل أرخص لأن التكلفة تتجاوز المنفعة",
+     "تنفيذ الضابط لأنه يقلل المخاطرة",
+     "إلغاء النشاط",
+     "زيادة التكلفة"
+    ],
+    "a": 0,
+    "why": "قاعدة التكلفة والمنفعة تحكم: ضابط أغلى من الخسارة المتوقعة التي يمنعها غير مبرر كما هو.",
+    "whyopt": [
+     "صحيح: تكلفة أعلى من المنفعة.",
+     "خطأ: التنفيذ يهدر ٢٠٬٠٠٠.",
+     "خطأ: الإلغاء مبالغة.",
+     "خطأ: رفع التكلفة يزيد المشكلة."
+    ]
+   },
+   {
+    "q": "أي مخاطرة لا يمكن نقلها إلى طرف آخر؟",
+    "opts": [
+     "مخاطرة الحريق",
+     "مخاطرة سرقة النقد",
+     "مخاطرة إصابة العاملين",
+     "مخاطرة السمعة والثقة"
+    ],
+    "a": 3,
+    "why": "السمعة لا تُؤمَّن؛ التأمين يعوض خسارة مالية محددة لكنه لا يعيد الثقة المفقودة.",
+    "whyopt": [
+     "خطأ: الحريق قابل للتأمين.",
+     "خطأ: سرقة النقد قابلة للتأمين.",
+     "خطأ: إصابات العاملين قابلة للتأمين.",
+     "صحيح: السمعة لا تُنقل."
+    ]
+   },
+   {
+    "q": "ما أهمية «النغمة من القمة» في ثقافة المخاطر؟",
+    "opts": [
+     "أن تكون السياسات مكتوبة فقط",
+     "أن يُعيّن مسؤول مخاطر فقط",
+     "أن يعكس القادة الالتزام بالسلوك والمخاطر في قراراتهم وسلوكهم اليومي",
+     "أن تُعقد اجتماعات أكثر"
+    ],
+    "a": 2,
+    "why": "الثقافة تتشكل من سلوك القيادة وقراراتها، والسياسات وحدها لا تصنع التزامًا فعليًا.",
+    "whyopt": [
+     "خطأ: السياسات المكتوبة لا تكفي.",
+     "خطأ: التعيين وحده لا يكفي.",
+     "صحيح: سلوك القيادة يحدد الثقافة.",
+     "خطأ: عدد الاجتماعات ليس ثقافة."
+    ]
    }
   ],
   "essay": [
@@ -988,27 +1240,39 @@
    {
     "q": "What is the most accurate definition of business risk?",
     "opts": [
-     "A confirmed loss",
-     "The effect of uncertainty on objectives",
-     "An employee error",
-     "A change in regulations"
+     "A loss certain to occur",
+     "Uncertainty that may produce a negative or positive effect on achieving objectives",
+     "An accounting error",
+     "Only a fall in profit"
     ],
     "a": 1,
-    "why": "Risk is uncertainty with an effect, not a loss already suffered."
+    "why": "Risk is uncertainty about a future outcome, which can be an opportunity or a threat, measured by impact and probability.",
+    "whyopt": [
+     "Wrong: a certainty is not risk.",
+     "Correct: uncertainty with two possible effects.",
+     "Wrong: an accounting error is one case of it.",
+     "Wrong: it is not only a fall in profit."
+    ]
    },
    {
-    "q": "How do risk appetite and risk tolerance differ?",
+    "q": "What is the difference between risk appetite and risk tolerance?",
     "opts": [
-     "Appetite is what management accepts; tolerance is the loss that can be absorbed",
-     "Appetite is the board and tolerance is management",
-     "They are the same",
-     "Tolerance is always higher"
+     "Appetite is the risk accepted overall; tolerance is the variation allowed around a specific objective",
+     "Appetite concerns profit and tolerance concerns losses",
+     "There is no difference",
+     "Tolerance is set by management and appetite measured by the auditor"
     ],
     "a": 0,
-    "why": "Appetite is a decision and tolerance a financial limit from capital and liquidity."
+    "why": "Appetite is entity-level direction, while tolerance is a measurable expression around a particular objective.",
+    "whyopt": [
+     "Correct: broad appetite, specific tolerance.",
+     "Wrong: both relate to objectives.",
+     "Wrong: the difference is material.",
+     "Wrong: the board sets appetite."
+    ]
    },
    {
-    "q": "Impact 300,000, probability 10%, a control cuts probability to 4% at a cost of 12,000. Net benefit?",
+    "q": "A risk has an impact of 300,000 and a 10% probability; a control cuts the probability to 4% at a cost of 12,000. What is the net benefit of the control?",
     "opts": [
      "18,000",
      "12,000",
@@ -1016,62 +1280,302 @@
      "6,000"
     ],
     "a": 3,
-    "why": "Reduction = 300,000 × 6% = 18,000, less 12,000 = 6,000."
+    "why": "Inherent is 30,000 and residual 12,000, so the saving is 18,000 less the 12,000 cost = 6,000.",
+    "whyopt": [
+     "Wrong: 18,000 is before the cost.",
+     "Wrong: 12,000 is the cost.",
+     "Wrong: 30,000 is the inherent loss.",
+     "Correct: the saving less the control cost."
+    ]
    },
    {
-    "q": "Which risk best suits insurance?",
+    "q": "Which risk suits insurance best?",
     "opts": [
-     "Low severity, high frequency",
-     "High severity, high frequency",
-     "High severity, low frequency",
-     "Strategic risk"
+     "A small risk occurring daily",
+     "A long-term strategic risk",
+     "A low-frequency, high-impact, measurable and independent risk",
+     "A reputational risk"
     ],
     "a": 2,
-    "why": "High frequency pushes the premium far above expected loss."
+    "why": "Insurance suits rare, high-impact risks that can be measured and pooled, such as fire or theft.",
+    "whyopt": [
+     "Wrong: frequent small risks are managed by controls.",
+     "Wrong: strategic risk is usually not insurable.",
+     "Correct: rare, high impact, measurable.",
+     "Wrong: reputation cannot be transferred to an insurer."
+    ]
    },
    {
     "q": "What does diversification reduce?",
     "opts": [
-     "Systematic risk only",
-     "Unsystematic risk only",
-     "Both equally",
-     "Neither"
+     "Systematic market risk",
+     "Unsystematic risk specific to an asset or activity",
+     "Inflation risk",
+     "Interest rate risk"
     ],
     "a": 1,
-    "why": "Systematic market risk cannot be diversified away."
+    "why": "Spreading activities across uncorrelated sources washes out specific risk and leaves exposure to common factors.",
+    "whyopt": [
+     "Wrong: systematic risk is not removed by diversification.",
+     "Correct: risk specific to each asset or activity.",
+     "Wrong: inflation is a common factor.",
+     "Wrong: interest rates are a common factor."
+    ]
    },
    {
-    "q": "An internal control untested for two years. How is it judged?",
+    "q": "A control has not been tested for two years. What is the conclusion?",
     "opts": [
-     "Not effective until tested",
-     "Effective because it exists",
-     "Redundant and to be removed",
-     "Accepted without testing if documented"
-    ],
-    "a": 0,
-    "why": "An untested control may have been broken without anyone noticing."
-   },
-   {
-    "q": "Ranking risks by expected loss alone misleads in which case?",
-    "opts": [
-     "Small recurring risks",
-     "Operational risks",
-     "Financial risks",
-     "Low-probability catastrophic risks"
-    ],
-    "a": 3,
-    "why": "A catastrophic impact can threaten survival despite low expected loss."
-   },
-   {
-    "q": "A company sells and buys in the same foreign currency. What hedge is that?",
-    "opts": [
-     "A derivative hedge",
-     "Insurance",
-     "A natural hedge",
-     "Acceptance"
+     "It is effective because it exists",
+     "It is automatically cancelled",
+     "It cannot be relied on until its operation is retested",
+     "It is necessarily weak"
     ],
     "a": 2,
-    "why": "Matching revenue and cost currency closes the exposure with no instrument."
+    "why": "Control effectiveness rests on recent testing, and without it there is no evidence the control operates.",
+    "whyopt": [
+     "Wrong: existence does not prove effectiveness.",
+     "Wrong: it is not automatically cancelled.",
+     "Correct: recent testing is required.",
+     "Wrong: weakness needs evidence, not just the absence of a test."
+    ]
+   },
+   {
+    "q": "Ranking risks by expected loss alone errs in which case?",
+    "opts": [
+     "Frequent small risks",
+     "Rare catastrophic risks whose impact the entity may not survive",
+     "Certain risks",
+     "Risks with zero impact"
+    ],
+    "a": 1,
+    "why": "Expected loss hides rare high-impact events that can be fatal, so catastrophic scenarios need separate assessment.",
+    "whyopt": [
+     "Wrong: frequent small risks are not existential.",
+     "Correct: the catastrophic tail of risk.",
+     "Wrong: a certainty is not risk.",
+     "Wrong: zero impact is no risk."
+    ]
+   },
+   {
+    "q": "A company sells and buys in the same foreign currency. What kind of hedge is that?",
+    "opts": [
+     "A derivative hedge",
+     "A natural hedge, because revenue and cost are in one currency",
+     "A 100% hedge",
+     "Neither hedge nor exposure"
+    ],
+    "a": 1,
+    "why": "Matching the currency of revenue and cost leaves a small net exposure, a natural hedge without financial instruments.",
+    "whyopt": [
+     "Wrong: no derivative is needed.",
+     "Correct: currency matching is a natural hedge.",
+     "Wrong: full hedging is not what is required.",
+     "Wrong: a net exposure may remain."
+    ]
+   },
+   {
+    "q": "Which risk responses transfer the risk to another party?",
+    "opts": [
+     "Insurance and contractual sharing",
+     "Avoidance",
+     "Mitigation through controls",
+     "Acceptance"
+    ],
+    "a": 0,
+    "why": "Transfer or sharing moves the financial impact to another party for a premium or contractual term.",
+    "whyopt": [
+     "Correct: transfer or share.",
+     "Wrong: avoidance stops the activity.",
+     "Wrong: mitigation reduces it internally.",
+     "Wrong: acceptance retains the risk."
+    ]
+   },
+   {
+    "q": "What is residual risk?",
+    "opts": [
+     "The risk before any control",
+     "The risk that was transferred",
+     "The risk that was avoided",
+     "What remains after existing controls operate"
+    ],
+    "a": 3,
+    "why": "Residual risk is the net exposure after controls and is what gets compared with the risk appetite.",
+    "whyopt": [
+     "Wrong: before controls is inherent risk.",
+     "Wrong: transferred risk has left the entity.",
+     "Wrong: avoided risk does not remain.",
+     "Correct: after controls."
+    ]
+   },
+   {
+    "q": "What is inherent risk?",
+    "opts": [
+     "The risk before any controls are counted",
+     "The risk after controls",
+     "A realised risk",
+     "A transferred risk"
+    ],
+    "a": 0,
+    "why": "Inherent risk assumes no controls, and it is used to measure the effect of controls against residual risk.",
+    "whyopt": [
+     "Correct: before controls.",
+     "Wrong: after controls is residual.",
+     "Wrong: a realised risk is an actual loss.",
+     "Wrong: transferred risk has left."
+    ]
+   },
+   {
+    "q": "What is the role of a key risk indicator?",
+    "opts": [
+     "Measuring profitability",
+     "Setting the selling price",
+     "Computing depreciation",
+     "An early signal that exposure is rising before a loss occurs"
+    ],
+    "a": 3,
+    "why": "A key risk indicator tracks changes that warn of rising exposure, allowing action before the event.",
+    "whyopt": [
+     "Wrong: it is not a profitability measure.",
+     "Wrong: it does not set prices.",
+     "Wrong: it does not compute depreciation.",
+     "Correct: an early warning of exposure."
+    ]
+   },
+   {
+    "q": "What does a risk register contain?",
+    "opts": [
+     "Revenue and expense",
+     "Accounting policies",
+     "Risk description, probability, impact, owner, response and follow-up",
+     "The capital budget"
+    ],
+    "a": 2,
+    "why": "The register is an operating tool linking each risk to an owner, a response and a tracking status with its assessment.",
+    "whyopt": [
+     "Wrong: it is not an accounting ledger.",
+     "Wrong: accounting policies are a separate document.",
+     "Correct: description, assessment, owner, response and tracking.",
+     "Wrong: the budget is a planning tool."
+    ]
+   },
+   {
+    "q": "A strong new entrant into the market is classified as:",
+    "opts": [
+     "A daily operational risk",
+     "A strategic risk threatening share and long-term profitability",
+     "A compliance risk",
+     "An accounting risk"
+    ],
+    "a": 1,
+    "why": "Strategic risks concern the market, competition and growth and affect long-term objectives.",
+    "whyopt": [
+     "Wrong: not a daily operational risk.",
+     "Correct: a strategic risk.",
+     "Wrong: not a compliance risk.",
+     "Wrong: not an accounting risk."
+    ]
+   },
+   {
+    "q": "Who owns a risk in a risk management framework?",
+    "opts": [
+     "The risk function alone",
+     "A named person responsible for managing it, responding and following up",
+     "The external auditor",
+     "Nobody"
+    ],
+    "a": 1,
+    "why": "Each risk has a named owner accountable for the response and follow-up, otherwise management has no accountability.",
+    "whyopt": [
+     "Wrong: the risk function coordinates rather than owns everything.",
+     "Correct: a named accountable owner.",
+     "Wrong: the auditor assesses, not owns.",
+     "Wrong: ownership is essential."
+    ]
+   },
+   {
+    "q": "How does risk management add value?",
+    "opts": [
+     "By avoiding all activity",
+     "By always adding controls",
+     "By protecting objectives and enabling informed risk-taking rather than avoiding all risk",
+     "By reducing revenue"
+    ],
+    "a": 2,
+    "why": "Effective management protects value and allows opportunities to be taken within known limits, while full avoidance blocks growth.",
+    "whyopt": [
+     "Wrong: full avoidance stops the business.",
+     "Wrong: unlimited controls are costly.",
+     "Correct: protect and enable.",
+     "Wrong: it does not aim to reduce revenue."
+    ]
+   },
+   {
+    "q": "What is a risk heat map for?",
+    "opts": [
+     "Computing tax",
+     "Showing risks by probability and impact to set priorities visually",
+     "Setting the exchange rate",
+     "Measuring productivity"
+    ],
+    "a": 1,
+    "why": "The heat map arranges risks in a probability by impact matrix and shows what needs an urgent response.",
+    "whyopt": [
+     "Wrong: it does not compute tax.",
+     "Correct: a probability and impact matrix.",
+     "Wrong: it does not set exchange rates.",
+     "Wrong: it does not measure productivity."
+    ]
+   },
+   {
+    "q": "A control costs 90,000 and reduces an expected loss of 70,000. What is the sound decision?",
+    "opts": [
+     "Look for a cheaper alternative because the cost exceeds the benefit",
+     "Implement it because it reduces risk",
+     "Stop the activity",
+     "Increase the cost"
+    ],
+    "a": 0,
+    "why": "Cost-benefit governs: a control costing more than the expected loss it prevents is not justified as designed.",
+    "whyopt": [
+     "Correct: cost exceeds benefit.",
+     "Wrong: implementing it wastes 20,000.",
+     "Wrong: stopping the activity is excessive.",
+     "Wrong: a higher cost worsens the problem."
+    ]
+   },
+   {
+    "q": "Which risk cannot be transferred to another party?",
+    "opts": [
+     "Fire risk",
+     "Cash theft risk",
+     "Employee injury risk",
+     "Reputational and trust risk"
+    ],
+    "a": 3,
+    "why": "Reputation cannot be insured; insurance compensates a defined financial loss but does not restore lost trust.",
+    "whyopt": [
+     "Wrong: fire is insurable.",
+     "Wrong: cash theft is insurable.",
+     "Wrong: employee injury is insurable.",
+     "Correct: reputation cannot be transferred."
+    ]
+   },
+   {
+    "q": "Why does tone at the top matter in a risk culture?",
+    "opts": [
+     "Because policies are written down",
+     "Because a risk officer is appointed",
+     "Because leaders reflect their commitment to conduct and risk in their decisions and daily behaviour",
+     "Because more meetings are held"
+    ],
+    "a": 2,
+    "why": "Culture is shaped by leadership behaviour and decisions, and written policies alone do not create real commitment.",
+    "whyopt": [
+     "Wrong: written policies are not enough.",
+     "Wrong: an appointment alone is not enough.",
+     "Correct: leadership behaviour sets the culture.",
+     "Wrong: the number of meetings is not culture."
+    ]
    }
   ],
   "essay": [
