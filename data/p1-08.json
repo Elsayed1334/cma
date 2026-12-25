@@ -152,6 +152,18 @@
     {
      "type": "p",
      "t": "المخرجات يجب أن تُترجم إلى قرار: سقف إنفاق رأسمالي، أو احتياطي سيولة إضافي، أو التزام تعاقدي بحد أقصى من التكلفة. تحليل بلا قرار هو تمرين أكاديمي."
+    },
+    {
+     "type": "h",
+     "t": "٧) الربط بين الموازنة والقوائم المخططة"
+    },
+    {
+     "type": "p",
+     "t": "الربط يبدأ من الموازنة التشغيلية وينتهي بالميزانية المخططة: كميات المبيعات تعطي الإيراد في قائمة الدخل المخططة، وموازنة الإنتاج تعطي تكلفة المبيعات وتكلفة المخزون، وموازنة الإنفاق الرأسمالي تعطي حركة الأصول الثابتة، والموازنة النقدية تعطي رصيد النقد. وأي بند في الميزانية المخططة يجب أن يكون له مصدر في موازنة تفصيلية، وإلا فهو رقم مُدخل يدويًا يحتاج تبريرًا."
+    },
+    {
+     "type": "p",
+     "t": "ولهذا فإن مراجعة القوائم المخططة ليست مراجعة أرقام بل مراجعة مصادر: كل بند يُتتبع إلى موازنته. وإذا لم يوجد مصدر، فإما أن الموازنة التفصيلية ناقصة، أو أن الرقم مقدّر تقديرًا مباشرًا لم يُختبر. وفي الحالتين لا تُعتمد الخطة قبل استكمال المصدر."
     }
    ],
    "en": [
@@ -226,6 +238,18 @@
     {
      "type": "p",
      "t": "The output must become a decision: a capital spending cap, an extra liquidity buffer or a contractual ceiling on cost. Analysis without a decision is an academic exercise."
+    },
+    {
+     "type": "h",
+     "t": "7) Linking the budget to the projected statements"
+    },
+    {
+     "type": "p",
+     "t": "The link runs from the operating budget to the budgeted balance sheet: sales quantities give projected revenue, the production budget gives cost of sales and inventory, the capital budget gives the fixed asset movement, and the cash budget gives the cash balance. Every line in the projected statements should have a source in a detailed budget; otherwise it is a manually inserted figure that needs justification."
+    },
+    {
+     "type": "p",
+     "t": "Reviewing projected statements is therefore a review of sources rather than of numbers: each line is traced back to its budget. Where no source exists, either the detailed budget is incomplete or the figure is a direct estimate that has not been tested, and the plan should not be approved until the source is completed."
     }
    ]
   },
