@@ -1,0 +1,349 @@
+{
+ "ar": [
+  {
+   "q": "مصروف صيانة ٣٠٠٬٠٠٠ سُجّل أصلًا يُستهلك ٥ سنوات. ما أثر ذلك على ربح السنة الأولى؟",
+   "opts": [
+    "مبالغة في الربح بـ٢٤٠٬٠٠٠",
+    "مبالغة في الربح بـ٦٠٬٠٠٠",
+    "لا أثر",
+    "نقص في الربح بـ٢٤٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "الرسملة تُخفض المصروف من ٣٠٠٬٠٠٠ إلى ٦٠٬٠٠٠، فيبالغ الربح بالفرق ٢٤٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: الفرق بين المصروف والاستهلاك.",
+    "خطأ: ٦٠٬٠٠٠ هو الاستهلاك.",
+    "خطأ: الأثر قائم.",
+    "خطأ: الاتجاه زيادة لا نقصان."
+   ],
+   "exam": true
+  },
+  {
+   "q": "محاسب أفشى معلومة داخلية لأخيه ليتداول. أي المعايير خالفها أساسًا؟",
+   "opts": [
+    "السرية مع مخالفة النزاهة",
+    "الكفاءة فقط",
+    "المسؤولية فقط",
+    "لا مخالفة إذا لم يستفد هو"
+   ],
+   "a": 0,
+   "why": "إفشاء المعلومة المصونة يخالف السرية، واستخدامها لتحقيق منفعة يخالف النزاهة.",
+   "whyopt": [
+    "صحيح: سرية ونزاهة.",
+    "خطأ: ليست الكفاءة.",
+    "خطأ: أوسع من المسؤولية.",
+    "خطأ: عدم استفادته لا يبرر."
+   ],
+   "exam": true
+  },
+  {
+   "q": "إذا كان الرئيس المباشر نفسه طرفًا في المخالفة، إلى من تتجه أولًا؟",
+   "opts": [
+    "إلى مستوى أعلى في المنشأة أو خط الأخلاقيات أو لجنة المراجعة",
+    "إلى الرئيس نفسه مرة أخرى",
+    "إلى الإدارة العامة للشركة المنافسة",
+    "إلى وسائل التواصل"
+   ],
+   "a": 0,
+   "why": "قنوات التصعيد تتجاوز الرئيس المتورط إلى مستوى أعلى أو خط أخلاقيات أو لجنة المراجعة.",
+   "whyopt": [
+    "صحيح: تصعيد إلى مستوى أعلى.",
+    "خطأ: الرئيس متورط.",
+    "خطأ: الجهة الخارجية غير معنية.",
+    "خطأ: النشر العام ليس المسار الأول."
+   ]
+  },
+  {
+   "q": "هل تمنع السرية إبلاغ الجهة المختصة عن مخالفة؟",
+   "opts": [
+    "لا، فالسرية لها استثناءات تشمل الالتزامات القانونية والإبلاغ المصرح به",
+    "نعم، السرية مطلقة",
+    "نعم، إلا بإذن العميل",
+    "لا، الإبلاغ إلزامي في كل حال"
+   ],
+   "a": 0,
+   "why": "السرية ليست مطلقة؛ فهي لا تحمي مخالفة قانونية أو مهنية، ويجوز الإبلاغ عبر القنوات المناسبة.",
+   "whyopt": [
+    "صحيح: استثناءات قانونية ومهنية.",
+    "خطأ: السرية ليست مطلقة.",
+    "خطأ: الإذن ليس الشرط الوحيد.",
+    "خطأ: ليس إلزاميًا في كل حال."
+   ]
+  },
+  {
+   "q": "متى تكون الاستقالة الخيار الصحيح؟",
+   "opts": [
+    "بعد استنفاد قنوات التصعيد الداخلية وبقاء مخالفة جوهرية لا يمكن معالجتها",
+    "فور أي خلاف مع الزملاء",
+    "قبل محاولة أي تصعيد",
+    "عندما يطلبها المورد"
+   ],
+   "a": 0,
+   "why": "الاستقالة ملاذ أخير بعد استنفاد التصعيد، مع توثيق الأسباب وعدم التستر على المخالفة.",
+   "whyopt": [
+    "صحيح: بعد استنفاد القنوات.",
+    "خطأ: الخلاف العادي ليس سببًا.",
+    "خطأ: التصعيد يسبقها.",
+    "خطأ: طلب المورد لا يعني شيئًا."
+   ]
+  },
+  {
+   "q": "أي معيار يغطي عرض المعلومات بشكل واضح وفي وقتها وبكل ما يلزم؟",
+   "opts": [
+    "المسؤولية",
+    "السرية",
+    "الكفاءة",
+    "النزاهة"
+   ],
+   "a": 0,
+   "why": "المسؤولية تشمل الإفصاح الواضح والموضوعي في الوقت المناسب وبكل المعلومات ذات الصلة.",
+   "whyopt": [
+    "صحيح: الإفصاح الكافي في وقته.",
+    "خطأ: السرية تحمي المعلومة.",
+    "خطأ: الكفاءة تخص المعرفة والمهارة.",
+    "خطأ: النزاهة تخص الصدق والاستقامة."
+   ]
+  },
+  {
+   "q": "ماذا تعني الموضوعية في المعايير الأخلاقية؟",
+   "opts": [
+    "تجنب تضارب المصالح والتحيز في الأحكام والإفصاح عن أي تضارب قائم",
+    "الالتزام بالسرية المطلقة",
+    "زيادة الأرباح",
+    "الالتزام بتعليمات الرئيس دون سؤال"
+   ],
+   "a": 0,
+   "why": "الموضوعية تعني إصدار حكم محايد وخالٍ من التحيز مع الإفصاح عن تضارب المصالح.",
+   "whyopt": [
+    "صحيح: حكم محايد وإفصاح.",
+    "خطأ: السرية مبدأ آخر.",
+    "خطأ: ليست هدفًا ربحيًا.",
+    "خطأ: الطاعة العمياء تخالف المعايير."
+   ]
+  },
+  {
+   "q": "ما التصرف السليم عند عرض هدية كبيرة من مورد؟",
+   "opts": [
+    "رفضها أو الإفصاح عنها وفق سياسة المنشأة لتجنب تضارب المصالح",
+    "قبولها لأنها غير نقدية",
+    "قبولها وإخفاؤها عن الإدارة",
+    "قبولها ومقابلها ميزة للمورد"
+   ],
+   "a": 0,
+   "why": "الهدية الكبيرة قد تُفسد الحكم، فتُرفض أو يُفصح عنها وفق السياسة المعتمدة.",
+   "whyopt": [
+    "صحيح: رفض أو إفصاح.",
+    "خطأ: قيمتها هي المسألة.",
+    "خطأ: الإخفاء يخالف النزاهة.",
+    "خطأ: المقابل بالميزة تضارب مصالح."
+   ]
+  },
+  {
+   "q": "أي سلوك يُعد محظورًا في المعايير الأخلاقية؟",
+   "opts": [
+    "استخدام معلومات سرية للعمل في مشروع شخصي",
+    "طلب توضيح من الرئيس",
+    "الاعتراض على معالجة محاسبية خاطئة",
+    "التدريب المستمر"
+   ],
+   "a": 0,
+   "why": "استخدام المعلومة السرية لمنفعة شخصية يخالف السرية والنزاهة صراحة.",
+   "whyopt": [
+    "صحيح: استخدام مصون لمنفعة شخصية.",
+    "خطأ: طلب التوضيح سلوك مهني.",
+    "خطأ: الاعتراض واجب مهني.",
+    "خطأ: التدريب مطلوب."
+   ]
+  },
+  {
+   "q": "لماذا يُهم توثيق خطوات حل المعضلة الأخلاقية؟",
+   "opts": [
+    "لإثبات أن القرار اتُّخذ بعناية ووفق المعايير ويمكن الدفاع عنه لاحقًا",
+    "لزيادة عدد المستندات",
+    "لإخفاء القرار عن الإدارة",
+    "لإبطاء العمل"
+   ],
+   "a": 0,
+   "why": "التوثيق يثبت المسار المنطقي والقنوات المستخدمة ويحمي المهني عند المراجعة.",
+   "whyopt": [
+    "صحيح: إثبات العناية والالتزام.",
+    "خطأ: ليس هدفه العدد.",
+    "خطأ: الإخفاء عكس المطلوب.",
+    "خطأ: ليس هدفه الإبطاء."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Maintenance expense of 300,000 was capitalised as an asset depreciated over five years. What is the effect on first-year profit?",
+   "opts": [
+    "Profit overstated by 240,000",
+    "Profit overstated by 60,000",
+    "No effect",
+    "Profit understated by 240,000"
+   ],
+   "a": 0,
+   "why": "Capitalising cuts the expense from 300,000 to 60,000, overstating profit by the 240,000 difference.",
+   "whyopt": [
+    "Correct: the gap between the expense and depreciation.",
+    "Wrong: 60,000 is the depreciation.",
+    "Wrong: there is an effect.",
+    "Wrong: the direction is an increase."
+   ],
+   "exam": true
+  },
+  {
+   "q": "An accountant disclosed inside information to a brother who traded on it. Which standards were primarily breached?",
+   "opts": [
+    "Confidentiality along with integrity",
+    "Competence only",
+    "Responsibility only",
+    "No breach if he did not benefit"
+   ],
+   "a": 0,
+   "why": "Disclosing safeguarded information breaches confidentiality, and using it for gain breaches integrity.",
+   "whyopt": [
+    "Correct: confidentiality and integrity.",
+    "Wrong: it is not competence.",
+    "Wrong: it is broader than responsibility.",
+    "Wrong: his own gain is not the test."
+   ]
+  },
+  {
+   "q": "If the direct supervisor is himself involved in the breach, where do you escalate first?",
+   "opts": [
+    "To a higher level in the organisation, an ethics hotline or the audit committee",
+    "Back to the same supervisor",
+    "To a competitor",
+    "To social media"
+   ],
+   "a": 0,
+   "why": "Escalation channels bypass the implicated supervisor to a higher level, an ethics line or the audit committee.",
+   "whyopt": [
+    "Correct: escalate above the conflict.",
+    "Wrong: the supervisor is implicated.",
+    "Wrong: an outside party is not relevant.",
+    "Wrong: public posting is not the first route."
+   ]
+  },
+  {
+   "q": "Does confidentiality prevent reporting a breach to the proper authority?",
+   "opts": [
+    "No, confidentiality has exceptions covering legal obligations and authorised reporting",
+    "Yes, confidentiality is absolute",
+    "Yes, unless the client consents",
+    "No, reporting is always mandatory"
+   ],
+   "a": 0,
+   "why": "Confidentiality is not absolute; it does not shelter a legal or professional breach, and reporting through proper channels is allowed.",
+   "whyopt": [
+    "Correct: legal and professional exceptions.",
+    "Wrong: confidentiality is not absolute.",
+    "Wrong: consent is not the only route.",
+    "Wrong: it is not always mandatory."
+   ]
+  },
+  {
+   "q": "When is resignation the right choice?",
+   "opts": [
+    "After internal escalation channels are exhausted and a material breach remains unaddressed",
+    "At the first disagreement with colleagues",
+    "Before attempting any escalation",
+    "When a supplier asks for it"
+   ],
+   "a": 0,
+   "why": "Resignation is a last resort after escalation, with the reasons documented and no concealment of the breach.",
+   "whyopt": [
+    "Correct: after exhausting channels.",
+    "Wrong: an ordinary disagreement is not a reason.",
+    "Wrong: escalation comes first.",
+    "Wrong: a supplier request means nothing."
+   ]
+  },
+  {
+   "q": "Which standard covers presenting information clearly, on time and with all that is relevant?",
+   "opts": [
+    "Responsibility",
+    "Confidentiality",
+    "Competence",
+    "Integrity"
+   ],
+   "a": 0,
+   "why": "Responsibility includes clear, objective disclosure in a timely way with all relevant information.",
+   "whyopt": [
+    "Correct: adequate and timely disclosure.",
+    "Wrong: confidentiality protects information.",
+    "Wrong: competence concerns knowledge and skill.",
+    "Wrong: integrity concerns honesty and straightforwardness."
+   ]
+  },
+  {
+   "q": "What does objectivity mean in the ethical standards?",
+   "opts": [
+    "Avoiding conflicts of interest and bias in judgements, and disclosing any conflict that exists",
+    "Absolute confidentiality",
+    "Maximising profit",
+    "Following the supervisor without question"
+   ],
+   "a": 0,
+   "why": "Objectivity means a neutral, unbiased judgement with conflicts of interest disclosed.",
+   "whyopt": [
+    "Correct: a neutral judgement with disclosure.",
+    "Wrong: confidentiality is a separate principle.",
+    "Wrong: it is not a profit goal.",
+    "Wrong: blind obedience breaches the standards."
+   ]
+  },
+  {
+   "q": "What is the right response to a large gift from a supplier?",
+   "opts": [
+    "Decline it or disclose it under the organisation policy to avoid a conflict of interest",
+    "Accept it because it is not cash",
+    "Accept and conceal it from management",
+    "Accept and return a favour"
+   ],
+   "a": 0,
+   "why": "A large gift can compromise judgement, so it is declined or disclosed under the approved policy.",
+   "whyopt": [
+    "Correct: decline or disclose.",
+    "Wrong: value is the issue, not form.",
+    "Wrong: concealment breaches integrity.",
+    "Wrong: a return favour is a conflict."
+   ]
+  },
+  {
+   "q": "Which behaviour is prohibited under the ethical standards?",
+   "opts": [
+    "Using confidential information for a personal venture",
+    "Asking a supervisor for clarification",
+    "Objecting to a wrong accounting treatment",
+    "Continuing professional training"
+   ],
+   "a": 0,
+   "why": "Using safeguarded information for personal benefit explicitly breaches confidentiality and integrity.",
+   "whyopt": [
+    "Correct: personal use of confidential information.",
+    "Wrong: asking for clarification is professional.",
+    "Wrong: objecting is a professional duty.",
+    "Wrong: training is required."
+   ]
+  },
+  {
+   "q": "Why does documenting the steps of resolving an ethical dilemma matter?",
+   "opts": [
+    "It shows the decision was taken carefully and per the standards, and can be defended later",
+    "To increase paperwork",
+    "To hide the decision from management",
+    "To slow the work down"
+   ],
+   "a": 0,
+   "why": "Documentation evidences the reasoning and channels used and protects the professional on review.",
+   "whyopt": [
+    "Correct: evidence of care and compliance.",
+    "Wrong: paperwork volume is not the aim.",
+    "Wrong: hiding is the opposite.",
+    "Wrong: slowing down is not the aim."
+   ]
+  }
+ ]
+}
