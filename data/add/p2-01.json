@@ -1,0 +1,354 @@
+{
+ "ar": [
+  {
+   "q": "مبيعات ٤٠٠٬٠٠٠ ثم ٤٨٠٬٠٠٠. ما نسبة التغير بالتحليل الأفقي؟",
+   "opts": [
+    "٢٠٪ زيادة",
+    "٨٠٪ زيادة",
+    "١٦٫٧٪ زيادة",
+    "٢٠٪ انخفاض"
+   ],
+   "a": 0,
+   "why": "(٤٨٠٬٠٠٠ − ٤٠٠٬٠٠٠) ÷ ٤٠٠٬٠٠٠ = ٢٠٪ زيادة.",
+   "whyopt": [
+    "صحيح: التغير ÷ سنة الأساس.",
+    "خطأ: ٨٠٪ هي نسبة السنة الثانية للأولى.",
+    "خطأ: ١٦٫٧٪ مقلوب النسبة.",
+    "خطأ: الاتجاه زيادة لا انخفاض."
+   ],
+   "exam": true
+  },
+  {
+   "q": "إجمالي ربح ٣٠٠٬٠٠٠ ومبيعات ١٬٢٠٠٬٠٠٠. ما نسبة الهامش الإجمالي في التحليل الرأسي؟",
+   "opts": [
+    "٢٥٪",
+    "٤٠٪",
+    "٧٥٪",
+    "٤٪"
+   ],
+   "a": 0,
+   "why": "٣٠٠٬٠٠٠ ÷ ١٬٢٠٠٬٠٠٠ = ٢٥٪، وهي نسبة البند إلى المبيعات.",
+   "whyopt": [
+    "صحيح: البند ÷ المبيعات.",
+    "خطأ: ٤٠٪ لا تنتج عن الحساب.",
+    "خطأ: ٧٥٪ هي نسبة التكلفة.",
+    "خطأ: ٤٪ خطأ في الفاصلة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "مخزون ٢٤٠٬٠٠٠ وإجمالي أصول ١٬٦٠٠٬٠٠٠. ما نسبته في الميزانية ذات الحجم المشترك؟",
+   "opts": [
+    "١٥٪",
+    "٢٤٪",
+    "٦٫٧٪",
+    "٤٠٪"
+   ],
+   "a": 0,
+   "why": "٢٤٠٬٠٠٠ ÷ ١٬٦٠٠٬٠٠٠ = ١٥٪ من إجمالي الأصول.",
+   "whyopt": [
+    "صحيح: البند ÷ إجمالي الأصول.",
+    "خطأ: ٢٤٪ خطأ حسابي.",
+    "خطأ: ٦٫٧٪ مقلوب النسبة.",
+    "خطأ: ٤٠٪ لا تنتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أي تحليل يحيّد أثر حجم المنشأة عند مقارنة شركتين؟",
+   "opts": [
+    "التحليل الرأسي (الحجم المشترك)",
+    "التحليل الأفقي",
+    "تحليل الاتجاه",
+    "مقارنة الأرقام المطلقة"
+   ],
+   "a": 0,
+   "why": "الرأسي يحول كل بند إلى نسبة من أساس مشترك فيسمح بمقارنة شركات مختلفة الحجم.",
+   "whyopt": [
+    "صحيح: نسب من أساس مشترك.",
+    "خطأ: الأفقي يقارن بالتغير الزمني.",
+    "خطأ: الاتجاه يخص سلسلة زمنية.",
+    "خطأ: الأرقام المطلقة تتأثر بالحجم."
+   ]
+  },
+  {
+   "q": "رقم قياسي ١٤٥ في السنة الثالثة وسنة الأساس ١٠٠. ما معدل النمو السنوي المركب تقريبًا؟",
+   "opts": [
+    "٢٠٫٤٪",
+    "٤٥٪",
+    "١٥٪",
+    "٢٢٫٥٪"
+   ],
+   "a": 0,
+   "why": "(١٤٥ ÷ ١٠٠)^(١÷٢) − ١ ≈ ٢٠٫٤٪ على مدى سنتين.",
+   "whyopt": [
+    "صحيح: جذر النسبة ناقص واحد.",
+    "خطأ: ٤٥٪ النمو الكلي لا السنوي.",
+    "خطأ: ١٥٪ قسمة بسيطة.",
+    "خطأ: ٢٢٫٥٪ قسمة خاطئة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "لماذا يُحذر من اتخاذ سنة أساس شاذة في التحليل الأفقي؟",
+   "opts": [
+    "لأنها تشوه نسب كل السنوات اللاحقة وتوهم بنمو أو انخفاض غير حقيقي",
+    "لأنها تمنع الحساب",
+    "لأنها تغير السياسة المحاسبية",
+    "لأنها تُلغي التحليل الرأسي"
+   ],
+   "a": 0,
+   "why": "سنة الأساس هي مقام النسبة، فأي شذوذ فيها ينتقل إلى كل المقارنات التالية.",
+   "whyopt": [
+    "صحيح: الأساس الشاذ يشوه النسب.",
+    "خطأ: الحساب ممكن.",
+    "خطأ: لا علاقة بالسياسة.",
+    "خطأ: لا تُلغي الرأسي."
+   ]
+  },
+  {
+   "q": "نمو المدينين ٦٥٪ ونمو الإيراد ١٥٪. ما القراءة الأقرب؟",
+   "opts": [
+    "احتمال ضعف في التحصيل أو تسهيل ائتماني مفرط يستدعي فحص أعمار المدينين",
+    "تحسن في الكفاءة التحصيلية",
+    "انخفاض المخاطرة الائتمانية",
+    "زيادة النقد المتاح"
+   ],
+   "a": 0,
+   "why": "نمو المدينين أسرع بكثير من المبيعات يشير إلى تحصيل أبطأ أو شروط أسهل.",
+   "whyopt": [
+    "صحيح: مؤشر على ضعف التحصيل.",
+    "خطأ: الكفاءة تتحسن لو نمت المدينون أبطأ.",
+    "خطأ: المخاطرة ترتفع.",
+    "خطأ: النقد يتأثر عكسيًا."
+   ]
+  },
+  {
+   "q": "ما الذي تكشفه الميزانية ذات الحجم المشترك ولا تكشفه الأرقام المطلقة بسهولة؟",
+   "opts": [
+    "تغير هيكل الأصول والتمويل عبر السنوات كنسب من الإجمالي",
+    "قيمة الأصول بالريال",
+    "السياسة المحاسبية المتبعة",
+    "عدد الموظفين"
+   ],
+   "a": 0,
+   "why": "النسب تُظهر تحول الأوزان بين البنود حتى لو تغير الإجمالي، وهذا جوهر الحجم المشترك.",
+   "whyopt": [
+    "صحيح: أوزان البنود.",
+    "خطأ: القيمة المطلقة ليست ميزته.",
+    "خطأ: السياسة تُقرأ من الإيضاحات.",
+    "خطأ: عدد الموظفين خارج القوائم."
+   ]
+  },
+  {
+   "q": "تغير تقدير العمر الإنتاجي رفع الربح هذا العام. كيف يُعالج في التحليل المقارن؟",
+   "opts": [
+    "يُفصل أثره ويُنبَّه إلى أن جزءًا من النمو ناتج عن تغير تقدير لا عن تحسن تشغيلي",
+    "يُقبل الربح كما هو بلا ملاحظة",
+    "يُعكس في سنة الأساس",
+    "يُهمل لأنه غير جوهري دائمًا"
+   ],
+   "a": 0,
+   "why": "أثر التغيرات التقديرية يجب عزله حتى لا يُنسب النمو إلى الأداء التشغيلي.",
+   "whyopt": [
+    "صحيح: عزل أثر التغير التقديري.",
+    "خطأ: القبول بلا ملاحظة مضلل.",
+    "خطأ: لا يُعكس في الأساس.",
+    "خطأ: الجوهرية تُقاس لا تُفترض."
+   ]
+  },
+  {
+   "q": "ما حدود التحليل المقارن التي تضعف الاستنتاج؟",
+   "opts": [
+    "اختلاف السياسات المحاسبية وعدم تجانس البيانات بين الشركات",
+    "توفر القوائم المدققة",
+    "طول السلسلة الزمنية",
+    "استخدام النسب"
+   ],
+   "a": 0,
+   "why": "اختلاف السياسات يمنع المقارنة المباشرة، فيجب التوفيق قبل الاستنتاج.",
+   "whyopt": [
+    "صحيح: عدم تجانس السياسات.",
+    "خطأ: التدقيق يقوي التحليل.",
+    "خطأ: الطول يقويه.",
+    "خطأ: النسب أداة لا حدًا."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Sales move from 400,000 to 480,000. What is the percentage change in horizontal analysis?",
+   "opts": [
+    "A 20% increase",
+    "An 80% increase",
+    "A 16.7% increase",
+    "A 20% decrease"
+   ],
+   "a": 0,
+   "why": "(480,000 - 400,000) / 400,000 = 20% increase.",
+   "whyopt": [
+    "Correct: the change over the base year.",
+    "Wrong: 80% is the second year as a share of the first.",
+    "Wrong: 16.7% is the inverse ratio.",
+    "Wrong: the direction is an increase."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Gross profit is 300,000 on sales of 1,200,000. What is the gross margin percentage in vertical analysis?",
+   "opts": [
+    "25%",
+    "40%",
+    "75%",
+    "4%"
+   ],
+   "a": 0,
+   "why": "300,000 / 1,200,000 = 25%, the item as a share of sales.",
+   "whyopt": [
+    "Correct: the item over sales.",
+    "Wrong: 40% does not come from the calculation.",
+    "Wrong: 75% is the cost share.",
+    "Wrong: 4% is a decimal slip."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Inventory is 240,000 and total assets 1,600,000. What is its share in a common-size balance sheet?",
+   "opts": [
+    "15%",
+    "24%",
+    "6.7%",
+    "40%"
+   ],
+   "a": 0,
+   "why": "240,000 / 1,600,000 = 15% of total assets.",
+   "whyopt": [
+    "Correct: the item over total assets.",
+    "Wrong: 24% is an arithmetic error.",
+    "Wrong: 6.7% is the inverse ratio.",
+    "Wrong: 40% does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Which analysis neutralises company size when comparing two firms?",
+   "opts": [
+    "Vertical (common-size) analysis",
+    "Horizontal analysis",
+    "Trend analysis",
+    "Comparing absolute figures"
+   ],
+   "a": 0,
+   "why": "Vertical analysis turns each item into a share of a common base, allowing firms of different size to be compared.",
+   "whyopt": [
+    "Correct: shares of a common base.",
+    "Wrong: horizontal compares change over time.",
+    "Wrong: trend concerns a time series.",
+    "Wrong: absolute figures are size-dependent."
+   ]
+  },
+  {
+   "q": "The index is 145 in year three against a base of 100. What is the approximate compound annual growth rate?",
+   "opts": [
+    "20.4%",
+    "45%",
+    "15%",
+    "22.5%"
+   ],
+   "a": 0,
+   "why": "(145 / 100)^(1/2) - 1 is about 20.4% over two years.",
+   "whyopt": [
+    "Correct: the root of the ratio less one.",
+    "Wrong: 45% is total growth, not annual.",
+    "Wrong: 15% is a simple division.",
+    "Wrong: 22.5% comes from a wrong division."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Why is an abnormal base year a caution in horizontal analysis?",
+   "opts": [
+    "Because it distorts every later percentage and suggests growth or decline that did not occur",
+    "Because it prevents calculation",
+    "Because it changes accounting policy",
+    "Because it cancels vertical analysis"
+   ],
+   "a": 0,
+   "why": "The base year is the denominator, so any distortion in it carries into every subsequent comparison.",
+   "whyopt": [
+    "Correct: a distorted base distorts the ratios.",
+    "Wrong: the calculation still works.",
+    "Wrong: policy is unrelated.",
+    "Wrong: vertical analysis is unaffected."
+   ]
+  },
+  {
+   "q": "Receivables grew 65% while revenue grew 15%. What is the closest reading?",
+   "opts": [
+    "Likely weaker collection or over-generous credit terms, warranting an ageing review",
+    "Improved collection efficiency",
+    "Lower credit risk",
+    "More cash available"
+   ],
+   "a": 0,
+   "why": "Receivables growing much faster than sales points to slower collection or easier terms.",
+   "whyopt": [
+    "Correct: a sign of collection weakness.",
+    "Wrong: efficiency improves when receivables grow slower.",
+    "Wrong: risk rises.",
+    "Wrong: cash is affected in the opposite direction."
+   ]
+  },
+  {
+   "q": "What does a common-size balance sheet reveal that absolute figures hide?",
+   "opts": [
+    "How the structure of assets and financing shifts as shares of the total across years",
+    "The riyal value of assets",
+    "The accounting policy applied",
+    "The headcount"
+   ],
+   "a": 0,
+   "why": "Shares expose the shifting weights between items even when the total changes, which is the point of common-size analysis.",
+   "whyopt": [
+    "Correct: item weights.",
+    "Wrong: absolute value is not its strength.",
+    "Wrong: policy comes from the notes.",
+    "Wrong: headcount is outside the statements."
+   ]
+  },
+  {
+   "q": "A change in estimated useful life raised this year profit. How should comparative analysis treat it?",
+   "opts": [
+    "Isolate its effect and flag that part of the growth comes from an estimate change rather than operations",
+    "Accept the profit with no comment",
+    "Restate the base year",
+    "Ignore it as always immaterial"
+   ],
+   "a": 0,
+   "why": "Estimate changes must be isolated so growth is not attributed to operating performance.",
+   "whyopt": [
+    "Correct: isolate the estimate effect.",
+    "Wrong: accepting without comment misleads.",
+    "Wrong: the base year is not restated.",
+    "Wrong: materiality is assessed, not assumed."
+   ]
+  },
+  {
+   "q": "Which limitation weakens comparative analysis conclusions?",
+   "opts": [
+    "Differing accounting policies and inconsistent data across companies",
+    "Availability of audited statements",
+    "A longer time series",
+    "Use of ratios"
+   ],
+   "a": 0,
+   "why": "Policy differences block direct comparison, so the figures must be aligned before drawing conclusions.",
+   "whyopt": [
+    "Correct: inconsistent policies.",
+    "Wrong: auditing strengthens analysis.",
+    "Wrong: length strengthens it.",
+    "Wrong: ratios are a tool, not a limit."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "ar": [
+  {
+   "q": "أصول متداولة ٤٨٠٬٠٠٠ والتزامات متداولة ٢٠٠٬٠٠٠. ما النسبة المتداولة؟",
+   "opts": [
+    "٢٫٤",
+    "٢٫٤٠ مرة كنسبة مئوية ٢٤٠٪ فقط",
+    "٠٫٤٢",
+    "١٫٤"
+   ],
+   "a": 0,
+   "why": "٤٨٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠ = ٢٫٤، أي ٢٫٤ ريال أصول متداولة لكل ريال التزامات.",
+   "whyopt": [
+    "صحيح: الأصول المتداولة ÷ الالتزامات المتداولة.",
+    "خطأ: الصياغة الثانية مشوشة والقيمة هي ٢٫٤.",
+    "خطأ: ٠٫٤٢ مقلوب النسبة.",
+    "خطأ: ١٫٤ لا تنتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أصول متداولة ٤٨٠٬٠٠٠ منها مخزون ٢٢٠٬٠٠٠، والتزامات متداولة ٢٠٠٬٠٠٠. ما النسبة السريعة؟",
+   "opts": [
+    "١٫٣",
+    "٢٫٤",
+    "١٫١",
+    "٠٫٧٧"
+   ],
+   "a": 0,
+   "why": "(٤٨٠٬٠٠٠ − ٢٢٠٬٠٠٠) ÷ ٢٠٠٬٠٠٠ = ٢٦٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠ = ١٫٣.",
+   "whyopt": [
+    "صحيح: استبعاد المخزون.",
+    "خطأ: ٢٫٤ هي النسبة المتداولة.",
+    "خطأ: ١٫١ لا تنتج عن الحساب.",
+    "خطأ: ٠٫٧٧ مقلوب النسبة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "مخزون ٢٠٠٬٠٠٠ وتكلفة مبيعات ٩٠٠٬٠٠٠. كم يومًا يستغرق المخزون؟",
+   "opts": [
+    "٨١ يومًا",
+    "٦٥ يومًا",
+    "١٢٠ يومًا",
+    "٤٥ يومًا"
+   ],
+   "a": 0,
+   "why": "٢٠٠٬٠٠٠ ÷ ٩٠٠٬٠٠٠ × ٣٦٥ ≈ ٨١ يومًا.",
+   "whyopt": [
+    "صحيح: المخزون ÷ التكلفة × ٣٦٥.",
+    "خطأ: ٦٥ يومًا لا تنتج عن الحساب.",
+    "خطأ: ١٢٠ يومًا لا تنتج عن الحساب.",
+    "خطأ: ٤٥ يومًا نصف القيمة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أيام المخزون ٨١ وأيام التحصيل ٤٥ وأيام السداد ٤٠. ما دورة التحويل النقدي؟",
+   "opts": [
+    "٨٦ يومًا",
+    "٧٦ يومًا",
+    "١٦٦ يومًا",
+    "٤ يومًا"
+   ],
+   "a": 0,
+   "why": "٨١ + ٤٥ − ٤٠ = ٨٦ يومًا.",
+   "whyopt": [
+    "صحيح: مخزون + تحصيل − سداد.",
+    "خطأ: ٧٦ جمع السداد بدل طرحه.",
+    "خطأ: ١٦٦ جمع كل الأيام.",
+    "خطأ: ٤ فرق التحصيل والسداد."
+   ],
+   "exam": true
+  },
+  {
+   "q": "التزامات ٦٠٠٬٠٠٠ وحقوق ملكية ٤٠٠٬٠٠٠. ما نسبة الدين إلى الحقوق؟",
+   "opts": [
+    "١٫٥",
+    "٠٫٦٧",
+    "٢٫٥",
+    "٦٠٪"
+   ],
+   "a": 0,
+   "why": "٦٠٠٬٠٠٠ ÷ ٤٠٠٬٠٠٠ = ١٫٥ ريال دين لكل ريال حقوق.",
+   "whyopt": [
+    "صحيح: الدين ÷ الحقوق.",
+    "خطأ: ٠٫٦٧ مقلوب النسبة.",
+    "خطأ: ٢٫٥ لا تنتج عن الحساب.",
+    "خطأ: ٦٠٪ نسبة الدين للأصول لا للحقوق."
+   ],
+   "exam": true
+  },
+  {
+   "q": "هامش صافي ٦٪ ودوران أصول ١٫٥ ومضاعف حقوق الملكية ١٫٨. ما العائد على الحقوق بدوبونت؟",
+   "opts": [
+    "١٦٫٢٪",
+    "٩٪",
+    "١٢٪",
+    "٢٠٪"
+   ],
+   "a": 0,
+   "why": "٠٫٠٦ × ١٫٥ × ١٫٨ = ٠٫١٦٢ أي ١٦٫٢٪.",
+   "whyopt": [
+    "صحيح: حاصل ضرب المكونات الثلاثة.",
+    "خطأ: ٩٪ أهمل مضاعف الحقوق.",
+    "خطأ: ١٢٪ لا ينتج عن الحساب.",
+    "خطأ: ٢٠٪ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "ربح قبل الفوائد والضريبة ٢٤٠٬٠٠٠ والفوائد ٦٠٬٠٠٠. ما تغطية الفوائد؟",
+   "opts": [
+    "٤ مرات",
+    "٣ مرات",
+    "٥ مرات",
+    "٠٫٢٥ مرة"
+   ],
+   "a": 0,
+   "why": "٢٤٠٬٠٠٠ ÷ ٦٠٬٠٠٠ = ٤ مرات.",
+   "whyopt": [
+    "صحيح: الربح التشغيلي ÷ الفوائد.",
+    "خطأ: ٣ مرات لا تنتج عن الحساب.",
+    "خطأ: ٥ مرات لا تنتج عن الحساب.",
+    "خطأ: ٠٫٢٥ مقلوب النسبة."
+   ]
+  },
+  {
+   "q": "صافي الدخل ٤٨٠٬٠٠٠ وعدد الأسهم ١٢٠٬٠٠٠. ما ربحية السهم؟",
+   "opts": [
+    "٤",
+    "٤٠",
+    "٠٫٢٥",
+    "١٢"
+   ],
+   "a": 0,
+   "why": "٤٨٠٬٠٠٠ ÷ ١٢٠٬٠٠٠ = ٤ للسهم.",
+   "whyopt": [
+    "صحيح: الدخل ÷ عدد الأسهم.",
+    "خطأ: ٤٠ خطأ في الفاصلة.",
+    "خطأ: ٠٫٢٥ مقلوب النسبة.",
+    "خطأ: ١٢ عدد الأسهم بالمئات."
+   ],
+   "exam": true
+  },
+  {
+   "q": "شركة نسبتها المتداولة ٢٫٤ تسدد دائنًا نقدًا. ما أثر ذلك على النسبة المتداولة؟",
+   "opts": [
+    "ترتفع لأن نقص البسط والمقام بنفس المبلغ يرفع النسبة إذا كانت أكبر من ١",
+    "تنخفض",
+    "لا تتغير",
+    "تصبح صفرًا"
+   ],
+   "a": 0,
+   "why": "مع نسبة أكبر من ١، خصم مبلغ متساوٍ من البسط والمقام يرفع النسبة.",
+   "whyopt": [
+    "صحيح: أثر حسابي معروف.",
+    "خطأ: الانخفاض يحدث إذا كانت النسبة أقل من ١.",
+    "خطأ: التغير يحدث.",
+    "خطأ: لا تصبح صفرًا."
+   ]
+  },
+  {
+   "q": "أي نسبة تقيس هيكل التمويل ومخاطر الرفع المالي؟",
+   "opts": [
+    "نسبة الدين إلى حقوق الملكية",
+    "النسبة السريعة",
+    "أيام التحصيل",
+    "هامش الربح الإجمالي"
+   ],
+   "a": 0,
+   "why": "نسبة الدين إلى الحقوق تقيس الاعتماد على التمويل الخارجي وحجم الرفع.",
+   "whyopt": [
+    "صحيح: هيكل التمويل.",
+    "خطأ: السريعة للسيولة.",
+    "خطأ: التحصيل للكفاءة التشغيلية.",
+    "خطأ: الهامش للربحية."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Current assets are 480,000 and current liabilities 200,000. What is the current ratio?",
+   "opts": [
+    "2.4",
+    "0.42",
+    "1.4",
+    "4.8"
+   ],
+   "a": 0,
+   "why": "480,000 / 200,000 = 2.4, meaning 2.4 of current assets per unit of current liabilities.",
+   "whyopt": [
+    "Correct: current assets over current liabilities.",
+    "Wrong: 0.42 is the inverse ratio.",
+    "Wrong: 1.4 does not come from the calculation.",
+    "Wrong: 4.8 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Current assets are 480,000 including inventory of 220,000, and current liabilities are 200,000. What is the quick ratio?",
+   "opts": [
+    "1.3",
+    "2.4",
+    "1.1",
+    "0.77"
+   ],
+   "a": 0,
+   "why": "(480,000 - 220,000) / 200,000 = 260,000 / 200,000 = 1.3.",
+   "whyopt": [
+    "Correct: excluding inventory.",
+    "Wrong: 2.4 is the current ratio.",
+    "Wrong: 1.1 does not come from the calculation.",
+    "Wrong: 0.77 is the inverse ratio."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Inventory is 200,000 and cost of sales 900,000. How many days of inventory is that?",
+   "opts": [
+    "81 days",
+    "65 days",
+    "120 days",
+    "45 days"
+   ],
+   "a": 0,
+   "why": "200,000 / 900,000 x 365 is about 81 days.",
+   "whyopt": [
+    "Correct: inventory over cost times 365.",
+    "Wrong: 65 days does not come from the calculation.",
+    "Wrong: 120 days does not come from the calculation.",
+    "Wrong: 45 days is half the value."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Inventory days are 81, receivable days 45 and payable days 40. What is the cash conversion cycle?",
+   "opts": [
+    "86 days",
+    "76 days",
+    "166 days",
+    "4 days"
+   ],
+   "a": 0,
+   "why": "81 + 45 - 40 = 86 days.",
+   "whyopt": [
+    "Correct: inventory plus collection less payment.",
+    "Wrong: 76 adds payables instead of subtracting.",
+    "Wrong: 166 adds all three.",
+    "Wrong: 4 is the gap between collection and payment."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Liabilities are 600,000 and equity 400,000. What is the debt-to-equity ratio?",
+   "opts": [
+    "1.5",
+    "0.67",
+    "2.5",
+    "60%"
+   ],
+   "a": 0,
+   "why": "600,000 / 400,000 = 1.5 of debt per unit of equity.",
+   "whyopt": [
+    "Correct: debt over equity.",
+    "Wrong: 0.67 is the inverse ratio.",
+    "Wrong: 2.5 does not come from the calculation.",
+    "Wrong: 60% is debt to assets, not to equity."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Net margin is 6%, asset turnover 1.5 and the equity multiplier 1.8. What is ROE under DuPont?",
+   "opts": [
+    "16.2%",
+    "9%",
+    "12%",
+    "20%"
+   ],
+   "a": 0,
+   "why": "0.06 x 1.5 x 1.8 = 0.162, or 16.2%.",
+   "whyopt": [
+    "Correct: the product of the three components.",
+    "Wrong: 9% omits the equity multiplier.",
+    "Wrong: 12% does not come from the calculation.",
+    "Wrong: 20% does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "EBIT is 240,000 and interest 60,000. What is interest coverage?",
+   "opts": [
+    "4 times",
+    "3 times",
+    "5 times",
+    "0.25 times"
+   ],
+   "a": 0,
+   "why": "240,000 / 60,000 = 4 times.",
+   "whyopt": [
+    "Correct: operating profit over interest.",
+    "Wrong: 3 times does not come from the calculation.",
+    "Wrong: 5 times does not come from the calculation.",
+    "Wrong: 0.25 is the inverse ratio."
+   ]
+  },
+  {
+   "q": "Net income is 480,000 on 120,000 shares. What is EPS?",
+   "opts": [
+    "4",
+    "40",
+    "0.25",
+    "12"
+   ],
+   "a": 0,
+   "why": "480,000 / 120,000 = 4 per share.",
+   "whyopt": [
+    "Correct: income over share count.",
+    "Wrong: 40 is a decimal slip.",
+    "Wrong: 0.25 is the inverse ratio.",
+    "Wrong: 12 is the share count in thousands."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A company with a current ratio of 2.4 pays a supplier in cash. What happens to the current ratio?",
+   "opts": [
+    "It rises, because cutting numerator and denominator by the same amount raises a ratio above 1",
+    "It falls",
+    "It is unchanged",
+    "It becomes zero"
+   ],
+   "a": 0,
+   "why": "With a ratio above 1, subtracting an equal amount from numerator and denominator raises the ratio.",
+   "whyopt": [
+    "Correct: a known arithmetic effect.",
+    "Wrong: it falls only when the ratio is below 1.",
+    "Wrong: it does change.",
+    "Wrong: it does not become zero."
+   ]
+  },
+  {
+   "q": "Which ratio measures financing structure and financial leverage risk?",
+   "opts": [
+    "Debt to equity",
+    "Quick ratio",
+    "Days sales outstanding",
+    "Gross profit margin"
+   ],
+   "a": 0,
+   "why": "Debt to equity measures reliance on external financing and the size of leverage.",
+   "whyopt": [
+    "Correct: financing structure.",
+    "Wrong: the quick ratio is liquidity.",
+    "Wrong: collection days measure operating efficiency.",
+    "Wrong: the margin measures profitability."
+   ]
+  }
+ ]
+}
