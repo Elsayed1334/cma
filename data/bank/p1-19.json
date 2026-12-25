@@ -1,0 +1,686 @@
+{
+ "ar": [
+  {
+   "q": "ما الذي يجعل نظام تخطيط موارد المؤسسة مختلفًا جوهريًا عن الأنظمة المنفصلة؟",
+   "opts": [
+    "قاعدة بيانات واحدة مشتركة تُحدَّث مرة واحدة وتظهر لكل الوحدات",
+    "واجهة أجمل",
+    "عدد أكبر من التقارير",
+    "استخدامه للحاسب فقط"
+   ],
+   "a": 0,
+   "why": "التكامل يعني إدخال الحدث مرة واحدة في قاعدة مشتركة، فلا تتكرر البيانات ولا تختلف الأرصدة بين الأنظمة.",
+   "whyopt": [
+    "صحيح: قاعدة واحدة وتحديث واحد.",
+    "خطأ: الواجهة ليست الفرق الجوهري.",
+    "خطأ: كثرة التقارير نتيجة لا سبب.",
+    "خطأ: كل الأنظمة على الحاسب."
+   ]
+  },
+  {
+   "q": "استثمار أولي ٢٬٢٠٠٬٠٠٠ وصافي فائدة سنوي ٨٤٠٬٠٠٠. ما فترة الاسترداد؟",
+   "opts": [
+    "٢٫٦٢ سنة",
+    "٣٫٥ سنة",
+    "١٫٥ سنة",
+    "٢٬٢٠٠٬٠٠٠ سنة"
+   ],
+   "a": 0,
+   "why": "٢٬٢٠٠٬٠٠٠ ÷ ٨٤٠٬٠٠٠ = ٢٫٦٢ سنة.",
+   "whyopt": [
+    "صحيح: الاستثمار ÷ الوفر السنوي.",
+    "خطأ: ٣٫٥ لا تنتج عن القسمة.",
+    "خطأ: ١٫٥ لا تنتج عن القسمة.",
+    "خطأ: الرقم هو الاستثمار نفسه."
+   ]
+  },
+  {
+   "q": "ما أخطر مرحلة في تنفيذ نظام جديد؟",
+   "opts": [
+    "ترحيل البيانات واختبار التوازن قبل التشغيل الفعلي",
+    "اختيار اسم النظام",
+    "تدريب المستخدمين",
+    "شراء الأجهزة"
+   ],
+   "a": 0,
+   "why": "الترحيل ينقل الأرصدة والبيانات المفتوحة، وخطأ فيه يفسد كل ما بعده ويصعب اكتشافه لاحقًا.",
+   "whyopt": [
+    "صحيح: ترحيل واختبار التوازن.",
+    "خطأ: التسمية شكلية.",
+    "خطأ: التدريب مهم لكنه لا يفسد الأرصدة.",
+    "خطأ: الأجهزة قابلة للاستبدال."
+   ]
+  },
+  {
+   "q": "لماذا يُقلل التخصيص المفرط من قيمة النظام؟",
+   "opts": [
+    "لأنه يرفع التكلفة ويعقّد الترقيات ويكسر أفضل الممارسات المدمجة",
+    "لأنه يبطئ الإنترنت",
+    "لأنه يقلل عدد المستخدمين",
+    "لأنه يلغي التقارير"
+   ],
+   "a": 0,
+   "why": "كل تخصيص يصبح عبئًا في كل ترقية، ويُفقد النظام ميزة العمليات القياسية المختبرة.",
+   "whyopt": [
+    "صحيح: تكلفة وترقيات وأفضل ممارسات.",
+    "خطأ: لا علاقة بالإنترنت.",
+    "خطأ: لا يقلل المستخدمين.",
+    "خطأ: لا يلغي التقارير."
+   ]
+  },
+  {
+   "q": "كيف تُختبر سلامة فصل المهام في نظام متكامل؟",
+   "opts": [
+    "بمصفوفة تعارض الأدوار وتحليل صلاحيات المستخدم الفعلية",
+    "بعدد المستخدمين",
+    "بعدد وحدات النظام",
+    "بسرعة الاستجابة"
+   ],
+   "a": 0,
+   "why": "في نظام واحد قد يحمل مستخدم أدوارًا متعارضة، فتُختبر المصفوفة مقابل الصلاحيات الممنوحة فعليًا.",
+   "whyopt": [
+    "صحيح: مصلوفة الأدوار مقابل الصلاحيات الفعلية.",
+    "خطأ: العدد لا يكشف التعارض.",
+    "خطأ: عدد الوحدات لا علاقة له.",
+    "خطأ: السرعة ليست رقابة."
+   ]
+  },
+  {
+   "q": "ما أول خطوة قبل اختيار نظام جديد؟",
+   "opts": [
+    "تحليل الاحتياجات وإعادة تصميم العمليات ثم تحديد المتطلبات",
+    "مقارنة الأسعار",
+    "التفاوض مع المورد",
+    "تحديد موعد التشغيل"
+   ],
+   "a": 0,
+   "why": "المتطلبات تنبع من العمليات والاحتياجات؛ اختيار نظام قبلها يوقعك في تخصيص مكلف أو نظام لا يناسب العمل.",
+   "whyopt": [
+    "صحيح: احتياجات وعمليات ثم متطلبات.",
+    "خطأ: السعر قبل المتطلبات مضلل.",
+    "خطأ: التفاوض يأتي بعد المتطلبات.",
+    "خطأ: الموعد يحدد بعد النطاق."
+   ]
+  },
+  {
+   "q": "رصيد الدفتر القديم ٤٬٥٠٠٬٠٠٠ والملف المُرحّل ٤٬٤٨٠٬٠٠٠. ما القرار الصحيح؟",
+   "opts": [
+    "إيقاف التشغيل ومراجعة الفرق ٢٠٬٠٠٠ ومطابقته قبل الاعتماد",
+    "تعديل الدفتر القديم ليطابق الملف",
+    "تجاهل الفرق لأنه صغير",
+    "تعديل الملف يدويًا بلا تحليل"
+   ],
+   "a": 0,
+   "why": "الفرق في الترحيل مؤشر خطأ نظامي، ويجب تحليله وتصحيح سببه ثم إعادة الترحيل، لا تسويته قسرًا.",
+   "whyopt": [
+    "صحيح: تحليل السبب قبل الاعتماد.",
+    "خطأ: تعديل الأصل لإخفاء الفرق يفقد الدليل.",
+    "خطأ: الفرق الصغير قد يكون خطأ منهجيًا متكررًا.",
+    "خطأ: التعديل اليدوي بلا تحليل يكرر الخطأ."
+   ]
+  },
+  {
+   "q": "ما ميزة السحابة الرئيسية مقابل نظام داخل المنشأة؟",
+   "opts": [
+    "تحويل التكلفة من رأسمالية كبيرة إلى اشتراك تشغيلي مع صيانة على المزود",
+    "إلغاء الحاجة للرقابة",
+    "ضمان عدم الانقطاع",
+    "إلغاء التدريب"
+   ],
+   "a": 0,
+   "why": "السحابة تنقل عبء البنية والصيانة للمزود وتحول النفقة إلى اشتراك، مع مخاطر جديدة تخص الاعتماد على المزود.",
+   "whyopt": [
+    "صحيح: نفقة تشغيلية وصيانة على المزود.",
+    "خطأ: الرقابة تبقى مسؤوليتك.",
+    "خطأ: لا ضمان ضد الانقطاع.",
+    "خطأ: التدريب ضروري."
+   ]
+  },
+  {
+   "q": "أي بند لا يُعد من مكونات نظام المعلومات المحاسبي؟",
+   "opts": [
+    "القيمة السوقية لسهم المنشأة",
+    "الأفراد والإجراءات",
+    "البيانات والبرمجيات",
+    "البنية التقنية والشبكات"
+   ],
+   "a": 0,
+   "why": "مكونات النظام: أفراد، إجراءات، بيانات، برمجيات، بنية تقنية. سعر السهم نتيجة سوقية لا مكون نظام.",
+   "whyopt": [
+    "صحيح: ليس مكونًا للنظام.",
+    "خطأ: الأفراد والإجراءات مكونان.",
+    "خطأ: البيانات والبرمجيات مكونان.",
+    "خطأ: البنية التقنية مكون."
+   ]
+  },
+  {
+   "q": "ما الترتيب المنطقي لدورة الإيراد؟",
+   "opts": [
+    "إدخال الطلب ثم اعتماد الائتمان ثم الشحن ثم الفاتورة ثم التحصيل",
+    "الفاتورة ثم الطلب ثم التحصيل ثم الشحن",
+    "التحصيل ثم الطلب ثم الفاتورة",
+    "الشحن ثم الطلب ثم اعتماد الائتمان"
+   ],
+   "a": 0,
+   "why": "الدورة تبدأ بالطلب وتنتهي بالتحصيل، واعتماد الائتمان قبل الشحن يمنع البيع لمتعثر.",
+   "whyopt": [
+    "صحيح: طلب، ائتمان، شحن، فاتورة، تحصيل.",
+    "خطأ: الفاتورة لا تسبق الطلب.",
+    "خطأ: التحصيل في النهاية.",
+    "خطأ: الشحن لا يسبق الطلب."
+   ]
+  },
+  {
+   "q": "أي ضابط يمنع الدفع المزدوج للمورد في نظام متكامل؟",
+   "opts": [
+    "المطابقة الثلاثية بين أمر الشراء وإشعار الاستلام والفاتورة",
+    "مراجعة كشف المورد سنويًا",
+    "تغيير كلمة المرور",
+    "نسخة احتياطية يومية"
+   ],
+   "a": 0,
+   "why": "المطابقة الثلاثية تمنع صرف فاتورة بلا استلام أو بما يزيد عن أمر الشراء، وتكشف التكرار.",
+   "whyopt": [
+    "صحيح: أمر شراء واستلام وفاتورة.",
+    "خطأ: المراجعة السنوية متأخرة.",
+    "خطأ: كلمة المرور لا تمنع التكرار.",
+    "خطأ: النسخ الاحتياطي لا علاقة له."
+   ]
+  },
+  {
+   "q": "ما فائدة التبادل الإلكتروني للبيانات (EDI)؟",
+   "opts": [
+    "تبادل مستندات منظمة بين الأنظمة يقلل الإدخال اليدوي وأخطاءه",
+    "زيادة عدد الموظفين",
+    "استبدال المحاسبة",
+    "إلغاء الحاجة للفاتورة"
+   ],
+   "a": 0,
+   "why": "EDI ينقل المستند بصيغة معيارية بين الأنظمة مباشرة، فيقل الإدخال اليدوي والوقت والأخطاء.",
+   "whyopt": [
+    "صحيح: نقل منظم بلا إدخال يدوي.",
+    "خطأ: الهدف تقليل العمل اليدوي.",
+    "خطأ: لا يستبدل المحاسبة.",
+    "خطأ: الفاتورة تبقى وثيقة."
+   ]
+  },
+  {
+   "q": "ما الغرض من لغة XBRL في التقارير المالية؟",
+   "opts": [
+    "وسم بنود القوائم بعلامات معيارية لتقرأها الأنظمة آليًا وتقارنها",
+    "تشفير القوائم",
+    "تصميم القوائم",
+    "حساب الضريبة"
+   ],
+   "a": 0,
+   "why": "XBRL تعطي كل بند وسمًا معياريًا، فتتمكن الجهات من القراءة الآلية والمقارنة بلا إعادة إدخال.",
+   "whyopt": [
+    "صحيح: وسم معياري للقراءة الآلية.",
+    "خطأ: ليست أداة تشفير.",
+    "خطأ: التصميم يخص العرض لا الوسم.",
+    "خطأ: لا تحسب الضريبة."
+   ]
+  },
+  {
+   "q": "ما الفرق بين البيانات الرئيسية وبيانات المعاملات؟",
+   "opts": [
+    "الرئيسية تصف الكيانات (عميل، مورد، صنف) وتُشارك، والمعاملات أحداث متغيرة",
+    "الرئيسية متغيرة والمعاملات ثابتة",
+    "لا فرق بينهما",
+    "المعاملات تخص الموظفين فقط"
+   ],
+   "a": 0,
+   "why": "البيانات الرئيسية مرجعية مشتركة نادرة التغيير، والمعاملات أحداث يومية تشير إليها.",
+   "whyopt": [
+    "صحيح: مرجعية مشتركة مقابل أحداث متغيرة.",
+    "خطأ: الوصف معكوس.",
+    "خطأ: الفرق جوهري.",
+    "خطأ: المعاملات تشمل كل الأنشطة."
+   ]
+  },
+  {
+   "q": "لماذا يُعد التنفيذ التدريجي أقل خطرًا من التنفيذ الشامل دفعة واحدة؟",
+   "opts": [
+    "لأنه يختبر الوحدات على مراحل ويتيح تصحيح الأخطاء قبل تعميمها",
+    "لأنه أرخص دائمًا",
+    "لأنه يلغي الحاجة للتدريب",
+    "لأنه يلغي الترحيل"
+   ],
+   "a": 0,
+   "why": "التدريج يحد من نطاق الفشل ويسمح بالتعلم بين المراحل، أما الشامل فيضع كل الأنشطة تحت الخطر في يوم واحد.",
+   "whyopt": [
+    "صحيح: نطاق فشل أصغر وتعلم بين المراحل.",
+    "خطأ: قد يكون أغلى إجمالًا.",
+    "خطأ: التدريب مطلوب في الحالتين.",
+    "خطأ: الترحيل مطلوب في الحالتين."
+   ]
+  },
+  {
+   "q": "لماذا يصعب تحقيق فصل المهام في نظام متكامل؟",
+   "opts": [
+    "لأن نظامًا واحدًا يمنح أدوارًا واسعة قد تجمع مهامًا متعارضة، فتُعالج بتصميم الأدوار والمراقبة",
+    "لأن النظام يلغي الصلاحيات",
+    "لأن كل المستخدمين مديرون",
+    "لأن الفصل غير مطلوب"
+   ],
+   "a": 0,
+   "why": "التكامل يجمع الوظائف في نظام واحد، فينشأ تعارض الأدوار بسهولة ويُدار بتصميم الأدوار ومراجعتها.",
+   "whyopt": [
+    "صحيح: أدوار واسعة تُدار بالتصميم والمراقبة.",
+    "خطأ: الصلاحيات موجودة.",
+    "خطأ: ليس كل المستخدمين مديرين.",
+    "خطأ: الفصل مطلوب دائمًا."
+   ]
+  },
+  {
+   "q": "ما خطر تنفيذ نظام جديد قبل إعادة تصميم العمليات؟",
+   "opts": [
+    "أتمتة هدر قائم بدل إصلاحه",
+    "زيادة عدد التقارير",
+    "ارتفاع سعر الأجهزة",
+    "نقص التدريب"
+   ],
+   "a": 0,
+   "why": "النظام يعيد إنتاج العملية كما هي؛ فإن كانت العملية معيبة صار الهدر أسرع وأكبر.",
+   "whyopt": [
+    "صحيح: الأتمتة تضاعف الهدر القائم.",
+    "خطأ: التقارير ليست الخطر.",
+    "خطأ: الأجهزة ليست المسألة.",
+    "خطأ: التدريب مسألة أخرى."
+   ]
+  },
+  {
+   "q": "١٢٠٬٠٠٠ سجل ونسبة الخطأ ٣٪. كم سجلًا يحتاج تصحيحًا قبل الترحيل؟",
+   "opts": [
+    "٣٬٦٠٠ سجل",
+    "٣٦٬٠٠٠ سجل",
+    "٣٦٠ سجل",
+    "١٢٬٠٠٠ سجل"
+   ],
+   "a": 0,
+   "why": "١٢٠٬٠٠٠ × ٣٪ = ٣٬٦٠٠ سجل.",
+   "whyopt": [
+    "صحيح: النسبة من إجمالي السجلات.",
+    "خطأ: ٣٦٬٠٠٠ نسبة ٣٠٪.",
+    "خطأ: ٣٦٠ نسبة ٠٫٣٪.",
+    "خطأ: ١٢٬٠٠٠ نسبة ١٠٪."
+   ]
+  },
+  {
+   "q": "لماذا تسبب الأنظمة المنفصلة المترابطة بواجهات مشاكل مطابقة؟",
+   "opts": [
+    "لأن البيانات تُدخل أكثر من مرة وقد يختلف التوقيت بين الأنظمة",
+    "لأنها لا تحتوي تقارير",
+    "لأنها أسرع من المتكاملة",
+    "لأنها لا تُدقق"
+   ],
+   "a": 0,
+   "why": "الإدخال المكرر وفروق التوقيت تخلق فروقًا تحتاج مطابقة دورية بين الأنظمة.",
+   "whyopt": [
+    "صحيح: تكرار إدخال وفروق توقيت.",
+    "خطأ: التقارير موجودة.",
+    "خطأ: السرعة ليست المشكلة.",
+    "خطأ: التدقيق ممكن لكن المطابقة تبقى."
+   ]
+  },
+  {
+   "q": "ما وظيفة سجل التتبع (Audit trail) في نظام متكامل؟",
+   "opts": [
+    "تسجيل من أجرى المعاملة وماذا ومتى وبأي قيمة، ولا يمكن تعطيله",
+    "تسريع المعالجة",
+    "تقليل حجم البيانات",
+    "استبدال المراجعة"
+   ],
+   "a": 0,
+   "why": "سجل التتبع يوثق المعاملات والتغييرات بهوية المستخدم والوقت، وهو أساس المساءلة والمراجعة.",
+   "whyopt": [
+    "صحيح: توثيق الفاعل والوقت والقيمة.",
+    "خطأ: لا يسرّع المعالجة.",
+    "خطأ: يزيد حجم البيانات.",
+    "خطأ: لا يستبدل المراجعة."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "What makes an ERP system fundamentally different from separate systems?",
+   "opts": [
+    "One shared database updated once and visible to every module",
+    "A better interface",
+    "More reports",
+    "It runs on a computer"
+   ],
+   "a": 0,
+   "why": "Integration means an event is entered once in a shared database, so data is not duplicated and balances cannot disagree between systems.",
+   "whyopt": [
+    "Correct: one database, one update.",
+    "Wrong: the interface is not the core difference.",
+    "Wrong: many reports are an effect, not the cause.",
+    "Wrong: every system runs on a computer."
+   ]
+  },
+  {
+   "q": "Initial investment is 2,200,000 and annual net benefit 840,000. What is the payback period?",
+   "opts": [
+    "2.62 years",
+    "3.5 years",
+    "1.5 years",
+    "2,200,000 years"
+   ],
+   "a": 0,
+   "why": "2,200,000 / 840,000 = 2.62 years.",
+   "whyopt": [
+    "Correct: investment divided by annual saving.",
+    "Wrong: 3.5 does not come from the division.",
+    "Wrong: 1.5 does not come from the division.",
+    "Wrong: that is the investment itself."
+   ]
+  },
+  {
+   "q": "What is the most dangerous stage of a new system implementation?",
+   "opts": [
+    "Data migration and the balance test before go-live",
+    "Choosing the system name",
+    "User training",
+    "Buying hardware"
+   ],
+   "a": 0,
+   "why": "Migration carries balances and open items, and an error there corrupts everything downstream and is hard to find later.",
+   "whyopt": [
+    "Correct: migration and the balance test.",
+    "Wrong: naming is cosmetic.",
+    "Wrong: training matters but does not corrupt balances.",
+    "Wrong: hardware can be replaced."
+   ]
+  },
+  {
+   "q": "Why does excessive customisation reduce the value of a system?",
+   "opts": [
+    "Because it raises cost, complicates upgrades and breaks the built-in best practice",
+    "Because it slows the internet",
+    "Because it reduces user count",
+    "Because it removes reports"
+   ],
+   "a": 0,
+   "why": "Every customisation becomes a burden at each upgrade and the system loses the tested standard process.",
+   "whyopt": [
+    "Correct: cost, upgrades and best practice.",
+    "Wrong: nothing to do with the internet.",
+    "Wrong: it does not reduce users.",
+    "Wrong: it does not remove reports."
+   ]
+  },
+  {
+   "q": "How do you test segregation of duties in an integrated system?",
+   "opts": [
+    "With a role conflict matrix checked against actual user access",
+    "By counting users",
+    "By counting modules",
+    "By response speed"
+   ],
+   "a": 0,
+   "why": "In one system a user may hold conflicting roles, so the matrix is tested against the access actually granted.",
+   "whyopt": [
+    "Correct: role matrix against actual access.",
+    "Wrong: a count does not reveal conflict.",
+    "Wrong: module count is irrelevant.",
+    "Wrong: speed is not a control."
+   ]
+  },
+  {
+   "q": "What is the first step before choosing a new system?",
+   "opts": [
+    "Analyse needs and redesign processes, then define requirements",
+    "Compare prices",
+    "Negotiate with the vendor",
+    "Fix a go-live date"
+   ],
+   "a": 0,
+   "why": "Requirements come from processes and needs; choosing before that leads to costly customisation or a system that does not fit.",
+   "whyopt": [
+    "Correct: needs and processes, then requirements.",
+    "Wrong: price before requirements misleads.",
+    "Wrong: negotiation follows requirements.",
+    "Wrong: the date is set after scope."
+   ]
+  },
+  {
+   "q": "The old ledger balance is 4,500,000 and the migrated file shows 4,480,000. What is the right decision?",
+   "opts": [
+    "Stop go-live, investigate the 20,000 difference and reconcile it before approval",
+    "Adjust the old ledger to match the file",
+    "Ignore the difference as small",
+    "Adjust the file by hand without analysis"
+   ],
+   "a": 0,
+   "why": "A migration difference signals a systematic error; the cause must be analysed and the migration rerun, not forced to balance.",
+   "whyopt": [
+    "Correct: analyse the cause before approval.",
+    "Wrong: changing the source to hide the gap destroys the evidence.",
+    "Wrong: a small gap can be a repeated systematic error.",
+    "Wrong: a blind manual adjustment repeats the error."
+   ]
+  },
+  {
+   "q": "What is the main advantage of cloud over an on-premise system?",
+   "opts": [
+    "It shifts cost from large capital outlay to an operating subscription with maintenance on the provider",
+    "It removes the need for controls",
+    "It guarantees no downtime",
+    "It removes the need for training"
+   ],
+   "a": 0,
+   "why": "The cloud moves infrastructure and maintenance to the provider and turns the spend into a subscription, with new provider-dependency risks.",
+   "whyopt": [
+    "Correct: operating cost with provider maintenance.",
+    "Wrong: controls remain your responsibility.",
+    "Wrong: there is no guarantee against downtime.",
+    "Wrong: training is still needed."
+   ]
+  },
+  {
+   "q": "Which item is not a component of an accounting information system?",
+   "opts": [
+    "The market price of the company share",
+    "People and procedures",
+    "Data and software",
+    "Technology infrastructure and networks"
+   ],
+   "a": 0,
+   "why": "The components are people, procedures, data, software and infrastructure. A share price is a market outcome, not a system component.",
+   "whyopt": [
+    "Correct: not a system component.",
+    "Wrong: people and procedures are components.",
+    "Wrong: data and software are components.",
+    "Wrong: infrastructure is a component."
+   ]
+  },
+  {
+   "q": "What is the logical order of the revenue cycle?",
+   "opts": [
+    "Order entry, credit approval, shipping, billing, cash collection",
+    "Billing, order, collection, shipping",
+    "Collection, order, billing",
+    "Shipping, order, credit approval"
+   ],
+   "a": 0,
+   "why": "The cycle runs from order to collection, and credit approval before shipping prevents selling to a bad payer.",
+   "whyopt": [
+    "Correct: order, credit, ship, bill, collect.",
+    "Wrong: billing does not precede the order.",
+    "Wrong: collection comes last.",
+    "Wrong: shipping does not precede the order."
+   ]
+  },
+  {
+   "q": "Which control prevents duplicate payment to a supplier in an integrated system?",
+   "opts": [
+    "Three-way match of purchase order, goods receipt and invoice",
+    "An annual supplier statement review",
+    "Changing passwords",
+    "A daily backup"
+   ],
+   "a": 0,
+   "why": "The three-way match blocks an invoice with no receipt or above the order, and it exposes duplicates.",
+   "whyopt": [
+    "Correct: order, receipt and invoice.",
+    "Wrong: an annual review is too late.",
+    "Wrong: passwords do not stop duplication.",
+    "Wrong: a backup is unrelated."
+   ]
+  },
+  {
+   "q": "What is the benefit of electronic data interchange (EDI)?",
+   "opts": [
+    "Structured document exchange between systems that cuts manual entry and its errors",
+    "More employees",
+    "Replacing accounting",
+    "Removing the invoice"
+   ],
+   "a": 0,
+   "why": "EDI moves documents in a standard format directly between systems, cutting manual entry, time and errors.",
+   "whyopt": [
+    "Correct: structured transfer with no manual entry.",
+    "Wrong: the aim is less manual work.",
+    "Wrong: it does not replace accounting.",
+    "Wrong: the invoice remains a document."
+   ]
+  },
+  {
+   "q": "What is the purpose of XBRL in financial reporting?",
+   "opts": [
+    "Tagging statement items with standard tags so systems can read and compare them automatically",
+    "Encrypting the statements",
+    "Designing the statements",
+    "Computing tax"
+   ],
+   "a": 0,
+   "why": "XBRL gives every item a standard tag, letting regulators read and compare without re-entry.",
+   "whyopt": [
+    "Correct: standard tagging for machine reading.",
+    "Wrong: it is not an encryption tool.",
+    "Wrong: design is presentation, not tagging.",
+    "Wrong: it does not compute tax."
+   ]
+  },
+  {
+   "q": "What is the difference between master data and transaction data?",
+   "opts": [
+    "Master data describes entities (customer, supplier, item) and is shared; transactions are changing events",
+    "Master data changes and transactions are fixed",
+    "There is no difference",
+    "Transactions concern employees only"
+   ],
+   "a": 0,
+   "why": "Master data is a shared, rarely changing reference, while transactions are daily events that point to it.",
+   "whyopt": [
+    "Correct: shared reference versus changing events.",
+    "Wrong: the description is reversed.",
+    "Wrong: the difference is material.",
+    "Wrong: transactions cover all activity."
+   ]
+  },
+  {
+   "q": "Why is phased implementation less risky than a single big-bang go-live?",
+   "opts": [
+    "It tests modules in stages and allows errors to be fixed before they spread",
+    "It is always cheaper",
+    "It removes the need for training",
+    "It removes migration"
+   ],
+   "a": 0,
+   "why": "Phasing limits the scope of failure and allows learning between stages, while big bang puts every activity at risk on one day.",
+   "whyopt": [
+    "Correct: smaller failure scope and learning between stages.",
+    "Wrong: it can cost more overall.",
+    "Wrong: training is needed either way.",
+    "Wrong: migration is needed either way."
+   ]
+  },
+  {
+   "q": "Why is segregation of duties harder in an integrated system?",
+   "opts": [
+    "One system grants broad roles that can combine conflicting duties, so it is managed by role design and monitoring",
+    "The system removes permissions",
+    "Every user is an administrator",
+    "Segregation is not needed"
+   ],
+   "a": 0,
+   "why": "Integration puts functions in one system, so role conflicts arise easily and are managed through role design and review.",
+   "whyopt": [
+    "Correct: broad roles managed by design and monitoring.",
+    "Wrong: permissions exist.",
+    "Wrong: not every user is an administrator.",
+    "Wrong: segregation is always needed."
+   ]
+  },
+  {
+   "q": "What is the risk of implementing a new system before redesigning processes?",
+   "opts": [
+    "Automating existing waste instead of fixing it",
+    "More reports",
+    "Higher hardware prices",
+    "Less training"
+   ],
+   "a": 0,
+   "why": "A system reproduces the process as it is, so a flawed process becomes faster and more wasteful.",
+   "whyopt": [
+    "Correct: automation multiplies existing waste.",
+    "Wrong: reports are not the risk.",
+    "Wrong: hardware is not the issue.",
+    "Wrong: training is a separate matter."
+   ]
+  },
+  {
+   "q": "There are 120,000 records and the error rate is 3%. How many records need correction before migration?",
+   "opts": [
+    "3,600 records",
+    "36,000 records",
+    "360 records",
+    "12,000 records"
+   ],
+   "a": 0,
+   "why": "120,000 x 3% = 3,600 records.",
+   "whyopt": [
+    "Correct: the rate applied to all records.",
+    "Wrong: 36,000 is 30%.",
+    "Wrong: 360 is 0.3%.",
+    "Wrong: 12,000 is 10%."
+   ]
+  },
+  {
+   "q": "Why do separate interfaced systems cause reconciliation problems?",
+   "opts": [
+    "Because data is entered more than once and timing can differ between systems",
+    "Because they have no reports",
+    "Because they are faster than integrated systems",
+    "Because they are never audited"
+   ],
+   "a": 0,
+   "why": "Duplicate entry and timing differences create differences that need periodic reconciliation between systems.",
+   "whyopt": [
+    "Correct: duplicate entry and timing differences.",
+    "Wrong: reports exist.",
+    "Wrong: speed is not the problem.",
+    "Wrong: audit is possible but reconciliation remains."
+   ]
+  },
+  {
+   "q": "What does an audit trail do in an integrated system?",
+   "opts": [
+    "Records who made the transaction, what, when and for how much, and cannot be switched off",
+    "Speeds up processing",
+    "Reduces data volume",
+    "Replaces audit"
+   ],
+   "a": 0,
+   "why": "The audit trail documents transactions and changes with user identity and time, which is the basis of accountability and audit.",
+   "whyopt": [
+    "Correct: it records actor, time and amount.",
+    "Wrong: it does not speed processing.",
+    "Wrong: it increases data volume.",
+    "Wrong: it does not replace audit."
+   ]
+  }
+ ]
+}
