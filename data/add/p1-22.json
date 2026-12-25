@@ -1,0 +1,318 @@
+{
+ "ar": [
+  {
+   "q": "معادلة التكلفة ١٨٠٬٠٠٠ + ١٢ × عدد الوحدات. ما التكلفة المتوقعة عند ١٥٬٠٠٠ وحدة؟",
+   "opts": [
+    "٣٦٠٬٠٠٠",
+    "١٨٠٬٠٠٠",
+    "٣٩٠٬٠٠٠",
+    "٣٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "١٨٠٬٠٠٠ + (١٢ × ١٥٬٠٠٠) = ١٨٠٬٠٠٠ + ١٨٠٬٠٠٠ = ٣٦٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: الثابتة + المتغيرة × الحجم.",
+    "خطأ: ١٨٠٬٠٠٠ هي الثابتة فقط.",
+    "خطأ: ٣٩٠٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: ٣٠٠٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "متوسط ٨٠ وانحراف معياري ١٢. ما معامل الاختلاف؟",
+   "opts": [
+    "١٥٪",
+    "١٢٪",
+    "٦٫٧٪",
+    "٩٦٪"
+   ],
+   "a": 0,
+   "why": "١٢ ÷ ٨٠ = ١٥٪، وهو مقياس نسبي يسمح بمقارنة تباين مجموعتين مختلفتي المتوسط.",
+   "whyopt": [
+    "صحيح: الانحراف ÷ المتوسط.",
+    "خطأ: ١٢٪ هو الانحراف نفسه.",
+    "خطأ: ٦٫٧٪ مقلوب النسبة.",
+    "خطأ: ٩٦٪ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "ثلاثة نتائج: ١٢٠٬٠٠٠ باحتمال ٥٠٪ و٧٠٬٠٠٠ باحتمال ٣٠٪ وخسارة ٣٠٬٠٠٠ باحتمال ٢٠٪. ما القيمة المتوقعة؟",
+   "opts": [
+    "٧٥٬٠٠٠",
+    "٦٠٬٠٠٠",
+    "٩٠٬٠٠٠",
+    "٨٥٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "(٠٫٥ × ١٢٠٬٠٠٠) + (٠٫٣ × ٧٠٬٠٠٠) − (٠٫٢ × ٣٠٬٠٠٠) = ٦٠٬٠٠٠ + ٢١٬٠٠٠ − ٦٬٠٠٠ = ٧٥٬٠٠٠.",
+   "whyopt": [
+    "صحيح: مجموع المرجّحات مع الخسارة.",
+    "خطأ: ٦٠٬٠٠٠ أهمل النتيجتين الأخريين.",
+    "خطأ: ٩٠٬٠٠٠ أغفل الخسارة.",
+    "خطأ: ٨٥٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "معامل التحديد ٠٫٨٥ يعني أن:",
+   "opts": [
+    "٨٥٪ من تباين المتغير التابع يفسره النموذج",
+    "٨٥٪ من التنبؤات صحيحة",
+    "المتغيران مستقلان",
+    "الميل ٠٫٨٥"
+   ],
+   "a": 0,
+   "why": "معامل التحديد يقيس نسبة التباين المفسَّر، والباقي ١٥٪ يرجع لعوامل أخرى.",
+   "whyopt": [
+    "صحيح: نسبة التباين المفسَّر.",
+    "خطأ: ليس نسبة تنبؤات صحيحة.",
+    "خطأ: القيمة تشير إلى ارتباط قوي.",
+    "خطأ: الميل قيمة مستقلة."
+   ]
+  },
+  {
+   "q": "لماذا يُعد الارتباط بين مبيعات الآيس كريم وحالات الغرق مثالًا على الارتباط الزائف؟",
+   "opts": [
+    "لأن عاملًا ثالثًا (الحرارة) يحرك الاثنين بلا علاقة سببية مباشرة",
+    "لأن البيانات ناقصة",
+    "لأن الارتباط سالب",
+    "لأن العينة صغيرة"
+   ],
+   "a": 0,
+   "why": "الحرارة تزيد الطلب على الآيس كريم والسباحة، فيظهر ارتباط بلا سببية مباشرة.",
+   "whyopt": [
+    "صحيح: عامل مغفَل مشترك.",
+    "خطأ: البيانات ليست ناقصة.",
+    "خطأ: الارتباط موجب.",
+    "خطأ: حجم العينة ليس السبب."
+   ]
+  },
+  {
+   "q": "أي نوع تحليلات يجيب على سؤال «ماذا يجب أن نفعل؟»",
+   "opts": [
+    "التحليلات التوجيهية (Prescriptive)",
+    "الوصفية",
+    "التشخيصية",
+    "الاستكشافية"
+   ],
+   "a": 0,
+   "why": "الوصفية تشرح ما حدث، والتشخيصية لماذا، والتنبؤية ما سيحدث، والتوجيهية ما ينبغي فعله.",
+   "whyopt": [
+    "صحيح: توصي بالفعل.",
+    "خطأ: الوصفية تصف الحاضر.",
+    "خطأ: التشخيصية تفسر السبب.",
+    "خطأ: الاستكشافية تفتح فرضيات."
+   ]
+  },
+  {
+   "q": "رسم بياني يبدأ محور الصادات من ٩٥ بدل الصفر. ما المشكلة؟",
+   "opts": [
+    "يضخم الفروق الصغيرة ويوحي بتغير أكبر مما هو فعلي",
+    "يجعل الرسم غير قانوني",
+    "يمنع قراءة القيم",
+    "لا مشكلة فيه"
+   ],
+   "a": 0,
+   "why": "قطع المحور يوسع الفروق بصريًا فيضلل القارئ بشأن حجم التغير.",
+   "whyopt": [
+    "صحيح: تضخيم بصري للفروق.",
+    "خطأ: ليس مسألة قانونية.",
+    "خطأ: القيم تُقرأ لكن مضللة.",
+    "خطأ: المشكلة قائمة."
+   ]
+  },
+  {
+   "q": "ما الذي لا تعالجه زيادة حجم العينة؟",
+   "opts": [
+    "تحيز اختيار العينة نفسه",
+    "التقلب العشوائي في التقدير",
+    "هامش الخطأ الإحصائي",
+    "عدم استقرار المتوسط"
+   ],
+   "a": 0,
+   "why": "العينة المتحيزة تبقى متحيزة مهما كبر حجمها، فالحجم يقلل التقلب لا التحيز.",
+   "whyopt": [
+    "صحيح: التحيز لا يُصلح بالحجم.",
+    "خطأ: التقلب يقل بالحجم.",
+    "خطأ: هامش الخطأ يقل.",
+    "خطأ: الاستقرار يتحسن."
+   ]
+  },
+  {
+   "q": "ما القيد المهم عند استخدام الانحدار للتنبؤ بالتكلفة؟",
+   "opts": [
+    "الاقتصار على مدى البيانات المُلاحظة والمدى الملائم للنشاط",
+    "استخدام النموذج لأي مستوى نشاط",
+    "إهمال معامل التحديد",
+    "الاعتماد على نقطتين فقط"
+   ],
+   "a": 0,
+   "why": "التنبؤ خارج مدى البيانات والمدى الملائم قد يعطي نتائج لا يعتد بها.",
+   "whyopt": [
+    "صحيح: داخل المدى المُلاحظ.",
+    "خطأ: الاستقراء البعيد خطر.",
+    "خطأ: معامل التحديد مؤشر مهم.",
+    "خطأ: النقطتان أسلوب أدنى دقة."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "The cost equation is 180,000 + 12 x units. What is the expected cost at 15,000 units?",
+   "opts": [
+    "360,000",
+    "180,000",
+    "390,000",
+    "300,000"
+   ],
+   "a": 0,
+   "why": "180,000 + (12 x 15,000) = 180,000 + 180,000 = 360,000.",
+   "whyopt": [
+    "Correct: fixed plus variable times volume.",
+    "Wrong: 180,000 is fixed cost only.",
+    "Wrong: 390,000 does not come from the calculation.",
+    "Wrong: 300,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "The mean is 80 and the standard deviation 12. What is the coefficient of variation?",
+   "opts": [
+    "15%",
+    "12%",
+    "6.7%",
+    "96%"
+   ],
+   "a": 0,
+   "why": "12 / 80 = 15%, a relative measure that allows comparison across different means.",
+   "whyopt": [
+    "Correct: standard deviation over the mean.",
+    "Wrong: 12% is the deviation itself.",
+    "Wrong: 6.7% is the inverse ratio.",
+    "Wrong: 96% does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Three outcomes: 120,000 at 50%, 70,000 at 30% and a loss of 30,000 at 20%. What is the expected value?",
+   "opts": [
+    "75,000",
+    "60,000",
+    "90,000",
+    "85,000"
+   ],
+   "a": 0,
+   "why": "(0.5 x 120,000) + (0.3 x 70,000) - (0.2 x 30,000) = 60,000 + 21,000 - 6,000 = 75,000.",
+   "whyopt": [
+    "Correct: the weighted sum including the loss.",
+    "Wrong: 60,000 ignores the other two outcomes.",
+    "Wrong: 90,000 omits the loss.",
+    "Wrong: 85,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A coefficient of determination of 0.85 means that:",
+   "opts": [
+    "85% of the variation in the dependent variable is explained by the model",
+    "85% of forecasts are correct",
+    "The variables are independent",
+    "The slope is 0.85"
+   ],
+   "a": 0,
+   "why": "The coefficient measures the share of explained variation, with the remaining 15% from other factors.",
+   "whyopt": [
+    "Correct: the share of explained variation.",
+    "Wrong: it is not a forecast hit rate.",
+    "Wrong: the value shows a strong relationship.",
+    "Wrong: the slope is a separate value."
+   ]
+  },
+  {
+   "q": "Why is the correlation between ice cream sales and drownings a spurious correlation?",
+   "opts": [
+    "Because a third factor, hot weather, drives both without a direct causal link",
+    "Because the data is incomplete",
+    "Because the correlation is negative",
+    "Because the sample is small"
+   ],
+   "a": 0,
+   "why": "Heat raises both ice cream demand and swimming, producing correlation without direct causation.",
+   "whyopt": [
+    "Correct: a shared omitted factor.",
+    "Wrong: the data is not incomplete.",
+    "Wrong: the correlation is positive.",
+    "Wrong: sample size is not the reason."
+   ]
+  },
+  {
+   "q": "Which analytics type answers \"what should we do?\"",
+   "opts": [
+    "Prescriptive analytics",
+    "Descriptive",
+    "Diagnostic",
+    "Exploratory"
+   ],
+   "a": 0,
+   "why": "Descriptive shows what happened, diagnostic why, predictive what will happen and prescriptive what to do.",
+   "whyopt": [
+    "Correct: it recommends action.",
+    "Wrong: descriptive describes the present.",
+    "Wrong: diagnostic explains causes.",
+    "Wrong: exploratory opens hypotheses."
+   ]
+  },
+  {
+   "q": "A chart starts its vertical axis at 95 instead of zero. What is the problem?",
+   "opts": [
+    "It exaggerates small differences and implies a larger change than occurred",
+    "It makes the chart illegal",
+    "It prevents reading the values",
+    "There is no problem"
+   ],
+   "a": 0,
+   "why": "Truncating the axis stretches differences visually and misleads the reader about the size of the change.",
+   "whyopt": [
+    "Correct: visual exaggeration of differences.",
+    "Wrong: it is not a legal matter.",
+    "Wrong: values are readable but misleading.",
+    "Wrong: the problem is real."
+   ]
+  },
+  {
+   "q": "Which issue does a larger sample size not fix?",
+   "opts": [
+    "Selection bias in the sample itself",
+    "Random variability of the estimate",
+    "The statistical margin of error",
+    "Instability of the mean"
+   ],
+   "a": 0,
+   "why": "A biased sample stays biased however large it grows, since size reduces variability, not bias.",
+   "whyopt": [
+    "Correct: bias is not fixed by size.",
+    "Wrong: variability falls with size.",
+    "Wrong: the margin of error falls.",
+    "Wrong: stability improves."
+   ]
+  },
+  {
+   "q": "What is an important limitation when using regression to forecast cost?",
+   "opts": [
+    "Restricting use to the observed data range and the relevant activity range",
+    "Using the model at any activity level",
+    "Ignoring the coefficient of determination",
+    "Relying on only two points"
+   ],
+   "a": 0,
+   "why": "Forecasting beyond the observed data and the relevant range can produce unreliable results.",
+   "whyopt": [
+    "Correct: stay inside the observed range.",
+    "Wrong: distant extrapolation is risky.",
+    "Wrong: the coefficient matters.",
+    "Wrong: two points is the least reliable method."
+   ]
+  }
+ ]
+}

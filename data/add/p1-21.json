@@ -1,0 +1,352 @@
+{
+ "ar": [
+  {
+   "q": "١٬٥٠٠ فاتورة شهريًا × ٥ دقائق لكل فاتورة. كم ساعة عمل سنويًا؟",
+   "opts": [
+    "١٬٥٠٠ ساعة",
+    "٧٬٥٠٠ ساعة",
+    "١٢٥ ساعة",
+    "١٨٬٠٠٠ ساعة"
+   ],
+   "a": 0,
+   "why": "١٬٥٠٠ × ٥ = ٧٬٥٠٠ دقيقة شهريًا = ١٢٥ ساعة شهريًا × ١٢ = ١٬٥٠٠ ساعة سنويًا.",
+   "whyopt": [
+    "صحيح: دقائق ثم ساعات ثم سنة.",
+    "خطأ: ٧٬٥٠٠ دقيقة لا ساعة.",
+    "خطأ: ١٢٥ ساعة شهرية فقط.",
+    "خطأ: ١٨٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "تكلفة مشروع أتمتة ٣٠٠٬٠٠٠ ووفر سنوي ١٠٠٬٠٠٠ وتكلفة صيانة ٢٠٬٠٠٠ سنويًا. ما فترة الاسترداد؟",
+   "opts": [
+    "٣٫٧٥ سنة",
+    "٣ سنوات",
+    "٢٫٥ سنة",
+    "٥ سنوات"
+   ],
+   "a": 0,
+   "why": "الوفر الصافي ١٠٠٬٠٠٠ − ٢٠٬٠٠٠ = ٨٠٬٠٠٠، والمدة ٣٠٠٬٠٠٠ ÷ ٨٠٬٠٠٠ = ٣٫٧٥ سنة.",
+   "whyopt": [
+    "صحيح: الاستثمار ÷ الوفر الصافي.",
+    "خطأ: ٣ سنوات تتجاهل الصيانة.",
+    "خطأ: ٢٫٥ سنة تتجاهل الصيانة.",
+    "خطأ: ٥ سنوات لا تنتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "١٠٬٠٠٠ معاملة ونسبة الاستثناءات ٤٪ وكل استثناء ١٠ دقائق. كم ساعة شهريًا لمعالجة الاستثناءات؟",
+   "opts": [
+    "٦٦٫٧ ساعة",
+    "٤٠ ساعة",
+    "٦٦٧ ساعة",
+    "١٠ ساعات"
+   ],
+   "a": 0,
+   "why": "٤٠٠ استثناء × ١٠ دقائق = ٤٬٠٠٠ دقيقة ÷ ٦٠ = ٦٦٫٧ ساعة شهريًا.",
+   "whyopt": [
+    "صحيح: عدد الاستثناءات × الزمن ÷ ٦٠.",
+    "خطأ: ٤٠ ساعة أغفلت النسبة.",
+    "خطأ: ٦٦٧ ساعة خطأ في الفاصلة.",
+    "خطأ: ١٠ ساعات لا تنتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "من المسؤول عن نتيجة قاعدة آلية خاطئة طُبقت على ألف معاملة؟",
+   "opts": [
+    "من صمم القاعدة واعتمدها، مع رقابة على البوت ومخرجاته",
+    "البوت نفسه",
+    "مورد البرنامج وحده",
+    "لا أحد لأن الأتمتة آلية"
+   ],
+   "a": 0,
+   "why": "المسؤولية تبقى بشرية: مصمم القاعدة ومعتمدها، ويُضاف ضابط مراجعة لمخرجات البوت.",
+   "whyopt": [
+    "صحيح: مسؤولية بشرية على التصميم والاعتماد.",
+    "خطأ: البوت أداة لا مسؤولًا.",
+    "خطأ: المورد ليس معتمد القاعدة.",
+    "خطأ: لا تُلغي الأتمتة المسؤولية."
+   ]
+  },
+  {
+   "q": "لماذا لا تُعد الساعات المحررة وفرًا بحد ذاتها؟",
+   "opts": [
+    "لأن الوفر يتحقق فقط إذا أُعيد توجيه الوقت أو أُلغيت تكلفة فعلية",
+    "لأن الساعات لا تُقاس",
+    "لأن الأتمتة تزيد التكاليف دائمًا",
+    "لأن الوقت لا قيمة له"
+   ],
+   "a": 0,
+   "why": "قيمة الوفر تظهر عند تحويل الوقت إلى منفعة أو خفض تكلفة، لا بمجرد توفير ساعات.",
+   "whyopt": [
+    "صحيح: الوفر يحتاج تحققًا فعليًا.",
+    "خطأ: الساعات تُقاس.",
+    "خطأ: قد تنخفض التكاليف.",
+    "خطأ: الوقت ذو قيمة."
+   ]
+  },
+  {
+   "q": "ما أبرز ضعف في الأتمتة الروبوتية القائمة على الواجهات؟",
+   "opts": [
+    "تتأثر بأي تغيير في واجهة النظام أو تنسيق الشاشة",
+    "لا تعمل إلا في السحابة",
+    "تتطلب ذكاءً اصطناعيًا دائمًا",
+    "لا تُسجّل ما فعلته"
+   ],
+   "a": 0,
+   "why": "البوت يحاكي نقرات الشاشة، فأي تعديل في الواجهة قد يعطل التسلسل.",
+   "whyopt": [
+    "صحيح: هشاشة أمام تغيير الواجهة.",
+    "خطأ: تعمل داخل المنشأة أيضًا.",
+    "خطأ: لا تحتاج ذكاءً اصطناعيًا.",
+    "خطأ: يمكن تسجيل خطواتها."
+   ]
+  },
+  {
+   "q": "أي عملية تُختار أولًا لمشروع أتمتة؟",
+   "opts": [
+    "عملية متكررة بحجم كبير وقواعد واضحة ومخاطر منخفضة",
+    "عملية نادرة معقدة الحكم",
+    "عملية استراتيجية غير موثقة",
+    "عملية تتطلب تفاوضًا بشريًا"
+   ],
+   "a": 0,
+   "why": "العائد يتحقق مع التكرار والحجم والقواعد الواضحة، والمخاطر المنخفضة تسهل البدء.",
+   "whyopt": [
+    "صحيح: تكرار وحجم وقواعد واضحة.",
+    "خطأ: الندرة تقلل العائد.",
+    "خطأ: عدم التوثيق يعيق الأتمتة.",
+    "خطأ: التفاوض يحتاج حكمًا بشريًا."
+   ]
+  },
+  {
+   "q": "ما شرط الإقفال المستمر (Continuous close)؟",
+   "opts": [
+    "تكامل الأنظمة وتدفق البيانات آليًا مع ضوابط مطابقة مستمرة",
+    "زيادة عدد الموظفين",
+    "إقفال سنوي فقط",
+    "إلغاء المطابقات البنكية"
+   ],
+   "a": 0,
+   "why": "الإقفال المستمر يحتاج بيانات متدفقة آليًا وضوابط تعمل باستمرار لا في نهاية الشهر.",
+   "whyopt": [
+    "صحيح: تكامل وضوابط مستمرة.",
+    "خطأ: العدد ليس شرطًا.",
+    "خطأ: الإقفال السنوي عكس المطلوب.",
+    "خطأ: المطابقة تبقى ضرورية."
+   ]
+  },
+  {
+   "q": "ما الضابط الأساسي على البوتات في التشغيل؟",
+   "opts": [
+    "مراجعة مخرجاته ومقارنة نتائجه بمقياس مرجعي مع تسجيل كامل للخطوات",
+    "إخفاء سجل تشغيله",
+    "تشغيله بلا إشراف دائم دون مراجعة",
+    "منحه صلاحيات المدير العام"
+   ],
+   "a": 0,
+   "why": "البوت يحتاج مراقبة مخرجات وسجلًا كاملًا وصلاحيات محددة ليبقى تحت السيطرة.",
+   "whyopt": [
+    "صحيح: مراجعة وسجل ومقياس.",
+    "خطأ: السجل ضروري.",
+    "خطأ: التشغيل بلا مراجعة خطر.",
+    "خطأ: الصلاحيات يجب أن تكون محدودة."
+   ]
+  },
+  {
+   "q": "ما التحول المطلوب في مهارات فريق التمويل بعد الأتمتة؟",
+   "opts": [
+    "الانتقال من التنفيذ اليدوي إلى تحليل البيانات ومراجعة الاستثناءات والرقابة",
+    "التخصص في إدخال البيانات فقط",
+    "الاستغناء عن فهم المحاسبة",
+    "الاعتماد الكامل على المورد"
+   ],
+   "a": 0,
+   "why": "الأتمتة تنقل الجهد من الإدخال إلى التفسير والرقابة والتحليل.",
+   "whyopt": [
+    "صحيح: تحليل ورقابة على الاستثناءات.",
+    "خطأ: الإدخال يُؤتمت.",
+    "خطأ: فهم المحاسبة أساس.",
+    "خطأ: الاعتماد الكامل يضعف الحوكمة."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "There are 1,500 invoices a month at 5 minutes each. How many labour hours a year is that?",
+   "opts": [
+    "1,500 hours",
+    "7,500 hours",
+    "125 hours",
+    "18,000 hours"
+   ],
+   "a": 0,
+   "why": "1,500 x 5 = 7,500 minutes a month = 125 hours a month, which is 1,500 hours a year.",
+   "whyopt": [
+    "Correct: minutes, then hours, then the year.",
+    "Wrong: 7,500 is minutes, not hours.",
+    "Wrong: 125 hours is the monthly figure.",
+    "Wrong: 18,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "An automation project costs 300,000 with annual savings of 100,000 and annual maintenance of 20,000. What is the payback period?",
+   "opts": [
+    "3.75 years",
+    "3 years",
+    "2.5 years",
+    "5 years"
+   ],
+   "a": 0,
+   "why": "Net savings are 100,000 - 20,000 = 80,000, so 300,000 / 80,000 = 3.75 years.",
+   "whyopt": [
+    "Correct: investment over net savings.",
+    "Wrong: 3 years ignores maintenance.",
+    "Wrong: 2.5 years ignores maintenance.",
+    "Wrong: 5 years does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "There are 10,000 transactions with a 4% exception rate at 10 minutes each. How many hours a month go to exceptions?",
+   "opts": [
+    "66.7 hours",
+    "40 hours",
+    "667 hours",
+    "10 hours"
+   ],
+   "a": 0,
+   "why": "400 exceptions x 10 minutes = 4,000 minutes, which is 66.7 hours a month.",
+   "whyopt": [
+    "Correct: exception count times time over 60.",
+    "Wrong: 40 hours ignores the rate.",
+    "Wrong: 667 hours is a decimal slip.",
+    "Wrong: 10 hours does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Who is accountable when a faulty automated rule is applied to a thousand transactions?",
+   "opts": [
+    "Whoever designed and approved the rule, with controls over the bot and its output",
+    "The bot itself",
+    "The software vendor alone",
+    "Nobody, because automation is automatic"
+   ],
+   "a": 0,
+   "why": "Accountability stays human with the rule designer and approver, plus a review control over bot output.",
+   "whyopt": [
+    "Correct: human accountability for design and approval.",
+    "Wrong: a bot is a tool, not an accountable party.",
+    "Wrong: the vendor does not approve the rule.",
+    "Wrong: automation does not remove accountability."
+   ]
+  },
+  {
+   "q": "Why are released hours not a saving in themselves?",
+   "opts": [
+    "Because a saving only materialises if the time is redeployed or a real cost is removed",
+    "Because hours cannot be measured",
+    "Because automation always raises costs",
+    "Because time has no value"
+   ],
+   "a": 0,
+   "why": "Value appears when released time turns into benefit or a cost actually falls, not from the hours alone.",
+   "whyopt": [
+    "Correct: a saving must be realised.",
+    "Wrong: hours are measurable.",
+    "Wrong: costs can fall.",
+    "Wrong: time has value."
+   ]
+  },
+  {
+   "q": "What is the main weakness of interface-based robotic process automation?",
+   "opts": [
+    "It breaks when the system interface or screen layout changes",
+    "It only works in the cloud",
+    "It always needs artificial intelligence",
+    "It does not log its actions"
+   ],
+   "a": 0,
+   "why": "The bot mimics screen clicks, so any interface change can break the sequence.",
+   "whyopt": [
+    "Correct: fragile to interface change.",
+    "Wrong: it runs on-premise too.",
+    "Wrong: AI is not required.",
+    "Wrong: its actions can be logged."
+   ]
+  },
+  {
+   "q": "Which process should be automated first?",
+   "opts": [
+    "A repetitive, high-volume process with clear rules and low risk",
+    "A rare process with complex judgement",
+    "An undocumented strategic process",
+    "A process requiring human negotiation"
+   ],
+   "a": 0,
+   "why": "Return comes from repetition, volume and clear rules, and low risk makes the start safe.",
+   "whyopt": [
+    "Correct: repetition, volume and clear rules.",
+    "Wrong: rarity reduces return.",
+    "Wrong: missing documentation blocks automation.",
+    "Wrong: negotiation needs human judgement."
+   ]
+  },
+  {
+   "q": "What does continuous close require?",
+   "opts": [
+    "Integrated systems with automated data flow and continuous matching controls",
+    "More staff",
+    "A year-end close only",
+    "Dropping bank reconciliations"
+   ],
+   "a": 0,
+   "why": "Continuous close needs data flowing automatically with controls running continuously rather than at month end.",
+   "whyopt": [
+    "Correct: integration and continuous controls.",
+    "Wrong: headcount is not the requirement.",
+    "Wrong: an annual close is the opposite.",
+    "Wrong: reconciliation remains essential."
+   ]
+  },
+  {
+   "q": "What is the core control over bots in production?",
+   "opts": [
+    "Reviewing their output against a benchmark with a complete log of steps",
+    "Hiding their run log",
+    "Running them unsupervised with no review",
+    "Granting them administrator rights"
+   ],
+   "a": 0,
+   "why": "A bot needs output monitoring, a full log and limited permissions to stay under control.",
+   "whyopt": [
+    "Correct: review, log and benchmark.",
+    "Wrong: the log is essential.",
+    "Wrong: unsupervised running is risky.",
+    "Wrong: permissions must be limited."
+   ]
+  },
+  {
+   "q": "What skill shift does automation require in the finance team?",
+   "opts": [
+    "From manual execution to data analysis, exception review and control",
+    "Specialising in data entry only",
+    "Dropping accounting knowledge",
+    "Relying entirely on the vendor"
+   ],
+   "a": 0,
+   "why": "Automation moves effort from entry to interpretation, control and analysis.",
+   "whyopt": [
+    "Correct: analysis and exception control.",
+    "Wrong: data entry is what gets automated.",
+    "Wrong: accounting knowledge is the base.",
+    "Wrong: full reliance weakens governance."
+   ]
+  }
+ ]
+}
