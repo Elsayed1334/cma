@@ -777,90 +777,342 @@
    {
     "q": "٤ ملايين سهم بسعر ١٢، وإصدار حقوق سهم لكل ٤ بسعر ٩. ما السعر النظري بعد الإصدار؟",
     "opts": [
+     "١٠٫٥",
      "١٢",
-     "١١٫٤٠",
-     "١١",
-     "١٠٫٨٠"
+     "١١٫٤",
+     "٩"
     ],
-    "a": 1,
-    "why": "(٤٨٬٠٠٠٬٠٠٠ + ٩٬٠٠٠٬٠٠٠) ÷ ٥٬٠٠٠٬٠٠٠ = ١١٫٤٠."
+    "a": 2,
+    "why": "(٤ × ١٢ + ١ × ٩) ÷ ٥ = ٥٧ ÷ ٥ = ١١٫٤.",
+    "whyopt": [
+     "خطأ: ١٠٫٥ لا ينتج عن الحساب.",
+     "خطأ: ١٢ هو السعر قبل الإصدار.",
+     "صحيح: متوسط مرجح للسعرين.",
+     "خطأ: ٩ سعر الاكتتاب لا السعر النظري."
+    ]
    },
    {
-    "q": "ما قيمة الحق في المثال السابق؟",
+    "q": "ما قيمة الحق في المثال السابق (سعر نظري ١١٫٤ وسعر اكتتاب ٩)؟",
     "opts": [
-     "٢٫٤٠",
-     "٣",
-     "١٫٤٠",
-     "٤"
+     "١١٫٤",
+     "٢٫٤",
+     "٩",
+     "٥٫٤"
     ],
-    "a": 0,
-    "why": "١١٫٤٠ − ٩ = ٢٫٤٠."
+    "a": 1,
+    "why": "قيمة الحق = السعر النظري − سعر الاكتتاب = ١١٫٤ − ٩ = ٢٫٤.",
+    "whyopt": [
+     "خطأ: ١١٫٤ هو السعر النظري.",
+     "صحيح: فرق السعرين.",
+     "خطأ: ٩ سعر الاكتتاب.",
+     "خطأ: ٥٫٤ لا ينتج عن الطرح."
+    ]
    },
    {
     "q": "سند بقسيمة ٦٪ يُطرح بـ٩٨٠ وضريبة ٢٥٪. ما التكلفة بعد الضريبة تقريبًا؟",
     "opts": [
+     "٤٫٥٩٪",
+     "٦٫١٢٪",
      "٦٪",
-     "٤٫٥٠٪",
-     "٥٫١٠٪",
-     "٤٫٥٩٪"
+     "٣٪"
     ],
-    "a": 3,
-    "why": "(٦٠ ÷ ٩٨٠) × ٧٥٪ ≈ ٤٫٥٩٪."
+    "a": 0,
+    "why": "٦٠ ÷ ٩٨٠ = ٦٫١٢٪ قبل الضريبة، × ٠٫٧٥ = ٤٫٥٩٪.",
+    "whyopt": [
+     "صحيح: العائد على الحصيلة الصافية بعد الضريبة.",
+     "خطأ: ٦٫١٢٪ قبل الضريبة.",
+     "خطأ: ٦٪ هي القسيمة.",
+     "خطأ: ٣٪ لا تنتج عن الحساب."
+    ]
    },
    {
-    "q": "مؤسس يملك ٦٠٠٬٠٠٠ من مليون سهم ثم تُصدر ٥٠٠٬٠٠٠. ما نسبته بعد الإصدار؟",
+    "q": "مؤسس يملك ٦٠٠٬٠٠٠ من مليون سهم ثم تُصدر ٥٠٠٬٠٠٠ سهم. ما نسبته بعد الإصدار؟",
     "opts": [
      "٦٠٪",
      "٥٠٪",
-     "٤٠٪",
-     "٣٠٪"
+     "٣٠٪",
+     "٤٠٪"
     ],
-    "a": 2,
-    "why": "٦٠٠٬٠٠٠ ÷ ١٬٥٠٠٬٠٠٠ = ٤٠٪."
+    "a": 3,
+    "why": "٦٠٠٬٠٠٠ ÷ ١٬٥٠٠٬٠٠٠ = ٤٠٪ بعد التخفيف من ٦٠٪.",
+    "whyopt": [
+     "خطأ: ٦٠٪ نسبة ما قبل الإصدار.",
+     "خطأ: ٥٠٪ لا تنتج عن الحساب.",
+     "خطأ: ٣٠٪ لا تنتج عن الحساب.",
+     "صحيح: النسبة بعد زيادة عدد الأسهم."
+    ]
    },
    {
     "q": "ماذا تعني نقطة تعادل التمويل؟",
     "opts": [
-     "سعر الفائدة الذي يتساوى عنده البديلان",
-     "مستوى EBIT الذي تتساوى عنده ربحية السهم بين الدين والحقوق",
-     "نسبة الدين المثلى",
-     "حجم الإصدار الأدنى"
+     "نقطة تعادل المبيعات",
+     "سعر السهم الذي يتساوى عنده العرض والطلب",
+     "مستوى الأرباح الذي يتساوى عنده ربح السهم تحت بديلي الدين والحقوق",
+     "حد الدين المسموح"
     ],
-    "a": 1,
-    "why": "عندها يتساوى أثر البديلين على ربحية السهم، فيُقرر بعدها على أساس المخاطرة."
+    "a": 2,
+    "why": "نقطة التعادل التمويلي تقارن ربح السهم في بديلين وتحدد مستوى الربح الذي يتساويان عنده.",
+    "whyopt": [
+     "خطأ: تعادل المبيعات موضوع آخر.",
+     "خطأ: توازن العرض والطلب ليس هذا.",
+     "صحيح: تساوي ربح السهم بين البديلين.",
+     "خطأ: حد الدين شيء آخر."
+    ]
    },
    {
     "q": "لماذا تُحسب تكلفة الدين على صافي الحصيلة؟",
     "opts": [
-     "لأن مصاريف الإصدار تخفض المبلغ المتاح فعليًا",
-     "لأن القيمة الاسمية غير معروفة",
-     "لأن الضريبة تُحسب على الحصيلة",
-     "لأن السند يُستدعى"
-    ],
-    "a": 0,
-    "why": "المصاريف ترفع التكلفة الفعلية، والحساب على الاسمية يخفيها."
-   },
-   {
-    "q": "ما ميزة حقوق الأولوية على الإصدار الإضافي؟",
-    "opts": [
-     "تجمع مالًا أكثر دائمًا",
-     "لا تحتاج موافقات",
-     "تخفض عدد الأسهم",
-     "تحمي المساهم الحالي من التخفيف إن مارس حقه"
+     "لأن السعر الاسمي غير معلن",
+     "لأن الفائدة متغيرة",
+     "لأن الضريبة تُدفع مقدمًا",
+     "لأن تكاليف الإصدار والخصم تقلل المبلغ المتاح فعليًا للشركة"
     ],
     "a": 3,
-    "why": "المساهم يستطيع الحفاظ على نسبته بشراء نصيبه بسعر أقل من السوق."
+    "why": "الشركة تحصل على الحصيلة الصافية بعد التكاليف والخصم، فيُراعى ذلك في حساب التكلفة الفعلية.",
+    "whyopt": [
+     "خطأ: السعر الاسمي معلن.",
+     "خطأ: ثبات الفائدة لا علاقة له.",
+     "خطأ: الضريبة ليست مقدمًا.",
+     "صحيح: الحصيلة الفعلية أقل."
+    ]
+   },
+   {
+    "q": "ما ميزة حقوق الأولوية على الإصدار الإضافي المفتوح؟",
+    "opts": [
+     "تضمن سعرًا أعلى للسهم",
+     "تلغي الحاجة للنشر",
+     "تحمي المساهم الحالي من التخفيف بإعطائه حق الاكتتاب بسعر مخفض",
+     "تزيد عدد الأسهم بلا مقابل"
+    ],
+    "a": 2,
+    "why": "حقوق الأولوية تتيح للمساهم الحالي الاكتتاب بنسبته، فلا يتآكل نصيبه من الملكية بلا مقابل.",
+    "whyopt": [
+     "خطأ: لا تضمن سعرًا أعلى.",
+     "خطأ: النشر يبقى مطلوبًا عادةً.",
+     "صحيح: حماية من التخفيف.",
+     "خطأ: الأسهم تُصدر مقابل سداد."
+    ]
    },
    {
     "q": "لماذا يُقرأ إصدار الأسهم أحيانًا كإشارة سلبية؟",
     "opts": [
-     "لأنه يخفض عدد الأسهم",
-     "لأنه يزيد الفوائد",
-     "لأن السوق يفسره أحيانًا بضعف في الميزانية أو سعر مبالغ فيه",
-     "لأنه يلغي التوزيعات"
+     "لأن الأسهم لا تُباع",
+     "لأن الإصدار يخفض الدين",
+     "لأن الإدارة تصدر حين ترى السهم مقومًا بسعر عادل أو أعلى، فيستنتج السوق أن السعر مرتفع",
+     "لأن الإصدار يزيد الأرباح فورًا"
     ],
     "a": 2,
-    "why": "الإشارة تعتمد على السياق، ولهذا تعلن الشركة سبب الإصدار ووجهته."
+    "why": "اختيار الإدارة للإصدار في وقت معين يوحي بأنها ترى التقييم مناسبًا للبيع، وهو ما يفسره السوق سلبًا.",
+    "whyopt": [
+     "خطأ: الأسهم تُباع فعلًا.",
+     "خطأ: خفض الدين ليس سببًا للإشارة.",
+     "صحيح: إشارة على تقييم مرتفع.",
+     "خطأ: الإصدار لا يزيد الأرباح فورًا."
+    ]
+   },
+   {
+    "q": "ما الغرض من الطرح العام الأولي (IPO)؟",
+    "opts": [
+     "إعادة شراء أسهم الخزينة",
+     "جمع رأس مال جديد وإتاحة السهم للتداول العام",
+     "سداد قرض قصير الأجل فقط",
+     "إلغاء ملكية المؤسسين"
+    ],
+    "a": 1,
+    "why": "الطرح العام يجمع تمويلًا ويوفر سيولة وتقييمًا سوقيًا، مع التزامات إفصاح جديدة.",
+    "whyopt": [
+     "خطأ: إعادة الشراء عكس ذلك.",
+     "صحيح: تمويل وتداول عام.",
+     "خطأ: ليس لسداد قرض فقط.",
+     "خطأ: لا يلغي ملكية المؤسسين."
+    ]
+   },
+   {
+    "q": "ما ميزة الطرح الخاص (Private placement) على الطرح العام؟",
+    "opts": [
+     "أسرع وأقل تكلفة ولا يحتاج نشرة عامة، مقابل سيولة أقل وخصم سعري محتمل",
+     "سيولة أعلى دائمًا",
+     "سعر أعلى دائمًا",
+     "لا يحتاج مستثمرين"
+    ],
+    "a": 0,
+    "why": "الطرح الخاص يوجه لمستثمرين محددين فيسرع ويقلل التكلفة والإفصاح، لكن السيولة أقل وقد يُطلب خصم.",
+    "whyopt": [
+     "صحيح: سرعة وتكلفة أقل مقابل سيولة أقل.",
+     "خطأ: السيولة أقل لا أعلى.",
+     "خطأ: لا يضمن سعرًا أعلى.",
+     "خطأ: يحتاج مستثمرين."
+    ]
+   },
+   {
+    "q": "أي بند يُعد تكلفة للطرح العام؟",
+    "opts": [
+     "خفض عدد الأسهم",
+     "تسعير الطرح بأقل من قيمته وأتعاب المستشارين والتزامات الإفصاح",
+     "إلغاء التوزيعات",
+     "سداد الدين"
+    ],
+    "a": 1,
+    "why": "الطرح يتحمل خصم التسعير وأتعاب الإصدار وأعباء الإفصاح المستمرة، وكلها تكاليف حقيقية.",
+    "whyopt": [
+     "خطأ: عدد الأسهم يزيد لا ينقص.",
+     "صحيح: خصم وأتعاب وإفصاح.",
+     "خطأ: التوزيعات لا تُلغى بالطرح.",
+     "خطأ: سداد الدين قرار منفصل."
+    ]
+   },
+   {
+    "q": "ما أثر انخفاض تصنيف السند على تكلفة الاقتراض؟",
+    "opts": [
+     "يرفع العائد المطلوب ويزيد تكلفة الاقتراض",
+     "يخفض التكلفة",
+     "لا أثر له",
+     "يلغي الحاجة للضمانات"
+    ],
+    "a": 0,
+    "why": "التصنيف يعكس مخاطرة التخلف، وانخفاضه يدفع المستثمرين لطلب عائد أعلى.",
+    "whyopt": [
+     "صحيح: عائد أعلى وتكلفة أعلى.",
+     "خطأ: لا يخفض التكلفة.",
+     "خطأ: للأثر أهمية كبيرة.",
+     "خطأ: الضمانات قد تزيد لا تلغى."
+    ]
+   },
+   {
+    "q": "ما الغرض من تعهدات السند (Covenants)؟",
+    "opts": [
+     "زيادة أرباح الشركة",
+     "إلغاء الفوائد",
+     "منع إصدار أسهم",
+     "حماية حاملي السند بتقييد توزيعات أو ديون إضافية أو تصرفات محددة"
+    ],
+    "a": 3,
+    "why": "التعهدات تحمي الدائن من تصرفات ترفع مخاطرته، مقابل تكلفة أقل على الشركة.",
+    "whyopt": [
+     "خطأ: لا تهدف لزيادة الأرباح.",
+     "خطأ: لا تلغي الفوائد.",
+     "خطأ: ليست لمنع إصدار الأسهم.",
+     "صحيح: حماية الدائن من مخاطرة إضافية."
+    ]
+   },
+   {
+    "q": "ما الفرق بين السوق الأولية والثانوية؟",
+    "opts": [
+     "الأولية للتداول والثانوية للإصدار",
+     "لا فرق بينهما",
+     "الأولية إصدار جديد يجمع أموالًا للشركة، والثانوية تداول بين المستثمرين",
+     "الثانوية تخص السندات فقط"
+    ],
+    "a": 2,
+    "why": "الإصدار الجديد يجمع رأس مال للشركة في السوق الأولية، والتداول اللاحق بين المستثمرين ثانوي لا يعود للشركة.",
+    "whyopt": [
+     "خطأ: الوصف معكوس.",
+     "خطأ: الفرق جوهري.",
+     "صحيح: إصدار جديد مقابل تداول لاحق.",
+     "خطأ: الثانوية تشمل الأسهم."
+    ]
+   },
+   {
+    "q": "٥ أسهم بسعر ٢٠ وإصدار حقوق سهمين لكل ٥ بسعر ١٤. ما السعر النظري؟",
+    "opts": [
+     "١٧",
+     "٢٠",
+     "١٨٫٢٩",
+     "١٤"
+    ],
+    "a": 2,
+    "why": "(٥ × ٢٠ + ٢ × ١٤) ÷ ٧ = ١٢٨ ÷ ٧ = ١٨٫٢٩.",
+    "whyopt": [
+     "خطأ: ١٧ لا ينتج عن الحساب.",
+     "خطأ: ٢٠ السعر قبل الإصدار.",
+     "صحيح: المتوسط المرجح على ٧ أسهم.",
+     "خطأ: ١٤ سعر الاكتتاب."
+    ]
+   },
+   {
+    "q": "بالمثال السابق، ما قيمة الحق للسهم الواحد؟",
+    "opts": [
+     "١٨٫٢٩",
+     "٦",
+     "٢",
+     "٤٫٢٩"
+    ],
+    "a": 3,
+    "why": "قيمة الحق = ١٨٫٢٩ − ١٤ = ٤٫٢٩.",
+    "whyopt": [
+     "خطأ: ١٨٫٢٩ السعر النظري.",
+     "خطأ: ٦ لا ينتج عن الطرح.",
+     "خطأ: ٢ هو عدد الأسهم الجديدة.",
+     "صحيح: فرق السعر النظري وسعر الاكتتاب."
+    ]
+   },
+   {
+    "q": "شركة تربح ١٬٠٠٠٬٠٠٠ على ٥٠٠٬٠٠٠ سهم وتصدر ١٠٠٬٠٠٠ سهم بـ٢٥ لجمع ٢٬٥٠٠٬٠٠٠ تعود بـ٦٪. ما أثر ذلك على ربح السهم؟",
+    "opts": [
+     "يرفعه إلى ٢٫٤",
+     "لا يغيره",
+     "يخفضه من ٢ إلى ١٫٩٢ لأن عائد المشروع أقل من تكلفة رأس المال",
+     "يرفعه إلى ٣"
+    ],
+    "a": 2,
+    "why": "الربح الجديد ١٬١٥٠٬٠٠٠ على ٦٠٠٬٠٠٠ سهم = ١٫٩٢ مقابل ٢ قبل الإصدار، فتحدث إضعاف للربح.",
+    "whyopt": [
+     "خطأ: ٢٫٤ لا تنتج عن الحساب.",
+     "خطأ: يتغير بانخفاض.",
+     "صحيح: ١٫٩٢ أقل من ٢.",
+     "خطأ: ٣ مبالغة."
+    ]
+   },
+   {
+    "q": "لماذا يحمي إصدار الحقوق المساهم من التخفيف؟",
+    "opts": [
+     "لأن السعر يرتفع تلقائيًا",
+     "لأنه يستطيع الاكتتاب بنسبته أو بيع الحق بقيمته فيحافظ على ثروته",
+     "لأن عدد الأسهم لا يزيد",
+     "لأن التوزيعات تزيد"
+    ],
+    "a": 1,
+    "why": "نظريًا ثروة المساهم لا تتأثر: من يكتتب يحافظ على نسبته، ومن يبيع حقه يحصل على قيمته.",
+    "whyopt": [
+     "خطأ: السعر ينخفض نظريًا.",
+     "صحيح: الاكتتاب أو بيع الحق يحفظ الثروة.",
+     "خطأ: عدد الأسهم يزيد.",
+     "خطأ: التوزيعات لا تزيد تلقائيًا."
+    ]
+   },
+   {
+    "q": "لماذا تُفضل الشركة إصدار الدين على الحقوق عند رؤيتها أن سهمها مقوم بأقل من قيمته؟",
+    "opts": [
+     "لأن إصدار أسهم بسعر منخفض ينقل قيمة من المساهمين الحاليين للمشترين الجدد",
+     "لأن الدين أرخص دائمًا",
+     "لأن الدين لا يحتاج سدادًا",
+     "لأن الإصدار محظور"
+    ],
+    "a": 0,
+    "why": "بيع أسهم بأقل من قيمتها يضر الحاليين، فيلجأون للدين حتى لا يُباع رأس المال بأقل من قيمته.",
+    "whyopt": [
+     "صحيح: نقل قيمة من الحاليين.",
+     "خطأ: الدين ليس أرخص دائمًا.",
+     "خطأ: الدين يُسدد.",
+     "خطأ: الإصدار مسموح."
+    ]
+   },
+   {
+    "q": "ما الذي يزيد عادة عند التحول إلى شركة مدرجة؟",
+    "opts": [
+     "حرية الإدارة الكاملة",
+     "انخفاض عدد المساهمين",
+     "إلغاء مجلس الإدارة",
+     "متطلبات الإفصاح والحوكمة وتكلفة الالتزام التنظيمي"
+    ],
+    "a": 3,
+    "why": "الإدراج يفرض إفصاحًا دوريًا وحوكمة ومتطلبات تنظيمية، وهي تكلفة دائمة مقابل مزايا التمويل والسيولة.",
+    "whyopt": [
+     "خطأ: حرية الإدارة تقل لا تزيد.",
+     "خطأ: عدد المساهمين يزيد.",
+     "خطأ: المجلس يبقى ويلزم.",
+     "صحيح: إفصاح وحوكمة وتنظيم."
+    ]
    }
   ],
   "essay": [
@@ -940,92 +1192,344 @@
   ],
   "mcq": [
    {
-    "q": "Four million shares at 12, with a one-for-four rights issue at 9. What is the theoretical ex-rights price?",
+    "q": "There are 4 million shares at 12 and a rights issue of one share for every four held at 9. What is the theoretical ex-rights price?",
     "opts": [
+     "10.5",
      "12",
-     "11.40",
-     "11",
-     "10.80"
+     "11.4",
+     "9"
+    ],
+    "a": 2,
+    "why": "(4 x 12 + 1 x 9) / 5 = 57 / 5 = 11.4.",
+    "whyopt": [
+     "Wrong: 10.5 does not come from the calculation.",
+     "Wrong: 12 is the price before the issue.",
+     "Correct: the weighted average of the two prices.",
+     "Wrong: 9 is the subscription price, not the theoretical price."
+    ]
+   },
+   {
+    "q": "What is the value of the right in that example (theoretical price 11.4, subscription 9)?",
+    "opts": [
+     "11.4",
+     "2.4",
+     "9",
+     "5.4"
     ],
     "a": 1,
-    "why": "(48,000,000 + 9,000,000) ÷ 5,000,000 = 11.40."
+    "why": "Value of the right = theoretical price - subscription price = 11.4 - 9 = 2.4.",
+    "whyopt": [
+     "Wrong: 11.4 is the theoretical price.",
+     "Correct: the difference between the prices.",
+     "Wrong: 9 is the subscription price.",
+     "Wrong: 5.4 does not come from the subtraction."
+    ]
    },
    {
-    "q": "What is the value of the right in the same example?",
+    "q": "A 6% coupon bond is issued at 980 with a 25% tax rate. What is the after-tax cost, approximately?",
     "opts": [
-     "2.40",
-     "3",
-     "1.40",
-     "4"
+     "4.59%",
+     "6.12%",
+     "6%",
+     "3%"
     ],
     "a": 0,
-    "why": "11.40 − 9 = 2.40."
+    "why": "60 / 980 = 6.12% before tax, x 0.75 = 4.59%.",
+    "whyopt": [
+     "Correct: the yield on net proceeds after tax.",
+     "Wrong: 6.12% is before tax.",
+     "Wrong: 6% is the coupon.",
+     "Wrong: 3% does not come from the calculation."
+    ]
    },
    {
-    "q": "A 6% coupon bond issued at 980 with a 25% tax rate. What is the after-tax cost approximately?",
-    "opts": [
-     "6%",
-     "4.50%",
-     "5.10%",
-     "4.59%"
-    ],
-    "a": 3,
-    "why": "(60 ÷ 980) × 75% ≈ 4.59%."
-   },
-   {
-    "q": "A founder holds 600,000 of one million shares and 500,000 new shares are issued. What is the founder's share after?",
+    "q": "A founder holds 600,000 of one million shares and 500,000 new shares are issued. What is the holding afterwards?",
     "opts": [
      "60%",
      "50%",
-     "40%",
-     "30%"
+     "30%",
+     "40%"
     ],
-    "a": 2,
-    "why": "600,000 ÷ 1,500,000 = 40%."
+    "a": 3,
+    "why": "600,000 / 1,500,000 = 40%, diluted from 60%.",
+    "whyopt": [
+     "Wrong: 60% is the holding before the issue.",
+     "Wrong: 50% does not come from the calculation.",
+     "Wrong: 30% does not come from the calculation.",
+     "Correct: the share after the increase in shares."
+    ]
    },
    {
-    "q": "What does the EBIT indifference point mean?",
+    "q": "What is the financial break-even point?",
     "opts": [
-     "The interest rate where the options are equal",
-     "The EBIT level where earnings per share is equal under debt and equity",
-     "The optimal debt ratio",
-     "The minimum issue size"
+     "The sales break-even point",
+     "The share price at which supply meets demand",
+     "The profit level at which earnings per share are equal under the debt and equity alternatives",
+     "The permitted debt limit"
     ],
-    "a": 1,
-    "why": "At that level the two options give the same EPS, and the decision then rests on risk."
+    "a": 2,
+    "why": "Financial break-even compares earnings per share under the two financing alternatives and finds the profit at which they match.",
+    "whyopt": [
+     "Wrong: sales break-even is a different topic.",
+     "Wrong: supply and demand balance is not this.",
+     "Correct: equal EPS across the alternatives.",
+     "Wrong: a debt limit is something else."
+    ]
    },
    {
     "q": "Why is the cost of debt computed on net proceeds?",
     "opts": [
-     "Because issue costs reduce the money actually available",
-     "Because nominal value is unknown",
-     "Because tax is computed on proceeds",
-     "Because the bond is callable"
-    ],
-    "a": 0,
-    "why": "Issue costs raise the effective cost, and computing on nominal value hides it."
-   },
-   {
-    "q": "What is the advantage of a rights issue over a secondary issue?",
-    "opts": [
-     "It always raises more money",
-     "It needs no approvals",
-     "It reduces the number of shares",
-     "It protects existing shareholders from dilution if they exercise"
+     "Because the nominal price is not disclosed",
+     "Because interest is variable",
+     "Because tax is prepaid",
+     "Because issue costs and any discount reduce the money the company actually receives"
     ],
     "a": 3,
-    "why": "The shareholder can keep their proportion by buying their allocation below market price."
+    "why": "The company receives net proceeds after costs and discount, so the effective cost is measured on that amount.",
+    "whyopt": [
+     "Wrong: the nominal price is disclosed.",
+     "Wrong: fixed interest is unrelated.",
+     "Wrong: tax is not prepaid.",
+     "Correct: actual proceeds are lower."
+    ]
+   },
+   {
+    "q": "What is the advantage of a rights issue over an open additional offering?",
+    "opts": [
+     "It guarantees a higher share price",
+     "It removes the need for disclosure",
+     "It protects existing shareholders from dilution by giving them the right to subscribe at a discount",
+     "It increases shares for free"
+    ],
+    "a": 2,
+    "why": "A rights issue lets existing holders subscribe in proportion, so their ownership is not eroded without compensation.",
+    "whyopt": [
+     "Wrong: it does not guarantee a higher price.",
+     "Wrong: disclosure is still usually required.",
+     "Correct: protection from dilution.",
+     "Wrong: shares are issued against payment."
+    ]
    },
    {
     "q": "Why is an equity issue sometimes read as a negative signal?",
     "opts": [
-     "Because it reduces the share count",
-     "Because it raises interest",
-     "Because the market may read it as a weak balance sheet or an overvalued price",
-     "Because it cancels distributions"
+     "Because shares cannot be sold",
+     "Because an issue reduces debt",
+     "Because management issues when it sees the share as fairly or highly priced, so the market infers the price is high",
+     "Because an issue raises profit immediately"
     ],
     "a": 2,
-    "why": "The signal depends on context, which is why the company states the reason and use of proceeds."
+    "why": "Choosing to issue at a particular time suggests management sees the valuation as good for selling, which the market reads negatively.",
+    "whyopt": [
+     "Wrong: shares are sold.",
+     "Wrong: reducing debt is not the reason for the signal.",
+     "Correct: a signal of a high valuation.",
+     "Wrong: an issue does not raise profit immediately."
+    ]
+   },
+   {
+    "q": "What is the purpose of an initial public offering?",
+    "opts": [
+     "To buy back treasury shares",
+     "To raise new capital and make the shares publicly tradable",
+     "To repay a short-term loan only",
+     "To cancel founder ownership"
+    ],
+    "a": 1,
+    "why": "An IPO raises financing and provides liquidity and a market valuation, with new disclosure obligations.",
+    "whyopt": [
+     "Wrong: a buyback is the opposite.",
+     "Correct: financing and public trading.",
+     "Wrong: it is not only for a loan repayment.",
+     "Wrong: it does not cancel founder ownership."
+    ]
+   },
+   {
+    "q": "What is an advantage of a private placement over a public offering?",
+    "opts": [
+     "It is faster, cheaper and needs no public prospectus, at the cost of lower liquidity and a possible price discount",
+     "It always gives higher liquidity",
+     "It always gets a higher price",
+     "It needs no investors"
+    ],
+    "a": 0,
+    "why": "A placement goes to specific investors, so it is quicker with less cost and disclosure, but liquidity is lower and a discount may be required.",
+    "whyopt": [
+     "Correct: speed and cost against lower liquidity.",
+     "Wrong: liquidity is lower, not higher.",
+     "Wrong: it does not guarantee a higher price.",
+     "Wrong: it needs investors."
+    ]
+   },
+   {
+    "q": "Which item is a cost of a public offering?",
+    "opts": [
+     "A lower share count",
+     "Pricing the issue below value, adviser fees and disclosure obligations",
+     "Cancelling dividends",
+     "Repaying debt"
+    ],
+    "a": 1,
+    "why": "An offering carries underpricing, issuance fees and continuing disclosure costs, all of them real.",
+    "whyopt": [
+     "Wrong: the share count rises, not falls.",
+     "Correct: underpricing, fees and disclosure.",
+     "Wrong: dividends are not cancelled by the offering.",
+     "Wrong: debt repayment is a separate decision."
+    ]
+   },
+   {
+    "q": "What is the effect of a bond rating downgrade on borrowing cost?",
+    "opts": [
+     "It raises the required yield and increases borrowing cost",
+     "It lowers the cost",
+     "It has no effect",
+     "It removes the need for collateral"
+    ],
+    "a": 0,
+    "why": "The rating reflects default risk, and a downgrade pushes investors to demand a higher yield.",
+    "whyopt": [
+     "Correct: a higher yield and higher cost.",
+     "Wrong: it does not lower the cost.",
+     "Wrong: the effect is significant.",
+     "Wrong: collateral may increase, not disappear."
+    ]
+   },
+   {
+    "q": "What is the purpose of bond covenants?",
+    "opts": [
+     "To raise company profit",
+     "To cancel interest",
+     "To prevent share issuance",
+     "To protect bondholders by restricting dividends, additional debt or specified actions"
+    ],
+    "a": 3,
+    "why": "Covenants protect the lender from actions that raise its risk, in exchange for a lower cost to the company.",
+    "whyopt": [
+     "Wrong: they do not aim to raise profit.",
+     "Wrong: they do not cancel interest.",
+     "Wrong: they are not there to block share issuance.",
+     "Correct: protecting the lender from added risk."
+    ]
+   },
+   {
+    "q": "What is the difference between the primary and secondary market?",
+    "opts": [
+     "The primary market is for trading and the secondary for issuing",
+     "There is no difference",
+     "The primary market is a new issue raising money for the company; the secondary market is trading between investors",
+     "The secondary market is for bonds only"
+    ],
+    "a": 2,
+    "why": "A new issue raises capital for the company in the primary market, while later trading between investors is secondary and does not return cash to the company.",
+    "whyopt": [
+     "Wrong: the description is reversed.",
+     "Wrong: the difference is material.",
+     "Correct: new issue versus later trading.",
+     "Wrong: the secondary market includes shares."
+    ]
+   },
+   {
+    "q": "Five shares at 20 and a rights issue of two shares for every five at 14. What is the theoretical price?",
+    "opts": [
+     "17",
+     "20",
+     "18.29",
+     "14"
+    ],
+    "a": 2,
+    "why": "(5 x 20 + 2 x 14) / 7 = 128 / 7 = 18.29.",
+    "whyopt": [
+     "Wrong: 17 does not come from the calculation.",
+     "Wrong: 20 is the price before the issue.",
+     "Correct: the weighted average over seven shares.",
+     "Wrong: 14 is the subscription price."
+    ]
+   },
+   {
+    "q": "In the previous example, what is the value of the right per share?",
+    "opts": [
+     "18.29",
+     "6",
+     "2",
+     "4.29"
+    ],
+    "a": 3,
+    "why": "Value of the right = 18.29 - 14 = 4.29.",
+    "whyopt": [
+     "Wrong: 18.29 is the theoretical price.",
+     "Wrong: 6 does not come from the subtraction.",
+     "Wrong: 2 is the number of new shares.",
+     "Correct: the gap between the theoretical and subscription price."
+    ]
+   },
+   {
+    "q": "A company earns 1,000,000 on 500,000 shares and issues 100,000 shares at 25 to raise 2,500,000 that returns 6%. What happens to earnings per share?",
+    "opts": [
+     "It rises to 2.4",
+     "It does not change",
+     "It falls from 2 to 1.92 because the project return is below the cost of capital",
+     "It rises to 3"
+    ],
+    "a": 2,
+    "why": "New earnings of 1,150,000 over 600,000 shares gives 1.92 against 2 before, so EPS is diluted.",
+    "whyopt": [
+     "Wrong: 2.4 does not come from the calculation.",
+     "Wrong: it changes, downward.",
+     "Correct: 1.92 is below 2.",
+     "Wrong: 3 overstates it."
+    ]
+   },
+   {
+    "q": "Why does a rights issue protect a shareholder from dilution?",
+    "opts": [
+     "Because the price rises automatically",
+     "Because the holder can subscribe in proportion or sell the right at its value, preserving wealth",
+     "Because the number of shares does not increase",
+     "Because dividends rise"
+    ],
+    "a": 1,
+    "why": "In theory the holder wealth is unchanged: subscribing keeps the proportion and selling the right captures its value.",
+    "whyopt": [
+     "Wrong: the price falls in theory.",
+     "Correct: subscribing or selling the right preserves wealth.",
+     "Wrong: the share count rises.",
+     "Wrong: dividends do not rise automatically."
+    ]
+   },
+   {
+    "q": "Why might a company prefer debt over a rights issue when it believes its shares are undervalued?",
+    "opts": [
+     "Because issuing shares at a low price transfers value from existing shareholders to new buyers",
+     "Because debt is always cheaper",
+     "Because debt never has to be repaid",
+     "Because issuing shares is prohibited"
+    ],
+    "a": 0,
+    "why": "Selling shares below value harms existing holders, so debt is used to avoid selling capital cheaply.",
+    "whyopt": [
+     "Correct: value transfers from existing holders.",
+     "Wrong: debt is not always cheaper.",
+     "Wrong: debt is repaid.",
+     "Wrong: issuing shares is allowed."
+    ]
+   },
+   {
+    "q": "What typically increases when a company becomes listed?",
+    "opts": [
+     "Complete management freedom",
+     "A smaller number of shareholders",
+     "Abolition of the board",
+     "Disclosure, governance and regulatory compliance costs"
+    ],
+    "a": 3,
+    "why": "Listing imposes periodic disclosure, governance and regulatory requirements, a permanent cost against the financing and liquidity benefits.",
+    "whyopt": [
+     "Wrong: management freedom falls.",
+     "Wrong: the number of shareholders rises.",
+     "Wrong: the board remains and is required.",
+     "Correct: disclosure, governance and regulation."
+    ]
    }
   ],
   "essay": [
