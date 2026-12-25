@@ -850,92 +850,344 @@
   ],
   "mcq": [
    {
-    "q": "مبيعات ١٬٠٠٠٬٠٠٠ وأصول متغيرة ٦٠٠٬٠٠٠ والتزامات تلقائية ١٥٠٬٠٠٠ وهامش صافي ٨٪ وتوزيعات ٤٠٪، والنمو المخطط ٢٠٪. ما الاحتياج الإضافي للتمويل؟",
+    "q": "مبيعات ١٬٠٠٠٬٠٠٠ وأصول متغيرة ٦٠٠٬٠٠٠ والتزامات تلقائية ٢٠٠٬٠٠٠، والمبيعات المتوقعة ١٬٢٠٠٬٠٠٠، وهامش ربح ٥٪ وتوزيعات ٤٠٪. ما الاحتياج الإضافي للتمويل (AFN)؟",
     "opts": [
-     "٣٢٬٤٠٠",
-     "٩٠٬٠٠٠",
+     "٤٤٬٠٠٠",
      "١٢٠٬٠٠٠",
-     "٥٧٬٦٠٠"
+     "٧٦٬٠٠٠",
+     "٨٠٬٠٠٠"
     ],
     "a": 0,
-    "why": "(٠٫٦ × ٢٠٠٬٠٠٠ = ١٢٠٬٠٠٠) − (٠٫١٥ × ٢٠٠٬٠٠٠ = ٣٠٬٠٠٠) − (٠٫٠٨ × ١٬٢٠٠٬٠٠٠ × ٠٫٦ = ٥٧٬٦٠٠) = ٣٢٬٤٠٠."
+    "why": "زيادة الأصول = ٦٠٠٬٠٠٠ × ٢٠٪ = ١٢٠٬٠٠٠، وزيادة الالتزامات = ٢٠٠٬٠٠٠ × ٢٠٪ = ٤٠٬٠٠٠، والأرباح المحتجزة = ١٬٢٠٠٬٠٠٠ × ٥٪ × ٦٠٪ = ٣٦٬٠٠٠. AFN = ١٢٠٬٠٠٠ − ٤٠٬٠٠٠ − ٣٦٬٠٠٠ = ٤٤٬٠٠٠.",
+    "whyopt": [
+     "صحيح: صافي زيادة الأصول بعد الالتزامات التلقائية والأرباح المحتجزة.",
+     "خطأ: ١٢٠٬٠٠٠ هو زيادة الأصول وحدها قبل خصم التمويل التلقائي.",
+     "خطأ: ٧٦٬٠٠٠ ينتج عن خصم التمويل التلقائي فقط دون الأرباح المحتجزة.",
+     "خطأ: ٨٠٬٠٠٠ ينتج عن خصم الأرباح المحتجزة فقط دون الالتزامات."
+    ]
    },
    {
     "q": "أي بند لا يتغير تلقائيًا مع زيادة المبيعات في طريقة نسبة المبيعات؟",
     "opts": [
-     "الدائنون",
+     "المدينون",
      "المخزون",
-     "القرض طويل الأجل",
-     "المدينون"
+     "الدائنون",
+     "القروض طويلة الأجل"
     ],
-    "a": 2,
-    "why": "القرض ورأس المال يتغيران بقرار تمويلي لا تلقائيًا مع النشاط، بخلاف المدينين والمخزون والدائنين."
+    "a": 3,
+    "why": "القروض طويلة الأجل قرار تمويلي لا يتحرك مع المبيعات، بخلاف بنود رأس المال العامل.",
+    "whyopt": [
+     "خطأ: المدينون يتحركون مع المبيعات.",
+     "خطأ: المخزون يتحرك مع المبيعات.",
+     "خطأ: الدائنون يتحركون مع المبيعات.",
+     "صحيح: قرار تمويلي لا يتبع المبيعات."
+    ]
    },
    {
     "q": "إذا كان ROE ٢٢٫٩٪ ونسبة الاحتجاز ٦٠٪، فمعدل النمو المستدام:",
     "opts": [
-     "٣٦٫٦٪",
+     "٢٢٫٩٪",
+     "٩٫٢٪",
      "١٣٫٧٪",
-     "٦٠٪",
-     "٢٢٫٩٪"
-    ],
-    "a": 1,
-    "why": "معدل النمو المستدام = ROE × نسبة الاحتجاز = ٢٢٫٩٪ × ٠٫٦ ≈ ١٣٫٧٪، وهو النمو الممكن دون تمويل خارجي جديد."
-   },
-   {
-    "q": "ما أثر رفع نسبة الاحتجاز من ٦٠٪ إلى ٨٠٪ على الاحتياج الإضافي للتمويل في المثال؟",
-    "opts": [
-     "يزيد",
-     "ينخفض بمقدار ١٩٬٢٠٠ ليصبح ١٣٬٢٠٠",
-     "يصبح صفرًا",
-     "لا يتغير"
-    ],
-    "a": 1,
-    "why": "الأرباح المحتجزة تصبح ٠٫٠٨ × ١٬٢٠٠٬٠٠٠ × ٠٫٨ = ٧٦٬٨٠٠ بدل ٥٧٬٦٠٠، فينخفض الاحتياج إلى ١٣٬٢٠٠."
-   },
-   {
-    "q": "في السيناريو المتشائم بانخفاض المبيعات ١٠٪، تكون النتيجة عادةً:",
-    "opts": [
-     "احتياج تمويل أكبر",
-     "لا تغيير",
-     "زيادة الأصول",
-     "فائض نقدي"
-    ],
-    "a": 3,
-    "why": "انخفاض المبيعات يقلل احتياج الأصول والالتزامات التلقائية ويبقى جزء من الأرباح المحتجزة، فينتج فائض نقدي في المثال ٩٩٬٠٠٠."
-   },
-   {
-    "q": "الأصول الثابتة المستغلة بالكامل تُعامل في AFN بـ:",
-    "opts": [
-     "نسبة ثابتة من المبيعات",
-     "لا تتغير أبدًا",
-     "قفزة استثمارية محددة لا نسبة",
-     "تُستبعد من الحساب"
+     "٣٨٪"
     ],
     "a": 2,
-    "why": "الأصل المستغل بالكامل لا يمكنه استيعاب نمو إلا باستثمار جديد محدد المبلغ، فتُضاف قفزة استثمارية بدل نسبة من المبيعات."
+    "why": "معدل النمو المستدام = ROE × نسبة الاحتجاز = ٢٢٫٩٪ × ٦٠٪ = ١٣٫٧٪.",
+    "whyopt": [
+     "خطأ: ٢٢٫٩٪ يتجاهل الاحتجاز.",
+     "خطأ: ٩٫٢٪ يستخدم نسبة التوزيع.",
+     "صحيح: حاصل ضرب العائد على حقوق الملكية في نسبة الاحتجاز.",
+     "خطأ: ٣٨٪ جمع لا ضرب."
+    ]
+   },
+   {
+    "q": "ما أثر رفع نسبة الاحتجاز من ٦٠٪ إلى ٨٠٪ على الاحتياج الإضافي للتمويل؟",
+    "opts": [
+     "يزيد لأن التوزيعات تقل",
+     "ينخفض لأن الأرباح المحتجزة تزيد",
+     "لا يتغير",
+     "يصبح سالبًا دائمًا"
+    ],
+    "a": 1,
+    "why": "رفع الاحتجاز يزيد التمويل الداخلي فيقل الاعتماد على التمويل الخارجي.",
+    "whyopt": [
+     "خطأ: التوزيعات الأقل ترفع الاحتجاز لا الاحتياج.",
+     "صحيح: احتجاز أعلى يعني تمويلًا داخليًا أكبر.",
+     "خطأ: الأثر موجود.",
+     "خطأ: قد ينخفض لا يصبح سالبًا بالضرورة."
+    ]
+   },
+   {
+    "q": "في السيناريو المتشائم بانخفاض المبيعات ١٠٪، تكون النتيجة:",
+    "opts": [
+     "خطة بموارد أقل وتكلفة متغيرة أدنى لكن التكاليف الثابتة كما هي",
+     "ربح أعلى دائمًا",
+     "لا تغيير في التكاليف",
+     "إلغاء الموازنة"
+    ],
+    "a": 0,
+    "why": "انخفاض الحجم يخفض المتغيرات ويترك الثابتة، فيضغط على الهامش والربح.",
+    "whyopt": [
+     "صحيح: متغيرة أقل وثابتة كما هي.",
+     "خطأ: الربح ينخفض عادة.",
+     "خطأ: المتغيرة تتغير.",
+     "خطأ: الموازنة تُعدّل لا تُلغى."
+    ]
+   },
+   {
+    "q": "الأصول الثابتة المستغلة بالكامل تُعامل في حساب AFN بـ:",
+    "opts": [
+     "لا تُعالج لأنها ثابتة",
+     "إضافة استثمار جديد مطلوب لزيادة الطاقة",
+     "تُخفَّض بنسبة النمو",
+     "تُستبعد من الميزانية"
+    ],
+    "a": 1,
+    "why": "إذا كانت الطاقة مستغلة بالكامل، فزيادة المبيعات تحتاج أصولًا ثابتة جديدة تُضاف للاحتياج.",
+    "whyopt": [
+     "خطأ: الثبات لا يعني عدم الحاجة للتوسعة.",
+     "صحيح: طاقة كاملة تعني استثمارًا إضافيًا.",
+     "خطأ: التخفيض عكس المطلوب.",
+     "خطأ: لا تُستبعد من الميزانية."
+    ]
    },
    {
     "q": "ما الفرق بين تحليل الحساسية وتحليل السيناريو؟",
     "opts": [
-     "الحساسية تغيّر متغيرًا واحدًا والسيناريو عدة متغيرات متسقة",
-     "لا فرق",
-     "السيناريو للربح فقط",
-     "الحساسية للنقد فقط"
+     "الحساسية تغيّر افتراضًا واحدًا والسيناريو يغيّر مجموعة افتراضات متسقة",
+     "الاثنان متطابقان",
+     "السيناريو يغيّر متغيرًا واحدًا",
+     "الحساسية لا تحتاج نموذجًا"
     ],
     "a": 0,
-    "why": "الحساسية تعزل أثر متغير واحد، والسيناريو يختبر بيئة متسقة بتغيير عدة متغيرات معًا، ويُستخدم لاختبار متانة الخطة."
+    "why": "الحساسية تعزل أثر متغير، والسيناريو يختبر حالة كاملة متماسكة.",
+    "whyopt": [
+     "صحيح: متغير واحد مقابل مجموعة.",
+     "خطأ: مختلفان.",
+     "خطأ: العكس هو الصحيح.",
+     "خطأ: كلتاهما تحتاج نموذجًا."
+    ]
    },
    {
-    "q": "ميزانية مخططة مجموع أصولها ١٬٠٠٠٬٠٠٠ ومجموع التزاماتها وحقوق ملكيتها ٩٦٧٬٦٠٠. ماذا يعني الفرق؟",
+    "q": "ميزانية مخططة مجموع أصولها ١٬٠٠٠٬٠٠٠ ومجموع التزاماتها وحقوق ملكيتها ٩٦٠٬٠٠٠. المطلوب:",
     "opts": [
-     "فائض نقدي",
-     "إهلاك غير محسوب",
-     "خطأ حسابي دائمًا",
-     "احتياج تمويل إضافي لم يُدرج بعد"
+     "تمويل إضافي ٤٠٬٠٠٠ لموازنة الميزانية",
+     "لا شيء لأن الأصول أكبر",
+     "تخفيض الأصول ٤٠٬٠٠٠",
+     "زيادة المبيعات"
+    ],
+    "a": 0,
+    "why": "الميزانية يجب أن تتوازن، فالفجوة ٤٠٬٠٠٠ تُغطى بتمويل خارجي أو تعديل الخطة.",
+    "whyopt": [
+     "صحيح: الفجوة تُموّل أو تُعدّل الخطة.",
+     "خطأ: عدم التوازن مشكلة لا ميزة.",
+     "خطأ: تخفيض الأصول أحد الحلول لكنه ليس الوحيد ولا المطلوب تلقائيًا.",
+     "خطأ: زيادة المبيعات لا تحل الفجوة الحالية."
+    ]
+   },
+   {
+    "q": "إذا نمت المبيعات ٢٠٪ بينما الطاقة الإنتاجية تكفي ١٠٪ فقط، فإن:",
+    "opts": [
+     "الخطة قابلة للتنفيذ كما هي",
+     "يزيد المخزون لتغطية الفرق",
+     "تنخفض التكاليف",
+     "الخطة تحتاج استثمارًا في الطاقة وإلا فهي غير قابلة للتنفيذ"
     ],
     "a": 3,
-    "why": "الفرق ٣٢٬٤٠٠ هو التمويل المطلوب. الميزانية المخططة يجب أن تتوازن بعد إدراج مصدر التمويل، وإن لم يتوازَ بعد ذلك فهو خطأ حسابي."
+    "why": "الطلب يتجاوز الطاقة، فإما استثمار في الطاقة أو مراجعة خطة النمو.",
+    "whyopt": [
+     "خطأ: الطاقة لا تكفي.",
+     "خطأ: المخزون لا يغطي نقص الطاقة المستمر.",
+     "خطأ: التكاليف ترتفع مع الاستثمار.",
+     "صحيح: تجاوز الطاقة يفرض استثمارًا أو تعديلًا."
+    ]
+   },
+   {
+    "q": "في طريقة نسبة المبيعات، نسبة الأصول المتغيرة إلى المبيعات ٦٠٪ تعني:",
+    "opts": [
+     "كل ريال أصول ينتج ٠٫٦٠ مبيعات",
+     "الالتزامات ٦٠٪ من الأصول",
+     "كل ريال مبيعات إضافي يحتاج ٠٫٦٠ ريال أصول متغيرة",
+     "الربح ٦٠٪"
+    ],
+    "a": 2,
+    "why": "النسبة تقيس احتياج الأصول لكل وحدة مبيعات إضافية.",
+    "whyopt": [
+     "خطأ: المقلوب ليس التعريف.",
+     "خطأ: النسبة للأصول لا للالتزامات.",
+     "صحيح: احتياج أصول لكل ريال مبيعات.",
+     "خطأ: ليست هامش ربح."
+    ]
+   },
+   {
+    "q": "ما مصدر التمويل الداخلي الأساسي في التخطيط المالي؟",
+    "opts": [
+     "القروض الجديدة",
+     "إصدار الأسهم",
+     "بيع الأصول",
+     "الأرباح المحتجزة"
+    ],
+    "a": 3,
+    "why": "الأرباح المحتجزة تمويل داخلي بلا تكلفة إصدار، وهي المصدر الأول للنمو.",
+    "whyopt": [
+     "خطأ: القروض تمويل خارجي.",
+     "خطأ: إصدار الأسهم خارجي.",
+     "خطأ: بيع الأصول ليس تمويلًا تشغيليًا مستدامًا.",
+     "صحيح: التمويل الداخلي الأساسي."
+    ]
+   },
+   {
+    "q": "إذا كان AFN سالبًا، فهذا يعني:",
+    "opts": [
+     "المنشأة على وشك الإفلاس",
+     "الخطة غير قابلة للتنفيذ",
+     "المنشأة تولّد نقدًا فائضًا عن احتياج النمو",
+     "المبيعات تنخفض"
+    ],
+    "a": 2,
+    "why": "AFN السالب يعني تمويلًا داخليًا زائدًا عن الحاجة، فيُستخدم لتخفيض الدين أو التوزيعات.",
+    "whyopt": [
+     "خطأ: لا علاقة بالإفلاس.",
+     "خطأ: الخطة قابلة للتنفيذ.",
+     "صحيح: فائض تمويل داخلي.",
+     "خطأ: لا يعني انخفاض المبيعات."
+    ]
+   },
+   {
+    "q": "أي مما يلي يخفض الاحتياج الخارجي للتمويل؟",
+    "opts": [
+     "زيادة التوزيعات",
+     "تقصير دورة التحصيل وتخفيض أيام المخزون",
+     "تمديد أجل المدينين",
+     "رفع المخزون الاحتياطي"
+    ],
+    "a": 1,
+    "why": "تحسين رأس المال العامل يحرر نقدًا ويخفض الحاجة للتمويل الخارجي.",
+    "whyopt": [
+     "خطأ: زيادة التوزيعات ترفع الاحتياج.",
+     "صحيح: إدارة رأس المال العامل أفضل تمويلًا داخليًا.",
+     "خطأ: تمديد الأجل يزيد الاحتياج.",
+     "خطأ: رفع المخزون يستهلك نقدًا."
+    ]
+   },
+   {
+    "q": "خطة مبيعات ٢٬٠٠٠٬٠٠٠ بهامش صافي ٤٪ ونسبة توزيع ٥٠٪. الأرباح المحتجزة المخططة:",
+    "opts": [
+     "٤٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٬٠٠٠٬٠٠٠ × ٤٪ = ٨٠٬٠٠٠، والمحتفظ ٥٠٪ = ٤٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الربح مضروبًا في نسبة الاحتجاز.",
+     "خطأ: ٨٠٬٠٠٠ هو الربح قبل التوزيع.",
+     "خطأ: ٢٠٬٠٠٠ يستخدم ١٪ خطأً.",
+     "خطأ: ١٠٠٬٠٠٠ لا ينتج عن الحساب."
+    ]
+   },
+   {
+    "q": "أي مما يلي يمثل قيدًا على النمو المستدام؟",
+    "opts": [
+     "محدودية التمويل الداخلي مع ثبات نسب الدين وحقوق الملكية",
+     "زيادة المبيعات",
+     "تحسين الهامش",
+     "تخفيض أيام التحصيل"
+    ],
+    "a": 0,
+    "why": "النمو المستدام محدود بما تولده المنشأة داخليًا مع الحفاظ على هيكل التمويل.",
+    "whyopt": [
+     "صحيح: التمويل الداخلي المحدود هو القيد.",
+     "خطأ: زيادة المبيعات نتيجة لا قيد.",
+     "خطأ: تحسين الهامش يرفع النمو.",
+     "خطأ: تقصير التحصيل يحرر نقدًا."
+    ]
+   },
+   {
+    "q": "عند إعداد قائمة دخل مخططة، تُستخدم نسبة هامش الربح الإجمالي عادة لـ:",
+    "opts": [
+     "تقدير الضريبة",
+     "تقدير تكلفة المبيعات من المبيعات المخططة",
+     "تقدير الإهلاك",
+     "تقدير الفائدة"
+    ],
+    "a": 1,
+    "why": "الهامش الإجمالي يعطي علاقة مستقرة بين المبيعات وتكلفتها تُستخدم في التقدير.",
+    "whyopt": [
+     "خطأ: الضريبة تُحسب من الربح.",
+     "صحيح: علاقة المبيعات بتكلفتها.",
+     "خطأ: الإهلاك من جدول الأصول.",
+     "خطأ: الفائدة من جدول الدين."
+    ]
+   },
+   {
+    "q": "أي مما يلي لا يُعد افتراضًا في طريقة نسبة المبيعات؟",
+    "opts": [
+     "ثبات أسعار البيع والتكاليف النسبية",
+     "ثبات نسب رأس المال العامل إلى المبيعات",
+     "استقرار سياسة التوزيع",
+     "تغير هيكل التمويل جذريًا كل سنة"
+    ],
+    "a": 0,
+    "why": "الطريقة تفترض استقرار النسب والعلاقات، وتغيّر الهيكل جذريًا يخالف ذلك.",
+    "whyopt": [
+     "صحيح: تغيّر الهيكل جذريًا يناقض افتراض الاستقرار.",
+     "خطأ: ثبات الأسعار النسبية افتراض أساسي.",
+     "خطأ: ثبات النسب افتراض.",
+     "خطأ: استقرار التوزيع افتراض."
+    ]
+   },
+   {
+    "q": "خطة تمويل تعتمد على قرض قصير الأجل لتمويل أصل طويل الأجل تُعرَّض المنشأة لـ:",
+    "opts": [
+     "مخاطرة انخفاض المخزون",
+     "مخاطرة ارتفاع الهامش",
+     "لا مخاطرة",
+     "مخاطرة سيولة وسعر فائدة عند التجديد"
+    ],
+    "a": 3,
+    "why": "مطابقة المدد مبدأ أساسي؛ تمويل طويل بقصير يخلق فجوة تجديد ومخاطرة فائدة.",
+    "whyopt": [
+     "خطأ: المخزون ليس محور المسألة.",
+     "خطأ: الهامش لا يرتفع بذلك.",
+     "خطأ: المخاطرة موجودة.",
+     "صحيح: مخاطرة سيولة وتجديد."
+    ]
+   },
+   {
+    "q": "إذا ارتفعت نسبة الأصول المتغيرة إلى المبيعات من ٥٠٪ إلى ٦٠٪ مع ثبات الباقي، فإن AFN:",
+    "opts": [
+     "ينخفض",
+     "لا يتغير",
+     "يزيد",
+     "يصبح سالبًا"
+    ],
+    "a": 2,
+    "why": "احتياج أكبر للأصول لكل ريال مبيعات يرفع التمويل المطلوب.",
+    "whyopt": [
+     "خطأ: لا ينخفض.",
+     "خطأ: يتغير.",
+     "صحيح: احتياج أصول أعلى.",
+     "خطأ: لا يصبح سالبًا تلقائيًا."
+    ]
+   },
+   {
+    "q": "أي مما يلي يوضح فائدة تحليل السيناريو للإدارة؟",
+    "opts": [
+     "تحديد سعر السهم",
+     "اختبار مدى تحمّل الخطة لصدمات مختلفة قبل التنفيذ",
+     "إلغاء الحاجة للموازنة",
+     "ضمان الأرباح"
+    ],
+    "a": 1,
+    "why": "السيناريو يختبر مرونة الخطة ويُظهر نقاط الهشاشة قبل التنفيذ.",
+    "whyopt": [
+     "خطأ: لا يحدد سعر السهم.",
+     "صحيح: اختبار التحمّل قبل التنفيذ.",
+     "خطأ: لا يُلغي الموازنة.",
+     "خطأ: لا يضمن الأرباح."
+    ]
    }
   ],
   "essay": [
@@ -1005,92 +1257,344 @@
   ],
   "mcq": [
    {
-    "q": "Sales 1,000,000, variable assets 600,000, spontaneous liabilities 150,000, net margin 8%, payout 40%, planned growth 20%. AFN is:",
+    "q": "Sales 1,000,000, variable assets 600,000, spontaneous liabilities 200,000, expected sales 1,200,000, net margin 5% and payout 40%. Additional funds needed?",
     "opts": [
-     "90,000",
-     "57,600",
+     "44,000",
      "120,000",
-     "32,400"
+     "76,000",
+     "80,000"
     ],
-    "a": 3,
-    "why": "(0.6 × 200,000 = 120,000) − (0.15 × 200,000 = 30,000) − (0.08 × 1,200,000 × 0.6 = 57,600) = 32,400."
+    "a": 0,
+    "why": "Asset increase = 600,000 × 20% = 120,000; liability increase = 200,000 × 20% = 40,000; retained profit = 1,200,000 × 5% × 60% = 36,000. AFN = 120,000 − 40,000 − 36,000 = 44,000.",
+    "whyopt": [
+     "Correct: net of spontaneous finance and retained profit.",
+     "Wrong: 120,000 is the gross asset increase.",
+     "Wrong: 76,000 deducts spontaneous finance only, ignoring retained profit.",
+     "Wrong: 80,000 deducts retained profit only, ignoring liabilities."
+    ]
    },
    {
-    "q": "Which item does not vary automatically with sales under the percentage-of-sales method?",
+    "q": "Which item does not move automatically with sales under the percentage of sales method?",
     "opts": [
-     "Long-term debt",
-     "Payables",
      "Receivables",
-     "Inventory"
+     "Inventory",
+     "Payables",
+     "Long-term loans"
     ],
-    "a": 0,
-    "why": "Debt and share capital change by financing decision, unlike receivables, inventory and payables."
+    "a": 3,
+    "why": "Long-term debt is a financing decision and does not track sales, unlike working capital items.",
+    "whyopt": [
+     "Wrong: receivables move with sales.",
+     "Wrong: inventory moves with sales.",
+     "Wrong: payables move with sales.",
+     "Correct: a financing decision, not a sales-driven item."
+    ]
    },
    {
-    "q": "With ROE of 22.9% and a retention ratio of 60%, sustainable growth is:",
+    "q": "ROE is 22.9% and the retention ratio is 60%. Sustainable growth rate?",
     "opts": [
-     "60%",
-     "36.6%",
      "22.9%",
-     "13.7%"
+     "9.2%",
+     "13.7%",
+     "38%"
     ],
-    "a": 3,
-    "why": "Sustainable growth = 22.9% × 0.6 ≈ 13.7%, the growth possible with no new external funding."
+    "a": 2,
+    "why": "Sustainable growth = ROE × retention = 22.9% × 60% = 13.7%.",
+    "whyopt": [
+     "Wrong: 22.9% ignores retention.",
+     "Wrong: 9.2% uses the payout ratio.",
+     "Correct: ROE times the retention ratio.",
+     "Wrong: 38% is a sum, not a product."
+    ]
    },
    {
-    "q": "What happens to AFN if retention rises from 60% to 80% in the example?",
+    "q": "What happens to AFN when the retention ratio rises from 60% to 80%?",
     "opts": [
-     "It falls by 19,200 to 13,200",
-     "It becomes zero",
+     "It rises because dividends are lower",
+     "It falls because retained profit is larger",
      "It does not change",
-     "It rises"
+     "It always turns negative"
+    ],
+    "a": 1,
+    "why": "Higher retention means more internal funding and less external need.",
+    "whyopt": [
+     "Wrong: lower dividends raise retention.",
+     "Correct: more internal funding.",
+     "Wrong: there is an effect.",
+     "Wrong: it may fall but not necessarily below zero."
+    ]
+   },
+   {
+    "q": "In a pessimistic scenario with sales 10% lower, the plan shows:",
+    "opts": [
+     "Fewer resources and lower variable cost, but the same fixed cost",
+     "Always higher profit",
+     "No change in cost",
+     "The budget is cancelled"
     ],
     "a": 0,
-    "why": "Retained earnings become 0.08 × 1,200,000 × 0.8 = 76,800 instead of 57,600, so AFN falls to 13,200."
+    "why": "Lower volume cuts variable cost and leaves fixed cost, squeezing margin and profit.",
+    "whyopt": [
+     "Correct: lower variable cost with fixed cost unchanged.",
+     "Wrong: profit normally falls.",
+     "Wrong: variable costs change.",
+     "Wrong: the budget is revised, not cancelled."
+    ]
    },
    {
-    "q": "In a pessimistic scenario with sales 10% lower, the usual result is:",
+    "q": "Fully utilized fixed assets are treated in AFN as:",
     "opts": [
-     "No change",
-     "Higher assets",
-     "A larger funding need",
-     "A cash surplus"
-    ],
-    "a": 3,
-    "why": "Lower sales reduce the asset and payable increase while retained earnings remain positive, producing a surplus of 99,000 in the example."
-   },
-   {
-    "q": "Fully used fixed assets are treated in AFN as:",
-    "opts": [
-     "Never changing",
-     "A discrete investment step",
-     "Excluded from the calculation",
-     "A constant percentage of sales"
+     "Ignored because they are fixed",
+     "A new investment is added for the extra capacity",
+     "Reduced in proportion to growth",
+     "Removed from the balance sheet"
     ],
     "a": 1,
-    "why": "A fully used asset cannot absorb growth without a specific new investment, so a discrete step is added rather than a percentage of sales."
+    "why": "With no spare capacity, higher sales require new fixed assets added to the funding need.",
+    "whyopt": [
+     "Wrong: being fixed does not remove the need to expand.",
+     "Correct: full capacity means extra investment.",
+     "Wrong: a reduction is the opposite of what is needed.",
+     "Wrong: they stay on the balance sheet."
+    ]
    },
    {
-    "q": "The difference between sensitivity analysis and scenario analysis is:",
+    "q": "How do sensitivity and scenario analysis differ?",
     "opts": [
-     "Sensitivity applies only to cash",
-     "Sensitivity changes one variable while a scenario changes several consistently",
-     "None",
-     "Scenarios apply only to profit"
+     "Sensitivity changes one assumption; scenario changes a consistent set",
+     "They are identical",
+     "Scenario changes one variable",
+     "Sensitivity needs no model"
     ],
-    "a": 1,
-    "why": "Sensitivity isolates one variable; a scenario tests a consistent environment by moving several variables together."
+    "a": 0,
+    "why": "Sensitivity isolates one variable while a scenario tests a whole coherent case.",
+    "whyopt": [
+     "Correct: one variable against a set.",
+     "Wrong: they differ.",
+     "Wrong: the reverse is true.",
+     "Wrong: both need a model."
+    ]
    },
    {
-    "q": "A budgeted balance sheet shows assets of 1,000,000 and liabilities plus equity of 967,600. The difference means:",
+    "q": "A pro forma balance sheet shows assets of 1,000,000 and liabilities plus equity of 960,000. What is required?",
     "opts": [
-     "Always an arithmetic error",
-     "A cash surplus",
-     "Unrecorded depreciation",
-     "Additional funding not yet included"
+     "40,000 of additional financing to balance",
+     "Nothing because assets are larger",
+     "Reduce assets by 40,000",
+     "Increase sales"
+    ],
+    "a": 0,
+    "why": "The statement must balance, so the 40,000 gap is financed or the plan is adjusted.",
+    "whyopt": [
+     "Correct: the gap is financed or the plan adjusted.",
+     "Wrong: imbalance is a problem, not a feature.",
+     "Wrong: reducing assets is one option, not the required answer.",
+     "Wrong: higher sales do not close today gap."
+    ]
+   },
+   {
+    "q": "Sales are planned to grow 20% but capacity supports only 10%. This means:",
+    "opts": [
+     "The plan is executable as it stands",
+     "Inventory covers the gap",
+     "Costs fall",
+     "The plan needs capacity investment or it cannot be executed"
     ],
     "a": 3,
-    "why": "The 32,400 gap is the funding required; the sheet balances only after the funding source is included. A gap remaining after that is an arithmetic error."
+    "why": "Demand exceeds capacity, so either invest in capacity or revise the growth plan.",
+    "whyopt": [
+     "Wrong: capacity is insufficient.",
+     "Wrong: inventory cannot cover a persistent capacity gap.",
+     "Wrong: costs rise with investment.",
+     "Correct: capacity must be added or the plan revised."
+    ]
+   },
+   {
+    "q": "Under the percentage of sales method, a variable-assets-to-sales ratio of 60% means:",
+    "opts": [
+     "Each riyal of assets produces 0.60 of sales",
+     "Liabilities are 60% of assets",
+     "Each extra riyal of sales needs 0.60 of variable assets",
+     "Profit is 60%"
+    ],
+    "a": 2,
+    "why": "The ratio measures the asset need per unit of additional sales.",
+    "whyopt": [
+     "Wrong: the inverse is not the definition.",
+     "Wrong: the ratio is to sales, not assets.",
+     "Correct: asset need per riyal of sales.",
+     "Wrong: it is not a profit margin."
+    ]
+   },
+   {
+    "q": "What is the primary internal source of finance in financial planning?",
+    "opts": [
+     "New borrowing",
+     "Share issues",
+     "Asset sales",
+     "Retained earnings"
+    ],
+    "a": 3,
+    "why": "Retained earnings are internal funding without issue costs and the first source of growth.",
+    "whyopt": [
+     "Wrong: borrowing is external.",
+     "Wrong: share issues are external.",
+     "Wrong: asset sales are not sustainable operating finance.",
+     "Correct: the primary internal source."
+    ]
+   },
+   {
+    "q": "A negative AFN means:",
+    "opts": [
+     "The company is near insolvency",
+     "The plan cannot be executed",
+     "The company generates more cash than its growth needs",
+     "Sales are falling"
+    ],
+    "a": 2,
+    "why": "Negative AFN is surplus internal funding that can repay debt or fund distributions.",
+    "whyopt": [
+     "Wrong: it says nothing about insolvency.",
+     "Wrong: the plan is executable.",
+     "Correct: surplus internal funding.",
+     "Wrong: it does not imply falling sales."
+    ]
+   },
+   {
+    "q": "Which reduces the external funding need?",
+    "opts": [
+     "Higher dividends",
+     "Shorter collection days and lower inventory days",
+     "Longer customer terms",
+     "Higher safety stock"
+    ],
+    "a": 1,
+    "why": "Better working capital management releases cash and cuts external funding.",
+    "whyopt": [
+     "Wrong: higher dividends raise the need.",
+     "Correct: working capital improvement funds growth internally.",
+     "Wrong: longer terms raise the need.",
+     "Wrong: higher stock consumes cash."
+    ]
+   },
+   {
+    "q": "Planned sales 2,000,000 with a 4% net margin and a 50% payout. Planned retained profit?",
+    "opts": [
+     "40,000",
+     "80,000",
+     "20,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "2,000,000 × 4% = 80,000, and 50% retained = 40,000.",
+    "whyopt": [
+     "Correct: profit times the retention ratio.",
+     "Wrong: 80,000 is profit before dividends.",
+     "Wrong: 20,000 uses 1% by mistake.",
+     "Wrong: 100,000 does not follow."
+    ]
+   },
+   {
+    "q": "Which is a constraint on sustainable growth?",
+    "opts": [
+     "Limited internal funding with constant debt and equity ratios",
+     "Rising sales",
+     "Margin improvement",
+     "Faster collection"
+    ],
+    "a": 0,
+    "why": "Sustainable growth is capped by internally generated funds while holding the financing mix.",
+    "whyopt": [
+     "Correct: limited internal funding is the constraint.",
+     "Wrong: sales growth is an outcome.",
+     "Wrong: a better margin raises growth.",
+     "Wrong: faster collection releases cash."
+    ]
+   },
+   {
+    "q": "When preparing a pro forma income statement, the gross margin percentage is typically used to:",
+    "opts": [
+     "Estimate tax",
+     "Estimate cost of sales from planned sales",
+     "Estimate depreciation",
+     "Estimate interest"
+    ],
+    "a": 1,
+    "why": "The gross margin gives a stable link between sales and cost of sales for estimation.",
+    "whyopt": [
+     "Wrong: tax is computed from profit.",
+     "Correct: the sales-to-cost relationship.",
+     "Wrong: depreciation comes from the asset schedule.",
+     "Wrong: interest comes from the debt schedule."
+    ]
+   },
+   {
+    "q": "Which is not an assumption of the percentage of sales method?",
+    "opts": [
+     "A radical change in the financing structure every year",
+     "Stable selling prices and relative costs",
+     "Stable working capital ratios to sales",
+     "Stable dividend policy"
+    ],
+    "a": 0,
+    "why": "The method assumes stable relationships; a radical annual change in structure contradicts that.",
+    "whyopt": [
+     "Correct: radical change breaks the stability assumption.",
+     "Wrong: stable relative prices is a core assumption.",
+     "Wrong: stable ratios are assumed.",
+     "Wrong: dividend stability is assumed."
+    ]
+   },
+   {
+    "q": "Financing a long-term asset with short-term debt exposes the company to:",
+    "opts": [
+     "Inventory risk",
+     "Higher margin risk",
+     "No risk",
+     "Liquidity and refinancing interest rate risk"
+    ],
+    "a": 3,
+    "why": "Maturity matching is fundamental; long assets on short debt create refinancing gaps and rate risk.",
+    "whyopt": [
+     "Wrong: inventory is not the issue.",
+     "Wrong: the margin does not rise because of this.",
+     "Wrong: the risk is real.",
+     "Correct: liquidity and refinancing risk."
+    ]
+   },
+   {
+    "q": "If the variable-assets-to-sales ratio rises from 50% to 60% with everything else unchanged, AFN:",
+    "opts": [
+     "Falls",
+     "Is unchanged",
+     "Rises",
+     "Turns negative"
+    ],
+    "a": 2,
+    "why": "A larger asset need per riyal of sales raises the funding requirement.",
+    "whyopt": [
+     "Wrong: it does not fall.",
+     "Wrong: it changes.",
+     "Correct: higher asset intensity.",
+     "Wrong: it does not automatically go negative."
+    ]
+   },
+   {
+    "q": "What does scenario analysis give management?",
+    "opts": [
+     "The share price",
+     "A test of how the plan survives different shocks before execution",
+     "A reason to drop the budget",
+     "A profit guarantee"
+    ],
+    "a": 1,
+    "why": "Scenario analysis tests plan resilience and exposes weak points before execution.",
+    "whyopt": [
+     "Wrong: it does not set the share price.",
+     "Correct: testing resilience before execution.",
+     "Wrong: it does not replace budgeting.",
+     "Wrong: it does not guarantee profit."
+    ]
    }
   ],
   "essay": [
