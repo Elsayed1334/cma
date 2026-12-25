@@ -1113,6 +1113,181 @@
      "خطأ: المجلس يبقى ويلزم.",
      "صحيح: إفصاح وحوكمة وتنظيم."
     ]
+   },
+   {
+    "q": "٤ ملايين سهم بسعر ١٥، وإصدار حقوق سهم لكل ٤ بسعر ١٢. ما السعر النظري بعد الإصدار؟",
+    "opts": [
+     "١٣٫٥",
+     "١٥",
+     "١٢",
+     "١٤٫٤"
+    ],
+    "a": 3,
+    "why": "القيمة قبل الإصدار ٦٠٬٠٠٠٬٠٠٠ وإصدار مليون سهم بـ١٢٬٠٠٠٬٠٠٠، فالإجمالي ٧٢٬٠٠٠٬٠٠٠ ÷ ٥ ملايين = ١٤٫٤.",
+    "whyopt": [
+     "خطأ: ١٣٫٥ متوسط بسيط.",
+     "خطأ: ١٥ السعر قبل الإصدار.",
+     "خطأ: ١٢ سعر الاكتتاب.",
+     "صحيح: القيمة الكلية ÷ الأسهم بعد الإصدار."
+    ],
+    "exam": true
+   },
+   {
+    "q": "بالمثال السابق (سعر نظري ١٤٫٤ وسعر اكتتاب ١٢). ما قيمة الحق لكل سهم قائم؟",
+    "opts": [
+     "٢٫٤",
+     "٠٫٤",
+     "٠٫٤٨",
+     "١٫٢"
+    ],
+    "a": 2,
+    "why": "الفرق ١٤٫٤ − ١٢ = ٢٫٤ موزعًا على ٥ أسهم (٤ قائمة + ١ جديد) = ٠٫٤٨ لكل سهم قائم.",
+    "whyopt": [
+     "خطأ: ٢٫٤ هو الفرق الكلي.",
+     "خطأ: ٠٫٤ خطأ حسابي.",
+     "صحيح: الفرق ÷ عدد الأسهم اللازمة لحق واحد.",
+     "خطأ: ١٫٢ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "سند قسيمته ٧٪ ويُطرح بـ٩٥٠ من ١٠٠٠ وضريبة ٢٥٪. ما التكلفة بعد الضريبة تقريبًا؟",
+    "opts": [
+     "٧٪",
+     "٥٫٥٣٪",
+     "٥٫٢٥٪",
+     "٧٫٣٧٪"
+    ],
+    "a": 1,
+    "why": "العائد على صافي الحصيلة ٧٠ ÷ ٩٥٠ = ٧٫٣٧٪، وبعد الضريبة ٧٫٣٧٪ × ٠٫٧٥ = ٥٫٥٣٪.",
+    "whyopt": [
+     "خطأ: ٧٪ القسيمة الاسمية.",
+     "صحيح: صافي الحصيلة ثم الدرع الضريبي.",
+     "خطأ: ٥٫٢٥٪ أهمل الخصم في الإصدار.",
+     "خطأ: ٧٫٣٧٪ قبل الضريبة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "شركة تربح ١٬٢٠٠٬٠٠٠ على ٦٠٠٬٠٠٠ سهم، وتصدر ١٠٠٬٠٠٠ سهم لجمع مشروع يعيد ٢٠٠٬٠٠٠. هل الإصدار مضيف لربحية السهم؟",
+    "opts": [
+     "نعم، لأن ربحية السهم ترتفع من ٢٫٠ إلى ٢٫٠٠ تقريبًا مع بقائها مساوية أو أعلى",
+     "لا، لأنه يخفض ربحية السهم دائمًا",
+     "لا يمكن الحكم",
+     "نعم، لأن عدد الأسهم يزيد"
+    ],
+    "a": 0,
+    "why": "ربحية السهم قبل الإصدار ٢٫٠، وبعده (١٬٢٠٠٬٠٠٠ + ٢٠٠٬٠٠٠) ÷ ٧٠٠٬٠٠٠ = ٢٫٠، فالإصدار محايد أو مضيف ولا يخفّض.",
+    "whyopt": [
+     "صحيح: المقارنة بعد الإصدار.",
+     "خطأ: الإصدار قد يكون محايدًا أو مضيفًا.",
+     "خطأ: الحكم ممكن بالحساب.",
+     "خطأ: زيادة الأسهم وحدها ليست سببًا."
+    ],
+    "exam": true
+   },
+   {
+    "q": "مؤسس يملك ٧٥٠٬٠٠٠ من مليون سهم، وتُصدر ٢٥٠٬٠٠٠ سهم جديدة. ما نسبته بعد الإصدار؟",
+    "opts": [
+     "٧٥٪",
+     "٦٠٪",
+     "٥٥٪",
+     "٦٥٪"
+    ],
+    "a": 1,
+    "why": "٧٥٠٬٠٠٠ ÷ ١٬٢٥٠٬٠٠٠ = ٦٠٪، أي تخفيف ١٥ نقطة مئوية.",
+    "whyopt": [
+     "خطأ: ٧٥٪ النسبة قبل الإصدار.",
+     "صحيح: الأسهم المملوكة ÷ الإجمالي الجديد.",
+     "خطأ: ٥٥٪ لا تنتج عن الحساب.",
+     "خطأ: ٦٥٪ لا تنتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "ماذا تعني نقطة تعادل التمويل (Indifference point) بين خياري الدين والحقوق؟",
+    "opts": [
+     "مستوى الأرباح التشغيلية الذي تتساوى عنده ربحية السهم في الخيارين",
+     "النقطة التي تصبح فيها الشركة مربحة",
+     "نقطة استحقاق السند",
+     "سعر السهم الذي يتساوى فيه العرض والطلب"
+    ],
+    "a": 0,
+    "why": "عند هذا المستوى من EBIT تعطي ربحية السهم النتيجة نفسها تحت الدين أو الإصدار، وتحته يفضل خيار وفوقه آخر.",
+    "whyopt": [
+     "صحيح: تساوي ربحية السهم بين الخيارين.",
+     "خطأ: ليست نقطة الربحية.",
+     "خطأ: ليست استحقاقًا.",
+     "خطأ: ليست توازن سعري."
+    ]
+   },
+   {
+    "q": "لماذا تُحسب تكلفة الدين على صافي الحصيلة بعد تكاليف الإصدار؟",
+    "opts": [
+     "لأن الشركة تحصل على مبلغ أقل من الاسمي فترتفع التكلفة الفعلية عليها",
+     "لأن التكاليف معفاة ضريبيًا",
+     "لأن السعر الاسمي لا يهم",
+     "لأن الدائنين يدفعون التكاليف"
+    ],
+    "a": 0,
+    "why": "تكلفة الإصدار تخفض النقد المتحصل، فيصبح العائد الفعلي على المبلغ المتاح أعلى.",
+    "whyopt": [
+     "صحيح: حصيلة أقل بتكلفة أعلى.",
+     "خطأ: الإعفاء الضريبي مسألة أخرى.",
+     "خطأ: السعر الاسمي يهم.",
+     "خطأ: المُصدر يتحمل التكاليف."
+    ]
+   },
+   {
+    "q": "لماذا يُقرأ إصدار أسهم جديد أحيانًا كإشارة سلبية للسوق؟",
+    "opts": [
+     "لأن الإصدار يخفض الأرباح دائمًا",
+     "لأن الأسهم الجديدة لا تُتداول",
+     "لأن الإصدار يزيد الدين",
+     "لأن الإدارة قد تُصدر عندما ترى السهم مقومًا بأعلى من قيمته الحقيقية"
+    ],
+    "a": 3,
+    "why": "اختيار التوقيت يوحي بأن الإدارة ترى السعر مناسبًا للبيع، فيفسره السوق سلبًا.",
+    "whyopt": [
+     "خطأ: ليس انخفاضًا دائمًا.",
+     "خطأ: تُتداول.",
+     "خطأ: لا يزيد الدين.",
+     "صحيح: إشارة تقييم."
+    ]
+   },
+   {
+    "q": "ما أثر انخفاض تصنيف السند على تكلفة الاقتراض؟",
+    "opts": [
+     "ترتفع التكلفة لأن المخاطرة المتصورة للمستثمرين زادت",
+     "تنخفض التكلفة",
+     "لا تتأثر",
+     "تنخفض القسيمة تلقائيًا"
+    ],
+    "a": 0,
+    "why": "التصنيف يعكس مخاطرة التخلف، وانخفاضه يرفع العائد المطلوب من حاملي السند.",
+    "whyopt": [
+     "صحيح: مخاطرة أعلى بعائد أعلى.",
+     "خطأ: العكس.",
+     "خطأ: تتأثر مباشرة.",
+     "خطأ: القسيمة القديمة لا تتغير."
+    ]
+   },
+   {
+    "q": "ما الغرض من تعهدات السند (Covenants)؟",
+    "opts": [
+     "زيادة القسيمة",
+     "منع تداول السند",
+     "تحويل الدين إلى حقوق",
+     "تقييد سلوك المُصدر لحماية حاملي السند من تدهور الجدارة الائتمانية"
+    ],
+    "a": 3,
+    "why": "التعهدات تحمي الدائن بقيود على التوزيعات أو الدين الإضافي أو بيع الأصول.",
+    "whyopt": [
+     "خطأ: لا تزيد القسيمة.",
+     "خطأ: لا تمنع التداول.",
+     "خطأ: لا تحول الدين.",
+     "صحيح: حماية الدائن بقيود."
+    ]
    }
   ],
   "essay": [
@@ -1529,6 +1704,181 @@
      "Wrong: the number of shareholders rises.",
      "Wrong: the board remains and is required.",
      "Correct: disclosure, governance and regulation."
+    ]
+   },
+   {
+    "q": "There are 4 million shares at 15, with a rights issue of one new share for every four at 12. What is the theoretical ex-rights price?",
+    "opts": [
+     "13.5",
+     "15",
+     "12",
+     "14.4"
+    ],
+    "a": 3,
+    "why": "Value before is 60,000,000 plus 1,000,000 shares at 12 = 12,000,000, so 72,000,000 / 5 million = 14.4.",
+    "whyopt": [
+     "Wrong: 13.5 is a simple average.",
+     "Wrong: 15 is the pre-issue price.",
+     "Wrong: 12 is the subscription price.",
+     "Correct: total value over shares after the issue."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Using the same case (theoretical price 14.4, subscription price 12), what is the value of the right per existing share?",
+    "opts": [
+     "2.4",
+     "0.4",
+     "0.48",
+     "1.2"
+    ],
+    "a": 2,
+    "why": "The 2.4 difference spread over five shares (four existing plus one new) is 0.48 per existing share.",
+    "whyopt": [
+     "Wrong: 2.4 is the total difference.",
+     "Wrong: 0.4 is an arithmetic slip.",
+     "Correct: the difference over the shares needed for one right.",
+     "Wrong: 1.2 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A bond with a 7% coupon is issued at 950 per 1,000 with a 25% tax rate. What is the approximate after-tax cost?",
+    "opts": [
+     "7%",
+     "5.53%",
+     "5.25%",
+     "7.37%"
+    ],
+    "a": 1,
+    "why": "The yield on net proceeds is 70 / 950 = 7.37%, and after tax 7.37% x 0.75 = 5.53%.",
+    "whyopt": [
+     "Wrong: 7% is the nominal coupon.",
+     "Correct: net proceeds then the tax shield.",
+     "Wrong: 5.25% ignores the discount.",
+     "Wrong: 7.37% is pre-tax."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A company earns 1,200,000 on 600,000 shares and issues 100,000 shares to fund a project returning 200,000. Is the issue accretive to EPS?",
+    "opts": [
+     "Yes, EPS holds at about 2.00 or better after the issue",
+     "No, an issue always dilutes EPS",
+     "It cannot be judged",
+     "Yes, because the share count rises"
+    ],
+    "a": 0,
+    "why": "EPS before is 2.00, and after (1,200,000 + 200,000) / 700,000 = 2.00, so the issue is neutral or accretive rather than dilutive.",
+    "whyopt": [
+     "Correct: compare EPS after the issue.",
+     "Wrong: an issue can be neutral or accretive.",
+     "Wrong: the arithmetic settles it.",
+     "Wrong: more shares alone is not the reason."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A founder holds 750,000 of one million shares and 250,000 new shares are issued. What is the stake after the issue?",
+    "opts": [
+     "75%",
+     "60%",
+     "55%",
+     "65%"
+    ],
+    "a": 1,
+    "why": "750,000 / 1,250,000 = 60%, a dilution of 15 percentage points.",
+    "whyopt": [
+     "Wrong: 75% is the pre-issue stake.",
+     "Correct: owned shares over the new total.",
+     "Wrong: 55% does not come from the calculation.",
+     "Wrong: 65% does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "What is the financing indifference point between debt and equity?",
+    "opts": [
+     "The operating profit level at which EPS is the same under either choice",
+     "The point at which the company becomes profitable",
+     "The bond maturity date",
+     "The share price where supply equals demand"
+    ],
+    "a": 0,
+    "why": "At that EBIT level both financing choices produce the same EPS, one dominates below it and the other above.",
+    "whyopt": [
+     "Correct: equal EPS under both options.",
+     "Wrong: it is not the profitability threshold.",
+     "Wrong: it is not a maturity.",
+     "Wrong: it is not a price equilibrium."
+    ]
+   },
+   {
+    "q": "Why is the cost of debt computed on net proceeds after issue costs?",
+    "opts": [
+     "Because the company receives less than face value, raising the effective cost",
+     "Because issue costs are tax exempt",
+     "Because the nominal price is irrelevant",
+     "Because lenders pay the costs"
+    ],
+    "a": 0,
+    "why": "Issue costs reduce the cash received, so the effective return on the funds available is higher.",
+    "whyopt": [
+     "Correct: less cash at a higher cost.",
+     "Wrong: tax exemption is a separate matter.",
+     "Wrong: the nominal price matters.",
+     "Wrong: the issuer bears the costs."
+    ]
+   },
+   {
+    "q": "Why is a new share issue sometimes read as a negative signal by the market?",
+    "opts": [
+     "Because an issue always cuts earnings",
+     "Because new shares cannot be traded",
+     "Because an issue raises debt",
+     "Because management may issue when it believes the shares are worth more than their true value"
+    ],
+    "a": 3,
+    "why": "The timing choice suggests management sees the price as attractive to sell, which the market reads negatively.",
+    "whyopt": [
+     "Wrong: it is not always dilutive.",
+     "Wrong: new shares trade.",
+     "Wrong: it does not raise debt.",
+     "Correct: a valuation signal."
+    ]
+   },
+   {
+    "q": "What is the effect of a bond rating downgrade on borrowing cost?",
+    "opts": [
+     "Cost rises because investors perceive greater risk",
+     "Cost falls",
+     "No effect",
+     "The coupon falls automatically"
+    ],
+    "a": 0,
+    "why": "A rating reflects default risk, and a downgrade raises the return bondholders demand.",
+    "whyopt": [
+     "Correct: higher risk, higher return.",
+     "Wrong: the opposite.",
+     "Wrong: it is directly affected.",
+     "Wrong: an existing coupon does not change."
+    ]
+   },
+   {
+    "q": "What is the purpose of bond covenants?",
+    "opts": [
+     "Raising the coupon",
+     "Preventing the bond from trading",
+     "Converting debt into equity",
+     "Restricting issuer behaviour to protect bondholders from credit deterioration"
+    ],
+    "a": 3,
+    "why": "Covenants protect the lender with limits on distributions, extra debt or asset sales.",
+    "whyopt": [
+     "Wrong: they do not raise the coupon.",
+     "Wrong: they do not block trading.",
+     "Wrong: they do not convert debt.",
+     "Correct: protecting the lender through limits."
     ]
    }
   ],
