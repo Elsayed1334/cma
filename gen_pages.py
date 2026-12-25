@@ -45,17 +45,19 @@ def gen_index():
         ('الإفصاح والعرض', 'Disclosure', 'ما يُعرض وما يُفصح عنه وكيف يُستخدم إداريًا', 'What is presented and how managers use it'),
         ('مثال رقمي موسّع', 'Worked example', 'أرقام كاملة بقيود وجداول ومصفوفات', 'Full numbers with entries and schedules'),
         ('نقاط للحفظ وأخطاء', 'Memory and mistakes', 'أهم ما يُحفظ وأكثر ما يُخطئ فيه الدارسون', 'What to memorise and where candidates slip'),
-        ('أسئلة بإجابات', 'Questions', 'اختيار من متعدد ومقالي بإجابات مشروحة', 'MCQs and essays with explained answers'),
+        ('أسئلة بإجابات', 'Questions', 'اختيار من متعدد بإجابات مشروحة، وأسئلة مقالية للتدريب', 'Multiple choice with explained answers, plus essay-style practice'),
         ('ملخص ومعادلات وPDF', 'Summary, formulas, PDF', 'ملخص الفصل وقوانينه وملف تحميل', 'Chapter summary, formulas and a download')]:
         body.append(card(a, e, '#', d_ar, d_en))
     body.append('</div></section>')
     body.append('<section class="sec"><h2><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></h2>'
-                '<div class="ar"><ul><li>كل جزء أربع ساعات: ١٠٠ سؤال اختيار من متعدد (٣ ساعات) ومقالتان (ساعة).</li>'
-                '<li>الأسئلة المقالية تحتاج إجابة مكتوبة وأخرى كمية معًا، بإجابة مرتبة ومترابطة.</li>'
+                '<div class="ar"><ul><li>كل جزء أربع ساعات: ١٠٠ سؤال اختيار من متعدد (٣ ساعات) ثم مجموعتا CBQ (ساعة).</li>'
+                '<li>لازم تجيب ٥٠٪ على الأقل في الاختيار من متعدد لفتح قسم CBQ، وما ينفعش ترجع للقسم الأول بعد ما تخرج منه.</li>'
+                '<li>الأسئلة المقالية بالإنجليزية اتوقفت في الأمريكتين وأوروبا والشرق الأوسط وآسيا والمحيط الهادئ وأفريقيا، وباقية في الصين وهونج كونج وتايوان واليابان.</li>'
                 '<li>النجاح من ٣٦٠ درجة من ٥٠٠ في كل جزء، والدرجات لا تُجمع بين الجزئين.</li>'
                 '<li>الدرجات على مستويات: معرفة وفهم وتطبيق وتحليل وتركيب وتقييم، وأغلب مواضيع الجزئين بمستوى C.</li></ul></div>'
-                '<div class="en"><ul><li>Each part is four hours: 100 multiple-choice questions (three hours) and two essays (one hour).</li>'
-                '<li>Essays require both written and quantitative answers, presented logically.</li>'
+                '<div class="en"><ul><li>Each part is four hours: 100 multiple-choice questions (three hours) then two CBQ sets (one hour).</li>'
+                '<li>You must score at least 50% on the multiple choice to unlock the CBQ section, and you cannot return to section one once you leave it.</li>'
+                '<li>English essays are no longer offered in the Americas, Europe, the Middle East, Asia Pacific or Africa, and remain in mainland China, Hong Kong, Taiwan and Japan.</li>'
                 '<li>The passing score is 360 out of 500 per part; scores do not carry between parts.</li>'
                 '<li>Coverage levels run from A (knowledge and comprehension) to C (all six skills); most topics in both parts are Level C.</li></ul></div>'
                 '<p class="fine"><span class="ar">المصدر: المحتوى الرسمي لامتحان CMA الصادر عن IMA، ساري من ١ سبتمبر ٢٠٢٤.</span>'
@@ -111,7 +113,7 @@ def gen_plan():
             '<li>كل أسبوع: اقرأ الموضوع ثم حل أسئلته قبل ما تفتح الإجابة.</li>'
             '<li>سجّل كل سؤال غلط في ورقة واحدة، وراجعها قبل الأسبوع الجديد.</li>'
             '<li>لا تحفظ معادلة قبل ما تحل بها مثالًا رقميًا كاملًا.</li>'
-            '<li>في الأسبوع ١٢ حل امتحانًا كاملًا بالوقت (٣ ساعات للاختيار من متعدد وساعة للمقالي).</li></ul></div>'
+            '<li>في الأسبوع ١٢ حل امتحانًا كاملًا بالوقت (٣ ساعات للاختيار من متعدد وساعة لمجموعات CBQ).</li></ul></div>'
             '<div class="en"><ul><li>Each week: read the topic, then answer its questions before opening the answer.</li>'
             '<li>Keep one sheet of every question you got wrong and review it before the next week.</li>'
             '<li>Never memorise a formula before working a full numeric example with it.</li>'
@@ -192,8 +194,8 @@ def gen_exams():
     data = json.load(open(os.path.join(ROOT, 'data', 'exams.json'), encoding='utf-8'))
     cbq = json.load(open(os.path.join(ROOT, 'data', 'cbq.json'), encoding='utf-8'))
     body = ['<h1><span class="ar">امتحانات CMA الكاملة والاستعداد لها</span><span class="en">Full CMA mock exams and how to prepare</span></h1>',
-            '<p class="sub"><span class="ar">صيغة الامتحان الحالية بعد تغيير IMA، وتوزيع الوقت، وامتحانا محاكاة للجزئين: ٤٠ سؤال اختيار من متعدد و٤ حالات CBQ بإجابات مشروحة.</span>'
-            '<span class="en">The current exam format after IMA\'s change, time strategy, and two mocks: 40 multiple-choice questions and 4 case-based sets with explained answers.</span></p>',
+            '<p class="sub"><span class="ar">صيغة الامتحان الحالية بعد تغيير IMA، وتوزيع الوقت، وامتحانا محاكاة للجزئين: ٤٠ سؤال اختيار من متعدد و٦ حالات CBQ بإجابات مشروحة (٣ لكل جزء).</span>'
+            '<span class="en">The current exam format after IMA\'s change, time strategy, and two mocks: 40 multiple-choice questions and six case-based sets with explained answers (three per part).</span></p>',
             EXAM_CSS,
             '<section class="sec"><h2><span class="ar">صيغة الامتحان الحالية (من نافذة سبتمبر/أكتوبر ٢٠٢٦)</span><span class="en">The current format (from the September/October 2026 window)</span></h2>'
             '<p><span class="ar">أصبحت الأسئلة القائمة على الحالة (CBQ) هي الصيغة القياسية للامتحان، وتوقفت الأسئلة المقالية بالإنجليزية في الأمريكتين وأوروبا والشرق الأوسط وآسيا والمحيط الهادئ وأفريقيا. كل جزء يتكوّن من ١٠٠ سؤال اختيار من متعدد في ٣ ساعات، ثم مجموعتَي CBQ في ساعة واحدة (حوالي ٣٠ دقيقة لكل مجموعة).</span>'
@@ -208,8 +210,8 @@ def gen_exams():
             '</tbody></table></div>'
             '<p class="fine"><span class="ar">المصدر: دليل IMA الرسمي — <a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">CMA Handbook: CMA Examinations</a> و<a href="https://www.imaglobal.org/pages/cma-enroll">صفحة التسجيل</a>.</span>'
             '<span class="en">Source: IMA official handbook — <a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">CMA Handbook: CMA Examinations</a> and the <a href="https://www.imaglobal.org/pages/cma-enroll">enrolment page</a>.</span></p>'
-            '<div class="gate"><span class="ar"><b>انتبه:</b> قسم CBQ ما يفتحش غير بعد تحقيق ٥٠٪ في الاختيار من متعدد، ولذلك السرعة في القسم الأول ليست ترفًا: سؤال متروك قد يحرمك من ٦٠ درجة كاملة.</span>'
-            '<span class="en"><b>Note:</b> the CBQ section only unlocks after 50% on the multiple-choice section, so speed in section one is not optional: a skipped question can cost you the whole 60 marks.</span></div>'
+            '<div class="gate"><span class="ar"><b>انتبه:</b> قسم CBQ ما يفتحش غير بعد تحقيق ٥٠٪ في الاختيار من متعدد، ولذلك السرعة في القسم الأول ليست ترفًا: سؤال متروك قد يحرمك من قسم CBQ كامل.</span>'
+            '<span class="en"><b>Note:</b> the CBQ section only unlocks after 50% on the multiple-choice section, so speed in section one is not optional: a skipped question can cost you the whole CBQ section.</span></div>'
             '</section>',
             '<section class="sec"><h2><span class="ar">توزيع الوقت داخل الامتحان</span><span class="en">Budgeting time in the exam</span></h2><div class="ar"><ul>'
             '<li>١٠٠ سؤال في ١٨٠ دقيقة = ١٫٨ دقيقة للسؤال. أي سؤال ياخد أكثر من ٣ دقائق يُعلَّم ويُرجع له في الآخر.</li>'
@@ -226,13 +228,13 @@ def gen_exams():
     body.append('<section class="sec"><h2><span class="ar">كيف تستخدم الامتحانين</span><span class="en">How to use the two mocks</span></h2>'
                 '<div class="ar"><ul><li>حلّ القسم الأول كاملًا بلا توقف ولا مراجعة للكتاب، بزمن ٧٢ دقيقة (١٫٨ دقيقة للسؤال).</li>'
                 '<li>لا تفتح قسم CBQ قبل ما تجيب ٤٠٪ على الأقل في الاختيار من متعدد، فالامتحان الحقيقي يمنعك عند ٥٠٪.</li>'
-                '<li>حلّ الحالتين في ٦٠ دقيقة، واكتب إجابتك قبل ما تفتح نموذج الإجابة، ثم قارن الخطوات لا النتيجة.</li>'
-                '<li>الدرجة من ١٠٠: ٤٠ للاختيار و٦٠ للحالتين. المستهدف ٧٢٪ أي ٧٢ درجة.</li>'
+                '<li>حلّ المجموعتين الأولى والثانية في ٦٠ دقيقة كالامتحان الحقيقي، واكتب إجابتك قبل ما تفتح نموذج الإجابة، ثم قارن الخطوات لا النتيجة.</li>'
+                '<li>الدرجة من ١٣٠: ٤٠ للاختيار و٩٠ للحالات الثلاث. المستهدف ٧٢٪ أي ٩٤ درجة.</li>'
                 '<li>أي سؤال أخطأت فيه، افتح صفحة الموضوع من الرابط تحته وأعد قراءة القسم المتصل به.</li></ul></div>'
                 '<div class="en"><ul><li>Sit section one straight through with no notes, in 72 minutes (1.8 minutes a question).</li>'
                 '<li>Do not open the CBQ section until you have at least 40% on the multiple choice; the real exam locks you out below 50%.</li>'
-                '<li>Sit both cases in 60 minutes and write your answer before opening the model answer, then compare the steps, not just the result.</li>'
-                '<li>The mock is out of 100: 40 for multiple choice and 60 for the two cases. The target is 72%.</li>'
+                '<li>Sit the first two sets in 60 minutes as in the real exam and write your answer before opening the model answer, then compare the steps, not just the result.</li>'
+                '<li>The mock is out of 130: 40 for multiple choice and 90 for the three cases. The target is 72%.</li>'
                 '<li>For every question you missed, open the topic page linked under it and reread the related section.</li></ul></div></section>')
 
     for key in ('exam1', 'exam2'):
@@ -243,7 +245,9 @@ def gen_exams():
         body.append('<h3><span class="ar">القسم الأول: اختيار من متعدد — ٤٠ درجة (٧٢ دقيقة)</span><span class="en">Section one: multiple choice — 40 marks (72 minutes)</span></h3>')
         body.append(_mcq_block(ex['mcq']))
         body.append(_key_block(ex['mcq']))
-        body.append('<h3><span class="ar">القسم الثاني: مجموعتا CBQ — ٦٠ درجة (٦٠ دقيقة)</span><span class="en">Section two: two CBQ sets — 60 marks (60 minutes)</span></h3>')
+        body.append('<h3><span class="ar">القسم الثاني: ٣ مجموعات CBQ — ٩٠ درجة (٦٠ دقيقة للامتحان الحقيقي)</span><span class="en">Section two: three CBQ sets — 90 marks (60 minutes for the real two-set format)</span></h3>'
+                    '<p class="fine"><span class="ar">الامتحان الحقيقي مجموعتان في ٦٠ دقيقة. هنا ٣ مجموعات: حلّ الأولى والثانية في ٦٠ دقيقة، وخلّي الثالثة تدريبًا إضافيًا أو امتحانًا قصيرًا.</span>'
+                    '<span class="en">The real exam has two sets in 60 minutes. Here there are three: sit the first two in 60 minutes and keep the third as extra practice or a short test.</span></p>')
         body.append(_cbq_block(cbq[key]))
         body.append('</section>')
 
