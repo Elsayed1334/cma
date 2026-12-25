@@ -873,92 +873,344 @@
   ],
   "mcq": [
    {
-    "q": "منتج نمو سوقه ١٢٪ وحصته النسبية ١٫٨. كيف يُصنّف في BCG؟",
+    "q": "أي العبارات يصف «الرسالة» (Mission) للمنشأة؟",
     "opts": [
-     "علامة استفهام",
-     "كلب",
-     "نجمة",
-     "بقرة نقدية"
-    ],
-    "a": 2,
-    "why": "نمو مرتفع (أعلى من ١٠٪) وحصة نسبية عالية (أعلى من ١٫٠) = نجمة. النجمة تولّد نقدًا كثيرًا وتستهلك نقدًا كثيرًا في الوقت نفسه."
-   },
-   {
-    "q": "منتج نمو سوقه ٢٪ وحصته النسبية ٢٫٥. ما دوره في المحفظة؟",
-    "opts": [
-     "يحتاج استثمارًا كبيرًا",
-     "يُرشَّح للتخارج",
-     "مصدر التمويل الأساسي",
-     "أعلى خطرًا في المحفظة"
-    ],
-    "a": 2,
-    "why": "نمو منخفض وحصة عالية = بقرة نقدية، تولّد نقدًا أكثر مما تستهلك وتُستخدم لتمويل النجمة وعلامة الاستفهام."
-   },
-   {
-    "q": "أي أداة تُحلل جاذبية الصناعة نفسها لا أداء الشركة داخلها؟",
-    "opts": [
-     "سلسلة القيمة",
-     "مصفوفة Ansoff",
-     "SWOT",
-     "قوى بورتر الخمس"
+     "النتيجة المالية المستهدفة للسنة",
+     "قائمة المنافسين",
+     "خطة الإنتاج الأسبوعية",
+     "سبب وجود المنشأة ونطاق أعمالها اليوم"
     ],
     "a": 3,
-    "why": "قوى بورتر الخمس تحدد ربحية الصناعة: المشترون، الموردون، الداخلون الجدد، البدائل، والمنافسة القائمة."
+    "why": "الرسالة تحدد سبب الوجود والنطاق، أما الرؤية فتصف المستقبل المرغوب.",
+    "whyopt": [
+     "خطأ: الهدف المالي نتيجة لا رسالة.",
+     "خطأ: المنافسون جزء من التحليل البيئي.",
+     "خطأ: خطة الإنتاج تنفيذية لا استراتيجية.",
+     "صحيح: سبب الوجود والنطاق هو تعريف الرسالة."
+    ]
    },
    {
-    "q": "شركة تبيع منتجًا حاليًا في سوق جديد. أي خيار في Ansoff؟",
+    "q": "ما الفرق الجوهري بين الرؤية والرسالة؟",
     "opts": [
-     "تطوير السوق",
-     "تطوير المنتج",
-     "اختراق السوق",
-     "التنويع"
-    ],
-    "a": 0,
-    "why": "منتج حالي + سوق جديد = تطوير السوق. تطوير المنتج منتج جديد في سوق حالي، والتنويع منتج جديد في سوق جديد."
-   },
-   {
-    "q": "أي مما يلي يميّز استراتيجية قيادة التكلفة؟",
-    "opts": [
-     "سعر أعلى مقابل قيمة فريدة",
-     "خدمة شريحة ضيقة بعمق",
-     "أقل تكلفة مع قيمة مقبولة للعميل",
-     "تجاهل المنافسين"
+     "الرؤية أقصر دائمًا",
+     "الرسالة تُكتب بعد الرؤية فقط",
+     "الرؤية تصف المستقبل المرغوب والرسالة تصف الحاضر والسبب",
+     "لا فرق بينهما"
     ],
     "a": 2,
-    "why": "قيادة التكلفة تعني تقديم قيمة مقبولة بأقل تكلفة في السوق كله، وتحتاج حجمًا وكفاءة تشغيلية، لا مجرد خفض سعر."
+    "why": "الرؤية إلى الأمام والرسالة إلى الحاضر: لماذا نحن موجودون الآن وأين نريد أن نصل.",
+    "whyopt": [
+     "خطأ: الطول ليس معيارًا.",
+     "خطأ: الترتيب ليس شرطًا.",
+     "صحيح: المستقبل مقابل الحاضر.",
+     "خطأ: الفرق جوهري."
+    ]
    },
    {
-    "q": "ما الخطأ في تحليل SWOT الذي يُعد قائمة طويلة دون قرار؟",
+    "q": "تحليل SWOT يصنّف نقاط القوة والضعف كعوامل:",
     "opts": [
-     "يُفقد التحليل قيمته لأن الهدف ربط العوامل بمبادرات وميزانيات",
-     "يجب أن يُجرى مرة واحدة للأبد",
-     "لا خطأ فيه",
-     "يجب أن يكون داخليًا فقط"
-    ],
-    "a": 0,
-    "why": "قيمة SWOT في ربط كل قوة بفرصة وكل ضعف بتهديد ثم ترجمتها إلى مبادرة لها مسؤول وميزانية؛ القائمة وحدها وصف لا تحليل."
-   },
-   {
-    "q": "منتج نمو سوقه −٣٪ وحصته النسبية ٠٫٦. القرار المناسب عادةً:",
-    "opts": [
-     "ضخ استثمار كبير",
-     "الحفاظ عليه كبقرة نقدية",
-     "تخفيض تدريجي أو تخارج",
-     "تحويله إلى نجمة بزيادة السعر"
-    ],
-    "a": 2,
-    "why": "نمو منخفض وحصة منخفضة = كلب يستهلك موارد دون مستقبل، فيُرشَّح للتخارج أو الإيقاف التدريجي."
-   },
-   {
-    "q": "أي مؤشر يُعد متقدمًا (leading) لا متأخرًا؟",
-    "opts": [
-     "التدفق النقدي",
-     "رضا العملاء ودوران العاملين",
-     "صافي الربح السنوي",
-     "هامش الربح الإجمالي"
+     "خارجية",
+     "داخلية",
+     "مالية فقط",
+     "مؤقتة دائمًا"
     ],
     "a": 1,
-    "why": "المؤشرات المتأخرة تخبرك بما حدث (ربح، هامش، نقد)، والمتقدمة مثل رضا العميل ودوران العاملين تتنبأ بالنتيجة قبل ظهورها."
+    "why": "القوة والضعف داخليتان، والفرص والتهديدات خارجيتان.",
+    "whyopt": [
+     "خطأ: الخارجية هي الفرص والتهديدات.",
+     "صحيح: داخلي مقابل خارجي.",
+     "خطأ: التصنيف ليس ماليًا.",
+     "خطأ: ليست مؤقتة بالضرورة."
+    ]
+   },
+   {
+    "q": "أي أداة تُستخدم لتحليل البيئة الخارجية الكلية (سياسية واقتصادية واجتماعية وتقنية)؟",
+    "opts": [
+     "تحليل PEST",
+     "مصفوفة BCG",
+     "سلسلة القيمة",
+     "بطاقة الأداء المتوازن"
+    ],
+    "a": 0,
+    "why": "PEST يحلل العوامل الكلية الخارجية الأربعة.",
+    "whyopt": [
+     "صحيح: الأداة المخصصة للبيئة الكلية.",
+     "خطأ: BCG لتحليل محفظة المنتجات.",
+     "خطأ: سلسلة القيمة للأنشطة الداخلية.",
+     "خطأ: بطاقة الأداء لقياس الأداء."
+    ]
+   },
+   {
+    "q": "في مصفوفة BCG، وحدة بحصة سوقية عالية وسوق بطيء النمو تُصنَّف:",
+    "opts": [
+     "نجم",
+     "علامة استفهام",
+     "كلب",
+     "بقرة نقدية"
+    ],
+    "a": 3,
+    "why": "الحصة العالية مع نمو منخفض تعني بقرة نقدية تُدرّ نقدًا يُموّل غيرها.",
+    "whyopt": [
+     "خطأ: النجم حصة عالية ونمو مرتفع.",
+     "خطأ: علامة الاستفهام حصة منخفضة ونمو مرتفع.",
+     "خطأ: الكلب حصة منخفضة ونمو منخفض.",
+     "صحيح: حصة عالية ونمو منخفض = بقرة نقدية."
+    ]
+   },
+   {
+    "q": "أي وحدة تحتاج استثمارًا كبيرًا مع احتمال عالٍ للمخاطرة في مصفوفة BCG؟",
+    "opts": [
+     "علامة الاستفهام",
+     "البقرة النقدية",
+     "الكلب",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "علامة الاستفهام تنمو بسرعة بحصة ضعيفة، فتحتاج ضخًا لتصبح نجمًا أو تُسحب.",
+    "whyopt": [
+     "صحيح: تحتاج قرارًا بالاستثمار أو الانسحاب.",
+     "خطأ: البقرة النقدية مصدر نقد.",
+     "خطأ: الكلب مرشح للانسحاب.",
+     "خطأ: هناك وحدة تحتاج ذلك."
+    ]
+   },
+   {
+    "q": "قوة المنافسة وفق نموذج بورتر الخمس تزداد عندما:",
+    "opts": [
+     "يقل عدد الموردين",
+     "تنخفض القوة التفاوضية للعملاء",
+     "تقل البدائل",
+     "تنخفض حواجز الدخول"
+    ],
+    "a": 3,
+    "why": "انخفاض حواجز الدخول يسهّل دخول منافسين جدد ويرفع شدة المنافسة.",
+    "whyopt": [
+     "خطأ: قلة الموردين ترفع قوتهم لا شدة المنافسة بين القائمين.",
+     "خطأ: ضعف العملاء يخفض الضغط.",
+     "خطأ: قلة البدائل تخفض الضغط.",
+     "صحيح: حواجز أدنى تعني منافسين أكثر."
+    ]
+   },
+   {
+    "q": "استراتيجية «التكلفة الأقل» تناسب سوقًا:",
+    "opts": [
+     "يقدّر التميّز ولا يبالي بالسعر",
+     "صغيرًا جدًا",
+     "محكومًا بالتنظيم",
+     "حساسًا للسعر مع إمكانية تحقيق وفورات حجم"
+    ],
+    "a": 3,
+    "why": "قيادة التكلفة تعمل حيث السعر محدد رئيسي وحيث الوفورات تسمح بهامش مع سعر منخفض.",
+    "whyopt": [
+     "خطأ: سوق التميّز يناسب استراتيجية التمايز.",
+     "خطأ: صغر السوق لا يدعم وفورات الحجم.",
+     "خطأ: التنظيم لا يحدد الاستراتيجية العامة.",
+     "صحيح: حساسية السعر مع وفورات الحجم."
+    ]
+   },
+   {
+    "q": "ما المقصود بـ«الكفاءة الجوهرية» (Core Competence)؟",
+    "opts": [
+     "أكبر أصل ثابت",
+     "أعلى مبيعات منتج",
+     "قدرة مميزة يصعب تقليدها وتخلق قيمة للعميل",
+     "أرخص مورد"
+    ],
+    "a": 2,
+    "why": "الكفاءة الجوهرية مميزة وصعبة التقليد وقابلة للانتقال لأسواق أخرى.",
+    "whyopt": [
+     "خطأ: الأصل الثابت ليس كفاءة.",
+     "خطأ: حجم المبيعات نتيجة لا كفاءة.",
+     "صحيح: التميّز وصعوبة التقليد والقيمة للعميل.",
+     "خطأ: رخص المورد ميزة تشغيلية محدودة."
+    ]
+   },
+   {
+    "q": "أي مما يلي مثال على مؤشر أداء «متأخر» (Lagging)?",
+    "opts": [
+     "عدد شكاوى العملاء هذا الأسبوع",
+     "نمو الإيراد المحقق",
+     "معدل دوران الموظفين الشهري",
+     "عدد ساعات التدريب"
+    ],
+    "a": 1,
+    "why": "نتائج الإيراد تتحقق بعد الأسباب، فهي مؤشر متأخر، بينما الشكاوى والتدريب مؤشرات سابقة.",
+    "whyopt": [
+     "خطأ: الشكاوى مؤشر مبكر.",
+     "صحيح: نتيجة تتحقق بعد الحدث.",
+     "خطأ: الدوران قد يكون مبكرًا بحسب السياق.",
+     "خطأ: ساعات التدريب مدخل مبكر."
+    ]
+   },
+   {
+    "q": "الهدف الذكي (SMART) يجب أن يكون:",
+    "opts": [
+     "طموحًا بلا قياس",
+     "عامًا ليشمل الجميع",
+     "محددًا وقابلًا للقياس ومرتبطًا بزمن",
+     "سريًا"
+    ],
+    "a": 2,
+    "why": "الهدف الذكي محدد وقابل للقياس وقابل للتحقيق ومرتبط وموقوت.",
+    "whyopt": [
+     "خطأ: بلا قياس لا يمكن متابعته.",
+     "خطأ: العمومية تمنع المساءلة.",
+     "صحيح: هذه عناصر SMART الأساسية.",
+     "خطأ: السرية تمنع التنسيق."
+    ]
+   },
+   {
+    "q": "الحصة السوقية النسبية في BCG تُحسب بـ:",
+    "opts": [
+     "حصة الوحدة ÷ إجمالي السوق",
+     "حصة الوحدة ÷ حصة أكبر منافس",
+     "مبيعات الوحدة ÷ مبيعات الشركة",
+     "الربح ÷ المبيعات"
+    ],
+    "a": 1,
+    "why": "المحور الأفقي في BCG يقيس الحصة النسبية مقابل أكبر منافس، لا الحصة المطلقة.",
+    "whyopt": [
+     "خطأ: القسمة على السوق تعطي الحصة المطلقة.",
+     "صحيح: النسبة إلى أكبر منافس.",
+     "خطأ: هذه نسبة داخلية.",
+     "خطأ: هذه هامش ربح."
+    ]
+   },
+   {
+    "q": "أي عبارة تصف استراتيجية التمايز؟",
+    "opts": [
+     "تقديم قيمة يدفع العميل مقابلها علاوة سعرية",
+     "بيع أرخص منتج في السوق",
+     "التركيز على شريحة واحدة بسعر أدنى",
+     "تقليد المنافس بالكامل"
+    ],
+    "a": 0,
+    "why": "التمايز يبني تفضيلًا يسمح بسعر أعلى، لا بمنافسة سعرية.",
+    "whyopt": [
+     "صحيح: قيمة تبرر علاوة سعرية.",
+     "خطأ: الأرخص هو قيادة التكلفة.",
+     "خطأ: التركيز على شريحة هو استراتيجية تركيز.",
+     "خطأ: التقليد ينافي التمايز."
+    ]
+   },
+   {
+    "q": "تحليل سلسلة القيمة يهدف إلى:",
+    "opts": [
+     "حساب صافي الربح",
+     "تحديد سعر السهم",
+     "قياس رضا الموظفين",
+     "تحديد الأنشطة التي تخلق القيمة وأيها يمكن تحسينه أو إسناده"
+    ],
+    "a": 3,
+    "why": "سلسلة القيمة تفكك النشاط إلى أنشطة أولية ومساندة لتحديد مصادر التكلفة والقيمة.",
+    "whyopt": [
+     "خطأ: ليست أداة لحساب الربح.",
+     "خطأ: لا تحدد سعر السهم.",
+     "خطأ: رضا الموظفين مؤشر مستقل.",
+     "صحيح: تفكيك الأنشطة لتحديد القيمة والتكلفة."
+    ]
+   },
+   {
+    "q": "القياس المرجعي (Benchmarking) يعني:",
+    "opts": [
+     "نسخ منتج منافس حرفيًا",
+     "تخفيض التكاليف بنسبة ثابتة",
+     "زيادة الأسعار سنويًا",
+     "المقارنة بأفضل الممارسات لتحسين الأداء"
+    ],
+    "a": 3,
+    "why": "القياس المرجعي تعلّم من الأفضل لتحديد فجوة وأهداف تحسين.",
+    "whyopt": [
+     "خطأ: النسخ الحرفي ليس قياسًا مرجعيًا.",
+     "خطأ: التخفيض الثابت ليس منهجًا.",
+     "خطأ: زيادة الأسعار لا علاقة لها.",
+     "صحيح: المقارنة بأفضل الممارسات."
+    ]
+   },
+   {
+    "q": "أي من التالي خطر استراتيجي لا تشغيلي؟",
+    "opts": [
+     "دخول منافس عالمي للسوق المحلي",
+     "توقف آلة في خط الإنتاج",
+     "خطأ في فاتورة",
+     "تأخر مورّد أسبوعًا"
+    ],
+    "a": 0,
+    "why": "الخطر الاستراتيجي يمسّ موقع المنشأة في السوق، أما الباقي فتشغيلي.",
+    "whyopt": [
+     "صحيح: يمسّ الموقع التنافسي.",
+     "خطأ: توقف آلة خطر تشغيلي.",
+     "خطأ: خطأ فاتورة تشغيلي.",
+     "خطأ: تأخر مورّد تشغيلي."
+    ]
+   },
+   {
+    "q": "الموازنة الرأسمالية والخطة الاستراتيجية تترابطان لأن:",
+    "opts": [
+     "الموازنة تحدد الرسالة",
+     "الخطة تُعدّ بعد الموازنة دائمًا",
+     "لا ترابط بينهما",
+     "الخطة تُترجم إلى مشروعات تُموَّل بالموازنة الرأسمالية"
+    ],
+    "a": 3,
+    "why": "الخطة بلا تمويل تبقى نية، والموازنة الرأسمالية هي أداة تنفيذها.",
+    "whyopt": [
+     "خطأ: الرسالة أعلى من الموازنة.",
+     "خطأ: الترتيب معكوس.",
+     "خطأ: الترابط جوهري.",
+     "صحيح: الخطة تُترجم لمشروعات ممولة."
+    ]
+   },
+   {
+    "q": "في مصفوفة BCG، «الكلب» هو وحدة:",
+    "opts": [
+     "حصة عالية ونمو مرتفع",
+     "حصة عالية ونمو منخفض",
+     "حصة منخفضة ونمو منخفض، ومرشحة للانسحاب أو التصفية",
+     "حصة منخفضة ونمو مرتفع"
+    ],
+    "a": 2,
+    "why": "ضعف الحصة وضعف النمو يجعل الوحدة مستهلكة للموارد بلا عائد.",
+    "whyopt": [
+     "خطأ: هذه صفة النجم.",
+     "خطأ: هذه صفة البقرة النقدية.",
+     "صحيح: الحالتان منخفضتان.",
+     "خطأ: هذه صفة علامة الاستفهام."
+    ]
+   },
+   {
+    "q": "أي مما يلي يعد «مقياسًا سابقًا» (Leading) في بطاقة الأداء؟",
+    "opts": [
+     "صافي الربح السنوي",
+     "نسبة دوران المخزون الشهرية كمؤشر على رضا العملاء مستقبلًا",
+     "الإيراد المحقق",
+     "العائد على حقوق الملكية"
+    ],
+    "a": 1,
+    "why": "المقاييس السابقة تتنبأ بالنتيجة، والمالية عادة متأخرة.",
+    "whyopt": [
+     "خطأ: الربح نتيجة متأخرة.",
+     "صحيح: مؤشر تشغيلي يتنبأ بالنتيجة.",
+     "خطأ: الإيراد نتيجة.",
+     "خطأ: العائد على حقوق الملكية نتيجة."
+    ]
+   },
+   {
+    "q": "أفضل ممارسة عند صياغة الأهداف هي:",
+    "opts": [
+     "ربطها بمؤشرات قياس ومسؤول وموعد",
+     "كتابتها بلا مؤشرات",
+     "تركها للإدارات دون تنسيق",
+     "تغييرها شهريًا"
+    ],
+    "a": 0,
+    "why": "الهدف بلا مؤشر ومسؤول وموعد يبقى نية لا خطة.",
+    "whyopt": [
+     "صحيح: مؤشر ومسؤول وموعد.",
+     "خطأ: بلا مؤشرات لا تُقاس.",
+     "خطأ: غياب التنسيق ينتج تعارضًا.",
+     "خطأ: التغيير الشهري يمنع الاستقرار."
+    ]
    }
   ],
   "essay": [
@@ -1046,92 +1298,344 @@
   ],
   "mcq": [
    {
-    "q": "A product has 12% market growth and a relative share of 1.8. How is it classified in BCG?",
+    "q": "Which statement describes an organization mission?",
     "opts": [
-     "Dog",
-     "Star",
-     "Question mark",
-     "Cash cow"
-    ],
-    "a": 1,
-    "why": "High growth above 10% with relative share above 1.0 is a star, which both generates and consumes large amounts of cash."
-   },
-   {
-    "q": "A product has 2% growth and a relative share of 2.5. Its role in the portfolio is:",
-    "opts": [
-     "Candidate for disposal",
-     "Main funding source",
-     "Highest risk in the portfolio",
-     "Needs heavy investment"
-    ],
-    "a": 1,
-    "why": "Low growth with high share is a cash cow, generating more cash than it consumes and funding the star and question mark."
-   },
-   {
-    "q": "Which tool analyses industry attractiveness rather than a company’s own performance?",
-    "opts": [
-     "SWOT",
-     "Porter’s five forces",
-     "Value chain",
-     "Ansoff matrix"
-    ],
-    "a": 1,
-    "why": "The five forces set industry profitability through buyers, suppliers, entrants, substitutes and rivalry."
-   },
-   {
-    "q": "A company sells an existing product in a new market. Which Ansoff option is that?",
-    "opts": [
-     "Product development",
-     "Market development",
-     "Market penetration",
-     "Diversification"
-    ],
-    "a": 1,
-    "why": "Existing product in a new market is market development; product development is a new product in an existing market."
-   },
-   {
-    "q": "What distinguishes cost leadership?",
-    "opts": [
-     "The lowest cost with acceptable value",
-     "A higher price for unique value",
-     "Ignoring competitors",
-     "Serving a narrow segment deeply"
-    ],
-    "a": 0,
-    "why": "Cost leadership delivers acceptable value at the lowest cost across the market, which requires volume and operating efficiency."
-   },
-   {
-    "q": "What is wrong with a SWOT that is only a long list?",
-    "opts": [
-     "It should be internal only",
-     "Nothing",
-     "It loses value because the point is to match factors to initiatives and budgets",
-     "It should be done once and never revisited"
-    ],
-    "a": 2,
-    "why": "SWOT creates value when each strength is matched to an opportunity and each weakness to a threat, then turned into an owned, funded initiative."
-   },
-   {
-    "q": "A product has −3% growth and a relative share of 0.6. The usual decision is:",
-    "opts": [
-     "Raise price to make it a star",
-     "Keep as a cash cow",
-     "Heavy investment",
-     "Phase out or divest"
+     "The financial result targeted for the year",
+     "A list of competitors",
+     "The weekly production schedule",
+     "Its reason for existing and the scope of its business today"
     ],
     "a": 3,
-    "why": "Low growth with low share is a dog, consuming resources with no future, so it is a candidate for disposal."
+    "why": "A mission sets the reason for being and the scope; a vision describes a desired future.",
+    "whyopt": [
+     "Wrong: a financial target is a result.",
+     "Wrong: competitors belong to environmental analysis.",
+     "Wrong: a production schedule is operational.",
+     "Correct: purpose and scope define the mission."
+    ]
    },
    {
-    "q": "Which is a leading rather than lagging indicator?",
+    "q": "What is the core difference between vision and mission?",
     "opts": [
-     "Customer satisfaction and staff turnover",
-     "Annual net income",
-     "Gross margin",
-     "Cash flow"
+     "Vision is always shorter",
+     "Mission is written only after the vision",
+     "Vision describes a desired future; mission describes the present and the reason",
+     "There is no difference"
+    ],
+    "a": 2,
+    "why": "Vision looks forward, mission looks at why we exist now.",
+    "whyopt": [
+     "Wrong: length is not the test.",
+     "Wrong: order is not a rule.",
+     "Correct: future versus present.",
+     "Wrong: the difference is real."
+    ]
+   },
+   {
+    "q": "In SWOT, strengths and weaknesses are:",
+    "opts": [
+     "External factors",
+     "Internal factors",
+     "Financial only",
+     "Always temporary"
+    ],
+    "a": 1,
+    "why": "Strengths and weaknesses are internal; opportunities and threats are external.",
+    "whyopt": [
+     "Wrong: external factors are opportunities and threats.",
+     "Correct: internal versus external.",
+     "Wrong: the split is not financial.",
+     "Wrong: they are not necessarily temporary."
+    ]
+   },
+   {
+    "q": "Which tool analyses the macro environment (political, economic, social, technological)?",
+    "opts": [
+     "PEST analysis",
+     "BCG matrix",
+     "Value chain",
+     "Balanced scorecard"
     ],
     "a": 0,
-    "why": "Lagging indicators report what happened; leading indicators such as satisfaction and turnover anticipate the result."
+    "why": "PEST covers the four macro external factors.",
+    "whyopt": [
+     "Correct: the tool built for the macro environment.",
+     "Wrong: BCG analyses a product portfolio.",
+     "Wrong: the value chain is internal activities.",
+     "Wrong: the scorecard measures performance."
+    ]
+   },
+   {
+    "q": "In the BCG matrix, a unit with a high share in a slow-growth market is a:",
+    "opts": [
+     "Star",
+     "Question mark",
+     "Dog",
+     "Cash cow"
+    ],
+    "a": 3,
+    "why": "High share with low growth generates cash to fund others.",
+    "whyopt": [
+     "Wrong: a star has high share and high growth.",
+     "Wrong: a question mark has low share and high growth.",
+     "Wrong: a dog has low share and low growth.",
+     "Correct: high share, low growth."
+    ]
+   },
+   {
+    "q": "Which BCG unit needs heavy investment with high risk?",
+    "opts": [
+     "Question mark",
+     "Cash cow",
+     "Dog",
+     "None of them"
+    ],
+    "a": 0,
+    "why": "A question mark grows fast with a weak share, so it needs funding to become a star or be exited.",
+    "whyopt": [
+     "Correct: invest or exit decision.",
+     "Wrong: a cash cow supplies cash.",
+     "Wrong: a dog is an exit candidate.",
+     "Wrong: one unit does need it."
+    ]
+   },
+   {
+    "q": "Competitive force intensity rises under Porter when:",
+    "opts": [
+     "The number of suppliers falls",
+     "Buyer bargaining power falls",
+     "Substitutes decline",
+     "Entry barriers fall"
+    ],
+    "a": 3,
+    "why": "Lower barriers let new entrants in and intensify rivalry.",
+    "whyopt": [
+     "Wrong: fewer suppliers raise supplier power.",
+     "Wrong: weaker buyers reduce pressure.",
+     "Wrong: fewer substitutes reduce pressure.",
+     "Correct: lower barriers, more entrants."
+    ]
+   },
+   {
+    "q": "A cost leadership strategy fits a market that is:",
+    "opts": [
+     "Focused on differentiation and indifferent to price",
+     "Very small",
+     "Dominated by regulation",
+     "Price sensitive with scope for economies of scale"
+    ],
+    "a": 3,
+    "why": "Cost leadership works where price drives choice and scale supports a margin at low prices.",
+    "whyopt": [
+     "Wrong: a differentiation market suits differentiation.",
+     "Wrong: a small market blocks scale economies.",
+     "Wrong: regulation does not set the generic strategy.",
+     "Correct: price sensitivity with scale economies."
+    ]
+   },
+   {
+    "q": "What is a core competence?",
+    "opts": [
+     "The largest fixed asset",
+     "The product with the highest sales",
+     "A distinctive capability that is hard to imitate and creates customer value",
+     "The cheapest supplier"
+    ],
+    "a": 2,
+    "why": "A core competence is distinctive, hard to copy and transferable to other markets.",
+    "whyopt": [
+     "Wrong: a fixed asset is not a competence.",
+     "Wrong: sales volume is an outcome.",
+     "Correct: distinctiveness, difficulty to imitate, customer value.",
+     "Wrong: a cheap supplier is a limited operational advantage."
+    ]
+   },
+   {
+    "q": "Which is a lagging performance indicator?",
+    "opts": [
+     "Customer complaints this week",
+     "Revenue growth achieved",
+     "Monthly staff turnover",
+     "Training hours delivered"
+    ],
+    "a": 1,
+    "why": "Revenue results follow the causes, so they lag; complaints and training lead.",
+    "whyopt": [
+     "Wrong: complaints are a leading signal.",
+     "Correct: an outcome that arrives after the event.",
+     "Wrong: turnover can be a leading signal.",
+     "Wrong: training hours are an input."
+    ]
+   },
+   {
+    "q": "A SMART objective must be:",
+    "opts": [
+     "Ambitious without measurement",
+     "General to cover everyone",
+     "Specific, measurable and time-bound",
+     "Secret"
+    ],
+    "a": 2,
+    "why": "SMART means specific, measurable, achievable, relevant and time-bound.",
+    "whyopt": [
+     "Wrong: without measurement it cannot be tracked.",
+     "Wrong: generality prevents accountability.",
+     "Correct: these are the core SMART elements.",
+     "Wrong: secrecy prevents coordination."
+    ]
+   },
+   {
+    "q": "Relative market share in the BCG matrix is computed as:",
+    "opts": [
+     "Unit share divided by total market",
+     "Unit share divided by the largest competitor share",
+     "Unit sales divided by company sales",
+     "Profit divided by sales"
+    ],
+    "a": 1,
+    "why": "The horizontal axis measures relative share against the largest competitor, not absolute share.",
+    "whyopt": [
+     "Wrong: dividing by the market gives absolute share.",
+     "Correct: relative to the largest competitor.",
+     "Wrong: that is an internal ratio.",
+     "Wrong: that is a profit margin."
+    ]
+   },
+   {
+    "q": "Which statement describes differentiation?",
+    "opts": [
+     "Offering value the customer pays a price premium for",
+     "Selling the cheapest product",
+     "Focusing on one segment at a lower price",
+     "Copying the competitor exactly"
+    ],
+    "a": 0,
+    "why": "Differentiation builds preference that supports a premium rather than a price war.",
+    "whyopt": [
+     "Correct: value that justifies a premium.",
+     "Wrong: cheapest is cost leadership.",
+     "Wrong: a single segment is a focus strategy.",
+     "Wrong: copying contradicts differentiation."
+    ]
+   },
+   {
+    "q": "Value chain analysis aims to:",
+    "opts": [
+     "Compute net profit",
+     "Set the share price",
+     "Measure employee satisfaction",
+     "Identify which activities create value and which can be improved or outsourced"
+    ],
+    "a": 3,
+    "why": "The value chain splits the business into primary and support activities to locate cost and value.",
+    "whyopt": [
+     "Wrong: it is not a profit computation.",
+     "Wrong: it does not set share price.",
+     "Wrong: satisfaction is a separate measure.",
+     "Correct: splitting activities to find value and cost."
+    ]
+   },
+   {
+    "q": "Benchmarking means:",
+    "opts": [
+     "Copying a competitor product exactly",
+     "Cutting costs by a fixed percentage",
+     "Raising prices annually",
+     "Comparing against best practice to improve performance"
+    ],
+    "a": 3,
+    "why": "Benchmarking learns from the best to size a gap and set improvement targets.",
+    "whyopt": [
+     "Wrong: literal copying is not benchmarking.",
+     "Wrong: a fixed cut is not a method.",
+     "Wrong: price rises are unrelated.",
+     "Correct: comparison with best practice."
+    ]
+   },
+   {
+    "q": "Which is a strategic rather than an operational risk?",
+    "opts": [
+     "A global competitor entering the local market",
+     "A machine stopping on the line",
+     "An invoice error",
+     "A supplier delay of one week"
+    ],
+    "a": 0,
+    "why": "Strategic risk affects market position; the others are operational.",
+    "whyopt": [
+     "Correct: it affects competitive position.",
+     "Wrong: machine downtime is operational.",
+     "Wrong: an invoice error is operational.",
+     "Wrong: a supplier delay is operational."
+    ]
+   },
+   {
+    "q": "Capital budgeting and the strategic plan are linked because:",
+    "opts": [
+     "The budget sets the mission",
+     "The plan is always prepared after the budget",
+     "There is no link",
+     "The plan becomes funded projects through the capital budget"
+    ],
+    "a": 3,
+    "why": "A plan without funding stays an intention; capital budgeting is its execution tool.",
+    "whyopt": [
+     "Wrong: the mission sits above the budget.",
+     "Wrong: the order is reversed.",
+     "Wrong: the link is fundamental.",
+     "Correct: the plan converts into funded projects."
+    ]
+   },
+   {
+    "q": "In the BCG matrix a dog is a unit with:",
+    "opts": [
+     "High share and high growth",
+     "High share and low growth",
+     "Low share and low growth, a candidate for exit or divestment",
+     "Low share and high growth"
+    ],
+    "a": 2,
+    "why": "Weak share with weak growth consumes resources without return.",
+    "whyopt": [
+     "Wrong: that describes a star.",
+     "Wrong: that describes a cash cow.",
+     "Correct: both dimensions are low.",
+     "Wrong: that describes a question mark."
+    ]
+   },
+   {
+    "q": "Which is a leading indicator in a balanced scorecard?",
+    "opts": [
+     "Annual net profit",
+     "Monthly inventory turnover as a signal of future customer satisfaction",
+     "Revenue achieved",
+     "Return on equity"
+    ],
+    "a": 1,
+    "why": "Leading indicators predict the outcome; financial measures usually lag.",
+    "whyopt": [
+     "Wrong: profit is a lagging result.",
+     "Correct: an operational measure that predicts outcomes.",
+     "Wrong: revenue is a result.",
+     "Wrong: return on equity is a result."
+    ]
+   },
+   {
+    "q": "Best practice when setting objectives is to:",
+    "opts": [
+     "Attach a measure, an owner and a date to each",
+     "Write them without measures",
+     "Leave them to departments without coordination",
+     "Change them monthly"
+    ],
+    "a": 0,
+    "why": "An objective without measure, owner and date stays an intention rather than a plan.",
+    "whyopt": [
+     "Correct: measure, owner and date.",
+     "Wrong: without measures they cannot be tracked.",
+     "Wrong: no coordination produces conflict.",
+     "Wrong: monthly changes prevent stability."
+    ]
    }
   ],
   "essay": [
