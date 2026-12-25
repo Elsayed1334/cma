@@ -769,90 +769,342 @@
    {
     "q": "ما المبادئ الأربعة في معايير IMA؟",
     "opts": [
+     "الأمانة والإنصاف والموضوعية والمسؤولية",
      "الكفاءة والسرية والنزاهة والمصداقية",
-     "الصدق والسرية والكفاءة والعدالة",
-     "الصدق والعدالة والموضوعية والمسؤولية",
-     "النزاهة والموضوعية والكفاءة والمسؤولية"
+     "الاستقلال والحياد والشفافية والرقابة",
+     "الاحتراف والالتزام والجودة والولاء"
     ],
-    "a": 2,
-    "why": "المبادئ توجّه النية، والمعايير الأربعة الأخرى توجّه السلوك."
+    "a": 0,
+    "why": "المبادئ الأربعة هي الأمانة والإنصاف والموضوعية والمسؤولية، أما الكفاءة والسرية والنزاهة والمصداقية فهي المعايير الأربعة.",
+    "whyopt": [
+     "صحيح: المبادئ الأربعة.",
+     "خطأ: هذه هي المعايير الأربعة.",
+     "خطأ: ليست مبادئ IMA.",
+     "خطأ: ليست المبادئ المعتمدة."
+    ]
    },
    {
     "q": "هل تمنع السرية إبلاغ الجهة المختصة عن مخالفة؟",
     "opts": [
      "نعم، السرية مطلقة",
-     "لا، السرية تمنع الاستخدام الشخصي والنشر لغير المختصين",
-     "نعم إلا بإذن العميل",
-     "لا، بل تفرض النشر العام"
+     "نعم، إلا بإذن العميل",
+     "لا توجد قاعدة",
+     "لا، فالالتزام القانوني والتنظيمي يسبق السرية"
     ],
-    "a": 1,
-    "why": "السرية تحمي المعلومة من الاستخدام لا من المساءلة."
+    "a": 3,
+    "why": "السرية ليست مطلقة؛ يجب الإفصاح عند وجود التزام قانوني أو تنظيمي أو مهني، مع الإبلاغ للجهة المختصة.",
+    "whyopt": [
+     "خطأ: السرية ليست مطلقة.",
+     "خطأ: لا تتوقف على إذن العميل في حال الالتزام.",
+     "خطأ: هناك قاعدة واضحة.",
+     "صحيح: الالتزام القانوني يسبق السرية."
+    ]
    },
    {
     "q": "مسؤول مشتريات يشارك في تقييم مورّد يملك فيه أسهمًا. ما المطلوب؟",
     "opts": [
-     "الإفصاح والانسحاب من القرار",
-     "الإفصاح فقط مع البقاء",
-     "عدم الإفصاح لأن الأسهم صغيرة",
-     "الاستقالة فورًا"
+     "الاستمرار مع تدوين ملاحظة",
+     "بيع الأسهم بعد التقييم",
+     "الإفصاح عن المصحلة والتنحي عن التقييم",
+     "لا إجراء لأن المبلغ صغير"
     ],
-    "a": 0,
-    "why": "تضارب المصالح يُحل بالإفصاح والانسحاب معًا."
+    "a": 2,
+    "why": "تعارض المصالح يُعالج بالإفصاح والتنحي، ولا يكفي التوثيق أو التصرف بعد اتخاذ القرار.",
+    "whyopt": [
+     "خطأ: التدوين لا يزيل التعارض.",
+     "خطأ: البيع بعد التقييم متأخر.",
+     "صحيح: إفصاح وتنحٍّ.",
+     "خطأ: صغر المبلغ لا يبرر التعارض."
+    ]
    },
    {
     "q": "ما أول خطوة في حل معضلة أخلاقية؟",
     "opts": [
-     "الاستقالة",
-     "إبلاغ زميل",
-     "كتابة شكوى",
-     "جمع الوقائع"
+     "الاستقالة فورًا",
+     "اتباع سياسة المنشأة ومناقشة الأمر مع الرئيس المباشر إن لم يكن طرفًا",
+     "إبلاغ الجهات الخارجية مباشرة",
+     "تجاهل الموضوع"
     ],
-    "a": 3,
-    "why": "كثير من المعضلات تذوب عند معرفة الحقيقة كاملة."
+    "a": 1,
+    "why": "البداية تكون بالسياسات الداخلية والرئيس المباشر، لأن كثيرًا من المسائل تُحل داخليًا وبتوثيق.",
+    "whyopt": [
+     "خطأ: الاستقالة ليست الخطوة الأولى.",
+     "صحيح: السياسة ثم الرئيس المباشر.",
+     "خطأ: الإبلاغ الخارجي يأتي بعد استنفاد الداخلي.",
+     "خطأ: التجاهل يخالف المسؤولية."
+    ]
    },
    {
     "q": "متى تكون الاستقالة الخيار الصحيح؟",
     "opts": [
-     "عند أول خلاف مع الرئيس",
-     "قبل الإبلاغ",
-     "بعد استنفاد القنوات أو حين يكون البقاء مشاركة في مخالفة",
-     "كلما طُلب تعديل تقدير"
+     "بعد استنفاد القنوات الداخلية وبقاء المخالفة الجوهرية دون معالجة",
+     "عند أول خلاف مع الزميل",
+     "عندما يطلبها العميل",
+     "عند تغيير الإدارة"
     ],
-    "a": 2,
-    "why": "الاستقالة آخر الخيارات ومعها توثيق الأسباب."
+    "a": 0,
+    "why": "الاستقالة ملاذ أخير بعد استنفاد القنوات وثبوت مخالفة جوهرية لم تُعالج، مع توثيق الخطوات.",
+    "whyopt": [
+     "صحيح: بعد استنفاد القنوات.",
+     "خطأ: الخلاف العادي ليس سببًا.",
+     "خطأ: طلب العميل ليس معيارًا.",
+     "خطأ: تغيير الإدارة ليس سببًا."
+    ]
    },
    {
     "q": "أي معيار يُخالف من يوقّع تقريرًا بلا فحص كافٍ؟",
     "opts": [
-     "السرية فقط",
-     "المصداقية والكفاءة",
-     "العدالة فقط",
-     "لا شيء إن كان الرئيس طلب ذلك"
+     "السرية",
+     "الكفاءة لأنها تشترط أداء العمل بمعايير مهنية كافية",
+     "الإنصاف",
+     "المسؤولية الاجتماعية"
     ],
     "a": 1,
-    "why": "التوقيع يعني المسؤولية، والاستعجال لا ينقلها."
+    "why": "الكفاءة توجب الإلمام بالمعايير والقدرة على أداء المهمة بشكل كافٍ، والتوقيع بلا فحص يخالفها.",
+    "whyopt": [
+     "خطأ: السرية تخص المعلومات.",
+     "صحيح: الكفاءة تقتضي كفاية العمل.",
+     "خطأ: الإنصاف مبدأ أوسع.",
+     "خطأ: المسؤولية الاجتماعية ليست المعيار."
+    ]
    },
    {
-    "q": "مصروف صيانة ٢٤٠٬٠٠٠ سُجّل أصلًا يُستهلك ٤ سنوات. أثر ذلك على ربح السنة الأولى؟",
+    "q": "مصروف صيانة ٢٤٠٬٠٠٠ سُجّل أصلًا يُستهلك ٤ سنوات. ما أثر ذلك على ربح السنة الأولى؟",
     "opts": [
-     "يزيده ١٨٠٬٠٠٠",
-     "يزيده ٢٤٠٬٠٠٠",
-     "ينقصه ٦٠٬٠٠٠",
-     "لا أثر"
+     "مبالغة ١٨٠٬٠٠٠ لأن ٦٠٬٠٠٠ فقط هي مصروف السنة",
+     "مبالغة ٢٤٠٬٠٠٠",
+     "لا أثر",
+     "نقص ٦٠٬٠٠٠"
     ],
     "a": 0,
-    "why": "٢٤٠٬٠٠٠ − ٦٠٬٠٠٠ = ١٨٠٬٠٠٠ زيادة غير مبررة."
+    "why": "الرسملة أخرت ١٨٠٬٠٠٠ من المصروف، فربح السنة الأولى مبالغ فيه بهذا المبلغ.",
+    "whyopt": [
+     "صحيح: ٢٤٠٬٠٠٠ − ٦٠٬٠٠٠ = ١٨٠٬٠٠٠.",
+     "خطأ: ٢٤٠٬٠٠٠ تتجاهل الاستهلاك.",
+     "خطأ: للأثر وجود.",
+     "خطأ: الأثر مبالغة لا نقصًا."
+    ]
    },
    {
-    "q": "محاسب أفشى معلومة داخلية لأخيه ليتداول. أي معايير خالفها؟",
+    "q": "محاسب أفشى معلومة داخلية لأخيه ليتداول. أي المعايير خالفها؟",
     "opts": [
+     "السرية والنزاهة",
      "الكفاءة فقط",
-     "العدالة فقط",
-     "لا معيار إن لم يستفد هو",
-     "السرية والنزاهة والمصداقية"
+     "المصداقية فقط",
+     "لا شيء لأن المستفيد قريب"
+    ],
+    "a": 0,
+    "why": "الإفصاح لغير المصرح لهم يخالف السرية، واستخدام المعلومة لمنفعة شخصية يخالف النزاهة.",
+    "whyopt": [
+     "صحيح: سرية ونزاهة.",
+     "خطأ: ليست الكفاءة فقط.",
+     "خطأ: ليست المصداقية فقط.",
+     "خطأ: القرابة لا تبيح الإفصاح."
+    ]
+   },
+   {
+    "q": "أي معيار يغطي عرض المعلومات بشكل واضح وفي وقتها وبكل ما يلزم؟",
+    "opts": [
+     "السرية",
+     "الكفاءة",
+     "المسؤولية",
+     "المصداقية"
     ],
     "a": 3,
-    "why": "المنفعة الشخصية غير لازمة لتحقق المخالفة."
+    "why": "المصداقية تشترط توصيل المعلومات بإنصاف وموضوعية وبشكل واضح وفي توقيتها مع الإفصاح عن القيود.",
+    "whyopt": [
+     "خطأ: السرية تخص الحماية.",
+     "خطأ: الكفاءة تخص القدرة المهنية.",
+     "خطأ: المسؤولية مبدأ أوسع.",
+     "صحيح: المصداقية تخص توصيل المعلومات."
+    ]
+   },
+   {
+    "q": "ماذا تشترط الكفاءة؟",
+    "opts": [
+     "الاحتفاظ بالمعلومات",
+     "تقديم تنازلات للعميل",
+     "الإلمام بالمعرفة المهنية وتنميتها وأداء العمل وفق المعايير",
+     "الاكتفاء بالخبرة السابقة"
+    ],
+    "a": 2,
+    "why": "الكفاءة تعني معرفة فنية كافية وتطويرًا مستمرًا وأداءً للمهام وفق المعايير والأنظمة.",
+    "whyopt": [
+     "خطأ: الاحتفاظ بالمعلومات يخص السرية.",
+     "خطأ: التنازلات تخالف النزاهة.",
+     "صحيح: معرفة وتطوير وأداء وفق المعايير.",
+     "خطأ: الخبرة السابقة لا تكفي بلا تحديث."
+    ]
+   },
+   {
+    "q": "أي مما يلي يخالف النزاهة؟",
+    "opts": [
+     "الإفصاح عن تعارض مصالح",
+     "الامتناع عن قرار متحيز",
+     "الاعتماد على معلومات موثوقة",
+     "قبول هدية كبيرة قد تؤثر في قرار مهني"
+    ],
+    "a": 3,
+    "why": "النزاهة تمنع قبول ما يؤثر في الحكم أو يخلق تعارضًا، ومنها الهدايا المؤثرة.",
+    "whyopt": [
+     "خطأ: الإفصاح يخالفها؟ لا، بل يدعمها.",
+     "خطأ: الامتناع عن التحيز سليم.",
+     "خطأ: الاعتماد على معلومات موثوقة سليم.",
+     "صحيح: هدية تؤثر في الحكم."
+    ]
+   },
+   {
+    "q": "ما استثناءات السرية؟",
+    "opts": [
+     "الإفصاح لأي زميل",
+     "الإفصاح عند الرغبة",
+     "الإفصاح عند وجود التزام قانوني أو تنظيمي أو مهني",
+     "لا استثناءات"
+    ],
+    "a": 2,
+    "why": "السرية تُرفع عند التزام قانوني أو تنظيمي أو مهني، وبعد استنفاد القنوات الداخلية حيث يلزم.",
+    "whyopt": [
+     "خطأ: الزملاء ليسوا مصرحًا لهم مطلقًا.",
+     "خطأ: الرغبة ليست مبررًا.",
+     "صحيح: التزام قانوني أو تنظيمي أو مهني.",
+     "خطأ: هناك استثناءات."
+    ]
+   },
+   {
+    "q": "أي سلوك يُعد محظورًا في المعايير؟",
+    "opts": [
+     "طلب مساعدة خبير",
+     "مخالفة القانون أو عدم الإفصاح عن قيود مهنية تؤثر في الحكم",
+     "توثيق الافتراضات",
+     "الإفصاح عن تعارض المصالح"
+    ],
+    "a": 1,
+    "why": "المحظور يشمل المخالفات القانونية والسلوك الذي يضلل، وإخفاء القيود التي تؤثر في الحكم المهني.",
+    "whyopt": [
+     "خطأ: طلب الخبير سليم.",
+     "صحيح: مخالفة القانون وإخفاء القيود.",
+     "خطأ: التوثيق سليم.",
+     "خطأ: الإفصاح سليم."
+    ]
+   },
+   {
+    "q": "ما التصرف السليم عند عرض هدية كبيرة من مورد؟",
+    "opts": [
+     "رفضها أو الإفصاح عنها والتنحي إن كانت تؤثر في الحكم",
+     "قبولها لأنها بلا مقابل",
+     "قبولها وإخفاؤها",
+     "تقسيمها على الفريق"
+    ],
+    "a": 0,
+    "why": "الهدية المؤثرة تخلق تعارضًا فعليًا أو ظاهريًا، فيُعالجها الرفض أو الإفصاح والتنحي.",
+    "whyopt": [
+     "صحيح: رفض أو إفصاح وتنحٍّ.",
+     "خطأ: «بلا مقابل» ليس مبررًا.",
+     "خطأ: الإخفاء يخالف النزاهة.",
+     "خطأ: التقسيم لا يزيل التعارض."
+    ]
+   },
+   {
+    "q": "ما ترتيب القنوات عند تصعيد معضلة أخلاقية؟",
+    "opts": [
+     "الرئيس المباشر ثم المستوى الأعلى ثم لجنة المراجعة أو قناة الأخلاقيات",
+     "الجهة التنظيمية ثم الرئيس المباشر",
+     "الإعلام ثم الإدارة",
+     "الاستقالة ثم الإفصاح"
+    ],
+    "a": 0,
+    "why": "التصعيد يبدأ بالأقرب داخل التنظيم ثم يرتفع إلى المستوى الأعلى ولجنة المراجعة أو قناة الأخلاقيات.",
+    "whyopt": [
+     "صحيح: تصعيد تدريجي داخلي.",
+     "خطأ: الجهة التنظيمية تأتي لاحقًا.",
+     "خطأ: الإعلام ليس قناة أولى.",
+     "خطأ: الاستقالة ملاذ أخير."
+    ]
+   },
+   {
+    "q": "إذا كان الرئيس المباشر نفسه طرفًا في المخالفة، إلى من تتجه؟",
+    "opts": [
+     "إلى الرئيس نفسه",
+     "إلى المستوى الأعلى أو لجنة المراجعة أو قناة الأخلاقيات",
+     "إلى الزملاء",
+     "إلى لا أحد"
+    ],
+    "a": 1,
+    "why": "عندما يكون الرئيس طرفًا تُتجاوز القناة المعتادة إلى مستوى أعلى أو قناة مستقلة.",
+    "whyopt": [
+     "خطأ: الرئيس طرف في المسألة.",
+     "صحيح: تجاوز القناة المعتادة.",
+     "خطأ: الزملاء ليسوا جهة تصعيد.",
+     "خطأ: الصمت يخالف المسؤولية."
+    ]
+   },
+   {
+    "q": "هل يجوز استشارة خط أخلاقيات سري؟",
+    "opts": [
+     "نعم، فهو قناة استشارية معتمدة لحل المعضلات بسرية",
+     "لا، لأنه إفصاح عن أسرار العمل",
+     "فقط بعد الاستقالة",
+     "لا يوجد خط أخلاقيات"
+    ],
+    "a": 0,
+    "why": "خط الأخلاقيات قناة معتمدة للاستشارة بسرية دون الإفصاح عن هوية الأطراف، وهو من أدوات حل المعضلات.",
+    "whyopt": [
+     "صحيح: قناة استشارية سرية.",
+     "خطأ: الاستشارة ليست إفصاحًا محظورًا.",
+     "خطأ: لا يشترط الاستقالة.",
+     "خطأ: الخط موجود في المنشآت الجادة."
+    ]
+   },
+   {
+    "q": "لماذا يُهم توثيق خطوات حل المعضلة الأخلاقية؟",
+    "opts": [
+     "لزيادة الأوراق",
+     "لإخفاء القرار",
+     "لتبرير المخالفة",
+     "لإثبات أن التصرف كان مدروسًا ومتوافقًا مع السياسات والمعايير"
+    ],
+    "a": 3,
+    "why": "التوثيق يحمي المحاسب ويظهر أن القرار بُني على أساس مهني لا على مصلحة شخصية.",
+    "whyopt": [
+     "خطأ: ليس زيادة أوراق.",
+     "خطأ: الإخفاء عكس الغرض.",
+     "خطأ: التوثيق لا يبرر المخالفة.",
+     "صحيح: إثبات الالتزام المهني."
+    ]
+   },
+   {
+    "q": "ماذا تعني الموضوعية؟",
+    "opts": [
+     "الالتزام بالقانون فقط",
+     "الحفاظ على سرية المعلومات",
+     "التحرر من التحيز وتعارض المصالح في الأحكام المهنية",
+     "تطوير المعرفة"
+    ],
+    "a": 2,
+    "why": "الموضوعية مبدأ يوجب إصدار الأحكام بلا تحيز ولا تأثير مصلحة، مع الإفصاح عن أي تعارض.",
+    "whyopt": [
+     "خطأ: الالتزام القانوني جزء من المسؤولية.",
+     "خطأ: السرية معيار مستقل.",
+     "صحيح: حكم بلا تحيز أو تعارض.",
+     "خطأ: التطوير يخص الكفاءة."
+    ]
+   },
+   {
+    "q": "ماذا تشمل المسؤولية كمبدأ؟",
+    "opts": [
+     "إخفاء الأخطاء",
+     "أداء المهام في وقتها وتحت المساءلة والإفصاح عن المعلومات اللازمة",
+     "تفويض القرارات كلها",
+     "الاكتفاء بالنتائج"
+    ],
+    "a": 1,
+    "why": "المسؤولية تعني الوفاء بالمهام بجودة وفي وقتها، والمساءلة عن النتائج، والإفصاح عمّا يلزم.",
+    "whyopt": [
+     "خطأ: إخفاء الأخطاء يخالفها.",
+     "صحيح: أداء ومساءلة وإفصاح.",
+     "خطأ: التفويض الكامل ليس مسؤولية.",
+     "خطأ: النتائج وحدها لا تكفي."
+    ]
    }
   ],
   "essay": [
@@ -934,92 +1186,344 @@
   ],
   "mcq": [
    {
-    "q": "What are the four IMA principles?",
+    "q": "What are the four principles in the IMA Statement?",
     "opts": [
-     "Competence, confidentiality, integrity and credibility",
-     "Honesty, confidentiality, competence and fairness",
      "Honesty, fairness, objectivity and responsibility",
-     "Integrity, objectivity, competence and responsibility"
+     "Competence, confidentiality, integrity and credibility",
+     "Independence, neutrality, transparency and control",
+     "Professionalism, commitment, quality and loyalty"
     ],
-    "a": 2,
-    "why": "The principles guide intent; the other four standards guide conduct."
+    "a": 0,
+    "why": "The four principles are honesty, fairness, objectivity and responsibility, while competence, confidentiality, integrity and credibility are the four standards.",
+    "whyopt": [
+     "Correct: the four principles.",
+     "Wrong: those are the four standards.",
+     "Wrong: not IMA principles.",
+     "Wrong: not the adopted principles."
+    ]
    },
    {
-    "q": "Does confidentiality prevent reporting a violation to the right authority?",
+    "q": "Does confidentiality prevent reporting a violation to the proper authority?",
     "opts": [
      "Yes, confidentiality is absolute",
-     "No, it prevents personal use and disclosure to unauthorized parties",
-     "Yes, unless the client agrees",
-     "No, it requires public disclosure"
-    ],
-    "a": 1,
-    "why": "It protects information from misuse, not from accountability."
-   },
-   {
-    "q": "A purchasing officer sits on the evaluation of a supplier whose shares he owns. What is required?",
-    "opts": [
-     "Disclose and withdraw from the decision",
-     "Disclose and stay",
-     "No disclosure because the holding is small",
-     "Resign immediately"
-    ],
-    "a": 0,
-    "why": "A conflict is resolved by disclosure and withdrawal together."
-   },
-   {
-    "q": "What is the first step in resolving an ethical issue?",
-    "opts": [
-     "Resign",
-     "Tell a colleague",
-     "Write a complaint",
-     "Gather the facts"
+     "Yes, unless the client permits",
+     "There is no rule",
+     "No, a legal or regulatory obligation takes precedence over confidentiality"
     ],
     "a": 3,
-    "why": "Many dilemmas dissolve once the facts are complete."
+    "why": "Confidentiality is not absolute; disclosure is required where a legal, regulatory or professional obligation exists, to the appropriate authority.",
+    "whyopt": [
+     "Wrong: confidentiality is not absolute.",
+     "Wrong: it does not depend on client permission where an obligation exists.",
+     "Wrong: there is a clear rule.",
+     "Correct: the legal obligation prevails."
+    ]
    },
    {
-    "q": "When is resignation the right choice?",
+    "q": "A purchasing officer takes part in evaluating a supplier in which he owns shares. What is required?",
     "opts": [
-     "At the first disagreement with a manager",
-     "Before reporting anything",
-     "After exhausting channels, or where staying means joining a violation",
-     "Whenever an estimate is challenged"
+     "Continue and note it",
+     "Sell the shares after the evaluation",
+     "Disclose the interest and step aside from the evaluation",
+     "No action because the amount is small"
     ],
     "a": 2,
-    "why": "It is a last option, with reasons documented."
+    "why": "A conflict of interest is handled by disclosure and recusal, and neither a note nor a later sale cures it.",
+    "whyopt": [
+     "Wrong: a note does not remove the conflict.",
+     "Wrong: selling afterwards is too late.",
+     "Correct: disclose and recuse.",
+     "Wrong: a small amount does not justify the conflict."
+    ]
    },
    {
-    "q": "Which standards does signing an unchecked report breach?",
+    "q": "What is the first step in resolving an ethical dilemma?",
     "opts": [
-     "Confidentiality only",
-     "Credibility and competence",
-     "Fairness only",
-     "None if a manager asked for it"
+     "Resign immediately",
+     "Follow the organization policy and discuss it with the immediate supervisor if not involved",
+     "Report to an external regulator at once",
+     "Ignore the matter"
     ],
     "a": 1,
-    "why": "Signing means responsibility, and haste does not transfer it."
+    "why": "The first step is the internal policy and the immediate supervisor, since many issues are resolved internally and documented.",
+    "whyopt": [
+     "Wrong: resignation is not the first step.",
+     "Correct: policy then the immediate supervisor.",
+     "Wrong: external reporting follows exhausting internal channels.",
+     "Wrong: ignoring it breaches responsibility."
+    ]
    },
    {
-    "q": "Maintenance of 240,000 capitalized and depreciated over four years. Effect on first-year profit?",
+    "q": "When is resignation the right course?",
     "opts": [
-     "Increases it by 180,000",
-     "Increases it by 240,000",
-     "Reduces it by 60,000",
-     "No effect"
+     "After internal channels are exhausted and a material violation remains unresolved",
+     "At the first disagreement with a colleague",
+     "When the client asks",
+     "When management changes"
     ],
     "a": 0,
-    "why": "240,000 − 60,000 = 180,000 of unjustified increase."
+    "why": "Resignation is a last resort after exhausting channels and confirming a material, unresolved violation, with the steps documented.",
+    "whyopt": [
+     "Correct: after exhausting the channels.",
+     "Wrong: an ordinary disagreement is not a reason.",
+     "Wrong: a client request is not the test.",
+     "Wrong: a management change is not a reason."
+    ]
    },
    {
-    "q": "An accountant passes inside information to his brother to trade. Which standards are broken?",
+    "q": "Which standard is breached by signing a report without adequate review?",
     "opts": [
+     "Confidentiality",
+     "Competence, which requires performing work to adequate professional standards",
+     "Fairness",
+     "Social responsibility"
+    ],
+    "a": 1,
+    "why": "Competence requires sufficient knowledge and work performed to professional standards, and signing without review breaches it.",
+    "whyopt": [
+     "Wrong: confidentiality concerns information.",
+     "Correct: competence requires adequate work.",
+     "Wrong: fairness is a broader principle.",
+     "Wrong: social responsibility is not the standard."
+    ]
+   },
+   {
+    "q": "A maintenance expense of 240,000 was recorded as an asset depreciated over four years. What is the effect on first-year profit?",
+    "opts": [
+     "Overstated by 180,000, since only 60,000 is the year expense",
+     "Overstated by 240,000",
+     "No effect",
+     "Understated by 60,000"
+    ],
+    "a": 0,
+    "why": "Capitalising deferred 180,000 of the expense, so first-year profit is overstated by that amount.",
+    "whyopt": [
+     "Correct: 240,000 - 60,000 = 180,000.",
+     "Wrong: 240,000 ignores the depreciation.",
+     "Wrong: there is an effect.",
+     "Wrong: the effect is an overstatement, not an understatement."
+    ]
+   },
+   {
+    "q": "An accountant disclosed inside information to his brother to trade on. Which standards did he breach?",
+    "opts": [
+     "Confidentiality and integrity",
      "Competence only",
-     "Fairness only",
-     "None, if he did not benefit himself",
-     "Confidentiality, integrity and credibility"
+     "Credibility only",
+     "None, because the recipient was a relative"
+    ],
+    "a": 0,
+    "why": "Disclosing to unauthorised people breaches confidentiality, and using the information for personal benefit breaches integrity.",
+    "whyopt": [
+     "Correct: confidentiality and integrity.",
+     "Wrong: not competence only.",
+     "Wrong: not credibility only.",
+     "Wrong: a family relationship does not permit disclosure."
+    ]
+   },
+   {
+    "q": "Which standard covers presenting information clearly, on time and with all that is relevant?",
+    "opts": [
+     "Confidentiality",
+     "Competence",
+     "Responsibility",
+     "Credibility"
     ],
     "a": 3,
-    "why": "Personal benefit is not required for the breach to occur."
+    "why": "Credibility requires communicating information fairly and objectively, clearly and on time, with limitations disclosed.",
+    "whyopt": [
+     "Wrong: confidentiality concerns protection.",
+     "Wrong: competence concerns professional ability.",
+     "Wrong: responsibility is a broader principle.",
+     "Correct: credibility concerns communicating information."
+    ]
+   },
+   {
+    "q": "What does competence require?",
+    "opts": [
+     "Retaining information",
+     "Making concessions to the client",
+     "Maintaining professional knowledge, developing it and performing work to the standards",
+     "Relying on past experience alone"
+    ],
+    "a": 2,
+    "why": "Competence means sufficient technical knowledge, continuous development and performing duties per standards and rules.",
+    "whyopt": [
+     "Wrong: retaining information is confidentiality.",
+     "Wrong: concessions breach integrity.",
+     "Correct: knowledge, development and performance to standards.",
+     "Wrong: past experience alone is not enough without updating."
+    ]
+   },
+   {
+    "q": "Which of these breaches integrity?",
+    "opts": [
+     "Disclosing a conflict of interest",
+     "Declining a biased decision",
+     "Relying on reliable information",
+     "Accepting a large gift that may influence a professional decision"
+    ],
+    "a": 3,
+    "why": "Integrity forbids accepting anything that influences judgement or creates a conflict, including influential gifts.",
+    "whyopt": [
+     "Wrong: disclosure supports integrity.",
+     "Wrong: declining bias is sound.",
+     "Wrong: relying on reliable information is sound.",
+     "Correct: a gift that influences judgement."
+    ]
+   },
+   {
+    "q": "What are the exceptions to confidentiality?",
+    "opts": [
+     "Disclosure to any colleague",
+     "Disclosure whenever one wishes",
+     "Disclosure where a legal, regulatory or professional obligation exists",
+     "There are no exceptions"
+    ],
+    "a": 2,
+    "why": "Confidentiality gives way where a legal, regulatory or professional obligation exists, and after internal channels where required.",
+    "whyopt": [
+     "Wrong: colleagues are not automatically authorised.",
+     "Wrong: a wish is not a justification.",
+     "Correct: a legal, regulatory or professional obligation.",
+     "Wrong: exceptions exist."
+    ]
+   },
+   {
+    "q": "Which conduct is prohibited under the standards?",
+    "opts": [
+     "Asking an expert for help",
+     "Breaking the law or failing to disclose professional limitations that affect judgement",
+     "Documenting assumptions",
+     "Disclosing a conflict of interest"
+    ],
+    "a": 1,
+    "why": "Prohibited conduct includes legal violations and misleading behaviour such as hiding limitations that affect professional judgement.",
+    "whyopt": [
+     "Wrong: asking an expert is sound.",
+     "Correct: breaking the law and hiding limitations.",
+     "Wrong: documenting is sound.",
+     "Wrong: disclosing is sound."
+    ]
+   },
+   {
+    "q": "What is the right response to a large gift from a supplier?",
+    "opts": [
+     "Refuse it, or disclose it and step aside if it could affect judgement",
+     "Accept it because nothing is asked in return",
+     "Accept and keep it quiet",
+     "Share it with the team"
+    ],
+    "a": 0,
+    "why": "An influential gift creates an actual or apparent conflict, handled by refusal or by disclosure and recusal.",
+    "whyopt": [
+     "Correct: refuse, or disclose and recuse.",
+     "Wrong: nothing in return is no justification.",
+     "Wrong: concealment breaches integrity.",
+     "Wrong: sharing it does not remove the conflict."
+    ]
+   },
+   {
+    "q": "What is the escalation order for an ethical dilemma?",
+    "opts": [
+     "Immediate supervisor, then higher levels, then the audit committee or ethics line",
+     "The regulator, then the supervisor",
+     "The media, then management",
+     "Resignation, then disclosure"
+    ],
+    "a": 0,
+    "why": "Escalation starts closest within the organization and rises to higher levels and the audit committee or ethics line.",
+    "whyopt": [
+     "Correct: a gradual internal escalation.",
+     "Wrong: the regulator comes later.",
+     "Wrong: the media is not a first channel.",
+     "Wrong: resignation is a last resort."
+    ]
+   },
+   {
+    "q": "If the immediate supervisor is involved in the violation, where do you go?",
+    "opts": [
+     "To the supervisor himself",
+     "To a higher level, the audit committee or the ethics line",
+     "To colleagues",
+     "To nobody"
+    ],
+    "a": 1,
+    "why": "When the supervisor is a party, the normal channel is bypassed in favour of a higher level or an independent line.",
+    "whyopt": [
+     "Wrong: the supervisor is a party.",
+     "Correct: bypass the normal channel.",
+     "Wrong: colleagues are not an escalation body.",
+     "Wrong: silence breaches responsibility."
+    ]
+   },
+   {
+    "q": "May a confidential ethics line be consulted?",
+    "opts": [
+     "Yes, it is an approved advisory channel for resolving dilemmas confidentially",
+     "No, because it discloses business secrets",
+     "Only after resigning",
+     "No ethics line exists"
+    ],
+    "a": 0,
+    "why": "The ethics line is an approved confidential advisory channel that resolves dilemmas without identifying the parties.",
+    "whyopt": [
+     "Correct: an approved confidential channel.",
+     "Wrong: advice is not prohibited disclosure.",
+     "Wrong: resignation is not a condition.",
+     "Wrong: serious organizations do run one."
+    ]
+   },
+   {
+    "q": "Why does documenting the steps of resolving a dilemma matter?",
+    "opts": [
+     "It adds paperwork",
+     "It hides the decision",
+     "It justifies a violation",
+     "It shows the action was considered and consistent with policy and standards"
+    ],
+    "a": 3,
+    "why": "Documentation protects the accountant and shows the decision rested on a professional basis, not personal interest.",
+    "whyopt": [
+     "Wrong: it is not paperwork for its own sake.",
+     "Wrong: hiding is the opposite.",
+     "Wrong: documentation does not justify a violation.",
+     "Correct: evidence of professional compliance."
+    ]
+   },
+   {
+    "q": "What does objectivity mean?",
+    "opts": [
+     "Complying with the law only",
+     "Keeping information confidential",
+     "Freedom from bias and conflicts of interest in professional judgements",
+     "Developing knowledge"
+    ],
+    "a": 2,
+    "why": "Objectivity requires judgements free of bias and interest, with any conflict disclosed.",
+    "whyopt": [
+     "Wrong: legal compliance is part of responsibility.",
+     "Wrong: confidentiality is a separate standard.",
+     "Correct: judgement free of bias and conflict.",
+     "Wrong: development belongs to competence."
+    ]
+   },
+   {
+    "q": "What does responsibility as a principle include?",
+    "opts": [
+     "Hiding mistakes",
+     "Performing duties on time, being accountable and disclosing information as needed",
+     "Delegating all decisions",
+     "Focusing on results only"
+    ],
+    "a": 1,
+    "why": "Responsibility means timely, quality performance, accountability for outcomes and the necessary disclosure.",
+    "whyopt": [
+     "Wrong: hiding mistakes breaches it.",
+     "Correct: performance, accountability and disclosure.",
+     "Wrong: full delegation is not responsibility.",
+     "Wrong: results alone are not enough."
+    ]
    }
   ],
   "essay": [
