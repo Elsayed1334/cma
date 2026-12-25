@@ -1119,6 +1119,180 @@
      "خطأ: الثابتة ليست حدًا أدنى.",
      "خطأ: هناك حد أدنى واضح."
     ]
+   },
+   {
+    "q": "تكلفة ٩٠ وهامش مطلوب ٣٠٪ من السعر. ما السعر؟",
+    "opts": [
+     "١١٧",
+     "١٢٨٫٥٧",
+     "١٢٠",
+     "١٣٥"
+    ],
+    "a": 1,
+    "why": "السعر = ٩٠ ÷ (١ − ٠٫٣٠) = ١٢٨٫٥٧، لأن الهامش نسبة من السعر لا من التكلفة.",
+    "whyopt": [
+     "خطأ: ١١٧ هو ٣٠٪ على التكلفة.",
+     "صحيح: التكلفة ÷ (١ − نسبة الهامش).",
+     "خطأ: ١٢٠ لا ينتج عن الحساب.",
+     "خطأ: ١٣٥ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "تكلفة ٩٠ وإضافة ٣٠٪ على التكلفة. ما السعر؟",
+    "opts": [
+     "١١٧",
+     "١٢٨٫٥٧",
+     "١٢٠",
+     "١٠٨"
+    ],
+    "a": 0,
+    "why": "٩٠ × ١٫٣٠ = ١١٧، وهو أقل من السعر اللازم لهامش ٣٠٪ من السعر.",
+    "whyopt": [
+     "صحيح: التكلفة × (١ + نسبة الإضافة).",
+     "خطأ: ١٢٨٫٥٧ يخص هامش ٣٠٪ من السعر.",
+     "خطأ: ١٢٠ لا ينتج عن الحساب.",
+     "خطأ: ١٠٨ نسبة ٢٠٪."
+    ],
+    "exam": true
+   },
+   {
+    "q": "سعر مقبول ١٥٠ وربح مطلوب ٣٠. ما التكلفة المسموحة؟",
+    "opts": [
+     "١٨٠",
+     "١٣٠",
+     "١٥٠",
+     "١٢٠"
+    ],
+    "a": 3,
+    "why": "التكلفة المستهدفة = السعر المقبول − الربح المطلوب = ١٥٠ − ٣٠ = ١٢٠.",
+    "whyopt": [
+     "خطأ: ١٨٠ جمع بدل طرح.",
+     "خطأ: ١٣٠ لا ينتج عن الحساب.",
+     "خطأ: ١٥٠ هو السعر.",
+     "صحيح: السعر − الربح."
+    ],
+    "exam": true
+   },
+   {
+    "q": "خفض السعر ١٠٪ رفع الكمية ٣٠٪ والمساهمة للوحدة انخفضت من ٤٥ إلى ٣٥. ما أثر ذلك على المساهمة الكلية؟",
+    "opts": [
+     "ترتفع ٣٠٪",
+     "تنخفض ١٠٪",
+     "ترتفع بنحو ١٪ فقط، فقد لا يستحق المخاطرة",
+     "لا تتغير"
+    ],
+    "a": 2,
+    "why": "لنفترض ١٠٠ وحدة: ٤٥ × ١٠٠ = ٤٬٥٠٠ مقابل ٣٥ × ١٣٠ = ٤٬٥٥٠، أي زيادة ١٫١٪ فقط.",
+    "whyopt": [
+     "خطأ: ٣٠٪ هي زيادة الكمية لا المساهمة.",
+     "خطأ: لا تنخفض.",
+     "صحيح: مقارنة المساهمة الكلية.",
+     "خطأ: تتغير قليلًا."
+    ],
+    "exam": true
+   },
+   {
+    "q": "ما الفرق الجوهري بين التسعير بالتكلفة زائد هامش والتكلفة المستهدفة؟",
+    "opts": [
+     "لا فرق بينهما",
+     "الثاني يهمل السوق",
+     "الأول يستخدم في المناقصات فقط",
+     "الأول يبدأ من التكلفة ويحدد السعر، والثاني يبدأ من السعر المقبول ويحدد التكلفة المسموحة"
+    ],
+    "a": 3,
+    "why": "التكلفة المستهدفة تعكس السوق أولًا ثم تُلزم التصميم بخفض التكلفة، عكس منطق التكلفة زائد هامش.",
+    "whyopt": [
+     "خطأ: الفرق جوهري.",
+     "خطأ: الثاني يبدأ بالسوق.",
+     "خطأ: الأول ليس خاصًا بالمناقصات.",
+     "صحيح: اتجاه الحساب مختلف."
+    ]
+   },
+   {
+    "q": "ما مرونة الطلب إذا انخفض السعر ١٠٪ فزادت الكمية ٣٠٪؟",
+    "opts": [
+     "٠٫٣٣ (غير مرن)",
+     "١",
+     "٣ (مرن)",
+     "٣٠"
+    ],
+    "a": 2,
+    "why": "المرونة = نسبة تغير الكمية ÷ نسبة تغير السعر = ٣٠ ÷ ١٠ = ٣، أي طلب مرن.",
+    "whyopt": [
+     "خطأ: ٠٫٣٣ مقلوب النسبة.",
+     "خطأ: ١ تعني مرونة وحدية.",
+     "صحيح: نسبة الكمية ÷ نسبة السعر.",
+     "خطأ: ٣٠ لا ينتج عن الحساب."
+    ]
+   },
+   {
+    "q": "سعر ارتفع ١٠٪ والكمية انخفضت ٢٥٪. ما المرونة والأثر على الإيراد؟",
+    "opts": [
+     "٠٫٤ والإيراد يرتفع",
+     "٢٫٥ والإيراد يرتفع",
+     "٢٫٥ والإيراد ينخفض",
+     "١ والإيراد ثابت"
+    ],
+    "a": 2,
+    "why": "المرونة ٢٥ ÷ ١٠ = ٢٫٥ أي مرن، وفي الطلب المرن يخفض رفع السعر الإيراد.",
+    "whyopt": [
+     "خطأ: ٠٫٤ مقلوب النسبة.",
+     "خطأ: الإيراد ينخفض في الطلب المرن.",
+     "صحيح: مرونة أعلى من ١ والإيراد ينخفض.",
+     "خطأ: المرونة ليست ١."
+    ]
+   },
+   {
+    "q": "ما خطوات التكلفة المستهدفة؟",
+    "opts": [
+     "حساب التكلفة ثم إضافة هامش ثابت",
+     "تحديد السعر المقبول ثم خصم الربح المطلوب ثم هندسة القيمة لتحقيق التكلفة المسموحة",
+     "تحديد التكلفة التاريخية ثم رفع السعر",
+     "خصم التكلفة من سعر المنافس"
+    ],
+    "a": 1,
+    "why": "المنطق يبدأ بالسعر السوقي وينتهي بإعادة تصميم النشاط للوصول إلى التكلفة المسموحة.",
+    "whyopt": [
+     "خطأ: هذا منطق التكلفة زائد هامش.",
+     "صحيح: سعر ثم ربح ثم هندسة قيمة.",
+     "خطأ: التاريخي لا يبدأ بالسوق.",
+     "خطأ: ليس خصمًا حسابيًا."
+    ]
+   },
+   {
+    "q": "متى يناسب سعر الاختراق (Penetration)؟",
+    "opts": [
+     "عند منتج فريد مع طلب غير مرن",
+     "عند طاقة محدودة",
+     "عند الدخول إلى سوق حساس للسعر مع إمكانية خفض التكلفة بالحجم",
+     "عند حاجة إلى استرداد سريع للتطوير"
+    ],
+    "a": 2,
+    "why": "الاختراق يبني حصة سريعة بسعر منخفض، ويناسب الأسواق الحساسة للسعر مع اقتصاديات حجم.",
+    "whyopt": [
+     "خطأ: المنتج الفريد يناسبه الكشط.",
+     "خطأ: الطاقة المحدودة تعوق الحجم.",
+     "صحيح: حصة سريعة بسعر منخفض.",
+     "خطأ: الاسترداد السريع يناسبه الكشط."
+    ]
+   },
+   {
+    "q": "ما شرط مشروعية التمييز السعري؟",
+    "opts": [
+     "أن يكون بين كل العملاء دائمًا",
+     "ألا يكون التمييز ممارسة مضادة للمنافسة أو مبنية على أساس محظور، وأن ترتبط الاختلافات بالتكلفة أو القيمة",
+     "أن يرفع السعر على الجميع",
+     "أن يُعلن السعر في القوائم فقط"
+    ],
+    "a": 1,
+    "why": "التمييز السعري يحتاج اختلافًا مبررًا في التكلفة أو القيمة وألا يخل بقواعد المنافسة أو المساواة.",
+    "whyopt": [
+     "خطأ: ليس بين كل العملاء.",
+     "صحيح: مبرر ومسموح قانونًا.",
+     "خطأ: الرفع على الجميع ليس تمييزًا.",
+     "خطأ: الإعلان وحده لا يحقق المشروعية."
+    ]
    }
   ],
   "essay": [
@@ -1535,6 +1709,180 @@
      "Correct: variable cost is the floor.",
      "Wrong: fixed cost is not the floor.",
      "Wrong: there is a clear floor."
+    ]
+   },
+   {
+    "q": "Cost is 90 with a required 30% margin on price. What is the price?",
+    "opts": [
+     "117",
+     "128.57",
+     "120",
+     "135"
+    ],
+    "a": 1,
+    "why": "Price = 90 / (1 - 0.30) = 128.57, because the margin is a share of price, not of cost.",
+    "whyopt": [
+     "Wrong: 117 is a 30% markup on cost.",
+     "Correct: cost over (1 - margin rate).",
+     "Wrong: 120 does not come from the calculation.",
+     "Wrong: 135 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Cost is 90 with a 30% markup on cost. What is the price?",
+    "opts": [
+     "117",
+     "128.57",
+     "120",
+     "108"
+    ],
+    "a": 0,
+    "why": "90 x 1.30 = 117, which is below the price needed for a 30% margin on price.",
+    "whyopt": [
+     "Correct: cost times (1 + markup rate).",
+     "Wrong: 128.57 applies a 30% margin on price.",
+     "Wrong: 120 does not come from the calculation.",
+     "Wrong: 108 is a 20% markup."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The acceptable price is 150 and the required profit 30. What is the allowable cost?",
+    "opts": [
+     "180",
+     "130",
+     "150",
+     "120"
+    ],
+    "a": 3,
+    "why": "Target cost is the acceptable price less required profit: 150 - 30 = 120.",
+    "whyopt": [
+     "Wrong: 180 adds instead of subtracting.",
+     "Wrong: 130 does not come from the calculation.",
+     "Wrong: 150 is the price.",
+     "Correct: price less profit."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A 10% price cut raised volume 30% and unit contribution fell from 45 to 35. What happened to total contribution?",
+    "opts": [
+     "It rises 30%",
+     "It falls 10%",
+     "It rises only about 1%, so the move may not be worth the risk",
+     "It is unchanged"
+    ],
+    "a": 2,
+    "why": "On 100 units: 45 x 100 = 4,500 against 35 x 130 = 4,550, a rise of only about 1.1%.",
+    "whyopt": [
+     "Wrong: 30% is the volume rise, not contribution.",
+     "Wrong: it does not fall.",
+     "Correct: compare total contribution.",
+     "Wrong: it changes slightly."
+    ],
+    "exam": true
+   },
+   {
+    "q": "What is the core difference between cost-plus and target costing?",
+    "opts": [
+     "There is no difference",
+     "Target costing ignores the market",
+     "Cost-plus is only for tenders",
+     "Cost-plus starts from cost and sets the price, while target costing starts from the acceptable price and sets the allowable cost"
+    ],
+    "a": 3,
+    "why": "Target costing reads the market first and then forces design to meet the allowable cost, the reverse of cost-plus.",
+    "whyopt": [
+     "Wrong: the difference is material.",
+     "Wrong: target costing starts with the market.",
+     "Wrong: cost-plus is not only for tenders.",
+     "Correct: the calculation runs in opposite directions."
+    ]
+   },
+   {
+    "q": "What is demand elasticity if a 10% price cut raises volume 30%?",
+    "opts": [
+     "0.33 (inelastic)",
+     "1",
+     "3 (elastic)",
+     "30"
+    ],
+    "a": 2,
+    "why": "Elasticity is the volume change over the price change: 30 / 10 = 3, which is elastic.",
+    "whyopt": [
+     "Wrong: 0.33 is the inverse.",
+     "Wrong: 1 is unit elasticity.",
+     "Correct: volume percentage over price percentage.",
+     "Wrong: 30 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "Price rose 10% and volume fell 25%. What is the elasticity and the revenue effect?",
+    "opts": [
+     "0.4 and revenue rises",
+     "2.5 and revenue rises",
+     "2.5 and revenue falls",
+     "1 and revenue is unchanged"
+    ],
+    "a": 2,
+    "why": "Elasticity is 25 / 10 = 2.5, elastic, and with elastic demand a price rise cuts revenue.",
+    "whyopt": [
+     "Wrong: 0.4 is the inverse.",
+     "Wrong: revenue falls with elastic demand.",
+     "Correct: above 1 and revenue falls.",
+     "Wrong: the elasticity is not 1."
+    ]
+   },
+   {
+    "q": "What are the steps of target costing?",
+    "opts": [
+     "Compute cost then add a fixed markup",
+     "Set the acceptable price, deduct the required profit, then use value engineering to reach the allowable cost",
+     "Take historical cost then raise the price",
+     "Deduct cost from a competitor price"
+    ],
+    "a": 1,
+    "why": "The logic starts from the market price and ends with redesigning the activity to hit the allowable cost.",
+    "whyopt": [
+     "Wrong: that is cost-plus logic.",
+     "Correct: price, profit, then value engineering.",
+     "Wrong: historical cost does not start with the market.",
+     "Wrong: it is not a simple deduction."
+    ]
+   },
+   {
+    "q": "When does penetration pricing fit?",
+    "opts": [
+     "With a unique product and inelastic demand",
+     "With limited capacity",
+     "When entering a price-sensitive market with scope to cut cost through volume",
+     "When development cost must be recovered quickly"
+    ],
+    "a": 2,
+    "why": "Penetration buys share quickly with a low price and suits price-sensitive markets with volume economics.",
+    "whyopt": [
+     "Wrong: a unique product suits skimming.",
+     "Wrong: limited capacity blocks volume.",
+     "Correct: quick share at a low price.",
+     "Wrong: quick recovery suits skimming."
+    ]
+   },
+   {
+    "q": "What makes price discrimination lawful?",
+    "opts": [
+     "It must always apply to all customers",
+     "It must not be anti-competitive or based on a prohibited ground, and differences should reflect cost or value",
+     "It must raise prices for everyone",
+     "It must be shown in the price list only"
+    ],
+    "a": 1,
+    "why": "Price discrimination needs a justified difference in cost or value and must not breach competition or equality rules.",
+    "whyopt": [
+     "Wrong: it is not for all customers.",
+     "Correct: justified and legally permitted.",
+     "Wrong: raising all prices is not discrimination.",
+     "Wrong: listing alone does not make it lawful."
     ]
    }
   ],

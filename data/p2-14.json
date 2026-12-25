@@ -1191,7 +1191,8 @@
      "خطأ: لا مبرر اقتصادي للتنفيذ.",
      "خطأ: زيادة التكلفة تسوء القرار.",
      "خطأ: السجل أداة حوكمة."
-    ]
+    ],
+    "exam": true
    },
    {
     "q": "أي مخاطرة يناسبها التأمين أكثر؟",
@@ -1781,7 +1782,8 @@
      "Wrong: there is no economic case.",
      "Wrong: a higher cost worsens the decision.",
      "Wrong: the register is a governance tool."
-    ]
+    ],
+    "exam": true
    },
    {
     "q": "Which risk best suits insurance?",
