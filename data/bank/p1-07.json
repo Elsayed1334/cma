@@ -1,0 +1,720 @@
+{
+ "ar": [
+  {
+   "q": "مبيعات الربع الأول ٥٬٠٠٠ ومبيعات الربع الثاني ٦٬٠٠٠، ومخزون آخر المدة المطلوب ٢٠٪ من مبيعات الربع التالي، ومخزون أول المدة ١٬٠٠٠. ما إنتاج الربع الأول؟",
+   "opts": [
+    "٥٬٢٠٠",
+    "٥٬٠٠٠",
+    "٦٬٢٠٠",
+    "٤٬٨٠٠"
+   ],
+   "a": 0,
+   "why": "٥٬٠٠٠ + (٦٬٠٠٠ × ٢٠٪ = ١٬٢٠٠) − ١٬٠٠٠ = ٥٬٢٠٠.",
+   "whyopt": [
+    "صحيح: المبيعات + مخزون آخر المدة − مخزون أول المدة.",
+    "خطأ: ٥٬٠٠٠ يتجاهل المخزون.",
+    "خطأ: ٦٬٢٠٠ يضيف المخزون الابتدائي.",
+    "خطأ: ٤٬٨٠٠ يخصم المخزون النهائي بدل إضافته."
+   ]
+  },
+  {
+   "q": "احتياج الإنتاج ١٥٬٦٠٠ كجم، ومخزون المواد النهائي ١٬٨٦٠، ومخزون المواد الابتدائي ١٬٥٠٠. كم كجم تُشترى؟",
+   "opts": [
+    "١٥٬٩٦٠",
+    "١٥٬٢٤٠",
+    "١٧٬٤٦٠",
+    "١٤٬١٠٠"
+   ],
+   "a": 0,
+   "why": "١٥٬٦٠٠ + ١٬٨٦٠ − ١٬٥٠٠ = ١٥٬٩٦٠.",
+   "whyopt": [
+    "صحيح: الاحتياج + مخزون آخر المدة − مخزون أول المدة.",
+    "خطأ: ١٥٬٢٤٠ يخصم المخزونين.",
+    "خطأ: ١٧٬٤٦٠ يجمع المخزونين.",
+    "خطأ: ١٤٬١٠٠ يخصم مخزون آخر المدة."
+   ]
+  },
+  {
+   "q": "أي بند يُستبعد من المدفوعات في الموازنة النقدية؟",
+   "opts": [
+    "الإهلاك",
+    "أجور العمال المدفوعة",
+    "أقساط القروض",
+    "شراء المواد النقدي"
+   ],
+   "a": 0,
+   "why": "الإهلاك مصروف غير نقدي، فلا يدخل في المدفوعات النقدية.",
+   "whyopt": [
+    "صحيح: بند غير نقدي.",
+    "خطأ: الأجور نقدية.",
+    "خطأ: أقساط القروض نقدية.",
+    "خطأ: شراء المواد نقدي."
+   ]
+  },
+  {
+   "q": "مبيعات ٢٠٠٬٠٠٠ تُحصّل ٧٠٪ في الربع و٣٠٪ في الربع التالي، ولدى الشركة مدينون أول الفترة ٤٥٬٠٠٠. ما التحصيلات النقدية في الربع؟",
+   "opts": [
+    "١٨٥٬٠٠٠",
+    "٢٠٠٬٠٠٠",
+    "١٤٠٬٠٠٠",
+    "٢٤٥٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "(٢٠٠٬٠٠٠ × ٧٠٪ = ١٤٠٬٠٠٠) + ٤٥٬٠٠٠ من مدينين سابقين = ١٨٥٬٠٠٠.",
+   "whyopt": [
+    "صحيح: تحصيل الفترة الجارية + تحصيل المدينين السابقين.",
+    "خطأ: ٢٠٠٬٠٠٠ تعني تحصيلًا كاملًا.",
+    "خطأ: ١٤٠٬٠٠٠ يتجاهل المدينين السابقين.",
+    "خطأ: ٢٤٥٬٠٠٠ يضيف نسبة الربع التالي خطأً."
+   ]
+  },
+  {
+   "q": "التكلفة المتغيرة للوحدة ٤٣ والسعر ٤٠. ما دلالة ذلك؟",
+   "opts": [
+    "هامش مساهمة سالب، فكل وحدة تُباع تزيد الخسارة",
+    "ربح صغير لكل وحدة",
+    "تعادل تام",
+    "خطأ في الحساب بالضرورة"
+   ],
+   "a": 0,
+   "why": "هامش المساهمة = ٤٠ − ٤٣ = −٣، فزيادة الحجم تزيد الخسارة قبل التكاليف الثابتة.",
+   "whyopt": [
+    "صحيح: الهامش سالب والبيع يزيد الخسارة.",
+    "خطأ: الهامش سالب لا موجب.",
+    "خطأ: التعادل يحتاج هامشًا صفريًا.",
+    "خطأ: الأرقام ممكنة فعلًا وتعني مشكلة تسعير."
+   ]
+  },
+  {
+   "q": "ما أول موازنة تُعدّ في الموازنة الشاملة؟",
+   "opts": [
+    "موازنة المبيعات",
+    "موازنة الإنتاج",
+    "الموازنة النقدية",
+    "الميزانية المخططة"
+   ],
+   "a": 0,
+   "why": "المبيعات تحدد الحجم الذي تُبنى عليه بقية الموازنات، فتُعدّ أولًا.",
+   "whyopt": [
+    "صحيح: نقطة البداية لكل التسلسل.",
+    "خطأ: الإنتاج يتبع المبيعات.",
+    "خطأ: النقدية تأتي متأخرة.",
+    "خطأ: الميزانية المخططة نتيجة."
+   ]
+  },
+  {
+   "q": "تكاليف صناعية ٨٠٬٨٠٠ منها إهلاك ١٠٬٠٠٠. ما المبلغ النقدي المدفوع؟",
+   "opts": [
+    "٧٠٬٨٠٠",
+    "٨٠٬٨٠٠",
+    "٩٠٬٨٠٠",
+    "١٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٨٠٬٨٠٠ − ١٠٬٠٠٠ = ٧٠٬٨٠٠، لأن الإهلاك لا يُدفع.",
+   "whyopt": [
+    "صحيح: استبعاد الإهلاك من المدفوعات.",
+    "خطأ: ٨٠٬٨٠٠ يشمل الإهلاك.",
+    "خطأ: ٩٠٬٨٠٠ يضيف الإهلاك.",
+    "خطأ: ١٠٬٠٠٠ هو الإهلاك نفسه."
+   ]
+  },
+  {
+   "q": "الميزانية المخططة (Pro forma balance sheet) تُبنى من:",
+   "opts": [
+    "أرصدة أول المدة + التغيرات المخططة من الموازنات",
+    "قائمة الدخل المخططة فقط",
+    "الموازنة النقدية فقط",
+    "أرقام السنة السابقة بلا تعديل"
+   ],
+   "a": 0,
+   "why": "الميزانية المخططة تبدأ من أرصدة افتتاحية وتُعدّل بالتغيرات المتوقعة في الأصول والالتزامات.",
+   "whyopt": [
+    "صحيح: أرصدة + تغيرات مخططة.",
+    "خطأ: قائمة الدخل لا تعطي الأرصدة.",
+    "خطأ: النقدية جزء واحد فقط.",
+    "خطأ: بلا تعديل لا تكون مخططة."
+   ]
+  },
+  {
+   "q": "أي مما يلي لا يؤثر في موازنة المشتريات مباشرة؟",
+   "opts": [
+    "مصروف الإهلاك",
+    "سياسة مخزون المواد",
+    "احتياج الإنتاج",
+    "أسعار المواد"
+   ],
+   "a": 0,
+   "why": "المشتريات تعتمد على احتياج الإنتاج والمخزون والأسعار، لا على الإهلاك.",
+   "whyopt": [
+    "صحيح: الإهلاك لا علاقة له بكميات الشراء.",
+    "خطأ: سياسة المخزون تحدد الكمية.",
+    "خطأ: احتياج الإنتاج أساس.",
+    "خطأ: الأسعار تؤثر في قيمة الشراء."
+   ]
+  },
+  {
+   "q": "إذا كانت المدفوعات النقدية أكبر من التحصيلات في شهر، والرصيد الافتتاحي ٣٠٬٠٠٠ والعجز ٥٠٬٠٠٠، فالمطلوب:",
+   "opts": [
+    "اقتراض ٢٠٬٠٠٠ لتغطية الحد الأدنى",
+    "لا شيء",
+    "اقتراض ٥٠٬٠٠٠ دائمًا",
+    "تخفيض المبيعات"
+   ],
+   "a": 0,
+   "why": "الرصيد الافتتاحي يغطي ٣٠٬٠٠٠ من العجز، فيبقى نقص ٢٠٬٠٠٠ يحتاج تمويلًا.",
+   "whyopt": [
+    "صحيح: صافي العجز بعد الرصيد الافتتاحي.",
+    "خطأ: العجز أكبر من الرصيد.",
+    "خطأ: الاقتراض الكامل يتجاهل الرصيد المتاح.",
+    "خطأ: تخفيض المبيعات لا يحل نقص النقد الحالي."
+   ]
+  },
+  {
+   "q": "الموازنة النقدية تهدف أساسًا إلى:",
+   "opts": [
+    "تخطيط السيولة وتوقيت الاحتياج للتمويل",
+    "حساب صافي الربح",
+    "تحديد تكلفة المبيعات",
+    "تقييم المخزون"
+   ],
+   "a": 0,
+   "why": "الموازنة النقدية أداة سيولة، والربح يقاس بقائمة الدخل المخططة.",
+   "whyopt": [
+    "صحيح: تخطيط السيولة والتوقيت.",
+    "خطأ: الربح في قائمة الدخل.",
+    "خطأ: تكلفة المبيعات من موازنة التكاليف.",
+    "خطأ: تقييم المخزون موضوع محاسبي."
+   ]
+  },
+  {
+   "q": "سياسة التحصيل ٦٠٪ نقدًا و٤٠٪ بعد شهر. مبيعات يناير ١٠٠٬٠٠٠ وفبراير ١٢٠٬٠٠٠. ما التحصيل في فبراير؟",
+   "opts": [
+    "١١٢٬٠٠٠",
+    "١٢٠٬٠٠٠",
+    "٧٢٬٠٠٠",
+    "١٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "(١٢٠٬٠٠٠ × ٦٠٪ = ٧٢٬٠٠٠) + (١٠٠٬٠٠٠ × ٤٠٪ = ٤٠٬٠٠٠) = ١١٢٬٠٠٠.",
+   "whyopt": [
+    "صحيح: تحصيل الشهر + تحصيل الشهر السابق.",
+    "خطأ: ١٢٠٬٠٠٠ يعني تحصيل كامل.",
+    "خطأ: ٧٢٬٠٠٠ يتجاهل التحصيل المتأخر.",
+    "خطأ: ١٠٠٬٠٠٠ يخلط الأشهر."
+   ]
+  },
+  {
+   "q": "أي مما يلي يُصنَّف ضمن التدفقات التمويلية في الموازنة النقدية؟",
+   "opts": [
+    "سداد قرض طويل الأجل",
+    "شراء آلة",
+    "تحصيل من عميل",
+    "دفع أجور"
+   ],
+   "a": 0,
+   "why": "سداد القروض وتوزيعات الأرباح وإصدار الأسهم تدفقات تمويلية.",
+   "whyopt": [
+    "صحيح: سداد القرض تمويلي.",
+    "خطأ: شراء آلة استثماري.",
+    "خطأ: التحصيل تشغيلي.",
+    "خطأ: الأجور تشغيلية."
+   ]
+  },
+  {
+   "q": "موازنة الإنتاج تُعدّ بعد موازنة المبيعات لأن:",
+   "opts": [
+    "الإنتاج يعتمد على المبيعات المخططة وسياسة المخزون",
+    "الإنتاج يحدد المبيعات دائمًا",
+    "الموازنة النقدية تسبقها",
+    "لا ترتيب بينهما"
+   ],
+   "a": 0,
+   "why": "المبيعات تحدد الطلب والإنتاج يُخطَّط لتغطيته مع المخزون.",
+   "whyopt": [
+    "صحيح: الطلب أولًا ثم الإنتاج.",
+    "خطأ: في معظم المنشآت المبيعات تحرك الإنتاج.",
+    "خطأ: النقدية لاحقة.",
+    "خطأ: الترتيب مهم."
+   ]
+  },
+  {
+   "q": "إذا كانت الطاقة الإنتاجية القصوى ١٠٬٠٠٠ وحدة والمبيعات المخططة ١١٬٠٠٠، فإن:",
+   "opts": [
+    "الخطة غير قابلة للتنفيذ بلا توسعة أو شراء خارجي",
+    "الخطة قابلة للتنفيذ كما هي",
+    "تُلغى موازنة المبيعات",
+    "يزيد المخزون تلقائيًا"
+   ],
+   "a": 0,
+   "why": "المبيعات تتجاوز الطاقة، فتحتاج الخطة إلى توسعة أو إسناد خارجي أو تعديل التوقعات.",
+   "whyopt": [
+    "صحيح: تجاوز الطاقة يجعل الخطة غير قابلة للتنفيذ مباشرة.",
+    "خطأ: الطاقة لا تكفي.",
+    "خطأ: لا تُلغى بل تُراجع.",
+    "خطأ: المخزون لا يغطي نقص الطاقة."
+   ]
+  },
+  {
+   "q": "أي مما يلي يعد خطأً شائعًا في إعداد الموازنة النقدية؟",
+   "opts": [
+    "إدراج الإهلاك في المدفوعات",
+    "إدراج الأجور المدفوعة",
+    "إدراج الضرائب المسددة",
+    "إدراج شراء الأصول"
+   ],
+   "a": 0,
+   "why": "الإهلاك بند غير نقدي وإدراجه يخفض الرصيد النقدي المخطط خطأً.",
+   "whyopt": [
+    "صحيح: بند غير نقدي لا يُدرج.",
+    "خطأ: الأجور مدفوعة فعلًا.",
+    "خطأ: الضرائب مدفوعة.",
+    "خطأ: شراء الأصول نقدي."
+   ]
+  },
+  {
+   "q": "الموازنة الشاملة تنتهي عادة بـ:",
+   "opts": [
+    "قائمة دخل مخططة وميزانية مخططة وموازنة نقدية مترابطة",
+    "موازنة المبيعات فقط",
+    "تقرير المخزون فقط",
+    "قائمة التدفقات التاريخية"
+   ],
+   "a": 0,
+   "why": "المجموعة المترابطة من القوائم المخططة هي مخرج الموازنة الشاملة.",
+   "whyopt": [
+    "صحيح: القوائم المخططة المترابطة.",
+    "خطأ: المبيعات بداية لا نهاية.",
+    "خطأ: المخزون جزء.",
+    "خطأ: التاريخية ليست مخرجات التخطيط."
+   ]
+  },
+  {
+   "q": "إذا كانت نسبة التحصيل النقدي ٨٠٪ من المبيعات وباقي المبيعات تُحصّل في السنة التالية، فإن رصيد المدينين آخر السنة يساوي:",
+   "opts": [
+    "٢٠٪ من مبيعات السنة",
+    "٨٠٪ من المبيعات",
+    "صفرًا",
+    "٥٠٪ من المبيعات"
+   ],
+   "a": 0,
+   "why": "غير المحصّل هو ٢٠٪ ويبقى مدينين في الميزانية المخططة.",
+   "whyopt": [
+    "صحيح: الجزء غير المحصل.",
+    "خطأ: ٨٠٪ محصّل.",
+    "خطأ: يبقى رصيد.",
+    "خطأ: النسبة معروفة ٢٠٪."
+   ]
+  },
+  {
+   "q": "أي مما يلي يعتبر مدخلًا لموازنة العمالة المباشرة؟",
+   "opts": [
+    "ساعات العمل المعيارية للوحدة ومعدل الأجر",
+    "مصروف الإهلاك",
+    "نسبة التداول",
+    "سعر السهم"
+   ],
+   "a": 0,
+   "why": "موازنة العمالة تحتاج الحجم من موازنة الإنتاج ومعيار الساعات ومعدل الأجر.",
+   "whyopt": [
+    "صحيح: المعيار والمعدل مدخلان أساسيان.",
+    "خطأ: الإهلاك غير مرتبط.",
+    "خطأ: نسبة التداول مؤشر مالي.",
+    "خطأ: سعر السهم خارج الموازنة."
+   ]
+  },
+  {
+   "q": "في موازنة نقدية شهرية، الرصيد الأدنى المطلوب ٢٥٬٠٠٠ والرصيد المتوقع قبل التمويل ١٨٬٠٠٠. المطلوب:",
+   "opts": [
+    "اقتراض ٧٬٠٠٠ على الأقل",
+    "لا اقتراض",
+    "اقتراض ٢٥٬٠٠٠",
+    "اقتراض ١٨٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "الفرق بين الحد الأدنى والرصيد المتوقع هو ٧٬٠٠٠.",
+   "whyopt": [
+    "صحيح: تغطية الفرق للوصول للحد الأدنى.",
+    "خطأ: الرصيد أقل من الحد.",
+    "خطأ: الاقتراض الكامل غير لازم.",
+    "خطأ: ١٨٬٠٠٠ هو الرصيد لا النقص."
+   ]
+  },
+  {
+   "q": "أي عبارة تصف علاقة الموازنة النقدية بقائمة الدخل المخططة؟",
+   "opts": [
+    "الإيراد في قائمة الدخل لا يساوي التحصيل النقدي في الموازنة النقدية",
+    "الاثنان متساويان دائمًا",
+    "الموازنة النقدية تُلغي قائمة الدخل",
+    "قائمة الدخل تُعدّ قبل المبيعات"
+   ],
+   "a": 0,
+   "why": "الإيراد يُعترف عند تحقق الأداء، والتحصيل يعتمد على سياسة التحصيل، فالفرق زمني.",
+   "whyopt": [
+    "صحيح: فرق زمني بين الاستحقاق والتحصيل.",
+    "خطأ: التساوي ليس قاعدة.",
+    "خطأ: كلتاهما مخرج مستقل.",
+    "خطأ: المبيعات أولًا."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Q1 sales 5,000, Q2 sales 6,000, required closing inventory 20% of next-quarter sales and opening inventory 1,000. Q1 production?",
+   "opts": [
+    "5,200",
+    "5,000",
+    "6,200",
+    "4,800"
+   ],
+   "a": 0,
+   "why": "5,000 + (6,000 × 20% = 1,200) − 1,000 = 5,200.",
+   "whyopt": [
+    "Correct: sales + closing inventory − opening inventory.",
+    "Wrong: 5,000 ignores inventory.",
+    "Wrong: 6,200 adds the opening inventory.",
+    "Wrong: 4,800 deducts closing instead of adding it."
+   ]
+  },
+  {
+   "q": "Production needs 15,600 kg, closing material inventory is 1,860 and opening is 1,500. How much is purchased?",
+   "opts": [
+    "15,960",
+    "15,240",
+    "17,460",
+    "14,100"
+   ],
+   "a": 0,
+   "why": "15,600 + 1,860 − 1,500 = 15,960.",
+   "whyopt": [
+    "Correct: usage + closing − opening.",
+    "Wrong: 15,240 deducts both inventories.",
+    "Wrong: 17,460 adds both.",
+    "Wrong: 14,100 deducts the closing inventory."
+   ]
+  },
+  {
+   "q": "Which item is excluded from cash payments in the cash budget?",
+   "opts": [
+    "Depreciation",
+    "Wages paid",
+    "Loan instalments",
+    "Cash purchase of materials"
+   ],
+   "a": 0,
+   "why": "Depreciation is non-cash, so it never enters cash payments.",
+   "whyopt": [
+    "Correct: a non-cash item.",
+    "Wrong: wages are cash.",
+    "Wrong: loan instalments are cash.",
+    "Wrong: cash purchases are cash."
+   ]
+  },
+  {
+   "q": "Sales of 200,000 collect 70% in the quarter and 30% the next; opening receivables are 45,000. Cash collected this quarter?",
+   "opts": [
+    "185,000",
+    "200,000",
+    "140,000",
+    "245,000"
+   ],
+   "a": 0,
+   "why": "(200,000 × 70% = 140,000) + 45,000 from prior receivables = 185,000.",
+   "whyopt": [
+    "Correct: current collections plus prior receivables.",
+    "Wrong: 200,000 assumes full collection.",
+    "Wrong: 140,000 ignores the prior receivables.",
+    "Wrong: 245,000 wrongly adds next-quarter share."
+   ]
+  },
+  {
+   "q": "Unit variable cost is 43 and the price is 40. What does this mean?",
+   "opts": [
+    "Negative contribution, so every unit sold increases the loss",
+    "A small profit per unit",
+    "Exact break-even",
+    "Necessarily an arithmetic error"
+   ],
+   "a": 0,
+   "why": "Contribution = 40 − 43 = −3, so extra volume deepens the loss before fixed costs.",
+   "whyopt": [
+    "Correct: negative contribution means selling adds loss.",
+    "Wrong: the margin is negative.",
+    "Wrong: break-even needs zero contribution.",
+    "Wrong: the figures are possible and signal a pricing problem."
+   ]
+  },
+  {
+   "q": "Which budget is prepared first in the master budget?",
+   "opts": [
+    "The sales budget",
+    "The production budget",
+    "The cash budget",
+    "The budgeted balance sheet"
+   ],
+   "a": 0,
+   "why": "Sales set the volume every other budget depends on, so it comes first.",
+   "whyopt": [
+    "Correct: the starting point of the sequence.",
+    "Wrong: production follows sales.",
+    "Wrong: cash comes late.",
+    "Wrong: the balance sheet is an outcome."
+   ]
+  },
+  {
+   "q": "Manufacturing costs are 80,800 including 10,000 depreciation. Cash paid?",
+   "opts": [
+    "70,800",
+    "80,800",
+    "90,800",
+    "10,000"
+   ],
+   "a": 0,
+   "why": "80,800 − 10,000 = 70,800, since depreciation is not paid.",
+   "whyopt": [
+    "Correct: removing the non-cash item.",
+    "Wrong: 80,800 includes depreciation.",
+    "Wrong: 90,800 adds it.",
+    "Wrong: 10,000 is depreciation itself."
+   ]
+  },
+  {
+   "q": "A pro forma balance sheet is built from:",
+   "opts": [
+    "Opening balances plus planned changes from the budgets",
+    "The budgeted income statement only",
+    "The cash budget only",
+    "Last year figures unchanged"
+   ],
+   "a": 0,
+   "why": "It starts from opening balances and adjusts them for expected changes in assets and liabilities.",
+   "whyopt": [
+    "Correct: balances plus planned changes.",
+    "Wrong: the income statement gives no balances.",
+    "Wrong: cash is only one line.",
+    "Wrong: unchanged figures are not a plan."
+   ]
+  },
+  {
+   "q": "Which does not directly affect the purchases budget?",
+   "opts": [
+    "Depreciation expense",
+    "Material inventory policy",
+    "Production requirements",
+    "Material prices"
+   ],
+   "a": 0,
+   "why": "Purchases depend on production needs, inventory policy and prices, not depreciation.",
+   "whyopt": [
+    "Correct: depreciation has no bearing on quantities.",
+    "Wrong: inventory policy sets quantities.",
+    "Wrong: production need is the basis.",
+    "Wrong: prices affect purchase value."
+   ]
+  },
+  {
+   "q": "Opening cash is 30,000 and the month has a 50,000 shortfall. What is required?",
+   "opts": [
+    "Borrow 20,000 to restore the minimum",
+    "Nothing",
+    "Always borrow 50,000",
+    "Cut sales"
+   ],
+   "a": 0,
+   "why": "The opening balance covers 30,000 of the gap, leaving 20,000 to finance.",
+   "whyopt": [
+    "Correct: the net gap after the opening balance.",
+    "Wrong: the gap exceeds the balance.",
+    "Wrong: borrowing the full gap ignores available cash.",
+    "Wrong: cutting sales does not solve today cash."
+   ]
+  },
+  {
+   "q": "The cash budget primarily aims to:",
+   "opts": [
+    "Plan liquidity and the timing of financing needs",
+    "Compute net profit",
+    "Determine cost of sales",
+    "Value inventory"
+   ],
+   "a": 0,
+   "why": "It is a liquidity tool; profit comes from the budgeted income statement.",
+   "whyopt": [
+    "Correct: liquidity and timing.",
+    "Wrong: profit is in the income statement.",
+    "Wrong: cost of sales comes from cost budgets.",
+    "Wrong: inventory valuation is accounting."
+   ]
+  },
+  {
+   "q": "Collections are 60% in the month and 40% the next. Sales: January 100,000, February 120,000. February collections?",
+   "opts": [
+    "112,000",
+    "120,000",
+    "72,000",
+    "100,000"
+   ],
+   "a": 0,
+   "why": "(120,000 × 60% = 72,000) + (100,000 × 40% = 40,000) = 112,000.",
+   "whyopt": [
+    "Correct: current month plus prior month collections.",
+    "Wrong: 120,000 assumes full collection.",
+    "Wrong: 72,000 ignores the lagged collection.",
+    "Wrong: 100,000 mixes the months."
+   ]
+  },
+  {
+   "q": "Which is a financing flow in the cash budget?",
+   "opts": [
+    "Repaying a long-term loan",
+    "Buying a machine",
+    "Collecting from a customer",
+    "Paying wages"
+   ],
+   "a": 0,
+   "why": "Loan repayments, dividends and share issues are financing flows.",
+   "whyopt": [
+    "Correct: loan repayment is financing.",
+    "Wrong: buying a machine is investing.",
+    "Wrong: collection is operating.",
+    "Wrong: wages are operating."
+   ]
+  },
+  {
+   "q": "The production budget is prepared after the sales budget because:",
+   "opts": [
+    "Production depends on planned sales and inventory policy",
+    "Production always determines sales",
+    "The cash budget comes first",
+    "There is no required order"
+   ],
+   "a": 0,
+   "why": "Sales set demand and production is planned to meet it with inventory.",
+   "whyopt": [
+    "Correct: demand first, then production.",
+    "Wrong: sales usually drive production.",
+    "Wrong: cash comes later.",
+    "Wrong: the order matters."
+   ]
+  },
+  {
+   "q": "Maximum capacity is 10,000 units and planned sales are 11,000. This means:",
+   "opts": [
+    "The plan is infeasible without expansion or outsourcing",
+    "The plan is feasible as it stands",
+    "The sales budget is cancelled",
+    "Inventory automatically covers the gap"
+   ],
+   "a": 0,
+   "why": "Sales exceed capacity, so the plan needs expansion, outsourcing or revised expectations.",
+   "whyopt": [
+    "Correct: exceeding capacity makes the plan infeasible.",
+    "Wrong: capacity is insufficient.",
+    "Wrong: the budget is revised, not cancelled.",
+    "Wrong: inventory cannot replace capacity."
+   ]
+  },
+  {
+   "q": "Which is a common error in preparing a cash budget?",
+   "opts": [
+    "Including depreciation in payments",
+    "Including wages paid",
+    "Including taxes paid",
+    "Including asset purchases"
+   ],
+   "a": 0,
+   "why": "Depreciation is non-cash and including it understates the planned cash balance.",
+   "whyopt": [
+    "Correct: a non-cash item must not be included.",
+    "Wrong: wages are paid in cash.",
+    "Wrong: taxes are paid.",
+    "Wrong: asset purchases are cash."
+   ]
+  },
+  {
+   "q": "The master budget normally ends with:",
+   "opts": [
+    "A linked budgeted income statement, balance sheet and cash budget",
+    "The sales budget only",
+    "An inventory report only",
+    "Historical cash flow statements"
+   ],
+   "a": 0,
+   "why": "The linked set of budgeted statements is the output of the master budget.",
+   "whyopt": [
+    "Correct: the linked budgeted statements.",
+    "Wrong: sales is the start.",
+    "Wrong: inventory is one part.",
+    "Wrong: historical statements are not planning output."
+   ]
+  },
+  {
+   "q": "If 80% of sales are collected in cash and the rest later, closing receivables equal:",
+   "opts": [
+    "20% of the year sales",
+    "80% of sales",
+    "Zero",
+    "50% of sales"
+   ],
+   "a": 0,
+   "why": "The uncollected 20% remains receivables in the pro forma balance sheet.",
+   "whyopt": [
+    "Correct: the uncollected share.",
+    "Wrong: 80% is collected.",
+    "Wrong: a balance remains.",
+    "Wrong: the rate is known at 20%."
+   ]
+  },
+  {
+   "q": "Which is an input to the direct labour budget?",
+   "opts": [
+    "Standard hours per unit and the wage rate",
+    "Depreciation expense",
+    "The current ratio",
+    "The share price"
+   ],
+   "a": 0,
+   "why": "The labour budget needs volume from production, standard hours and the wage rate.",
+   "whyopt": [
+    "Correct: standard and rate are the key inputs.",
+    "Wrong: depreciation is unrelated.",
+    "Wrong: the current ratio is a financial indicator.",
+    "Wrong: share price is outside budgeting."
+   ]
+  },
+  {
+   "q": "A minimum cash balance of 25,000 is required and the projected balance before financing is 18,000. What is needed?",
+   "opts": [
+    "Borrow at least 7,000",
+    "Nothing",
+    "Borrow 25,000",
+    "Borrow 18,000"
+   ],
+   "a": 0,
+   "why": "The difference between the minimum and the projected balance is 7,000.",
+   "whyopt": [
+    "Correct: the gap to the minimum.",
+    "Wrong: the balance is below the minimum.",
+    "Wrong: borrowing the whole minimum is unnecessary.",
+    "Wrong: 18,000 is the balance, not the gap."
+   ]
+  },
+  {
+   "q": "Which statement describes the link between the cash budget and the budgeted income statement?",
+   "opts": [
+    "Revenue in the income statement does not equal cash collected in the cash budget",
+    "They are always equal",
+    "The cash budget replaces the income statement",
+    "The income statement is prepared before sales"
+   ],
+   "a": 0,
+   "why": "Revenue is recognized on performance while collection follows credit policy, so the difference is timing.",
+   "whyopt": [
+    "Correct: a timing difference between accrual and collection.",
+    "Wrong: equality is not a rule.",
+    "Wrong: each is a separate output.",
+    "Wrong: sales come first."
+   ]
+  }
+ ]
+}
