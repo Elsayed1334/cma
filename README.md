@@ -1,2 +1,18 @@
-# cma
-Itqan CMA - free CMA exam study site (Arabic/English)
+# إتقان CMA — Itqan CMA
+
+موقع مجاني لدراسة شهادة CMA (Certified Management Accountant) بالعربي والإنجليزي، على https://cma.itqan-ifrs.com
+
+- الجزء الأول: التخطيط المالي والأداء والتحليلات (٦ أقسام، ٢٢ موضوعًا)
+- الجزء الثاني: الإدارة المالية الاستراتيجية (٦ أقسام، ١٩ موضوعًا)
+
+كل موضوع: شجرة فهم + ٧ أقسام (الفكرة، التفاصيل، الإفصاح والعرض، مثال رقمي موسّع بالقيود، نقاط للحفظ وأخطاء شائعة، ملخص، معادلات) + أسئلة اختيار من متعدد ومقالية بإجابات مشروحة + ملف PDF.
+
+## البناء
+- `topics.py` — منهج CMA الرسمي (IMA Content Specification Outlines, effective 2024-09-01) بالنسب والأقسام.
+- `data/*.json` — محتوى كل موضوع (عربي/إنجليزي). المصدر في `data/mk_*.py`.
+- `build.py` — يبني صفحة الموضوع + PDF عبر Chrome headless.
+- `gen_pages.py` — يبني index/part1/part2/plan/exams/sitemap/404.
+
+    python3 gen_pages.py && python3 build.py
+
+المحتوى من تأليفنا ومبني على المحتوى الرسمي؛ لا نصوص منسوخة من كتب محمية الحقوق.
