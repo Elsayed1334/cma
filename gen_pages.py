@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import os, sys, html
+import os, sys, html, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build as B
 from topics import PARTS
@@ -119,9 +119,67 @@ def gen_plan():
     print('plan.html')
 
 # ---------- exams ----------
+EXAM_CSS = ('<style>'
+            '.q{margin:0 0 18px;padding:0 0 14px;border-bottom:1px solid #e6edf3}'
+            '.q p{margin:0 0 6px}.q ol{margin:6px 0 0 1.2em;padding:0}.q ol li{margin:0 0 4px}'
+            'details{border:1px solid #d7e3ec;border-radius:12px;padding:10px 14px;margin:14px 0;background:#f7fbfd}'
+            'details summary{cursor:pointer;font-weight:700;color:#0b3b5b}'
+            '.keyt{width:100%;border-collapse:collapse;margin-top:10px;font-size:.95rem}'
+            '.keyt th,.keyt td{border:1px solid #dbe6ee;padding:6px 8px;text-align:right;vertical-align:top}'
+            '.keyt th{background:#eef5f9}'
+            'html[lang="en"] .keyt th,html[lang="en"] .keyt td{text-align:left}'
+            '.mks{display:inline-block;background:#0b3b5b;color:#fff;border-radius:999px;padding:2px 10px;font-size:.8rem;margin-inline-start:8px}'
+            '</style>')
+
+LETTERS = ['A', 'B', 'C', 'D']
+
+def _mcq_block(items):
+    out = ['<ol class="qlist" type="1">']
+    for i, m in enumerate(items, 1):
+        out.append('<li class="q"><p><span class="ar">%s</span><span class="en">%s</span></p><ol type="A">' % (esc(m['q_ar']), esc(m['q_en'])))
+        for j, (oa, oe) in enumerate(zip(m['opts_ar'], m['opts_en'])):
+            out.append('<li><span class="ar">%s</span><span class="en">%s</span></li>' % (esc(oa), esc(oe)))
+        out.append('</ol><p class="fine"><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></p></li>' % (
+            m['topic'], esc(m['topic_ar']), esc(m['topic_en'])))
+    out.append('</ol>')
+    return ''.join(out)
+
+def _key_block(items):
+    rows = []
+    for i, m in enumerate(items, 1):
+        rows.append('<tr><td>%d</td><td><b>%s</b></td><td><span class="ar">%s</span><span class="en">%s</span></td><td><a href="%s.html">%s</a></td></tr>' % (
+            i, LETTERS[m['ans']], esc(m['why_ar']), esc(m['why_en']), m['topic'], m['topic']))
+    return ('<details><summary><span class="ar">مفتاح الإجابة والشرح (٤٠ سؤالًا)</span>'
+            '<span class="en">Answer key and explanations (40 questions)</span></summary>'
+            '<div class="tw"><table class="keyt"><thead><tr>'
+            '<th><span class="ar">السؤال</span><span class="en">Q</span></th>'
+            '<th><span class="ar">الإجابة</span><span class="en">Answer</span></th>'
+            '<th><span class="ar">الشرح</span><span class="en">Explanation</span></th>'
+            '<th><span class="ar">الموضوع</span><span class="en">Topic</span></th>'
+            '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div></details>')
+
+def _essay_block(items):
+    out = []
+    for i, e in enumerate(items, 1):
+        out.append('<div class="q"><p><b>%d.</b> <span class="ar">%s</span><span class="en">%s</span>'
+                   '<span class="mks">20</span></p>' % (i, esc(e['q_ar']), esc(e['q_en'])))
+        out.append('<p class="fine"><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></p>' % (
+            e['topic'], esc(e['topic_ar']), esc(e['topic_en'])))
+        out.append('<details><summary><span class="ar">نموذج الإجابة</span><span class="en">Model answer</span></summary><div class="ar"><ul>')
+        for p in e['a_ar']:
+            out.append('<li>%s</li>' % esc(p))
+        out.append('</ul></div><div class="en"><ul>')
+        for p in e['a_en']:
+            out.append('<li>%s</li>' % esc(p))
+        out.append('</ul></div></details></div>')
+    return ''.join(out)
+
 def gen_exams():
-    body = ['<h1><span class="ar">بنية امتحان CMA والاستعداد له</span><span class="en">CMA exam structure and how to prepare</span></h1>',
-            '<p class="sub"><span class="ar">ما يقيسه الامتحان، وكيف توزّع وقتك، وكيف تتعامل مع المقالي.</span><span class="en">What the exam measures, how to budget time, and how to handle the essays.</span></p>',
+    data = json.load(open(os.path.join(ROOT, 'data', 'exams.json'), encoding='utf-8'))
+    body = ['<h1><span class="ar">امتحانات CMA الكاملة والاستعداد لها</span><span class="en">Full CMA mock exams and how to prepare</span></h1>',
+            '<p class="sub"><span class="ar">بنية الامتحان، وتوزيع الوقت، وامتحانا محاكاة كاملان للجزئين — ٤٠ سؤال اختيار من متعدد و٣ أسئلة مقالية لكل جزء، بإجابات مشروحة مخفية تحت كل امتحان.</span>'
+            '<span class="en">The exam format, time strategy, and two complete mocks — 40 multiple-choice questions and 3 essays per part, with explained answers hidden under each exam.</span></p>',
+            EXAM_CSS,
             '<section class="sec"><h2><span class="ar">الشكل الرسمي</span><span class="en">The official format</span></h2><div class="tw"><table><thead><tr><th><span class="ar">البند</span><span class="en">Item</span></th><th><span class="ar">التفصيل</span><span class="en">Detail</span></th></tr></thead><tbody>'
             '<tr><td><span class="ar">المدة</span><span class="en">Duration</span></td><td><span class="ar">٤ ساعات لكل جزء</span><span class="en">4 hours per part</span></td></tr>'
             '<tr><td><span class="ar">الاختيار من متعدد</span><span class="en">Multiple choice</span></td><td><span class="ar">١٠٠ سؤال في ٣ ساعات</span><span class="en">100 questions in 3 hours</span></td></tr>'
@@ -137,12 +195,32 @@ def gen_exams():
             '<div class="en"><ul><li>100 questions in 180 minutes is 1.8 minutes each. Flag anything over three minutes and return to it.</li>'
             '<li>Never leave a blank: there is no penalty for guessing.</li>'
             '<li>Essays: read the requirement first, compute, then explain. A clear table scores better than a long unstructured paragraph.</li>'
-            '<li>Write the formula before substituting; marks are given for steps.</li></ul></div></section>',
-            '<section class="sec"><h2><span class="ar">الامتحانات الكاملة</span><span class="en">Full mock exams</span></h2>'
-            '<p><span class="ar">بنك أسئلة كامل وامتحانات محاكية للجزئين بيتنزلوا على دفعات بعد ما تخلص صفحات المواضيع، لأن كل امتحان يُبنى من المواضيع المنشورة فعلًا حتى لا يُسأل الدارس في موضوع لم يقرأه.</span>'
-            '<span class="en">The full question bank and mock exams for both parts follow in batches once the topic pages are complete, because each mock is built only from topics already published.</span></p></section>']
+            '<li>Write the formula before substituting; marks are given for steps.</li></ul></div></section>']
+
+    body.append('<section class="sec"><h2><span class="ar">كيف تستخدم الامتحانين</span><span class="en">How to use the two mocks</span></h2>'
+                '<div class="ar"><ul><li>حلّ الامتحان كاملًا بلا توقف ولا مراجعة للكتاب، وسجّل الزمن الفعلي لكل قسم.</li>'
+                '<li>صحّح من مفتاح الإجابة، ثم ارجع لصفحة الموضوع لأي سؤال أخطأت فيه — الرابط تحت كل سؤال.</li>'
+                '<li>الدرجة المستهدفة ٧٢٪ (تعادل ٣٦٠ من ٥٠٠). أقل من ذلك يعني إعادة الموضوعات التي جاءت منها الأسئلة الخاطئة.</li>'
+                '<li>المقالي: اكتب الإجابة كاملة بجدول وحساب قبل النظر لنموذج الإجابة، ثم قارن الخطوات لا النتيجة فقط.</li></ul></div>'
+                '<div class="en"><ul><li>Sit the whole exam without stopping or referring to the notes, and record your actual time per section.</li>'
+                '<li>Mark it from the answer key, then open the topic page for every question you missed — the link is under each question.</li>'
+                '<li>Aim for 72% (equivalent to 360 out of 500). Below that, redo the topics behind the missed questions.</li>'
+                '<li>Essays: write the full answer with a table and computations before opening the model answer, then compare the steps, not just the result.</li></ul></div></section>')
+
+    for key in ('exam1', 'exam2'):
+        ex = data[key]
+        body.append('<section class="sec"><h2><span class="ar">%s</span><span class="en">%s</span></h2>'
+                    '<p class="sub"><span class="ar">%s</span><span class="en">%s</span></p>' % (
+                        esc(ex['title_ar']), esc(ex['title_en']), esc(ex['sub_ar']), esc(ex['sub_en'])))
+        body.append('<h3><span class="ar">القسم الأول: اختيار من متعدد — ٤٠ درجة</span><span class="en">Section one: multiple choice — 40 marks</span></h3>')
+        body.append(_mcq_block(ex['mcq']))
+        body.append(_key_block(ex['mcq']))
+        body.append('<h3><span class="ar">القسم الثاني: أسئلة مقالية — ٦٠ درجة</span><span class="en">Section two: essays — 60 marks</span></h3>')
+        body.append(_essay_block(ex['essay']))
+        body.append('</section>')
+
     open(os.path.join(ROOT, 'exams.html'), 'w', encoding='utf-8').write(
-        B.page('امتحان CMA: البنية والاستعداد — إتقان CMA', 'CMA exam format, timing strategy and essay approach.', SITE + '/exams.html', ''.join(body)))
+        B.page('امتحانات CMA الكاملة — إتقان CMA', 'Two full CMA mock exams with explained answer keys, both parts.', SITE + '/exams.html', ''.join(body)))
     print('exams.html')
 
 # ---------- misc ----------

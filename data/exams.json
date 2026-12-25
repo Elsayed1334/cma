@@ -1,0 +1,1978 @@
+{
+ "exam1": {
+  "part": 1,
+  "title_ar": "امتحان المحاكاة الكامل — الجزء الأول",
+  "title_en": "Full mock exam — Part 1",
+  "sub_ar": "٤٠ سؤال اختيار من متعدد موزّعة بنسب الأقسام الرسمية، و٣ أسئلة مقالية. الدرجة من ١٠٠، والزمن ١٣٢ دقيقة.",
+  "sub_en": "40 multiple-choice questions weighted by the official section percentages, plus 3 essays. Scored out of 100 in 132 minutes.",
+  "mcq": [
+   {
+    "topic": "p1-01",
+    "topic_ar": "القوائم المالية الأساسية والعلاقات بينها",
+    "topic_en": "Primary financial statements and their links",
+    "section": "A",
+    "q_ar": "شركة مبيعاتها ١,٢٠٠,٠٠٠ وتكلفة مبيعاتها ٧٢٠,٠٠٠ ومصاريفها التشغيلية ١٨٠,٠٠٠. ما هامش الربح الإجمالي؟",
+    "q_en": "Sales are 1,200,000, cost of sales 720,000 and operating expenses 180,000. What is the gross margin?",
+    "opts_ar": [
+     "٦٠٪",
+     "٤٠٪",
+     "١٨٪",
+     "٢٥٪"
+    ],
+    "opts_en": [
+     "25%",
+     "60%",
+     "40%",
+     "18%"
+    ],
+    "ans": 1,
+    "why_ar": "الربح الإجمالي = ١,٢٠٠,٠٠٠ − ٧٢٠,٠٠٠ = ٤٨٠,٠٠٠، والهامش = ٤٨٠,٠٠٠ ÷ ١,٢٠٠,٠٠٠ = ٤٠٪. المصاريف التشغيلية لا تدخل في هذا الهامش، وإدخالها يعطي ٢٥٪ وهو هامش الربح التشغيلي.",
+    "why_en": "Gross profit = 480,000, margin = 480,000 ÷ 1,200,000 = 40%. Including operating expenses gives 25%, which is the operating margin."
+   },
+   {
+    "topic": "p1-02",
+    "topic_ar": "الاعتراف والقياس والتقييم",
+    "topic_en": "Recognition, measurement and valuation",
+    "section": "A",
+    "q_ar": "بيع بسعر ١٢٠,٠٠٠ مع آلة وتركيب وضمان أسعارها المستقلة ١١٠,٠٠٠ و١٥,٠٠٠ و٢٥,٠٠٠. ما المبلغ المخصص للآلة؟",
+    "q_en": "A sale for 120,000 includes a machine, installation and warranty with standalone prices of 110,000, 15,000 and 25,000. How much is allocated to the machine?",
+    "opts_ar": [
+     "١١٠,٠٠٠",
+     "٨٨,٠٠٠",
+     "٩٦,٠٠٠",
+     "٨٠,٠٠٠"
+    ],
+    "opts_en": [
+     "88,000",
+     "110,000",
+     "80,000",
+     "96,000"
+    ],
+    "ans": 1,
+    "why_ar": "إجمالي الأسعار المستقلة ١٥٠,٠٠٠، ونسبة الآلة ١١٠ ÷ ١٥٠، فيكون ١٢٠,٠٠٠ × (١١٠ ÷ ١٥٠) = ٨٨,٠٠٠. التخصيص بنسبة التكلفة أو بالسعر الإجمالي خطأ.",
+    "why_en": "Total standalone price is 150,000, so the machine takes 110 ÷ 150 of 120,000 = 88,000. Allocating by cost or by the total price is wrong."
+   },
+   {
+    "topic": "p1-01",
+    "topic_ar": "القوائم المالية الأساسية والعلاقات بينها",
+    "topic_en": "Primary financial statements and their links",
+    "section": "A",
+    "q_ar": "صافي الربح ٢١٦,٠٠٠، إهلاك ٤٠,٠٠٠، ربح بيع أصل ١٥,٠٠٠، زيادة المدينين ٦٠,٠٠٠، نقص المخزون ٢٥,٠٠٠، زيادة الدائنين ٣٠,٠٠٠، زيادة المصاريف المستحقة ١٠,٠٠٠. ما التدفق النقدي من التشغيل؟",
+    "q_en": "Net income 216,000; depreciation 40,000; gain on disposal 15,000; receivables up 60,000; inventory down 25,000; payables up 30,000; accruals up 10,000. Operating cash flow is:",
+    "opts_ar": [
+     "١٩١,٠٠٠",
+     "٢٢١,٠٠٠",
+     "٢٤٦,٠٠٠",
+     "١٥٦,٠٠٠"
+    ],
+    "opts_en": [
+     "221,000",
+     "246,000",
+     "156,000",
+     "191,000"
+    ],
+    "ans": 2,
+    "why_ar": "٢١٦,٠٠٠ + ٤٠,٠٠٠ − ١٥,٠٠٠ − ٦٠,٠٠٠ + ٢٥,٠٠٠ + ٣٠,٠٠٠ + ١٠,٠٠٠ = ٢٤٦,٠٠٠. الخطأ الشائع إضافة ربح البيع بدل خصمه فيعطي ٢٧٦,٠٠٠، أو نسيان الإهلاك.",
+    "why_en": "216,000 + 40,000 − 15,000 − 60,000 + 25,000 + 30,000 + 10,000 = 246,000. Adding the gain instead of deducting it gives 276,000, a common error."
+   },
+   {
+    "topic": "p1-02",
+    "topic_ar": "الاعتراف والقياس والتقييم",
+    "topic_en": "Recognition, measurement and valuation",
+    "section": "A",
+    "q_ar": "من بيع الضمان الممتد ٢٠,٠٠٠ لسنتين، كم يُعترف به إيرادًا في السنة الأولى؟",
+    "q_en": "Of a 20,000 extended warranty covering two years, how much is revenue in year one?",
+    "opts_ar": [
+     "١٠,٠٠٠",
+     "صفر",
+     "٢٠,٠٠٠",
+     "١٢,٠٠٠"
+    ],
+    "opts_en": [
+     "12,000",
+     "10,000",
+     "nil",
+     "20,000"
+    ],
+    "ans": 0,
+    "why_ar": "الضمان الممتد التزام أداء يُنفذ على مدى سنتين، فيُعترف بـ١٠,٠٠٠ كل سنة. الاعتراف الكامل عند البيع يخالف الوفاء بالالتزام على مدى الفترة.",
+    "why_en": "The warranty is satisfied over two years, so 10,000 a year. Recognising it all at sale ignores the unfulfilled obligation."
+   },
+   {
+    "topic": "p1-01",
+    "topic_ar": "القوائم المالية الأساسية والعلاقات بينها",
+    "topic_en": "Primary financial statements and their links",
+    "section": "A",
+    "q_ar": "أي بند يُضاف إلى صافي الربح عند إعداد التدفق التشغيلي بالطريقة غير المباشرة؟",
+    "q_en": "Which item is added back to net income in the indirect method?",
+    "opts_ar": [
+     "مصروف الإهلاك",
+     "زيادة المدينين",
+     "سداد قرض طويل الأجل",
+     "ربح بيع أصل ثابت"
+    ],
+    "opts_en": [
+     "Depreciation expense",
+     "Repayment of long-term debt",
+     "Gain on disposal of equipment",
+     "Increase in receivables"
+    ],
+    "ans": 0,
+    "why_ar": "الإهلاك مصروف غير نقدي خُصم من الربح ولم يخرج نقدًا، فيُعاد إضافته. ربح بيع الأصل يُخصم، وزيادة المدينين تُخصم، وسداد القرض بند تمويلي لا يدخل التشغيل.",
+    "why_en": "Depreciation reduced profit without using cash, so it is added back. The gain is deducted, receivables are deducted, and debt repayment belongs to financing."
+   },
+   {
+    "topic": "p1-02",
+    "topic_ar": "الاعتراف والقياس والتقييم",
+    "topic_en": "Recognition, measurement and valuation",
+    "section": "A",
+    "q_ar": "مخزون تكلفته ٦٠,٠٠٠ وصافي قيمته القابلة للتحقق ٥٢,٠٠٠. ما المعالجة الصحيحة؟",
+    "q_en": "Inventory costs 60,000 with an NRV of 52,000. The correct treatment is:",
+    "opts_ar": [
+     "يُعرض بـ٦٠,٠٠٠ ويُعترف إيراد مؤجل",
+     "يُعرض بـ٥٢,٠٠٠ وتُعترف خسارة ٨,٠٠٠",
+     "يُعاد تقييمه بالقيمة العادلة",
+     "يُعرض بالتكلفة ويُفصح عن الفرق"
+    ],
+    "opts_en": [
+     "Revalue to fair value",
+     "Carry at 60,000 with deferred revenue",
+     "Carry at cost and disclose the difference",
+     "Carry at 52,000 and recognise an 8,000 loss"
+    ],
+    "ans": 1,
+    "why_ar": "المخزون يُقاس بالأقل بين التكلفة وصافي القيمة القابلة للتحقق، فالفرق ٨,٠٠٠ خسارة في قائمة الدخل ويُعرض المخزون بـ٥٢,٠٠٠.",
+    "why_en": "Inventory is the lower of cost and NRV, so the 8,000 difference is a loss in profit or loss and inventory is shown at 52,000."
+   },
+   {
+    "topic": "p1-03",
+    "topic_ar": "التخطيط الاستراتيجي",
+    "topic_en": "Strategic planning",
+    "section": "B",
+    "q_ar": "منتج نمو سوقه ١٢٪ وحصته النسبية ١٫٨. كيف يُصنّف في BCG؟",
+    "q_en": "A product has 12% market growth and a relative share of 1.8. How is it classified in BCG?",
+    "opts_ar": [
+     "علامة استفهام",
+     "كلب",
+     "نجمة",
+     "بقرة نقدية"
+    ],
+    "opts_en": [
+     "Dog",
+     "Star",
+     "Question mark",
+     "Cash cow"
+    ],
+    "ans": 2,
+    "why_ar": "نمو مرتفع (أعلى من ١٠٪) وحصة نسبية عالية (أعلى من ١٫٠) = نجمة. النجمة تولّد نقدًا كثيرًا وتستهلك نقدًا كثيرًا في الوقت نفسه.",
+    "why_en": "High growth above 10% with relative share above 1.0 is a star, which both generates and consumes large amounts of cash."
+   },
+   {
+    "topic": "p1-04",
+    "topic_ar": "مفاهيم الموازنة",
+    "topic_en": "Budgeting concepts",
+    "section": "B",
+    "q_ar": "منتج هامش مساهمته ١٢٠ ويستهلك ٤ ساعات آلة، وآخر هامشه ٩٠ ويستهلك ساعتين. عند وجود قيد على ساعات الآلة، أي المنتجين يُنتج أولًا؟",
+    "q_en": "Product A contributes 120 and uses 4 machine hours; product B contributes 90 and uses 2 hours. With a machine-hour constraint, which is produced first?",
+    "opts_ar": [
+     "الثاني لأن هامشه لكل ساعة أعلى (٤٥ مقابل ٣٠)",
+     "الأول لأن هامشه أعلى",
+     "لا فرق بينهما",
+     "يُنتج كلاهما بنسب متساوية"
+    ],
+    "opts_en": [
+     "B, because its contribution per hour is 45 against 30",
+     "Both in equal quantities",
+     "No difference",
+     "A, because its unit contribution is higher"
+    ],
+    "ans": 0,
+    "why_ar": "الترتيب الصحيح بهامش المساهمة لكل وحدة قيد: ٩٠ ÷ ٢ = ٤٥ و١٢٠ ÷ ٤ = ٣٠، فيُنتج صاحب الـ٤٥ أولًا لأن كل ساعة تُستخدم فيه تعطي مساهمة أعلى.",
+    "why_en": "Rank by contribution per unit of constraint: 90 ÷ 2 = 45 against 120 ÷ 4 = 30, so B goes first because each hour earns more."
+   },
+   {
+    "topic": "p1-05",
+    "topic_ar": "أساليب التنبؤ: الانحدار ومنحنى التعلم والقيمة المتوقعة",
+    "topic_en": "Forecasting: regression, learning curves, expected value",
+    "section": "B",
+    "q_ar": "الوحدة الأولى استغرقت ١٠٠ ساعة ونسبة التعلم ٨٠٪ (نموذج المتوسط التراكمي). ما إجمالي الوقت لأربع وحدات؟",
+    "q_en": "The first unit took 100 hours and the learning rate is 80% on the cumulative average model. What is total time for four units?",
+    "opts_ar": [
+     "٣٢٠ ساعة",
+     "٤٠٠ ساعة",
+     "١٦٠ ساعة",
+     "٢٥٦ ساعة"
+    ],
+    "opts_en": [
+     "320 hours",
+     "400 hours",
+     "160 hours",
+     "256 hours"
+    ],
+    "ans": 3,
+    "why_ar": "المتوسط التراكمي: ١٠٠ ثم ٨٠ ثم ٦٤ ساعة للوحدة عند ٤ وحدات، فيكون الإجمالي ٦٤ × ٤ = ٢٥٦ ساعة. الخطأ الشائع تطبيق ٨٠٪ على زمن الوحدة مباشرة.",
+    "why_en": "Cumulative average is 100, then 80, then 64 hours at four units, so the total is 64 × 4 = 256 hours. Applying 80% to unit time is the common error."
+   },
+   {
+    "topic": "p1-06",
+    "topic_ar": "منهجيات الموازنة",
+    "topic_en": "Budgeting methodologies",
+    "section": "B",
+    "q_ar": "أي منهجية تبدأ من الصفر وتُموّل حزم القرار بالأولوية؟",
+    "q_en": "Which method starts from zero and funds ranked decision packages?",
+    "opts_ar": [
+     "المستمرة",
+     "الصفرية",
+     "على أساس الأنشطة",
+     "التزايدية"
+    ],
+    "opts_en": [
+     "Activity-based",
+     "Rolling",
+     "Zero-based",
+     "Incremental"
+    ],
+    "ans": 1,
+    "why_ar": "الموازنة الصفرية تقسم النشاط إلى حزم قرار أساسية وتحسينية، تُرتّب بالأهمية وتُموّل بالترتيب حتى حد الموارد المتاحة.",
+    "why_en": "ZBB splits activity into base and enhancement packages, ranks them and funds in order until resources are exhausted."
+   },
+   {
+    "topic": "p1-07",
+    "topic_ar": "خطة الربح السنوية والموازنة الشاملة",
+    "topic_en": "Annual profit plan and master budget",
+    "section": "B",
+    "q_ar": "مبيعات الربع الأول ٥٬٠٠٠ ومبيعات الربع الثاني ٦٬٠٠٠، ومخزون آخر المدة ٢٠٪ من مبيعات الربع التالي، ومخزون البداية ١٬٠٠٠. ما إنتاج الربع الأول؟",
+    "q_en": "Q1 sales are 5,000, Q2 sales 6,000, closing inventory is 20% of next quarter’s sales and opening is 1,000. Q1 production is:",
+    "opts_ar": [
+     "٥٬٢٠٠",
+     "٦٬٢٠٠",
+     "٥٬٠٠٠",
+     "٤٬٨٠٠"
+    ],
+    "opts_en": [
+     "4,800",
+     "5,000",
+     "5,200",
+     "6,200"
+    ],
+    "ans": 0,
+    "why_ar": "الإنتاج = ٥٬٠٠٠ + (٢٠٪ × ٦٬٠٠٠ = ١٬٢٠٠) − ١٬٠٠٠ = ٥٬٢٠٠. مساواة الإنتاج بالمبيعات أهم خطأ في هذا الموضوع.",
+    "why_en": "5,000 + 1,200 − 1,000 = 5,200. Setting production equal to sales is the most common error in this topic."
+   },
+   {
+    "topic": "p1-08",
+    "topic_ar": "التخطيط والتحليل على المستوى الأعلى",
+    "topic_en": "Top-level planning and analysis",
+    "section": "B",
+    "q_ar": "مبيعات ١٬٠٠٠٬٠٠٠ وأصول متغيرة ٦٠٠٬٠٠٠ والتزامات تلقائية ١٥٠٬٠٠٠ وهامش صافي ٨٪ وتوزيعات ٤٠٪، والنمو المخطط ٢٠٪. ما الاحتياج الإضافي للتمويل؟",
+    "q_en": "Sales 1,000,000, variable assets 600,000, spontaneous liabilities 150,000, net margin 8%, payout 40%, planned growth 20%. AFN is:",
+    "opts_ar": [
+     "٣٢٬٤٠٠",
+     "٩٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "٥٧٬٦٠٠"
+    ],
+    "opts_en": [
+     "90,000",
+     "57,600",
+     "120,000",
+     "32,400"
+    ],
+    "ans": 0,
+    "why_ar": "(٠٫٦ × ٢٠٠٬٠٠٠ = ١٢٠٬٠٠٠) − (٠٫١٥ × ٢٠٠٬٠٠٠ = ٣٠٬٠٠٠) − (٠٫٠٨ × ١٬٢٠٠٬٠٠٠ × ٠٫٦ = ٥٧٬٦٠٠) = ٣٢٬٤٠٠.",
+    "why_en": "(0.6 × 200,000 = 120,000) − (0.15 × 200,000 = 30,000) − (0.08 × 1,200,000 × 0.6 = 57,600) = 32,400."
+   },
+   {
+    "topic": "p1-03",
+    "topic_ar": "التخطيط الاستراتيجي",
+    "topic_en": "Strategic planning",
+    "section": "B",
+    "q_ar": "منتج نمو سوقه ٢٪ وحصته النسبية ٢٫٥. ما دوره في المحفظة؟",
+    "q_en": "A product has 2% growth and a relative share of 2.5. Its role in the portfolio is:",
+    "opts_ar": [
+     "يحتاج استثمارًا كبيرًا",
+     "يُرشَّح للتخارج",
+     "مصدر التمويل الأساسي",
+     "أعلى خطرًا في المحفظة"
+    ],
+    "opts_en": [
+     "Candidate for disposal",
+     "Main funding source",
+     "Highest risk in the portfolio",
+     "Needs heavy investment"
+    ],
+    "ans": 2,
+    "why_ar": "نمو منخفض وحصة عالية = بقرة نقدية، تولّد نقدًا أكثر مما تستهلك وتُستخدم لتمويل النجمة وعلامة الاستفهام.",
+    "why_en": "Low growth with high share is a cash cow, generating more cash than it consumes and funding the star and question mark."
+   },
+   {
+    "topic": "p1-04",
+    "topic_ar": "مفاهيم الموازنة",
+    "topic_en": "Budgeting concepts",
+    "section": "B",
+    "q_ar": "أي مما يلي ليس من أغراض الموازنة؟",
+    "q_en": "Which is not a purpose of a budget?",
+    "opts_ar": [
+     "التنبؤ بما سيحدث في الاقتصاد",
+     "الرقابة على الأداء",
+     "التنسيق بين الإدارات",
+     "توزيع الموارد"
+    ],
+    "opts_en": [
+     "Coordination between departments",
+     "Forecasting the economy",
+     "Resource allocation",
+     "Control of performance"
+    ],
+    "ans": 0,
+    "why_ar": "التنبؤ بوظيفة التوقعات الاقتصادية، والموازنة تحدد ما نخطط لفعله. التخطيط والتنسيق والرقابة والتحفيز وتوزيع الموارد هي أغراضها.",
+    "why_en": "Forecasting the economy is the job of economic forecasting; the budget sets what the organisation plans to do."
+   },
+   {
+    "topic": "p1-09",
+    "topic_ar": "التكلفة وقياسات الانحراف",
+    "topic_en": "Cost and variance measures",
+    "section": "C",
+    "q_ar": "مواد مشتراة ومستخدمة ١٥٬٦٠٠ كجم بسعر فعلي ٥٫٢ والسعر المعياري ٥. ما انحراف السعر؟",
+    "q_en": "Material purchased and used is 15,600 kg at an actual price of 5.2 against a standard of 5. The price variance is:",
+    "opts_ar": [
+     "٦٬١٢٠ غير مؤاتٍ",
+     "٣٬٠٠٠ غير مؤاتٍ",
+     "٣٬١٢٠ مؤاتٍ",
+     "٣٬١٢٠ غير مؤاتٍ"
+    ],
+    "opts_en": [
+     "3,120 adverse",
+     "3,000 adverse",
+     "3,120 favourable",
+     "6,120 adverse"
+    ],
+    "ans": 3,
+    "why_ar": "(٥٫٢ − ٥) × ١٥٬٦٠٠ = ٣٬١٢٠ غير مؤاتٍ. الخطأ الشائع استخدام الكمية المعيارية ١٥٬٠٠٠ بدل الفعلية.",
+    "why_en": "(5.2 − 5) × 15,600 = 3,120 adverse. Using the standard quantity of 15,000 is the common error."
+   },
+   {
+    "topic": "p1-10",
+    "topic_ar": "مراكز المسؤولية وأسعار التحويل",
+    "topic_en": "Responsibility centers and transfer pricing",
+    "section": "C",
+    "q_ar": "قسم مبيعات ٥٠٠٬٠٠٠ وتكاليف متغيرة ٣٠٠٬٠٠٠ وثابتة قابلة للرقابة ٨٠٬٠٠٠ وموزعة ٥٠٬٠٠٠. ما الهامش القابل للرقابة؟",
+    "q_en": "A segment has sales of 500,000, variable costs of 300,000, controllable fixed costs of 80,000 and allocations of 50,000. The controllable margin is:",
+    "opts_ar": [
+     "١٢٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٧٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "120,000",
+     "70,000",
+     "150,000",
+     "200,000"
+    ],
+    "ans": 0,
+    "why_ar": "هامش المساهمة ٢٠٠٬٠٠٠ ناقص الثابتة القابلة للرقابة ٨٠٬٠٠٠ = ١٢٠٬٠٠٠، وهي أساس تقييم المدير. الموزعة تُستبعد من تقييمه.",
+    "why_en": "Contribution of 200,000 less 80,000 controllable fixed costs gives 120,000, the basis for judging the manager; allocations are excluded from that judgement."
+   },
+   {
+    "topic": "p1-11",
+    "topic_ar": "مقاييس الأداء: ROI وRI وKPI وبطاقة الأداء",
+    "topic_en": "Performance measures: ROI, RI, KPIs, balanced scorecard",
+    "section": "C",
+    "q_ar": "ربح تشغيلي ٢٠٠٬٠٠٠ وأصول ١٬٠٠٠٬٠٠٠ ومبيعات ٢٬٠٠٠٬٠٠٠. ما ROI؟",
+    "q_en": "Operating profit 200,000, assets 1,000,000 and sales 2,000,000. ROI is:",
+    "opts_ar": [
+     "٢٠٪",
+     "٥٪",
+     "١٠٪",
+     "٢٫٠"
+    ],
+    "opts_en": [
+     "20%",
+     "5%",
+     "2.0",
+     "10%"
+    ],
+    "ans": 0,
+    "why_ar": "٢٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ٢٠٪، وهو أيضًا هامش ١٠٪ × دوران ٢٫٠.",
+    "why_en": "200,000 ÷ 1,000,000 = 20%, which is also a 10% margin times 2.0 asset turnover."
+   },
+   {
+    "topic": "p1-09",
+    "topic_ar": "التكلفة وقياسات الانحراف",
+    "topic_en": "Cost and variance measures",
+    "section": "C",
+    "q_ar": "الإنتاج ٥٬٠٠٠ وحدة والكمية المعيارية ٣ كجم للوحدة، والمستخدم فعليًا ١٥٬٦٠٠ كجم بسعر معياري ٥. ما انحراف الكمية؟",
+    "q_en": "Output is 5,000 units, standard quantity 3 kg per unit and actual usage 15,600 kg at a standard price of 5. The usage variance is:",
+    "opts_ar": [
+     "صفر",
+     "٣٬٠٠٠ غير مؤاتٍ",
+     "٣٬١٢٠ غير مؤاتٍ",
+     "٣٬٠٠٠ مؤاتٍ"
+    ],
+    "opts_en": [
+     "3,000 favourable",
+     "3,000 adverse",
+     "nil",
+     "3,120 adverse"
+    ],
+    "ans": 1,
+    "why_ar": "الكمية المعيارية ١٥٬٠٠٠، والفرق ٦٠٠ كجم × ٥ = ٣٬٠٠٠ غير مؤاتٍ.",
+    "why_en": "Standard quantity is 15,000 kg, so 600 kg × 5 = 3,000 adverse."
+   },
+   {
+    "topic": "p1-10",
+    "topic_ar": "مراكز المسؤولية وأسعار التحويل",
+    "topic_en": "Responsibility centers and transfer pricing",
+    "section": "C",
+    "q_ar": "تكلفة متغيرة ٤٠، سعر السوق ٧٥، والقسم يعمل بكامل طاقته. ما أقل سعر تحويل؟",
+    "q_en": "Variable cost is 40, market price 75 and the division runs at full capacity. The minimum transfer price is:",
+    "opts_ar": [
+     "٧٥",
+     "٧٠",
+     "٣٥",
+     "٤٠"
+    ],
+    "opts_en": [
+     "40",
+     "70",
+     "75",
+     "35"
+    ],
+    "ans": 0,
+    "why_ar": "تكلفة الفرصة = ٧٥ − ٤٠ = ٣٥، فأقل سعر = ٤٠ + ٣٥ = ٧٥، أي سعر السوق لأنه لا يوجد فائض طاقة.",
+    "why_en": "Opportunity cost is 75 − 40 = 35, so the minimum is 40 + 35 = 75, the market price, because no capacity is spare."
+   },
+   {
+    "topic": "p1-11",
+    "topic_ar": "مقاييس الأداء: ROI وRI وKPI وبطاقة الأداء",
+    "topic_en": "Performance measures: ROI, RI, KPIs, balanced scorecard",
+    "section": "C",
+    "q_ar": "مشروع يعطي ١٨٪ وتكلفة رأس المال ١٢٪ وROI الحالي للقسم ٢٠٪. ماذا يفعل المدير المقاس بالـROI؟",
+    "q_en": "A project returns 18%, the cost of capital is 12% and the division’s current ROI is 20%. A manager measured on ROI will:",
+    "opts_ar": [
+     "يقبل لأن العائد أعلى من تكلفة رأس المال",
+     "يرفض لأن نسبته تنخفض",
+     "لا يستطيع التحديد",
+     "يقبل لأن RI يزيد"
+    ],
+    "opts_en": [
+     "Reject because the ratio falls",
+     "Accept because the return beats the cost of capital",
+     "Be unable to decide",
+     "Accept because RI rises"
+    ],
+    "ans": 1,
+    "why_ar": "المدير المقاس بالـROI يرفض المشروع لأن النسبة تنخفض من ٢٠٪ إلى ١٩٫٤٪، مع أن القرار يضر بالشركة لأن العائد أعلى من تكلفة رأس المال.",
+    "why_en": "The ROI manager rejects because the ratio falls from 20% to 19.4%, although the decision harms the company since the return beats the cost of capital."
+   },
+   {
+    "topic": "p1-09",
+    "topic_ar": "التكلفة وقياسات الانحراف",
+    "topic_en": "Cost and variance measures",
+    "section": "C",
+    "q_ar": "ساعات فعلية ٩٬٨٠٠ وساعات معيارية ١٠٬٠٠٠ بمعدل معياري ١٢. ما انحراف الكفاءة؟",
+    "q_en": "Actual hours 9,800, standard hours 10,000 and standard rate 12. The efficiency variance is:",
+    "opts_ar": [
+     "صفر",
+     "٢٬٤٠٠ مؤاتٍ",
+     "٢٬٤٠٠ غير مؤاتٍ",
+     "٤٬٩٠٠ غير مؤاتٍ"
+    ],
+    "opts_en": [
+     "nil",
+     "4,900 adverse",
+     "2,400 favourable",
+     "2,400 adverse"
+    ],
+    "ans": 1,
+    "why_ar": "(٩٬٨٠٠ − ١٠٬٠٠٠) × ١٢ = −٢٬٤٠٠، أي مؤاتٍ لأن الساعات الفعلية أقل من المعيارية.",
+    "why_en": "(9,800 − 10,000) × 12 = −2,400, favourable because fewer hours were used than standard."
+   },
+   {
+    "topic": "p1-10",
+    "topic_ar": "مراكز المسؤولية وأسعار التحويل",
+    "topic_en": "Responsibility centers and transfer pricing",
+    "section": "C",
+    "q_ar": "نفس الحالة لكن مع طاقة عاطلة. ما أقل سعر تحويل؟",
+    "q_en": "The same case with idle capacity gives a minimum price of:",
+    "opts_ar": [
+     "٧٥",
+     "٤٠",
+     "٧٠",
+     "صفر"
+    ],
+    "opts_en": [
+     "75",
+     "70",
+     "40",
+     "nil"
+    ],
+    "ans": 1,
+    "why_ar": "مع الطاقة العاطلة تكون تكلفة الفرصة صفرًا، فأقل سعر هو التكلفة المتغيرة ٤٠، وأي سعر فوقها يحسّن نتيجة الشركة.",
+    "why_en": "With idle capacity the opportunity cost is zero, so the minimum is the 40 variable cost, and any price above it improves the company result."
+   },
+   {
+    "topic": "p1-12",
+    "topic_ar": "مفاهيم قياس التكلفة وسلوكها",
+    "topic_en": "Measurement concepts and cost behaviour",
+    "section": "D",
+    "q_ar": "أعلى نشاط ٨٬٠٠٠ ساعة بتكلفة ١٠٠٬٠٠٠ وأدنى نشاط ٥٬٠٠٠ ساعة بتكلفة ٧٦٬٠٠٠. ما المعدل المتغير؟",
+    "q_en": "High activity of 8,000 hours costs 100,000 and low activity of 5,000 hours costs 76,000. The variable rate is:",
+    "opts_ar": [
+     "٥ لكل ساعة",
+     "٨ لكل ساعة",
+     "١٢ لكل ساعة",
+     "١٠ لكل ساعة"
+    ],
+    "opts_en": [
+     "12 per hour",
+     "5 per hour",
+     "8 per hour",
+     "10 per hour"
+    ],
+    "ans": 1,
+    "why_ar": "(١٠٠٬٠٠٠ − ٧٦٬٠٠٠) ÷ (٨٬٠٠٠ − ٥٬٠٠٠) = ٢٤٬٠٠٠ ÷ ٣٬٠٠٠ = ٨، والثابت ٣٦٬٠٠٠.",
+    "why_en": "(100,000 − 76,000) ÷ (8,000 − 5,000) = 24,000 ÷ 3,000 = 8, with fixed cost of 36,000."
+   },
+   {
+    "topic": "p1-13",
+    "topic_ar": "أنظمة التكلفة: أوامر التشغيل والتكلفة على أساس النشاط",
+    "topic_en": "Costing systems: job order and activity-based costing",
+    "section": "D",
+    "q_ar": "أمر تشغيل بمواد ٢٠٬٠٠٠ وعمالة ١٥٬٠٠٠ وتحميل ١٥٠٪ من العمالة. ما تكلفة الأمر؟",
+    "q_en": "A job uses materials of 20,000 and labour of 15,000 with overhead at 150% of labour. The job cost is:",
+    "opts_ar": [
+     "٥٧٬٥٠٠",
+     "٣٥٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٤٢٬٥٠٠"
+    ],
+    "opts_en": [
+     "35,000",
+     "57,500",
+     "50,000",
+     "42,500"
+    ],
+    "ans": 0,
+    "why_ar": "٢٠٬٠٠٠ + ١٥٬٠٠٠ + (١٥٬٠٠٠ × ١٫٥ = ٢٢٬٥٠٠) = ٥٧٬٥٠٠.",
+    "why_en": "20,000 + 15,000 + (15,000 × 1.5 = 22,500) = 57,500."
+   },
+   {
+    "topic": "p1-14",
+    "topic_ar": "التكاليف غير المباشرة وتوزيعها",
+    "topic_en": "Overhead costs and allocation",
+    "section": "D",
+    "q_ar": "تكاليف غير مباشرة مخططة ٩٠٠٬٠٠٠ وأساس موحد ٦٠٬٠٠٠ ساعة. ما المعدل الموحد؟",
+    "q_en": "Budgeted overhead is 900,000 and the plantwide base is 60,000 hours. What is the plantwide rate?",
+    "opts_ar": [
+     "١٢ للساعة",
+     "١٨ للساعة",
+     "٢٠ للساعة",
+     "١٥ للساعة"
+    ],
+    "opts_en": [
+     "12 per hour",
+     "20 per hour",
+     "18 per hour",
+     "15 per hour"
+    ],
+    "ans": 3,
+    "why_ar": "٩٠٠٬٠٠٠ ÷ ٦٠٬٠٠٠ = ١٥ للساعة.",
+    "why_en": "900,000 ÷ 60,000 = 15 per hour."
+   },
+   {
+    "topic": "p1-15",
+    "topic_ar": "إدارة سلسلة التوريد",
+    "topic_en": "Supply chain management",
+    "section": "D",
+    "q_ar": "استهلاك سنوي ١٨٬٠٠٠ وحدة، تكلفة الطلب ٨٠، تكلفة حفظ الوحدة ٢ سنويًا. ما كمية الطلب الاقتصادية؟",
+    "q_en": "Annual demand 18,000 units, ordering cost 80, holding cost 2 per unit per year. What is the economic order quantity?",
+    "opts_ar": [
+     "١٬٨٠٠ وحدة",
+     "٢٬٤٠٠ وحدة",
+     "١٬٢٠٠ وحدة",
+     "٦٠٠ وحدة"
+    ],
+    "opts_en": [
+     "1,800 units",
+     "2,400 units",
+     "1,200 units",
+     "600 units"
+    ],
+    "ans": 2,
+    "why_ar": "جذر (٢ × ١٨٬٠٠٠ × ٨٠ ÷ ٢) = جذر ١٬٤٤٠٬٠٠٠ = ١٬٢٠٠ وحدة.",
+    "why_en": "Square root of (2 × 18,000 × 80 ÷ 2) = square root of 1,440,000 = 1,200 units."
+   },
+   {
+    "topic": "p1-16",
+    "topic_ar": "تحسين العمليات والجودة",
+    "topic_en": "Business process improvement and cost of quality",
+    "section": "D",
+    "q_ar": "عملية بخطوات ١٢٠ و٩٠ و١٥٠ وحدة في الساعة. ما طاقة العملية؟",
+    "q_en": "A process has steps of 120, 90 and 150 units an hour. What is process capacity?",
+    "opts_ar": [
+     "٩٠ وحدة في الساعة",
+     "١٢٠ وحدة في الساعة",
+     "١٥٠ وحدة في الساعة",
+     "٣٦٠ وحدة في الساعة"
+    ],
+    "opts_en": [
+     "360 units an hour",
+     "150 units an hour",
+     "120 units an hour",
+     "90 units an hour"
+    ],
+    "ans": 0,
+    "why_ar": "طاقة العملية تساوي طاقة أبطأ خطوة، وهي ٩٠.",
+    "why_en": "Process capacity is the slowest step, 90."
+   },
+   {
+    "topic": "p1-12",
+    "topic_ar": "مفاهيم قياس التكلفة وسلوكها",
+    "topic_en": "Measurement concepts and cost behaviour",
+    "section": "D",
+    "q_ar": "إنتاج ١٠٬٠٠٠ ومبيعات ٨٬٠٠٠ وتكلفة متغيرة ٢٠ للوحدة وثابتة صناعية ٢٠٠٬٠٠٠. ما الفرق بين ربح التكلفة الكاملة والمتغيرة؟",
+    "q_en": "Production 10,000, sales 8,000, variable cost 20 and fixed production cost 200,000. The profit difference between absorption and variable costing is:",
+    "opts_ar": [
+     "٤٠٬٠٠٠ لصالح المتغيرة",
+     "٤٠٬٠٠٠ لصالح الكاملة",
+     "صفر",
+     "٢٠٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "40,000 in favour of variable",
+     "40,000 in favour of absorption",
+     "200,000",
+     "nil"
+    ],
+    "ans": 1,
+    "why_ar": "٢٬٠٠٠ وحدة في المخزون × ٢٠ ثابتة للوحدة = ٤٠٬٠٠٠، وربح الكاملة أعلى لأن الثابتة احتُجزت في المخزون.",
+    "why_en": "2,000 units in inventory × 20 fixed cost per unit = 40,000, with absorption profit higher because fixed cost was held in inventory."
+   },
+   {
+    "topic": "p1-17",
+    "topic_ar": "الحوكمة والمخاطر والامتثال والرقابة الداخلية",
+    "topic_en": "Governance, risk, compliance and internal control",
+    "section": "E",
+    "q_ar": "احتمالية الاختلاس ١٥٪ والأثر ٤٠٠٬٠٠٠. ما الخسارة المتوقعة الكامنة؟",
+    "q_en": "Probability of misappropriation is 15% and impact 400,000. What is the inherent expected loss?",
+    "opts_ar": [
+     "٦٠٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "٦٬٠٠٠",
+     "١٢٬٠٠٠"
+    ],
+    "opts_en": [
+     "40,000",
+     "6,000",
+     "12,000",
+     "60,000"
+    ],
+    "ans": 0,
+    "why_ar": "١٥٪ × ٤٠٠٬٠٠٠ = ٦٠٬٠٠٠.",
+    "why_en": "15% × 400,000 = 60,000."
+   },
+   {
+    "topic": "p1-18",
+    "topic_ar": "رقابة الأنظمة وأمن المعلومات",
+    "topic_en": "System controls and security",
+    "section": "E",
+    "q_ar": "أي ضابط يُعد ضابطًا عامًا على تقنية المعلومات؟",
+    "q_en": "Which is a general IT control?",
+    "opts_ar": [
+     "التحقق من صحة حقل تاريخ في شاشة الإدخال",
+     "إدارة التغيير والصلاحيات",
+     "تسوية حساب المخزون",
+     "مراجعة تقرير المشتريات"
+    ],
+    "opts_en": [
+     "Review of the purchasing report",
+     "Change management and access management",
+     "Validation of a date field on an input screen",
+     "Inventory account reconciliation"
+    ],
+    "ans": 1,
+    "why_ar": "إدارة التغيير والصلاحيات تحكم البيئة كلها، والباقي ضوابط تطبيقية أو محاسبية.",
+    "why_en": "Change and access management govern the whole environment; the others are application or accounting controls."
+   },
+   {
+    "topic": "p1-17",
+    "topic_ar": "الحوكمة والمخاطر والامتثال والرقابة الداخلية",
+    "topic_en": "Governance, risk, compliance and internal control",
+    "section": "E",
+    "q_ar": "بعد الضوابط انخفضت الاحتمالية إلى ٣٪ وتكلفة الضوابط ٣٠٬٠٠٠. ما المنفعة الصافية؟",
+    "q_en": "After controls the probability falls to 3% and controls cost 30,000. What is the net benefit?",
+    "opts_ar": [
+     "١٨٬٠٠٠",
+     "٣٠٬٠٠٠",
+     "١٢٬٠٠٠",
+     "٤٨٬٠٠٠"
+    ],
+    "opts_en": [
+     "30,000",
+     "18,000",
+     "12,000",
+     "48,000"
+    ],
+    "ans": 0,
+    "why_ar": "الكامنة ٦٠٬٠٠٠ والمتبقية ١٢٬٠٠٠، فانخفاض ٤٨٬٠٠٠ ناقص ٣٠٬٠٠٠ = ١٨٬٠٠٠.",
+    "why_en": "Inherent 60,000 and residual 12,000, so a reduction of 48,000 less 30,000 cost = 18,000."
+   },
+   {
+    "topic": "p1-18",
+    "topic_ar": "رقابة الأنظمة وأمن المعلومات",
+    "topic_en": "System controls and security",
+    "section": "E",
+    "q_ar": "إيراد يومي ٢٬٠٠٠٬٠٠٠ وفقد ٤٠٪ منه عند التوقف. ما خسارة يوم توقف كامل؟",
+    "q_en": "Daily revenue 2,000,000 with 40% lost in an outage. What is the loss for a full day down?",
+    "opts_ar": [
+     "٨٠٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "800,000",
+     "1,200,000",
+     "400,000",
+     "2,000,000"
+    ],
+    "ans": 0,
+    "why_ar": "٢٬٠٠٠٬٠٠٠ × ٤٠٪ = ٨٠٠٬٠٠٠.",
+    "why_en": "2,000,000 × 40% = 800,000."
+   },
+   {
+    "topic": "p1-17",
+    "topic_ar": "الحوكمة والمخاطر والامتثال والرقابة الداخلية",
+    "topic_en": "Governance, risk, compliance and internal control",
+    "section": "E",
+    "q_ar": "أي مكون من مكونات الرقابة يمثل الأساس الذي يقف عليه الباقي؟",
+    "q_en": "Which internal control component is the foundation the others rest on?",
+    "opts_ar": [
+     "المتابعة",
+     "المعلومات والتواصل",
+     "أنشطة الضبط",
+     "بيئة الرقابة"
+    ],
+    "opts_en": [
+     "Monitoring",
+     "Control activities",
+     "Information and communication",
+     "Control environment"
+    ],
+    "ans": 3,
+    "why_ar": "بيئة الرقابة تحدد النزاهة والهيكل والسلطات، وهي أساس بقية المكونات.",
+    "why_en": "The control environment sets integrity, structure and authority, and underpins the rest."
+   },
+   {
+    "topic": "p1-18",
+    "topic_ar": "رقابة الأنظمة وأمن المعلومات",
+    "topic_en": "System controls and security",
+    "section": "E",
+    "q_ar": "احتمال حادثة ٢٠٪ وأثرها ١٬٥٠٠٬٠٠٠. ما الخسارة المتوقعة قبل الضوابط؟",
+    "q_en": "Incident probability 20% and impact 1,500,000. What is the expected loss before controls?",
+    "opts_ar": [
+     "١٥٠٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "١٬٥٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "150,000",
+     "75,000",
+     "1,500,000",
+     "300,000"
+    ],
+    "ans": 3,
+    "why_ar": "٢٠٪ × ١٬٥٠٠٬٠٠٠ = ٣٠٠٬٠٠٠.",
+    "why_en": "20% × 1,500,000 = 300,000."
+   },
+   {
+    "topic": "p1-19",
+    "topic_ar": "نظم المعلومات المحاسبية وتخطيط الموارد",
+    "topic_en": "Accounting information systems and ERP",
+    "section": "F",
+    "q_ar": "ما الذي يجعل نظام تخطيط موارد المؤسسة مختلفًا جوهريًا عن الأنظمة المنفصلة؟",
+    "q_en": "What makes an ERP fundamentally different from separate systems?",
+    "opts_ar": [
+     "سرعة الشاشات",
+     "عدد التقارير",
+     "قاعدة بيانات واحدة ومعلومة واحدة للحقيقة",
+     "استخدامه للحوسبة السحابية"
+    ],
+    "opts_en": [
+     "Screen speed",
+     "The number of reports",
+     "One database and one version of the truth",
+     "Use of cloud computing"
+    ],
+    "ans": 2,
+    "why_ar": "القاعدة الواحدة تُنهي اختلاف النسخ وتجعل المعلومة واحدة لكل المستخدمين.",
+    "why_en": "A single database ends differing versions and gives every user the same information."
+   },
+   {
+    "topic": "p1-20",
+    "topic_ar": "حوكمة البيانات",
+    "topic_en": "Data governance",
+    "section": "F",
+    "q_ar": "ما الدور الذي يقر تعريفات البيانات وسياسة جودتها في نطاق معين؟",
+    "q_en": "Which role approves data definitions and quality policy for a domain?",
+    "opts_ar": [
+     "مشرف البيانات",
+     "مستخدم التقرير",
+     "مزود البرنامج",
+     "مالك البيانات"
+    ],
+    "opts_en": [
+     "The data steward",
+     "The report user",
+     "The software vendor",
+     "The data owner"
+    ],
+    "ans": 3,
+    "why_ar": "المالك مدير مسؤول عن النطاق يقر التعريف والسياسة والصلاحيات.",
+    "why_en": "The owner is the accountable executive for the domain who approves definition, policy and access."
+   },
+   {
+    "topic": "p1-21",
+    "topic_ar": "التحول التقني للتمويل",
+    "topic_en": "Technology-enabled finance transformation",
+    "section": "F",
+    "q_ar": "ما الترتيب الصحيح قبل أتمتة عملية؟",
+    "q_en": "What is the correct order before automating a process?",
+    "opts_ar": [
+     "احذف ثم بسّط ثم وحّد ثم أتمت",
+     "أتمت ثم بسّط ثم وحّد",
+     "وحّد ثم احذف بعد الأتمتة",
+     "أتمت كل نسخة كما هي"
+    ],
+    "opts_en": [
+     "Eliminate, simplify, standardise, automate",
+     "Automate, simplify, standardise",
+     "Standardise after automating",
+     "Automate each version as it is"
+    ],
+    "ans": 0,
+    "why_ar": "أتمتة عملية غير موحدة تُنتج نسخًا آلية من الفوضى.",
+    "why_en": "Automating an unstandardised process produces automated versions of chaos."
+   },
+   {
+    "topic": "p1-22",
+    "topic_ar": "تحليلات البيانات وذكاء الأعمال",
+    "topic_en": "Data analytics and business intelligence",
+    "section": "F",
+    "q_ar": "أعلى نشاط ١٨٬٠٠٠ وحدة بتكلفة ٣٣٠٬٠٠٠، وأدنى ١٠٬٠٠٠ وحدة بتكلفة ٢٥٠٬٠٠٠. ما التكلفة المتغيرة للوحدة؟",
+    "q_en": "Highest activity 18,000 units at 330,000 and lowest 10,000 at 250,000. What is the variable cost per unit?",
+    "opts_ar": [
+     "٨",
+     "١٠",
+     "١٢",
+     "٢٠"
+    ],
+    "opts_en": [
+     "8",
+     "10",
+     "12",
+     "20"
+    ],
+    "ans": 1,
+    "why_ar": "(٣٣٠٬٠٠٠ − ٢٥٠٬٠٠٠) ÷ ٨٬٠٠٠ = ١٠ للوحدة.",
+    "why_en": "(330,000 − 250,000) ÷ 8,000 = 10 per unit."
+   },
+   {
+    "topic": "p1-19",
+    "topic_ar": "نظم المعلومات المحاسبية وتخطيط الموارد",
+    "topic_en": "Accounting information systems and ERP",
+    "section": "F",
+    "q_ar": "استثمار أولي ٢٬٢٠٠٬٠٠٠ وصافي فائدة سنوي ٨٤٠٬٠٠٠. ما فترة الاسترداد؟",
+    "q_en": "Initial investment 2,200,000 and net annual benefit 840,000. What is the payback period?",
+    "opts_ar": [
+     "١٫٦ سنة",
+     "٢٫٦ سنة",
+     "٣٫٦ سنة",
+     "٤ سنوات"
+    ],
+    "opts_en": [
+     "1.6 years",
+     "2.6 years",
+     "3.6 years",
+     "4 years"
+    ],
+    "ans": 1,
+    "why_ar": "٢٬٢٠٠٬٠٠٠ ÷ ٨٤٠٬٠٠٠ = ٢٫٦ سنة تقريبًا.",
+    "why_en": "2,200,000 ÷ 840,000 = approximately 2.6 years."
+   },
+   {
+    "topic": "p1-20",
+    "topic_ar": "حوكمة البيانات",
+    "topic_en": "Data governance",
+    "section": "F",
+    "q_ar": "٥٠٬٠٠٠ سجل ونسبة الخطأ ٤٪ وتكلفة التصحيح عند العميل ٥٠٠. ما التكلفة في هذه المرحلة؟",
+    "q_en": "50,000 records with a 4% error rate, and correction at the customer costs 500. What is that cost?",
+    "opts_ar": [
+     "١٠٠٬٠٠٠",
+     "١٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "100,000",
+     "10,000",
+     "1,000,000",
+     "500,000"
+    ],
+    "ans": 2,
+    "why_ar": "٥٠٬٠٠٠ × ٤٪ = ٢٬٠٠٠ سجل × ٥٠٠ = ١٬٠٠٠٬٠٠٠.",
+    "why_en": "50,000 × 4% = 2,000 records × 500 = 1,000,000."
+   }
+  ],
+  "essay": [
+   {
+    "topic": "p1-09",
+    "topic_ar": "التكلفة وقياسات الانحراف",
+    "topic_en": "Cost and variance measures",
+    "q_ar": "اشرح كيف تُحسب انحرافات المواد والعمالة، ولماذا يُقرأ انحرافا السعر والكمية معًا.",
+    "q_en": "Explain how material and labour variances are computed and why price and usage are read together.",
+    "a_ar": [
+     "انحراف السعر = (السعر الفعلي − المعياري) × الكمية، وانحراف الكمية = (الكمية الفعلية − المعيارية) × السعر المعياري، وكذلك انحراف المعدل والكفاءة للعمالة.",
+     "يُقرآن معًا لأن شراء مادة أعلى جودة يرفع السعر (غير مؤاتٍ) ويقلل الهدر (مؤاتٍ)، واستخدام عمالة أقل مهارة يخفض المعدل ويزيد الساعات. الحكم على أحدهما وحده يعطي قرارًا خاطئًا.",
+     "المسؤولية: الشراء عن السعر والإنتاج عن الكمية، مع مراجعة التداخل، والأهم تفسير السبب قبل التصرف."
+    ],
+    "a_en": [
+     "Price variance = (actual − standard price) × quantity, usage variance = (actual − standard quantity) × standard price, with the same logic for rate and efficiency.",
+     "They are read together because buying higher quality raises price (adverse) and cuts waste (favourable), and lower-skilled labour lowers the rate while raising hours. Judging one alone leads to the wrong decision.",
+     "Ownership follows cause: purchasing for price, production for quantity, with the overlap reviewed and the reason explained before action."
+    ]
+   },
+   {
+    "topic": "p1-15",
+    "topic_ar": "إدارة سلسلة التوريد",
+    "topic_en": "Supply chain management",
+    "q_ar": "اشرح مكونات تكلفة الامتلاك الإجمالية ولماذا لا يكفي سعر الشراء في مقارنة الموردين.",
+    "q_en": "Explain the components of total cost of ownership and why purchase price alone cannot compare suppliers.",
+    "a_ar": [
+     "المكونات: السعر، والنقل والرسوم، وتكلفة الجودة والفحص والعيوب، وتكلفة الطلب، وتكلفة الحفظ، وتكلفة النفاد، وتكلفة إدارة المورد، وتكلفة التخلص من البواقي.",
+     "سعر الشراء يقيس الفاتورة فقط، ولا يرى ما يفرضه المورد من مخزون وفحص وتأخير وتعطل.",
+     "المورد الأرخص سعرًا قد يكون الأغلى إجمالًا إذا ارتفعت عيوبه أو تأخر تسليمه فرفع مخزون الأمان وتكلفة النفاد.",
+     "المقارنة السليمة تجمع التكاليف على أساس سنوي أو لكل وحدة مكافئة، وتُكتب الافتراضات صريحة."
+    ],
+    "a_en": [
+     "Components: price, freight and duties, quality and inspection and defects, ordering cost, holding cost, stockout cost, supplier management cost, disposal cost.",
+     "Purchase price measures the invoice only and does not see the inventory, inspection, delay and disruption a supplier imposes.",
+     "The lowest-price supplier may be the most expensive overall if defects or late delivery raise safety stock and stockout cost.",
+     "A sound comparison accumulates costs annually or per equivalent unit and states its assumptions explicitly."
+    ]
+   },
+   {
+    "topic": "p1-20",
+    "topic_ar": "حوكمة البيانات",
+    "topic_en": "Data governance",
+    "q_ar": "اشرح أدوار حوكمة البيانات والمستندات التي تنتجها.",
+    "q_en": "Explain the roles of data governance and the documents it produces.",
+    "a_ar": [
+     "المالك: مدير مسؤول عن نطاق بيانات يقر التعريفات وسياسة الجودة والصلاحيات.",
+     "المشرف: ينفذ التصحيح والمطابقة والتوثيق يوميًا.",
+     "لجنة الحوكمة: تحل التعارض بين الإدارات وتقر التعريف المشترك.",
+     "المستخدمون: وصول بصلاحية موثقة، والمستندات هي قاموس البيانات ومصفوفة الصلاحيات وسياسة دورة الحياة."
+    ],
+    "a_en": [
+     "Owner: an executive accountable for a data domain who approves definitions, quality policy and access.",
+     "Steward: performs correction, matching and documentation daily.",
+     "Governance committee: resolves inter-department conflict and approves the shared definition.",
+     "Users hold documented access, and the documents are the data dictionary, the access matrix and the lifecycle policy."
+    ]
+   }
+  ]
+ },
+ "exam2": {
+  "part": 2,
+  "title_ar": "امتحان المحاكاة الكامل — الجزء الثاني",
+  "title_en": "Full mock exam — Part 2",
+  "sub_ar": "٤٠ سؤال اختيار من متعدد موزّعة بنسب الأقسام الرسمية، و٣ أسئلة مقالية. الدرجة من ١٠٠، والزمن ١٣٢ دقيقة.",
+  "sub_en": "40 multiple-choice questions weighted by the official section percentages, plus 3 essays. Scored out of 100 in 132 minutes.",
+  "mcq": [
+   {
+    "topic": "p2-01",
+    "topic_ar": "التحليل المقارن للقوائم المالية",
+    "topic_en": "Comparative financial statement analysis",
+    "section": "A",
+    "q_ar": "ما الذي يكشفه التحليل الرأسي ولا يكشفه الأفقي؟",
+    "q_en": "What does vertical analysis reveal that horizontal does not?",
+    "opts_ar": [
+     "مقدار الزيادة بالقيمة",
+     "عدد السنوات المالية",
+     "تغير هيكل البنود كنسبة من الإيراد",
+     "السياسة المحاسبية"
+    ],
+    "opts_en": [
+     "The value of the increase",
+     "The number of financial years",
+     "Change in structure as a share of revenue",
+     "The accounting policy"
+    ],
+    "ans": 2,
+    "why_ar": "الرأسي يحول البنود إلى نسب فيكشف تغير الهيكل حتى مع تغير الحجم.",
+    "why_en": "Vertical analysis converts lines to ratios and shows structure even when size changes."
+   },
+   {
+    "topic": "p2-02",
+    "topic_ar": "النسب المالية",
+    "topic_en": "Financial ratios",
+    "section": "A",
+    "q_ar": "أصول متداولة ٣٥٠٬٠٠٠ منها مخزون ١٨٠٬٠٠٠، والتزامات متداولة ١٥٠٬٠٠٠. ما النسبة السريعة؟",
+    "q_en": "Current assets 350,000 including inventory 180,000, current liabilities 150,000. What is the quick ratio?",
+    "opts_ar": [
+     "١٫١٣",
+     "٢٫٣٣",
+     "٠٫٣٣",
+     "١٫٥٠"
+    ],
+    "opts_en": [
+     "1.13",
+     "2.33",
+     "0.33",
+     "1.50"
+    ],
+    "ans": 0,
+    "why_ar": "(٣٥٠٬٠٠٠ − ١٨٠٬٠٠٠) ÷ ١٥٠٬٠٠٠ = ١٫١٣.",
+    "why_en": "(350,000 − 180,000) ÷ 150,000 = 1.13."
+   },
+   {
+    "topic": "p2-03",
+    "topic_ar": "تحليل الربحية",
+    "topic_en": "Profitability analysis",
+    "section": "A",
+    "q_ar": "الكمية ارتفعت من ١٠٬٠٠٠ إلى ١٢٬٠٠٠ والسعر انخفض من ١٠٠ إلى ٩٥. ما أثر السعر؟",
+    "q_en": "Quantity rose from 10,000 to 12,000 and price fell from 100 to 95. What is the price effect?",
+    "opts_ar": [
+     "+٢٠٠٬٠٠٠",
+     "−٦٠٬٠٠٠",
+     "+١٤٠٬٠٠٠",
+     "−٥٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "+200,000",
+     "−60,000",
+     "+140,000",
+     "−50,000"
+    ],
+    "ans": 1,
+    "why_ar": "(٩٥ − ١٠٠) × ١٢٬٠٠٠ = −٦٠٬٠٠٠.",
+    "why_en": "(95 − 100) × 12,000 = −60,000."
+   },
+   {
+    "topic": "p2-04",
+    "topic_ar": "قضايا خاصة: العملة والتضخم وجودة الربح",
+    "topic_en": "Special issues: FX, inflation, earnings quality",
+    "section": "A",
+    "q_ar": "إيراد بالعملة الأجنبية ١٬٠٠٠ بسعر ٣٫٧٥ ثم ١٬١٠٠ بسعر ٣٫٦٠. ما النمو بعملة التقارير؟",
+    "q_en": "Foreign currency revenue 1,000 at 3.75 then 1,100 at 3.60. What is growth in the reporting currency?",
+    "opts_ar": [
+     "١٠٪",
+     "٤٫٤٪",
+     "٥٫٦٪",
+     "١٥٫٦٪"
+    ],
+    "opts_en": [
+     "10%",
+     "4.4%",
+     "5.6%",
+     "15.6%"
+    ],
+    "ans": 2,
+    "why_ar": "٣٬٩٦٠ ÷ ٣٬٧٥٠ − ١ = ٥٫٦٪، مقابل نمو ١٠٪ بعملة ثابتة.",
+    "why_en": "3,960 ÷ 3,750 − 1 = 5.6%, against 10% at constant currency."
+   },
+   {
+    "topic": "p2-01",
+    "topic_ar": "التحليل المقارن للقوائم المالية",
+    "topic_en": "Comparative financial statement analysis",
+    "section": "A",
+    "q_ar": "إيراد ١٬٠٠٠ ثم ١٬٣٠٠ وتكلفة ٦٥٠ ثم ٩١٠. ما نسبة التكلفة في السنة الثانية؟",
+    "q_en": "Revenue 1,000 then 1,300 and cost 650 then 910. What is the cost ratio in year 2?",
+    "opts_ar": [
+     "٦٥٪",
+     "٧٠٪",
+     "٤٠٪",
+     "٣٥٪"
+    ],
+    "opts_en": [
+     "65%",
+     "70%",
+     "40%",
+     "35%"
+    ],
+    "ans": 1,
+    "why_ar": "٩١٠ ÷ ١٬٣٠٠ = ٧٠٪، مقابل ٦٥٪ في السنة الأولى.",
+    "why_en": "910 ÷ 1,300 = 70%, against 65% in year 1."
+   },
+   {
+    "topic": "p2-02",
+    "topic_ar": "النسب المالية",
+    "topic_en": "Financial ratios",
+    "section": "A",
+    "q_ar": "تكلفة مبيعات ٧٢٠٬٠٠٠ ومخزون ١٨٠٬٠٠٠. كم يومًا يستغرق المخزون تقريبًا؟",
+    "q_en": "Cost of sales 720,000 and inventory 180,000. Roughly how many days of inventory?",
+    "opts_ar": [
+     "٤ أيام",
+     "١٢٠ يومًا",
+     "٦٠ يومًا",
+     "٩١ يومًا"
+    ],
+    "opts_en": [
+     "4 days",
+     "120 days",
+     "60 days",
+     "91 days"
+    ],
+    "ans": 3,
+    "why_ar": "الدوران ٤ مرات، و٣٦٥ ÷ ٤ ≈ ٩١ يومًا.",
+    "why_en": "Turnover of 4 times, and 365 ÷ 4 ≈ 91 days."
+   },
+   {
+    "topic": "p2-03",
+    "topic_ar": "تحليل الربحية",
+    "topic_en": "Profitability analysis",
+    "section": "A",
+    "q_ar": "تكاليف ثابتة ٤٨٠٬٠٠٠ وسعر ١٠٠ وتكلفة متغيرة ٦٠. ما نقطة التعادل؟",
+    "q_en": "Fixed costs 480,000, price 100, variable cost 60. What is break-even?",
+    "opts_ar": [
+     "١٢٬٠٠٠ وحدة",
+     "٨٬٠٠٠ وحدة",
+     "٤٬٨٠٠ وحدة",
+     "١٥٬٠٠٠ وحدة"
+    ],
+    "opts_en": [
+     "12,000 units",
+     "8,000 units",
+     "4,800 units",
+     "15,000 units"
+    ],
+    "ans": 0,
+    "why_ar": "هامش المساهمة ٤٠، و٤٨٠٬٠٠٠ ÷ ٤٠ = ١٢٬٠٠٠.",
+    "why_en": "Contribution is 40, and 480,000 ÷ 40 = 12,000."
+   },
+   {
+    "topic": "p2-04",
+    "topic_ar": "قضايا خاصة: العملة والتضخم وجودة الربح",
+    "topic_en": "Special issues: FX, inflation, earnings quality",
+    "section": "A",
+    "q_ar": "التزام ١٠٠٬٠٠٠ دولار سُجل عند ٣٫٧٥ وأُغلق عند ٣٫٨٥. ما الأثر؟",
+    "q_en": "A 100,000 dollar liability recorded at 3.75 and settled at 3.85. What is the effect?",
+    "opts_ar": [
+     "ربح ١٠٬٠٠٠",
+     "خسارة ١٠٬٠٠٠",
+     "لا أثر",
+     "خسارة ١٠٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "A 10,000 gain",
+     "A 10,000 loss",
+     "No effect",
+     "A 100,000 loss"
+    ],
+    "ans": 1,
+    "why_ar": "(٣٫٨٥ − ٣٫٧٥) × ١٠٠٬٠٠٠ = ١٠٬٠٠٠ خسارة فرق عملة.",
+    "why_en": "(3.85 − 3.75) × 100,000 = a 10,000 exchange loss."
+   },
+   {
+    "topic": "p2-05",
+    "topic_ar": "المخاطر والعائد",
+    "topic_en": "Financial risk and return",
+    "section": "B",
+    "q_ar": "ازدهار باحتمال ٣٠٪ وعائد ٢٠٪، وركود باحتمال ٧٠٪ وعائد ٤٪. ما العائد المتوقع؟",
+    "q_en": "Boom at 30% probability with 20% return, recession at 70% with 4%. What is the expected return?",
+    "opts_ar": [
+     "١٢٪",
+     "١٠٪",
+     "٦٪",
+     "٨٫٨٪"
+    ],
+    "opts_en": [
+     "12%",
+     "10%",
+     "6%",
+     "8.8%"
+    ],
+    "ans": 3,
+    "why_ar": "(٢٠ × ٠٫٣) + (٤ × ٠٫٧) = ٨٫٨٪.",
+    "why_en": "(20 × 0.3) + (4 × 0.7) = 8.8%."
+   },
+   {
+    "topic": "p2-06",
+    "topic_ar": "الإدارة المالية طويلة الأجل وتكلفة رأس المال",
+    "topic_en": "Long-term finance and cost of capital",
+    "section": "B",
+    "q_ar": "دين ٤٠٪ بتكلفة ٧٪ وحقوق ٦٠٪ بعائد ١٢٪ وضريبة ٢٥٪. ما المتوسط المرجح؟",
+    "q_en": "Debt 40% at 7%, equity 60% at 12%, tax 25%. What is the weighted average cost?",
+    "opts_ar": [
+     "٩٫٣٪",
+     "١٠٪",
+     "٨٫٨٪",
+     "١١٪"
+    ],
+    "opts_en": [
+     "9.3%",
+     "10%",
+     "8.8%",
+     "11%"
+    ],
+    "ans": 0,
+    "why_ar": "(٤٠٪ × ٥٫٢٥٪) + (٦٠٪ × ١٢٪) = ٢٫١ + ٧٫٢ = ٩٫٣٪.",
+    "why_en": "(40% × 5.25%) + (60% × 12%) = 2.1 + 7.2 = 9.3%."
+   },
+   {
+    "topic": "p2-07",
+    "topic_ar": "جمع رأس المال",
+    "topic_en": "Raising capital",
+    "section": "B",
+    "q_ar": "٤ ملايين سهم بسعر ١٢، وإصدار حقوق سهم لكل ٤ بسعر ٩. ما السعر النظري بعد الإصدار؟",
+    "q_en": "Four million shares at 12, with a one-for-four rights issue at 9. What is the theoretical ex-rights price?",
+    "opts_ar": [
+     "١٢",
+     "١١٫٤٠",
+     "١١",
+     "١٠٫٨٠"
+    ],
+    "opts_en": [
+     "12",
+     "11.40",
+     "11",
+     "10.80"
+    ],
+    "ans": 1,
+    "why_ar": "(٤٨٬٠٠٠٬٠٠٠ + ٩٬٠٠٠٬٠٠٠) ÷ ٥٬٠٠٠٬٠٠٠ = ١١٫٤٠.",
+    "why_en": "(48,000,000 + 9,000,000) ÷ 5,000,000 = 11.40."
+   },
+   {
+    "topic": "p2-08",
+    "topic_ar": "إدارة رأس المال العامل",
+    "topic_en": "Working capital management",
+    "section": "B",
+    "q_ar": "شروط ٢/١٠ صافي ٤٥. ما تكلفة التنازل عن الخصم سنويًا تقريبًا؟",
+    "q_en": "Terms 2/10 net 45. What is the annual cost of forgoing the discount approximately?",
+    "opts_ar": [
+     "٢٪",
+     "١٠٪",
+     "٢١٫٣٪",
+     "٤٥٪"
+    ],
+    "opts_en": [
+     "2%",
+     "10%",
+     "21.3%",
+     "45%"
+    ],
+    "ans": 2,
+    "why_ar": "(٢ ÷ ٩٨) × (٣٦٥ ÷ ٣٥) ≈ ٢١٫٣٪.",
+    "why_en": "(2 ÷ 98) × (365 ÷ 35) ≈ 21.3%."
+   },
+   {
+    "topic": "p2-09",
+    "topic_ar": "إعادة الهيكلة والاندماج",
+    "topic_en": "Corporate restructuring",
+    "section": "B",
+    "q_ar": "قيمة المشتري ٤٠٠ والهدف ١٢٠ وتآزر صافٍ ٣٠ والثمن ١٦٥. ما صافي القيمة للمشتري؟",
+    "q_en": "Buyer value 400, target 120, net synergy 30, price 165. What is the net value to the buyer?",
+    "opts_ar": [
+     "+٣٠",
+     "+٤٥",
+     "+١٥",
+     "−١٥"
+    ],
+    "opts_en": [
+     "+30",
+     "+45",
+     "+15",
+     "−15"
+    ],
+    "ans": 3,
+    "why_ar": "(١٢٠ + ٣٠) − ١٦٥ = −١٥، فالعلاوة أكلت التآزر وزيادة.",
+    "why_en": "(120 + 30) − 165 = −15, so the premium consumed the synergy and more."
+   },
+   {
+    "topic": "p2-10",
+    "topic_ar": "التمويل الدولي",
+    "topic_en": "International finance",
+    "section": "B",
+    "q_ar": "التزام مليون دولار وسعر حالي ٣٫٧٥ وآجل ٣٫٧٨. ما تكلفة التحوط الآجل مقابل السعر الحالي؟",
+    "q_en": "A one million dollar liability, current rate 3.75 and forward 3.78. What is the cost of the forward against the current rate?",
+    "opts_ar": [
+     "٣٠٬٠٠٠",
+     "صفر",
+     "١٢٠٬٠٠٠",
+     "٣٬٧٨٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "30,000",
+     "Zero",
+     "120,000",
+     "3,780,000"
+    ],
+    "ans": 0,
+    "why_ar": "(٣٫٧٨ − ٣٫٧٥) × ١٬٠٠٠٬٠٠٠ = ٣٠٬٠٠٠.",
+    "why_en": "(3.78 − 3.75) × 1,000,000 = 30,000."
+   },
+   {
+    "topic": "p2-05",
+    "topic_ar": "المخاطر والعائد",
+    "topic_en": "Financial risk and return",
+    "section": "B",
+    "q_ar": "عائد متوقع ١٠٪ وانحراف ٥٪. ما معامل الاختلاف؟",
+    "q_en": "Expected return 10% and deviation 5%. What is the coefficient of variation?",
+    "opts_ar": [
+     "٢",
+     "٥",
+     "٠٫٥",
+     "٠٫٠٥"
+    ],
+    "opts_en": [
+     "2",
+     "5",
+     "0.5",
+     "0.05"
+    ],
+    "ans": 2,
+    "why_ar": "٥ ÷ ١٠ = ٠٫٥.",
+    "why_en": "5 ÷ 10 = 0.5."
+   },
+   {
+    "topic": "p2-06",
+    "topic_ar": "الإدارة المالية طويلة الأجل وتكلفة رأس المال",
+    "topic_en": "Long-term finance and cost of capital",
+    "section": "B",
+    "q_ar": "توزيع متوقع ٢٫٤ وسعر ٣٠ ونمو ٥٪. ما تكلفة الحقوق بنموذج النمو؟",
+    "q_en": "Expected distribution 2.4, price 30, growth 5%. What is the cost of equity by the growth model?",
+    "opts_ar": [
+     "٨٪",
+     "١٢٪",
+     "١٠٪",
+     "١٣٪"
+    ],
+    "opts_en": [
+     "8%",
+     "12%",
+     "10%",
+     "13%"
+    ],
+    "ans": 3,
+    "why_ar": "(٢٫٤ ÷ ٣٠) + ٥٪ = ٨٪ + ٥٪ = ١٣٪.",
+    "why_en": "(2.4 ÷ 30) + 5% = 8% + 5% = 13%."
+   },
+   {
+    "topic": "p2-11",
+    "topic_ar": "تحليل التكلفة والحجم والربح",
+    "topic_en": "Cost-volume-profit analysis",
+    "section": "C",
+    "q_ar": "سعر ١٢٠ وتكلفة متغيرة ٧٢ وثابت ٦٠٠٬٠٠٠. ما التعادل بالوحدات؟",
+    "q_en": "Price 120, variable cost 72, fixed 600,000. What is break-even in units?",
+    "opts_ar": [
+     "١٠٬٠٠٠",
+     "١٢٬٥٠٠",
+     "١٥٬٠٠٠",
+     "٨٬٣٣٣"
+    ],
+    "opts_en": [
+     "10,000",
+     "12,500",
+     "15,000",
+     "8,333"
+    ],
+    "ans": 1,
+    "why_ar": "المساهمة ٤٨، و٦٠٠٬٠٠٠ ÷ ٤٨ = ١٢٬٥٠٠.",
+    "why_en": "Contribution is 48, and 600,000 ÷ 48 = 12,500."
+   },
+   {
+    "topic": "p2-12",
+    "topic_ar": "التحليل الحدّي والقرارات",
+    "topic_en": "Marginal analysis and decisions",
+    "section": "C",
+    "q_ar": "عرض ٦٬٠٠٠ وحدة بسعر ٦٨ وتكلفة متغيرة ٦٠ وتجهيز ١٨٬٠٠٠. ما صافي المساهمة الإضافية؟",
+    "q_en": "An offer of 6,000 units at 68, variable cost 60 and setup 18,000. What is the net incremental contribution?",
+    "opts_ar": [
+     "٤٨٬٠٠٠",
+     "١٨٬٠٠٠",
+     "٣٠٬٠٠٠",
+     "١٢٬٠٠٠"
+    ],
+    "opts_en": [
+     "48,000",
+     "18,000",
+     "30,000",
+     "12,000"
+    ],
+    "ans": 2,
+    "why_ar": "٦٬٠٠٠ × ٨ = ٤٨٬٠٠٠ ناقص ١٨٬٠٠٠ = ٣٠٬٠٠٠.",
+    "why_en": "6,000 × 8 = 48,000 less 18,000 = 30,000."
+   },
+   {
+    "topic": "p2-13",
+    "topic_ar": "التسعير",
+    "topic_en": "Pricing",
+    "section": "C",
+    "q_ar": "تكلفة ٨٠ وهامش مطلوب ٢٥٪ من السعر. ما السعر؟",
+    "q_en": "Cost 80 and a 25% margin on price. What is the price?",
+    "opts_ar": [
+     "١٠٠",
+     "١٠٤",
+     "١١٠",
+     "١٠٦٫٦٧"
+    ],
+    "opts_en": [
+     "100",
+     "104",
+     "110",
+     "106.67"
+    ],
+    "ans": 3,
+    "why_ar": "٨٠ ÷ ٠٫٧٥ = ١٠٦٫٦٧، وليس ١٠٠ الذي هو هامش على التكلفة.",
+    "why_en": "80 ÷ 0.75 = 106.67, not 100 which is a markup on cost."
+   },
+   {
+    "topic": "p2-11",
+    "topic_ar": "تحليل التكلفة والحجم والربح",
+    "topic_en": "Cost-volume-profit analysis",
+    "section": "C",
+    "q_ar": "لتحقيق صافي ربح ١٨٠٬٠٠٠ بضريبة ٢٥٪، ما الربح المطلوب قبل الضريبة؟",
+    "q_en": "To achieve a net profit of 180,000 with a 25% tax rate, what before-tax profit is required?",
+    "opts_ar": [
+     "٢٤٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "١٣٥٬٠٠٠",
+     "٢٢٥٬٠٠٠"
+    ],
+    "opts_en": [
+     "240,000",
+     "180,000",
+     "135,000",
+     "225,000"
+    ],
+    "ans": 0,
+    "why_ar": "١٨٠٬٠٠٠ ÷ ٠٫٧٥ = ٢٤٠٬٠٠٠.",
+    "why_en": "180,000 ÷ 0.75 = 240,000."
+   },
+   {
+    "topic": "p2-12",
+    "topic_ar": "التحليل الحدّي والقرارات",
+    "topic_en": "Marginal analysis and decisions",
+    "section": "C",
+    "q_ar": "منتج مساهمته ٩٠٬٠٠٠ وحصته من الثابت المشترك ١٢٠٬٠٠٠. ما أثر سحبه على ربح الشركة؟",
+    "q_en": "A product contributes 90,000 and carries 120,000 of shared fixed cost. What is the effect of dropping it on company profit?",
+    "opts_ar": [
+     "+٣٠٬٠٠٠",
+     "−٩٠٬٠٠٠",
+     "صفر",
+     "+١٢٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "+30,000",
+     "−90,000",
+     "Zero",
+     "+120,000"
+    ],
+    "ans": 1,
+    "why_ar": "المساهمة تختفي والثابت المشترك يبقى، فينخفض الربح ٩٠٬٠٠٠.",
+    "why_en": "The contribution disappears and the shared cost remains, so profit falls by 90,000."
+   },
+   {
+    "topic": "p2-13",
+    "topic_ar": "التسعير",
+    "topic_en": "Pricing",
+    "section": "C",
+    "q_ar": "سعر مقبول ١٢٠ وربح مطلوب ٢٤ وتكلفة حالية ١١٠. ما التكلفة المسموحة؟",
+    "q_en": "A market price of 120, required profit 24 and current cost 110. What is the allowable cost?",
+    "opts_ar": [
+     "١١٠",
+     "١٢٠",
+     "٩٦",
+     "٨٦"
+    ],
+    "opts_en": [
+     "110",
+     "120",
+     "96",
+     "86"
+    ],
+    "ans": 2,
+    "why_ar": "١٢٠ − ٢٤ = ٩٦، والفجوة ١٤ تُغلق بالتصميم.",
+    "why_en": "120 − 24 = 96, and the 14 gap is closed by design."
+   },
+   {
+    "topic": "p2-11",
+    "topic_ar": "تحليل التكلفة والحجم والربح",
+    "topic_en": "Cost-volume-profit analysis",
+    "section": "C",
+    "q_ar": "منتجان بمساهمة ٤٠ و١٥ ومزيج ٦٠/٤٠ وثابت ٥٤٠٬٠٠٠. ما التعادل؟",
+    "q_en": "Two products with contributions of 40 and 15 at a 60/40 mix, fixed 540,000. What is break-even?",
+    "opts_ar": [
+     "١٣٬٥٠٠ وحدة",
+     "٢١٬٦٠٠ وحدة",
+     "١٥٬٠٠٠ وحدة",
+     "١٨٬٠٠٠ وحدة"
+    ],
+    "opts_en": [
+     "13,500 units",
+     "21,600 units",
+     "15,000 units",
+     "18,000 units"
+    ],
+    "ans": 3,
+    "why_ar": "المتوسط ٣٠، و٥٤٠٬٠٠٠ ÷ ٣٠ = ١٨٬٠٠٠.",
+    "why_en": "Weighted average is 30, and 540,000 ÷ 30 = 18,000."
+   },
+   {
+    "topic": "p2-12",
+    "topic_ar": "التحليل الحدّي والقرارات",
+    "topic_en": "Marginal analysis and decisions",
+    "section": "C",
+    "q_ar": "إيراد إضافي ٦٠٬٠٠٠ وتكلفة إضافية ٨٠٬٠٠٠ للمعالجة. ما القرار؟",
+    "q_en": "Incremental revenue 60,000 and incremental cost 80,000 for further processing. What is the decision?",
+    "opts_ar": [
+     "البيع عند الانفصال",
+     "التصنيع الإضافي",
+     "متساويان",
+     "يعتمد على التكلفة المشتركة"
+    ],
+    "opts_en": [
+     "Sell at split-off",
+     "Process further",
+     "They are equal",
+     "It depends on the joint cost"
+    ],
+    "ans": 0,
+    "why_ar": "التكلفة الإضافية أكبر من الإيراد الإضافي بـ٢٠٬٠٠٠، والمشتركة لا تدخل.",
+    "why_en": "Incremental cost exceeds revenue by 20,000, and the joint cost is irrelevant."
+   },
+   {
+    "topic": "p2-13",
+    "topic_ar": "التسعير",
+    "topic_en": "Pricing",
+    "section": "C",
+    "q_ar": "خفض السعر ١٠٪ زاد الكمية ٢٥٪ والمساهمة للوحدة انخفضت من ٤٠ إلى ٣٠. ماذا حدث للمساهمة الكلية؟",
+    "q_en": "A 10% price cut raised quantity 25% and unit contribution fell from 40 to 30. What happened to total contribution?",
+    "opts_ar": [
+     "ارتفعت",
+     "انخفضت من ٤٠٠٬٠٠٠ إلى ٣٧٥٬٠٠٠",
+     "لم تتغير",
+     "انخفضت إلى ٢٥٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "It rose",
+     "It fell from 400,000 to 375,000",
+     "It was unchanged",
+     "It fell to 250,000"
+    ],
+    "ans": 1,
+    "why_ar": "١٢٬٥٠٠ × ٣٠ = ٣٧٥٬٠٠٠، فالإيراد زاد والربح انخفض.",
+    "why_en": "12,500 × 30 = 375,000, so revenue rose and profit fell."
+   },
+   {
+    "topic": "p2-11",
+    "topic_ar": "تحليل التكلفة والحجم والربح",
+    "topic_en": "Cost-volume-profit analysis",
+    "section": "C",
+    "q_ar": "ماذا يحدث للتعادل عند تحول المزيج إلى منتجات أقل مساهمة؟",
+    "q_en": "What happens to break-even when the mix shifts to lower-contribution products?",
+    "opts_ar": [
+     "ينخفض",
+     "لا يتغير",
+     "يرتفع بلا تغير في السعر أو التكلفة",
+     "يصبح صفرًا"
+    ],
+    "opts_en": [
+     "It falls",
+     "It does not change",
+     "It rises with no change in price or cost",
+     "It becomes zero"
+    ],
+    "ans": 2,
+    "why_ar": "المتوسط المرجح للمساهمة ينخفض، فيحتاج حجمًا أكبر لتغطية الثابت.",
+    "why_en": "The weighted contribution falls, so more volume is needed to cover fixed cost."
+   },
+   {
+    "topic": "p2-14",
+    "topic_ar": "مخاطر المؤسسة وإدارتها",
+    "topic_en": "Enterprise risk and its management",
+    "section": "D",
+    "q_ar": "ما التعريف الأدق لمخاطرة الأعمال؟",
+    "q_en": "What is the most accurate definition of business risk?",
+    "opts_ar": [
+     "الخسارة المؤكدة",
+     "أثر عدم اليقين على الأهداف",
+     "خطأ الموظفين",
+     "تغير القوانين"
+    ],
+    "opts_en": [
+     "A confirmed loss",
+     "The effect of uncertainty on objectives",
+     "An employee error",
+     "A change in regulations"
+    ],
+    "ans": 1,
+    "why_ar": "المخاطرة عدم يقين بأثر، وليست خسارة واقعة.",
+    "why_en": "Risk is uncertainty with an effect, not a loss already suffered."
+   },
+   {
+    "topic": "p2-14",
+    "topic_ar": "مخاطر المؤسسة وإدارتها",
+    "topic_en": "Enterprise risk and its management",
+    "section": "D",
+    "q_ar": "ما الفرق بين شهية المخاطر وتحمّل المخاطر؟",
+    "q_en": "How do risk appetite and risk tolerance differ?",
+    "opts_ar": [
+     "الشهية ما تقبله الإدارة طوعًا والتحمّل أقصى خسارة تُستوعب",
+     "الشهية للمجلس والتحمّل للإدارة",
+     "لا فرق بينهما",
+     "التحمّل أعلى دائمًا"
+    ],
+    "opts_en": [
+     "Appetite is what management accepts; tolerance is the loss that can be absorbed",
+     "Appetite is the board and tolerance is management",
+     "They are the same",
+     "Tolerance is always higher"
+    ],
+    "ans": 0,
+    "why_ar": "الشهية قرار والتحمّل حد مالي يُحسب من رأس المال والسيولة.",
+    "why_en": "Appetite is a decision and tolerance a financial limit from capital and liquidity."
+   },
+   {
+    "topic": "p2-14",
+    "topic_ar": "مخاطر المؤسسة وإدارتها",
+    "topic_en": "Enterprise risk and its management",
+    "section": "D",
+    "q_ar": "خطر أثره ٣٠٠٬٠٠٠ واحتماله ١٠٪ وضابط يخفض الاحتمال إلى ٤٪ بتكلفة ١٢٬٠٠٠. صافي منفعة الضابط؟",
+    "q_en": "Impact 300,000, probability 10%, a control cuts probability to 4% at a cost of 12,000. Net benefit?",
+    "opts_ar": [
+     "١٨٬٠٠٠",
+     "١٢٬٠٠٠",
+     "٣٠٬٠٠٠",
+     "٦٬٠٠٠"
+    ],
+    "opts_en": [
+     "18,000",
+     "12,000",
+     "30,000",
+     "6,000"
+    ],
+    "ans": 3,
+    "why_ar": "الانخفاض = ٣٠٠٬٠٠٠ × ٦٪ = ١٨٬٠٠٠، وناقص ١٢٬٠٠٠ = ٦٬٠٠٠.",
+    "why_en": "Reduction = 300,000 × 6% = 18,000, less 12,000 = 6,000."
+   },
+   {
+    "topic": "p2-14",
+    "topic_ar": "مخاطر المؤسسة وإدارتها",
+    "topic_en": "Enterprise risk and its management",
+    "section": "D",
+    "q_ar": "أي مخاطرة يناسبها التأمين أكثر؟",
+    "q_en": "Which risk best suits insurance?",
+    "opts_ar": [
+     "أثر منخفض وتكرار مرتفع",
+     "أثر مرتفع وتكرار مرتفع",
+     "أثر مرتفع وتكرار منخفض",
+     "مخاطر استراتيجية"
+    ],
+    "opts_en": [
+     "Low severity, high frequency",
+     "High severity, high frequency",
+     "High severity, low frequency",
+     "Strategic risk"
+    ],
+    "ans": 2,
+    "why_ar": "التكرار المرتفع يجعل القسط أعلى من الخسارة المتوقعة بكثير.",
+    "why_en": "High frequency pushes the premium far above expected loss."
+   },
+   {
+    "topic": "p2-15",
+    "topic_ar": "عملية إعداد الموازنة الرأسمالية",
+    "topic_en": "The capital budgeting process",
+    "section": "E",
+    "q_ar": "أي بند لا يدخل في التدفقات النقدية ذات الصلة؟",
+    "q_en": "Which item is excluded from relevant cash flows?",
+    "opts_ar": [
+     "تكلفة فرصة مبنى مملوك",
+     "زيادة رأس المال العامل",
+     "دراسة جدوى دُفعت قبل القرار",
+     "درع ضريبي للاستهلاك"
+    ],
+    "opts_en": [
+     "The opportunity cost of an owned building",
+     "An increase in working capital",
+     "A feasibility study paid before the decision",
+     "The depreciation tax shield"
+    ],
+    "ans": 2,
+    "why_ar": "التكلفة الغارقة دُفعت في كل الأحوال ولا تتغير بالقرار.",
+    "why_en": "A sunk cost is paid either way and does not change with the decision."
+   },
+   {
+    "topic": "p2-16",
+    "topic_ar": "أساليب تحليل الاستثمار: NPV وIRR وفترة الاسترداد",
+    "topic_en": "Investment analysis: NPV, IRR, payback",
+    "section": "E",
+    "q_ar": "أي طريقة تحكم عند التعارض بين صافي القيمة الحالية ومعدل العائد الداخلي؟",
+    "q_en": "Which method governs when NPV and IRR conflict?",
+    "opts_ar": [
+     "معدل العائد الداخلي",
+     "فترة الاسترداد",
+     "معدل العائد المحاسبي",
+     "صافي القيمة الحالية"
+    ],
+    "opts_en": [
+     "Internal rate of return",
+     "Payback",
+     "Accounting rate of return",
+     "Net present value"
+    ],
+    "ans": 3,
+    "why_ar": "الصافي يقيس القيمة المضافة بالريال، وهي ما يهم المالك.",
+    "why_en": "NPV measures value added in riyals, which is what the owner cares about."
+   },
+   {
+    "topic": "p2-15",
+    "topic_ar": "عملية إعداد الموازنة الرأسمالية",
+    "topic_en": "The capital budgeting process",
+    "section": "E",
+    "q_ar": "أصل بـ ٤٠٠٬٠٠٠ يُستهلك ٥ سنوات بلا قيمة إنقاذ، والضريبة ٢٥٪. الدرع الضريبي السنوي؟",
+    "q_en": "An asset of 400,000 depreciated over five years with no residual value and 25% tax. Annual tax shield?",
+    "opts_ar": [
+     "٨٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٥٬٠٠٠"
+    ],
+    "opts_en": [
+     "80,000",
+     "20,000",
+     "100,000",
+     "5,000"
+    ],
+    "ans": 1,
+    "why_ar": "الاستهلاك ٨٠٬٠٠٠ × ٢٥٪ = ٢٠٬٠٠٠.",
+    "why_en": "Depreciation is 80,000 × 25% = 20,000."
+   },
+   {
+    "topic": "p2-16",
+    "topic_ar": "أساليب تحليل الاستثمار: NPV وIRR وفترة الاسترداد",
+    "topic_en": "Investment analysis: NPV, IRR, payback",
+    "section": "E",
+    "q_ar": "مشروع استثماره ٥٠٠٬٠٠٠ والقيمة الحالية لتدفقاته ٦٢٠٬٠٠٠. مؤشر الربحية؟",
+    "q_en": "A project invests 500,000 and the present value of its flows is 620,000. Profitability index?",
+    "opts_ar": [
+     "٠٫٢٤",
+     "٠٫٨١",
+     "١٫٢٤",
+     "٢٤٪ فقط"
+    ],
+    "opts_en": [
+     "0.24",
+     "0.81",
+     "1.24",
+     "24% only"
+    ],
+    "ans": 2,
+    "why_ar": "٦٢٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠ = ١٫٢٤.",
+    "why_en": "620,000 ÷ 500,000 = 1.24."
+   },
+   {
+    "topic": "p2-17",
+    "topic_ar": "أخلاقيات الأعمال وأنواع الاحتيال",
+    "topic_en": "Business ethics and types of fraud",
+    "section": "F",
+    "q_ar": "ما عناصر مثلث الاحتيال؟",
+    "q_en": "What are the elements of the fraud triangle?",
+    "opts_ar": [
+     "نية وخطأ وإهمال",
+     "ضغط وفرصة وتبرير",
+     "رقم وصلاحية وتقرير",
+     "مدقق ومحاسب ومورد"
+    ],
+    "opts_en": [
+     "Intent, error and negligence",
+     "Pressure, opportunity and rationalization",
+     "Number, authority and report",
+     "Auditor, accountant and supplier"
+    ],
+    "ans": 1,
+    "why_ar": "اجتماع الثلاثة ينتج الحادثة، والضوابط تُغلق الفرصة.",
+    "why_en": "All three together produce the act, and controls close opportunity."
+   },
+   {
+    "topic": "p2-18",
+    "topic_ar": "معايير IMA الأخلاقية وحل المعضلات",
+    "topic_en": "The IMA Statement and resolving ethical issues",
+    "section": "F",
+    "q_ar": "ما المبادئ الأربعة في معايير IMA؟",
+    "q_en": "What are the four IMA principles?",
+    "opts_ar": [
+     "الكفاءة والسرية والنزاهة والمصداقية",
+     "الصدق والسرية والكفاءة والعدالة",
+     "الصدق والعدالة والموضوعية والمسؤولية",
+     "النزاهة والموضوعية والكفاءة والمسؤولية"
+    ],
+    "opts_en": [
+     "Competence, confidentiality, integrity and credibility",
+     "Honesty, confidentiality, competence and fairness",
+     "Honesty, fairness, objectivity and responsibility",
+     "Integrity, objectivity, competence and responsibility"
+    ],
+    "ans": 2,
+    "why_ar": "المبادئ توجّه النية، والمعايير الأربعة الأخرى توجّه السلوك.",
+    "why_en": "The principles guide intent; the other four standards guide conduct."
+   },
+   {
+    "topic": "p2-19",
+    "topic_ar": "الأخلاقيات على مستوى المنظمة والاستدامة",
+    "topic_en": "Organizational ethics, sustainability and data ethics",
+    "section": "F",
+    "q_ar": "ما أهم إشارة على ضعف الثقافة الأخلاقية؟",
+    "q_en": "What is the strongest sign of a weak ethical culture?",
+    "opts_ar": [
+     "وجود مدونة مكتوبة",
+     "إعفاء المستويات العليا من قواعد طُبقت على غيرهم",
+     "تدريب سنوي إلزامي",
+     "قناة إبلاغ سرية"
+    ],
+    "opts_en": [
+     "Having a written code",
+     "Senior levels exempt from rules applied to others",
+     "Mandatory annual training",
+     "A confidential reporting channel"
+    ],
+    "ans": 1,
+    "why_ar": "الاستثناء لكبار المسؤولين يقول إن القواعد للمستويات الدنيا.",
+    "why_en": "Exempting senior officers says the rules are for lower levels."
+   },
+   {
+    "topic": "p2-17",
+    "topic_ar": "أخلاقيات الأعمال وأنواع الاحتيال",
+    "topic_en": "Business ethics and types of fraud",
+    "section": "F",
+    "q_ar": "أي نوع احتيال يعد الأخطر على مستخدمي القوائم؟",
+    "q_en": "Which fraud type is most dangerous to users of the statements?",
+    "opts_ar": [
+     "التقارير المالية المزيفة",
+     "اختلاس نقد بسيط",
+     "سرقة معدات",
+     "مصاريف سفر مبالغ فيها"
+    ],
+    "opts_en": [
+     "Fraudulent financial reporting",
+     "Simple cash theft",
+     "Equipment theft",
+     "Inflated travel expenses"
+    ],
+    "ans": 0,
+    "why_ar": "لأنها تخدع كل مستخدمي القوائم وتتكرر سنويًا.",
+    "why_en": "It deceives every user and tends to repeat each year."
+   },
+   {
+    "topic": "p2-18",
+    "topic_ar": "معايير IMA الأخلاقية وحل المعضلات",
+    "topic_en": "The IMA Statement and resolving ethical issues",
+    "section": "F",
+    "q_ar": "هل تمنع السرية إبلاغ الجهة المختصة عن مخالفة؟",
+    "q_en": "Does confidentiality prevent reporting a violation to the right authority?",
+    "opts_ar": [
+     "نعم، السرية مطلقة",
+     "لا، السرية تمنع الاستخدام الشخصي والنشر لغير المختصين",
+     "نعم إلا بإذن العميل",
+     "لا، بل تفرض النشر العام"
+    ],
+    "opts_en": [
+     "Yes, confidentiality is absolute",
+     "No, it prevents personal use and disclosure to unauthorized parties",
+     "Yes, unless the client agrees",
+     "No, it requires public disclosure"
+    ],
+    "ans": 1,
+    "why_ar": "السرية تحمي المعلومة من الاستخدام لا من المساءلة.",
+    "why_en": "It protects information from misuse, not from accountability."
+   },
+   {
+    "topic": "p2-19",
+    "topic_ar": "الأخلاقيات على مستوى المنظمة والاستدامة",
+    "topic_en": "Organizational ethics, sustainability and data ethics",
+    "section": "F",
+    "q_ar": "التزام بيئي ٦٠٠٬٠٠٠ بعد ٥ سنوات ومعامل الخصم ٠٫٦٨١. القيمة المعترف بها؟",
+    "q_en": "An environmental obligation of 600,000 in five years with a factor of 0.681. Amount recognized?",
+    "opts_ar": [
+     "٤٠٨٬٦٠٠",
+     "٦٠٠٬٠٠٠",
+     "٩١٢٬٠٠٠",
+     "٣٠٠٬٠٠٠"
+    ],
+    "opts_en": [
+     "408,600",
+     "600,000",
+     "912,000",
+     "300,000"
+    ],
+    "ans": 0,
+    "why_ar": "الالتزام يُقاس بالقيمة الحالية لا بالاسمية.",
+    "why_en": "The obligation is measured at present value, not nominal cost."
+   }
+  ],
+  "essay": [
+   {
+    "topic": "p2-07",
+    "topic_ar": "جمع رأس المال",
+    "topic_en": "Raising capital",
+    "q_ar": "قارن بين مصادر حقوق الملكية لجمع رأس المال، ومزايا كل منها وحدوده.",
+    "q_en": "Compare the equity sources of capital and the advantages and limits of each.",
+    "a_ar": [
+     "الطرح العام الأولي: رأس مال وسوق تداول وشفافية، مقابل تكاليف إصدار وإفصاح وضغط ربعي.",
+     "الإصدار الإضافي: سريع وواسع، لكنه يخفف المساهمين الحاليين.",
+     "حقوق الأولوية: تحمي المساهم من التخفيف إن مارس حقه، وتُسعّر بسعر أقل من السوق.",
+     "الإصدار الخاص ورأس المال المخاطر: أسرع وأقل تكلفة إصدار، لكن قد يمنح نفوذًا ويخفف الحصة بلا سعر سوقي عادل."
+    ],
+    "a_en": [
+     "IPO: capital, a trading market and transparency, against issue costs, disclosure and quarterly pressure.",
+     "Secondary issue: fast and broad, but dilutes existing shareholders.",
+     "Rights issue: protects shareholders from dilution if exercised, priced below the market.",
+     "Private placement and venture capital: faster and lower issue cost, but may give influence and dilute without a fair market price."
+    ]
+   },
+   {
+    "topic": "p2-13",
+    "topic_ar": "التسعير",
+    "topic_en": "Pricing",
+    "q_ar": "اشرح طرق التسعير الرئيسية وحدود كل منها.",
+    "q_en": "Explain the main pricing methods and the limits of each.",
+    "a_ar": [
+     "التكلفة زائد هامش: سهلة وتضمن تغطية التكلفة، لكنها تفترض قبول السوق للسعر الناتج.",
+     "التكلفة المستهدفة: تبدأ من سعر السوق وتُغلق الفجوة بالتصميم، وتناسب التصنيع الحديث.",
+     "التسعير على القيمة: يبدأ من منفعة العميل مقابل بديله، ويحتاج فهمًا عميقًا للعميل.",
+     "التسعير على المنافسة: يأخذ السعر السائد مرجعًا ويُعدّل بالفروق، وخطره مقارنة غير متماثلة."
+    ],
+    "a_en": [
+     "Cost-plus: easy and guarantees cost recovery, but assumes the market accepts the resulting price.",
+     "Target costing: starts from the market price and closes the gap by design, suited to modern manufacturing.",
+     "Value-based: starts from the customer benefit against their alternative, and needs deep customer understanding.",
+     "Competitive: takes the prevailing price as reference and adjusts for differences, with the risk of comparing dissimilar offers."
+    ]
+   },
+   {
+    "topic": "p2-17",
+    "topic_ar": "أخلاقيات الأعمال وأنواع الاحتيال",
+    "topic_en": "Business ethics and types of fraud",
+    "q_ar": "اشرح مثلث الاحتيال وكيف تتعامل المنشأة مع كل عنصر.",
+    "q_en": "Explain the fraud triangle and how a company deals with each element.",
+    "a_ar": [
+     "الضغط: دافع مالي أو ضغط أداء، ويُدار بالعدالة في المعاملة والأجور وبأهداف واقعية.",
+     "الفرصة: صلاحية أو غياب فصل مهام، وتُغلق بالضوابط والاختبار والتدوير.",
+     "التبرير: حوار داخلي يسمح بالفعل، ويُضعف بالقدوة والسياسة الواضحة والمساءلة المتسقة.",
+     "الضوابط تستهدف الفرصة أساسًا لأنها ما تتحكم فيه المنشأة، لكنها لا تكفي وحدها.",
+     "النتيجة أن العلاج يجمع ضوابط وثقافة وعدالة، لا عنصرًا واحدًا."
+    ],
+    "a_en": [
+     "Pressure: a financial motive or performance pressure, managed by fair pay and realistic targets.",
+     "Opportunity: authority or absent segregation, closed by controls, testing and rotation.",
+     "Rationalization: the inner argument permitting the act, weakened by leadership example, clear policy and consistent accountability.",
+     "Controls mainly target opportunity because it is what the company controls, but they are not enough alone.",
+     "The remedy therefore combines controls, culture and fairness rather than one element."
+    ]
+   }
+  ]
+ }
+}
