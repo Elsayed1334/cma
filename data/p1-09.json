@@ -1278,6 +1278,181 @@
      "صحيح: مجموع انحرافي السعر والكمية.",
      "خطأ: ٤٢٠ هو انحراف السعر فقط."
     ]
+   },
+   {
+    "q": "ما صيغة انحراف سعر المادة؟",
+    "opts": [
+     "(الكمية الفعلية − الكمية المعيارية) × السعر المعياري",
+     "(السعر الفعلي − السعر المعياري) × الكمية المعيارية",
+     "(الكمية المعيارية − الكمية الفعلية) × السعر الفعلي",
+     "(السعر الفعلي − السعر المعياري) × الكمية الفعلية المشتراة"
+    ],
+    "a": 3,
+    "why": "انحراف السعر يقيس فرق السعر على الكمية الفعلية، وانحراف الكمية يقيس فرق الكمية بالسعر المعياري.",
+    "whyopt": [
+     "خطأ: هذه صيغة انحراف الكمية.",
+     "خطأ: الكمية هنا فعلية لا معيارية.",
+     "خطأ: معكوسة.",
+     "صحيح: فرق السعر × الكمية الفعلية."
+    ]
+   },
+   {
+    "q": "شُترى ٦٬٢٠٠ كجم بتكلفة إجمالية ٥١٬١٥٠ والسعر المعياري ٨. ما انحراف السعر؟",
+    "opts": [
+     "١٬٥٥٠ ملائم",
+     "١٬٦٠٠ غير ملائم",
+     "١٬٥٥٠ غير ملائم",
+     "٤٩٬٦٠٠ غير ملائم"
+    ],
+    "a": 2,
+    "why": "السعر الفعلي ٥١٬١٥٠ ÷ ٦٬٢٠٠ = ٨٫٢٥، والفرق ٠٫٢٥ × ٦٬٢٠٠ = ١٬٥٥٠ غير ملائم.",
+    "whyopt": [
+     "خطأ: الإشارة معكوسة.",
+     "خطأ: ١٬٦٠٠ يستخدم كمية مختلفة.",
+     "صحيح: الفعلي أعلى من المعياري.",
+     "خطأ: ٤٩٬٦٠٠ قيمة لا انحراف."
+    ],
+    "exam": true
+   },
+   {
+    "q": "معيار ٢ ساعة للوحدة بمعدل ٢٥، والإنتاج ١٬٠٠٠ وحدة بساعات فعلية ١٬٩٥٠. ما انحراف كفاءة العمل؟",
+    "opts": [
+     "١٬٢٥٠ غير ملائم",
+     "١٬٢٥٠ ملائم",
+     "٥٠ ملائم",
+     "٢٬٠٠٠ ملائم"
+    ],
+    "a": 1,
+    "why": "الساعات المعيارية ٢٬٠٠٠ والفعلية ١٬٩٥٠، فالفرق ٥٠ ساعة × ٢٥ = ١٬٢٥٠ ملائم.",
+    "whyopt": [
+     "خطأ: الإشارة معكوسة.",
+     "صحيح: ساعات أقل من المعيار.",
+     "خطأ: ٥٠ ساعة لا مبلغًا.",
+     "خطأ: ٢٬٠٠٠ هو الساعات المعيارية."
+    ],
+    "exam": true
+   },
+   {
+    "q": "معدل الصناعية المتغيرة ٦ للساعة، الساعات المعيارية ٢٬٠٠٠ والفعلية ١٬٩٥٠. ما انحراف كفاءة الصناعية المتغيرة؟",
+    "opts": [
+     "٣٠٠ ملائم",
+     "٣٠٠ غير ملائم",
+     "١٢٠ ملائم",
+     "٦٠٠ ملائم"
+    ],
+    "a": 0,
+    "why": "(٢٬٠٠٠ − ١٬٩٥٠) × ٦ = ٣٠٠ ملائم.",
+    "whyopt": [
+     "صحيح: ساعات أقل × المعدل.",
+     "خطأ: الإشارة معكوسة.",
+     "خطأ: ١٢٠ لا ينتج عن الحساب.",
+     "خطأ: ٦٠٠ يستخدم ١٠٠ ساعة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "موازنة الصناعية الثابتة ١٢٠٬٠٠٠ والفعلي ١٢٦٬٠٠٠. ما انحراف الموازنة (الإنفاق)؟",
+    "opts": [
+     "٦٬٠٠٠ ملائم",
+     "٦٬٠٠٠ غير ملائم",
+     "١٢٦٬٠٠٠ غير ملائم",
+     "صفر"
+    ],
+    "a": 1,
+    "why": "الإنفاق الفعلي تجاوز الموازنة بـ٦٬٠٠٠، وهو انحراف غير ملائم.",
+    "whyopt": [
+     "خطأ: الإشارة معكوسة.",
+     "صحيح: تجاوز الإنفاق.",
+     "خطأ: ١٢٦٬٠٠٠ مبلغ الإنفاق لا الانحراف.",
+     "خطأ: فرق قائم."
+    ],
+    "exam": true
+   },
+   {
+    "q": "انحراف سعر البيع يقيس:",
+    "opts": [
+     "(السعر الفعلي − السعر المعياري) × الكمية الفعلية المبيعة",
+     "أثر تغير الكمية على هامش المساهمة",
+     "أثر تغير التكلفة المتغيرة",
+     "أثر تغير التكاليف الثابتة"
+    ],
+    "a": 0,
+    "why": "انحراف السعر يعزل أثر الفرق السعري على الكمية المبيعة فعليًا.",
+    "whyopt": [
+     "صحيح: فرق السعر × الكمية الفعلية.",
+     "خطأ: هذا انحراف الحجم.",
+     "خطأ: ليس تكلفة.",
+     "خطأ: الثابتة في انحرافات أخرى."
+    ]
+   },
+   {
+    "q": "الموازنة ١٠٬٠٠٠ وحدة والفعلي ١١٬٠٠٠، وهامش المساهمة المعياري للوحدة ٢٠. ما انحراف حجم المبيعات؟",
+    "opts": [
+     "٢٠٬٠٠٠ ملائم",
+     "٢٠٬٠٠٠ غير ملائم",
+     "٢٢٠٬٠٠٠ ملائم",
+     "١٬٠٠٠ ملائم"
+    ],
+    "a": 0,
+    "why": "١٬٠٠٠ وحدة إضافية × ٢٠ = ٢٠٬٠٠٠ ملائم، بقياس هامش المساهمة.",
+    "whyopt": [
+     "صحيح: كمية إضافية × الهامش.",
+     "خطأ: الإشارة معكوسة.",
+     "خطأ: ٢٢٠٬٠٠٠ لا ينتج عن الحساب.",
+     "خطأ: ١٬٠٠٠ وحدات لا مبلغًا."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أي انحراف يكون عادةً تحت مسؤولية مدير المشتريات؟",
+    "opts": [
+     "انحراف كفاءة العمل",
+     "انحراف كمية المادة في الإنتاج",
+     "انحراف حجم المبيعات",
+     "انحراف سعر المادة"
+    ],
+    "a": 3,
+    "why": "المشتريات تتفاوض على الأسعار، بينما الكمية تُستهلك في الإنتاج والكفاءة تخص العمالة.",
+    "whyopt": [
+     "خطأ: الكفاءة مسؤولية الإنتاج.",
+     "خطأ: الاستهلاك داخل الإنتاج.",
+     "خطأ: الحجم مسؤولية البيع.",
+     "صحيح: مسؤولية تفاوضية."
+    ]
+   },
+   {
+    "q": "ما الفرق بين المعيار المثالي والمعيار الممكن تحقيقه؟",
+    "opts": [
+     "المثالي يفترض أقصى كفاءة بلا هدر، والممكن يسمح بهدر عادي مقبول",
+     "المثالي أسهل تحقيقًا",
+     "الممكن لا يُستخدم في الموازنات",
+     "لا فرق بينهما"
+    ],
+    "a": 0,
+    "why": "المعيار الممكن يُحفّز واقعيًا لأنه يعترف بالهدر الطبيعي، بينما المثالي قد يُحبط العاملين.",
+    "whyopt": [
+     "صحيح: أقصى كفاءة مقابل هدر مقبول.",
+     "خطأ: المثالي أصعب.",
+     "خطأ: الممكن هو الشائع في الموازنات.",
+     "خطأ: الفرق جوهري."
+    ]
+   },
+   {
+    "q": "انحراف حجم التكاليف الصناعية الثابتة غير الملائم عادة يعني:",
+    "opts": [
+     "ارتفاع أسعار المدخلات",
+     "هدر في المواد",
+     "انخفاض الأجور",
+     "الإنتاج الفعلي أقل من الطاقة المعيارية المستخدمة في معدل التحميل"
+    ],
+    "a": 3,
+    "why": "انحراف الحجم يعكس طاقة غير مستغلة، فيبقى جزء من التكاليف الثابتة غير محمّل على الإنتاج.",
+    "whyopt": [
+     "خطأ: الأسعار تخص انحراف الإنفاق.",
+     "خطأ: الهدر يخص الكمية.",
+     "خطأ: الأجور تخص معدل العمل.",
+     "صحيح: طاقة غير مستغلة."
+    ]
    }
   ],
   "essay": [
@@ -1688,6 +1863,181 @@
      "Wrong: the quantity sign is wrong.",
      "Correct: the sum of the price and quantity variances.",
      "Wrong: 420 is only the price variance."
+    ]
+   },
+   {
+    "q": "What is the formula for the material price variance?",
+    "opts": [
+     "(Actual quantity - standard quantity) x standard price",
+     "(Actual price - standard price) x standard quantity",
+     "(Standard quantity - actual quantity) x actual price",
+     "(Actual price - standard price) x actual quantity purchased"
+    ],
+    "a": 3,
+    "why": "The price variance measures the price difference on actual quantity, while the quantity variance measures the quantity difference at standard price.",
+    "whyopt": [
+     "Wrong: that is the quantity variance formula.",
+     "Wrong: quantity here must be actual.",
+     "Wrong: this is reversed.",
+     "Correct: price difference times actual quantity."
+    ]
+   },
+   {
+    "q": "6,200 kg are bought for 51,150 and the standard price is 8. What is the price variance?",
+    "opts": [
+     "1,550 favourable",
+     "1,600 unfavourable",
+     "1,550 unfavourable",
+     "49,600 unfavourable"
+    ],
+    "a": 2,
+    "why": "The actual price is 51,150 / 6,200 = 8.25, so 0.25 x 6,200 = 1,550 unfavourable.",
+    "whyopt": [
+     "Wrong: the direction is reversed.",
+     "Wrong: 1,600 uses a different quantity.",
+     "Correct: actual is above standard.",
+     "Wrong: 49,600 is a value, not a variance."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The standard is 2 hours per unit at 25, and 1,000 units take 1,950 hours. What is the labour efficiency variance?",
+    "opts": [
+     "1,250 unfavourable",
+     "1,250 favourable",
+     "50 favourable",
+     "2,000 favourable"
+    ],
+    "a": 1,
+    "why": "Standard hours are 2,000 against 1,950 actual, so 50 hours x 25 = 1,250 favourable.",
+    "whyopt": [
+     "Wrong: the direction is reversed.",
+     "Correct: fewer hours than standard.",
+     "Wrong: 50 is hours, not money.",
+     "Wrong: 2,000 is the standard hours."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The variable overhead rate is 6 per hour with 2,000 standard hours and 1,950 actual hours. What is the variable overhead efficiency variance?",
+    "opts": [
+     "300 favourable",
+     "300 unfavourable",
+     "120 favourable",
+     "600 favourable"
+    ],
+    "a": 0,
+    "why": "(2,000 - 1,950) x 6 = 300 favourable.",
+    "whyopt": [
+     "Correct: fewer hours times the rate.",
+     "Wrong: the direction is reversed.",
+     "Wrong: 120 does not come from the calculation.",
+     "Wrong: 600 uses 100 hours."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The fixed overhead budget is 120,000 and actual is 126,000. What is the budget (spending) variance?",
+    "opts": [
+     "6,000 favourable",
+     "6,000 unfavourable",
+     "126,000 unfavourable",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "Actual spending exceeded the budget by 6,000, which is unfavourable.",
+    "whyopt": [
+     "Wrong: the direction is reversed.",
+     "Correct: spending exceeded budget.",
+     "Wrong: 126,000 is the spend, not the variance.",
+     "Wrong: a difference exists."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The selling price variance measures:",
+    "opts": [
+     "(Actual price - standard price) x actual quantity sold",
+     "The effect of a volume change on contribution margin",
+     "The effect of a change in variable cost",
+     "The effect of a change in fixed costs"
+    ],
+    "a": 0,
+    "why": "The price variance isolates the price difference on the quantity actually sold.",
+    "whyopt": [
+     "Correct: price difference times actual quantity.",
+     "Wrong: that is the volume variance.",
+     "Wrong: this is not a cost.",
+     "Wrong: fixed costs sit in other variances."
+    ]
+   },
+   {
+    "q": "The budget is 10,000 units and actual is 11,000, with a standard contribution of 20 per unit. What is the sales volume variance?",
+    "opts": [
+     "20,000 favourable",
+     "20,000 unfavourable",
+     "220,000 favourable",
+     "1,000 favourable"
+    ],
+    "a": 0,
+    "why": "The extra 1,000 units x 20 = 20,000 favourable, measured at contribution margin.",
+    "whyopt": [
+     "Correct: extra units times contribution.",
+     "Wrong: the direction is reversed.",
+     "Wrong: 220,000 does not come from the calculation.",
+     "Wrong: 1,000 is units, not money."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Which variance is usually the purchasing manager responsibility?",
+    "opts": [
+     "The labour efficiency variance",
+     "The material quantity variance in production",
+     "The sales volume variance",
+     "The material price variance"
+    ],
+    "a": 3,
+    "why": "Purchasing negotiates prices, while quantity is consumed in production and efficiency belongs to labour.",
+    "whyopt": [
+     "Wrong: efficiency is a production responsibility.",
+     "Wrong: consumption happens in production.",
+     "Wrong: volume is a sales responsibility.",
+     "Correct: a negotiation responsibility."
+    ]
+   },
+   {
+    "q": "What is the difference between an ideal and an attainable standard?",
+    "opts": [
+     "Ideal assumes maximum efficiency with no waste, while attainable allows normal acceptable waste",
+     "Ideal is easier to achieve",
+     "Attainable is not used in budgets",
+     "There is no difference"
+    ],
+    "a": 0,
+    "why": "Attainable standards are realistically motivating because they accept normal waste, while ideal standards can demotivate staff.",
+    "whyopt": [
+     "Correct: maximum efficiency versus acceptable waste.",
+     "Wrong: ideal is harder.",
+     "Wrong: attainable is the common budgeting basis.",
+     "Wrong: the difference is material."
+    ]
+   },
+   {
+    "q": "An unfavourable fixed overhead volume variance usually means:",
+    "opts": [
+     "Input prices rose",
+     "Material was wasted",
+     "Wage rates fell",
+     "Actual production is below the standard capacity used in the overhead rate"
+    ],
+    "a": 3,
+    "why": "The volume variance reflects unused capacity, so part of fixed overhead stays unabsorbed by production.",
+    "whyopt": [
+     "Wrong: prices belong to the spending variance.",
+     "Wrong: waste belongs to quantity.",
+     "Wrong: wages belong to the rate variance.",
+     "Correct: unused capacity."
     ]
    }
   ],

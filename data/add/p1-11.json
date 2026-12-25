@@ -1,0 +1,356 @@
+{
+ "ar": [
+  {
+   "q": "هامش الربح ٨٪ ودوران الأصول ٢٫٥. ما ROI؟",
+   "opts": [
+    "٢٠٪",
+    "١٠٫٥٪",
+    "٣٫٢٪",
+    "٢٥٪"
+   ],
+   "a": 0,
+   "why": "ROI = الهامش × الدوران = ٠٫٠٨ × ٢٫٥ = ٢٠٪.",
+   "whyopt": [
+    "صحيح: حاصل ضرب المكونين.",
+    "خطأ: ١٠٫٥٪ ناتج جمع خاطئ.",
+    "خطأ: ٣٫٢٪ ناتج قسمة خاطئة.",
+    "خطأ: ٢٥٪ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "ربح تشغيلي ١٥٠٬٠٠٠ وأصول ٩٠٠٬٠٠٠ وتكلفة رأس مال ١٢٪. ما الدخل المتبقي؟",
+   "opts": [
+    "٤٢٬٠٠٠",
+    "١٠٨٬٠٠٠",
+    "١٥٠٬٠٠٠",
+    "٥٤٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "التكلفة الرأسمالية ١٢٪ × ٩٠٠٬٠٠٠ = ١٠٨٬٠٠٠، والدخل المتبقي ١٥٠٬٠٠٠ − ١٠٨٬٠٠٠ = ٤٢٬٠٠٠.",
+   "whyopt": [
+    "صحيح: الربح ناقص التكلفة الرأسمالية.",
+    "خطأ: ١٠٨٬٠٠٠ هي التكلفة الرأسمالية.",
+    "خطأ: ١٥٠٬٠٠٠ الربح قبل خصم التكلفة.",
+    "خطأ: ٥٤٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "ربح تشغيلي بعد الضريبة ٢٠٠٬٠٠٠ ورأس مال مستثمر ١٬٥٠٠٬٠٠٠ ومتوسط تكلفة رأس المال ١٠٪. ما القيمة الاقتصادية المضافة (EVA)؟",
+   "opts": [
+    "٥٠٬٠٠٠",
+    "٢٠٠٬٠٠٠",
+    "١٥٠٬٠٠٠",
+    "١٣٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "EVA = ٢٠٠٬٠٠٠ − (١٠٪ × ١٬٥٠٠٬٠٠٠) = ٢٠٠٬٠٠٠ − ١٥٠٬٠٠٠ = ٥٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: الربح بعد الضريبة ناقص التكلفة الرأسمالية.",
+    "خطأ: ٢٠٠٬٠٠٠ قبل الخصم.",
+    "خطأ: ١٥٠٬٠٠٠ هي التكلفة الرأسمالية.",
+    "خطأ: ١٣٠٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "قسم ROI = ١٨٪ وتكلفة رأس المال ١٠٪، ومشروع جديد يعيد ١٤٪. ماذا يقرر المدير الذي يُقاس بـROI والمفروض اقتصاديًا؟",
+   "opts": [
+    "يرفضه لأنه يخفض ROI، مع أن قبوله يخدم الشركة",
+    "يقبله لأنه فوق تكلفة رأس المال ويخفض ROI",
+    "يقبله لأنه يرفع ROI",
+    "لا فرق بين القرارين"
+   ],
+   "a": 0,
+   "why": "المدير المقاس بـROI قد يرفض مشروعًا مربحًا اقتصاديًا لأنه يخفض متوسط القسم، وهذا عيب ROI المعروف.",
+   "whyopt": [
+    "صحيح: الرفض يحقق مصلحة القسم لا الشركة.",
+    "خطأ: القبول هو الأنسب اقتصاديًا.",
+    "خطأ: ١٤٪ أقل من ١٨٪ فيخفض المتوسط.",
+    "خطأ: الفرق جوهري."
+   ],
+   "exam": true
+  },
+  {
+   "q": "تقليل الأصول المستخدمة مع ثبات المبيعات والربح يؤدي إلى:",
+   "opts": [
+    "ارتفاع دوران الأصول وارتفاع ROI",
+    "انخفاض ROI",
+    "ثبات ROI",
+    "ارتفاع التكاليف الثابتة حتمًا"
+   ],
+   "a": 0,
+   "why": "ROI = الربح ÷ الأصول، فانخفاض الأصول مع ثبات الربح يرفع النسبة.",
+   "whyopt": [
+    "صحيح: مقام أصغر ونسبة أعلى.",
+    "خطأ: العكس.",
+    "خطأ: تتغير.",
+    "خطأ: لا علاقة حتمية بالثابتة."
+   ]
+  },
+  {
+   "q": "أي مما يلي مقياس في منظور العميل ببطاقة الأداء المتوازن؟",
+   "opts": [
+    "نسبة الاحتفاظ بالعملاء",
+    "الهامش التشغيلي",
+    "زمن دورة التطوير",
+    "نسبة دوران المخزون"
+   ],
+   "a": 0,
+   "why": "الاحتفاظ بالعملاء يقيس علاقة المنشأة بعملائها، بخلاف المقاييس المالية والتشغيلية الداخلية.",
+   "whyopt": [
+    "صحيح: منظور العميل.",
+    "خطأ: الهامش مالي.",
+    "خطأ: التطوير منظور الابتكار.",
+    "خطأ: المخزون تشغيلي داخلي."
+   ]
+  },
+  {
+   "q": "مبيعات ٩٠٠٬٠٠٠ وأصول ٦٠٠٬٠٠٠. إذا خُفضت الأصول إلى ٥٠٠٬٠٠٠ بثبات المبيعات، فما دوران الأصول الجديد؟",
+   "opts": [
+    "١٫٨",
+    "١٫٥",
+    "٢٫٠",
+    "١٫٢"
+   ],
+   "a": 0,
+   "why": "٩٠٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠ = ١٫٨ مقابل ١٫٥ قبل التخفيض.",
+   "whyopt": [
+    "صحيح: مبيعات ÷ أصول الجديدة.",
+    "خطأ: ١٫٥ هو الدوران القديم.",
+    "خطأ: ٢٫٠ يستخدم ٤٥٠٬٠٠٠.",
+    "خطأ: ١٫٢ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أي مما يلي عيب في الدخل المتبقي كمقياس أداء؟",
+   "opts": [
+    "مبلغ مطلق يصعب مقارنة أقسام بأحجام مختلفة",
+    "يتجاهل تكلفة رأس المال",
+    "يشجع رفض المشاريع المربحة",
+    "لا يمكن حسابه لمركز استثمار"
+   ],
+   "a": 0,
+   "why": "الريال أو الدولار المطلق يتأثر بحجم القسم، فيصعب المقارنة بين أقسام مختلفة الحجم.",
+   "whyopt": [
+    "صحيح: مقياس مطلق.",
+    "خطأ: هو يعتمد عليها.",
+    "خطأ: بالعكس يحل مشكلة الرفض.",
+    "خطأ: يُحسب لمراكز الاستثمار."
+   ]
+  },
+  {
+   "q": "أي مقياس يعتبر «سابقًا» (Leading) للأداء المالي؟",
+   "opts": [
+    "نسبة رضا العملاء عن زمن التسليم",
+    "صافي الربح",
+    "العائد على حقوق الملكية",
+    "التدفق النقدي الحر"
+   ],
+   "a": 0,
+   "why": "رضا العملاء عن التسليم يقود المبيعات والربح لاحقًا، بينما الباقي نتائج مالية لاحقة.",
+   "whyopt": [
+    "صحيح: يقود النتائج المالية.",
+    "خطأ: الربح نتيجة لاحقة.",
+    "خطأ: العائد نتيجة لاحقة.",
+    "خطأ: التدفق نتيجة لاحقة."
+   ]
+  },
+  {
+   "q": "لماذا تُستخدم بطاقة الأداء المتوازن بدل مؤشر مالي واحد؟",
+   "opts": [
+    "لأنها توازن بين المالي وغير المالي والقصير والطويل وتمنع تحسين مؤشر على حساب آخر",
+    "لأنها تُلغي المؤشرات المالية",
+    "لأنها تُحسب مرة واحدة",
+    "لأنها تقيس الربح بدقة أكبر"
+   ],
+   "a": 0,
+   "why": "البطاقة تجمع أربعة منظورات مترابطة، فتقل مخاطر القرارات التي تحسن رقمًا وتضر آخر.",
+   "whyopt": [
+    "صحيح: توازن شامل وترابط.",
+    "خطأ: لا تلغي المالي.",
+    "خطأ: تُتابع دوريًا.",
+    "خطأ: ليست أداة دقة ربح."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "The profit margin is 8% and asset turnover 2.5. What is ROI?",
+   "opts": [
+    "20%",
+    "10.5%",
+    "3.2%",
+    "25%"
+   ],
+   "a": 0,
+   "why": "ROI = margin x turnover = 0.08 x 2.5 = 20%.",
+   "whyopt": [
+    "Correct: the product of the two components.",
+    "Wrong: 10.5% comes from a wrong addition.",
+    "Wrong: 3.2% comes from a wrong division.",
+    "Wrong: 25% does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Operating income is 150,000, assets 900,000 and the cost of capital 12%. What is residual income?",
+   "opts": [
+    "42,000",
+    "108,000",
+    "150,000",
+    "54,000"
+   ],
+   "a": 0,
+   "why": "The capital charge is 12% x 900,000 = 108,000, so residual income is 150,000 - 108,000 = 42,000.",
+   "whyopt": [
+    "Correct: income less the capital charge.",
+    "Wrong: 108,000 is the capital charge.",
+    "Wrong: 150,000 is income before the charge.",
+    "Wrong: 54,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "After-tax operating profit is 200,000, invested capital 1,500,000 and the weighted average cost of capital 10%. What is economic value added?",
+   "opts": [
+    "50,000",
+    "200,000",
+    "150,000",
+    "130,000"
+   ],
+   "a": 0,
+   "why": "EVA = 200,000 - (10% x 1,500,000) = 200,000 - 150,000 = 50,000.",
+   "whyopt": [
+    "Correct: after-tax profit less the capital charge.",
+    "Wrong: 200,000 is before the charge.",
+    "Wrong: 150,000 is the capital charge.",
+    "Wrong: 130,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A division has ROI of 18% with a 10% cost of capital, and a new project returns 14%. What does an ROI-measured manager do, and what is economically right?",
+   "opts": [
+    "Rejects it because it lowers divisional ROI, even though accepting serves the company",
+    "Accepts it because it beats the cost of capital but lowers ROI",
+    "Accepts it because it raises ROI",
+    "Both choices are equivalent"
+   ],
+   "a": 0,
+   "why": "An ROI-measured manager may reject an economically profitable project because it dilutes the divisional average, the known weakness of ROI.",
+   "whyopt": [
+    "Correct: rejection serves the division, not the company.",
+    "Wrong: acceptance is economically better.",
+    "Wrong: 14% is below 18%, so it lowers the average.",
+    "Wrong: the choices differ materially."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Reducing the assets employed while sales and profit stay the same leads to:",
+   "opts": [
+    "Higher asset turnover and higher ROI",
+    "Lower ROI",
+    "Unchanged ROI",
+    "Higher fixed costs for certain"
+   ],
+   "a": 0,
+   "why": "ROI is profit over assets, so a smaller denominator with unchanged profit raises the ratio.",
+   "whyopt": [
+    "Correct: smaller denominator, higher ratio.",
+    "Wrong: the opposite.",
+    "Wrong: it changes.",
+    "Wrong: no necessary link to fixed costs."
+   ]
+  },
+  {
+   "q": "Which measure belongs to the customer perspective of the balanced scorecard?",
+   "opts": [
+    "Customer retention rate",
+    "Operating margin",
+    "Development cycle time",
+    "Inventory turnover"
+   ],
+   "a": 0,
+   "why": "Retention measures the relationship with customers, unlike financial or internal operating measures.",
+   "whyopt": [
+    "Correct: the customer perspective.",
+    "Wrong: margin is financial.",
+    "Wrong: development is the innovation perspective.",
+    "Wrong: inventory is an internal operating measure."
+   ]
+  },
+  {
+   "q": "Sales are 900,000 and assets 600,000. If assets are cut to 500,000 with sales unchanged, what is the new asset turnover?",
+   "opts": [
+    "1.8",
+    "1.5",
+    "2.0",
+    "1.2"
+   ],
+   "a": 0,
+   "why": "900,000 / 500,000 = 1.8 against 1.5 before the reduction.",
+   "whyopt": [
+    "Correct: sales over the new assets.",
+    "Wrong: 1.5 is the old turnover.",
+    "Wrong: 2.0 uses 450,000.",
+    "Wrong: 1.2 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Which is a weakness of residual income as a performance measure?",
+   "opts": [
+    "It is an absolute amount, so divisions of different sizes are hard to compare",
+    "It ignores the cost of capital",
+    "It encourages rejecting profitable projects",
+    "It cannot be computed for an investment centre"
+   ],
+   "a": 0,
+   "why": "An absolute currency amount scales with division size, which complicates comparison across differently sized divisions.",
+   "whyopt": [
+    "Correct: an absolute measure.",
+    "Wrong: it depends on the cost of capital.",
+    "Wrong: it fixes that problem.",
+    "Wrong: it is computed for investment centres."
+   ]
+  },
+  {
+   "q": "Which measure is a leading indicator of financial performance?",
+   "opts": [
+    "Customer satisfaction with delivery time",
+    "Net profit",
+    "Return on equity",
+    "Free cash flow"
+   ],
+   "a": 0,
+   "why": "Satisfaction with delivery drives later sales and profit, while the others are lagging financial results.",
+   "whyopt": [
+    "Correct: it drives financial results.",
+    "Wrong: profit is a lagging result.",
+    "Wrong: return is a lagging result.",
+    "Wrong: cash flow is a lagging result."
+   ]
+  },
+  {
+   "q": "Why use a balanced scorecard instead of a single financial measure?",
+   "opts": [
+    "It balances financial and non-financial, short and long term, and stops improving one measure at another cost",
+    "It abolishes financial measures",
+    "It is calculated once",
+    "It measures profit more precisely"
+   ],
+   "a": 0,
+   "why": "The scorecard links four perspectives so decisions that improve one number do not quietly damage another.",
+   "whyopt": [
+    "Correct: balanced and linked.",
+    "Wrong: it does not abolish financial measures.",
+    "Wrong: it is tracked continuously.",
+    "Wrong: it is not a profit-accuracy tool."
+   ]
+  }
+ ]
+}
