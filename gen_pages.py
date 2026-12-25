@@ -134,6 +134,7 @@ EXAM_CSS = ('<style>'
             '.cbq{border:1px solid #d7e3ec;border-radius:14px;padding:14px 16px;margin:0 0 22px;background:#fff}'
             '.cbq .case{background:#f4f8fb;border-radius:12px;padding:12px 14px;line-height:1.95;margin:8px 0 14px}'
             '.qtype{display:inline-block;background:#e8f3f1;color:#0b3b5b;border:1px solid #c9e3dd;border-radius:999px;padding:1px 9px;font-size:.78rem;margin-inline-start:6px}'
+            '.qno{display:inline-block;background:#0b3b5b;color:#fff;border-radius:999px;width:1.6em;text-align:center;font-weight:700;font-size:.85rem;margin-inline-end:6px}'
             '.gate{background:#fff8e6;border:1px solid #f2d79b;border-radius:12px;padding:10px 14px;margin:12px 0}'
             '</style>')
 
@@ -173,10 +174,12 @@ def _cbq_block(sets_):
         out.append('<div class="case"><div class="ar">%s</div><div class="en">%s</div></div>' % (
             esc(s['case_ar']), esc(s['case_en'])))
         for qi, q in enumerate(s['questions'], 1):
-            out.append('<div class="q"><p><b>%d.</b> <span class="ar">%s</span><span class="en">%s</span>'
+            out.append('<div class="q"><p><span class="qno">%d</span>'
                        '<span class="qtype"><span class="ar">%s</span><span class="en">%s</span></span>'
-                       '<span class="mks">%d</span></p>' % (
-                           qi, esc(q['q_ar']), esc(q['q_en']), esc(q['type_ar']), esc(q['type_en']), q['marks']))
+                       '<span class="mks">%d</span>'
+                       '<span class="ar">%s</span><span class="en">%s</span></p>' % (
+                           qi, esc(q['type_ar']), esc(q['type_en']), q['marks'],
+                           esc(q['q_ar']), esc(q['q_en'])))
             out.append('<details><summary><span class="ar">نموذج الإجابة وتوزيع الدرجات</span>'
                        '<span class="en">Model answer and mark allocation</span></summary>'
                        '<div class="ar"><ul>%s</ul></div><div class="en"><ul>%s</ul></div></details></div>' % (
