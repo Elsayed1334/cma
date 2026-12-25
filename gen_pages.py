@@ -25,6 +25,7 @@ def gen_index():
     body.append('<p class="sub"><span class="ar">شرح مفصّل لكل موضوع في الجزئين، أمثلة رقمية كاملة بالقيود، أسئلة بإجابات مشروحة، معادلات، وملخص لكل موضوع، وملف PDF للتحميل. مبني على المحتوى الرسمي لامتحان CMA، وليس منقولًا من كتب محمية الحقوق.</span>'
                 '<span class="en">Detailed coverage of every topic in both parts, full worked examples with journal entries, questions with explained answers, formulas, a summary per topic and a downloadable PDF. Built on the official CMA content outline; no copyrighted textbooks reproduced.</span></p>')
     body.append('<div class="chips"><a class="chip" href="part1.html"><span class="ar">ابدأ الجزء الأول</span><span class="en">Start Part 1</span></a>'
+                '<a class="chip" href="part2.html"><span class="ar">ابدأ الجزء الثاني</span><span class="en">Start Part 2</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٢ أسبوعًا</span><span class="en">12-week study plan</span></a>'
                 '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الجزئان</span><span class="en">The two parts</span></h2><div class="grid">')
