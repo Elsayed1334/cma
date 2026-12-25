@@ -159,6 +159,82 @@ CBQ['exam1'] = [
             'The rule: relevance is measured only by the change between alternatives.']},
  ],
 },
+{
+ 'title_ar': 'المجموعة ٣: شركة وفرة — قيد ساعات الآلة وقرار الطلب الخاص',
+ 'title_en': 'Set 3: Wafra — machine hour constraint and a special order',
+ 'case_ar': ('شركة وفرة تصنع منتجين A وB على خط آلي مشترك طاقته ٦٠٬٠٠٠ ساعة آلة سنويًا. '
+   'المنتج A: طلب ٢٠٬٠٠٠ وحدة، سعر ٥٠، تكلفة متغيرة ٣٠، ويستهلك ساعتين آلة للوحدة. '
+   'المنتج B: طلب ١٠٬٠٠٠ وحدة، سعر ٩٠، تكلفة متغيرة ٥٠، ويستهلك ٣ ساعات آلة للوحدة. '
+   'التكاليف الثابتة المشتركة ٤٨٠٬٠٠٠ سنويًا وتُوزع حاليًا على أساس ساعات الآلة، فتظهر A خاسرة لأنها تتحمل نصيبًا كبيرًا من التوزيع. '
+   'تلقّت الشركة طلبًا من عميل جديد لـ٢٬٠٠٠ وحدة من A بسعر ٣٨ للوحدة، والطاقة مستغلة بالكامل. '
+   'مدير المبيعات يرى أن السعر ٣٨ أعلى من التكلفة المتغيرة ٣٠ فيجب القبول، والمحاسب الإداري يرى أن كل ساعة تُخصص للطلب تُسحب من إنتاج B. '
+   'المنتجات تُباع كما تُنتج ولا يوجد مخزون أول أو آخر، وأي طاقة غير مستخدمة لا قيمة لها. '
+   'المطلوب: ترتيب المنتجين بالمساهمة لكل ساعة آلة، وتحديد الخطة المثلى للطاقة المتاحة، وتقييم الطلب الخاص بعد احتساب أثر الإزاحة، وتصنيف بنود القرار إلى ذات صلة وغير ذات صلة.'),
+ 'case_en': ('Wafra makes two products, A and B, on a shared machine line with capacity of 60,000 machine hours a year. '
+   'Product A: demand 20,000 units, price 50, variable cost 30, and it uses two machine hours per unit. '
+   'Product B: demand 10,000 units, price 90, variable cost 50, and it uses three machine hours per unit. '
+   'Common fixed costs are 480,000 a year and are currently allocated on machine hours, which makes A look loss-making because it carries a large share of the allocation. '
+   'A new customer orders 2,000 units of A at 38 each, and capacity is fully used. '
+   'The sales director argues that 38 is above the 30 variable cost so the order should be accepted, while the management accountant notes that every hour given to the order is taken from B production. '
+   'Products are sold as produced with no opening or closing inventory, and any unused capacity has no value. '
+   'Required: rank the products by contribution per machine hour, set the optimal plan for the available capacity, evaluate the special order after the displacement effect, and classify the decision items as relevant or irrelevant.'),
+ 'marks': 30,
+ 'questions': [
+  {'type_ar': 'حساب', 'type_en': 'Calculation', 'marks': 7,
+   'q_ar': 'احسب المساهمة لكل ساعة آلة للمنتجين A وB، ورتّب المنتجين على أساسها.',
+   'q_en': 'Compute the contribution per machine hour for products A and B, and rank the products on that basis.',
+   'a_ar': ['مساهمة A للوحدة = ٥٠ − ٣٠ = ٢٠، ولكل ساعة = ٢٠ ÷ ٢ = ١٠.',
+            'مساهمة B للوحدة = ٩٠ − ٥٠ = ٤٠، ولكل ساعة = ٤٠ ÷ ٣ = ١٣٫٣٣.',
+            'الترتيب: B أولًا ثم A، لأن B يعطي ١٣٫٣٣ لكل ساعة مقابل ١٠.',
+            'الترتيب بالمساهمة للوحدة (B = ٤٠ مقابل A = ٢٠) يعطي النتيجة نفسها هنا، لكن المعيار الصحيح عند وجود قيد هو المساهمة لكل ساعة.'],
+   'a_en': ['Unit contribution A = 50 − 30 = 20, so 20 ÷ 2 = 10 per machine hour.',
+            'Unit contribution B = 90 − 50 = 40, so 40 ÷ 3 = 13.33 per machine hour.',
+            'Ranking: B first, then A, because B yields 13.33 per hour against 10.',
+            'Ranking by unit contribution gives the same order here, but with a constraint the correct criterion is contribution per machine hour.']},
+  {'type_ar': 'ملء فراغ', 'type_en': 'Fill in the blank', 'marks': 6,
+   'q_ar': 'اكتب الخطة المثلى: كم وحدة من B وكم وحدة من A تُنتج في حدود ٦٠٬٠٠٠ ساعة، وما إجمالي المساهمة والربح التشغيلي؟',
+   'q_en': 'State the optimal plan: how many units of B and of A are produced within 60,000 hours, and what are total contribution and operating profit?',
+   'a_ar': ['B كاملًا: ١٠٬٠٠٠ وحدة × ٣ ساعات = ٣٠٬٠٠٠ ساعة، بمساهمة ٤٠٠٬٠٠٠.',
+            'المتبقي ٣٠٬٠٠٠ ساعة ÷ ٢ = ١٥٬٠٠٠ وحدة من A، بمساهمة ٣٠٠٬٠٠٠.',
+            'إجمالي المساهمة ٧٠٠٬٠٠٠، والربح التشغيلي ٧٠٠٬٠٠٠ − ٤٨٠٬٠٠٠ = ٢٢٠٬٠٠٠.',
+            'لو أُنتج A أولًا لبلغت المساهمة ٦٠٠٬٠٠٠ فقط، أي أن الترتيب الخاطئ يكلف ١٠٠٬٠٠٠.'],
+   'a_en': ['All of B: 10,000 units × 3 hours = 30,000 hours, contributing 400,000.',
+            'Remaining 30,000 hours ÷ 2 = 15,000 units of A, contributing 300,000.',
+            'Total contribution 700,000, and operating profit 700,000 − 480,000 = 220,000.',
+            'Producing A first would give only 600,000 contribution, so the wrong ranking costs 100,000.']},
+  {'type_ar': 'اختيار من قائمة', 'type_en': 'Select from list', 'marks': 5,
+   'q_ar': 'اختر القرار الصحيح للطلب الخاص مع التعليل.',
+   'q_en': 'Select the correct decision on the special order, with the reason.',
+   'a_ar': ['القرار: الرفض.',
+            'السبب: الطاقة مستغلة بالكامل، وكل وحدة من الطلب تستهلك ساعتين تُسحبان من إنتاج A الذي يعطي مساهمة ٢٠ للوحدة.',
+            'الطلب يعطي مساهمة ٣٨ − ٣٠ = ٨ للوحدة، أي خسارة مساهمة ١٢ لكل وحدة مُزاحة.',
+            'لو وُجدت طاقة فائضة حقيقية لكان القبول سليمًا لأن ٣٨ أعلى من ٣٠، وهذا هو الفرق بين النظر إلى التكلفة المتغيرة وحدها والنظر إلى تكلفة الفرصة.'],
+   'a_en': ['Decision: reject.',
+            'Reason: capacity is fully used, and each order unit uses two hours taken from A production that contributes 20 per unit.',
+            'The order contributes 38 − 30 = 8 per unit, so it loses 12 of contribution on every displaced unit.',
+            'With genuinely idle capacity acceptance would be right because 38 exceeds 30, which is the difference between looking at variable cost alone and recognising the opportunity cost.']},
+  {'type_ar': 'حساب', 'type_en': 'Calculation', 'marks': 6,
+   'q_ar': 'احسب الأثر الصافي لقبول الطلب على الربح، وبيّن الأثر لو كان السعر ٥٢.',
+   'q_en': 'Compute the net effect of accepting the order on profit, and the effect if the price were 52.',
+   'a_ar': ['بسعر ٣٨: ٢٬٠٠٠ × (٨ − ٢٠) = ٢٤٬٠٠٠−، فالرفض هو القرار السليم.',
+            'بسعر ٥٢: المساهمة للوحدة ٢٢، والأثر ٢٬٠٠٠ × (٢٢ − ٢٠) = ٤٬٠٠٠+، فيصبح القبول مجديًا.',
+            'نقطة التعادل السعرية للطلب = ٣٠ + ٢٠ = ٥٠، أي أن أي سعر أعلى من ٥٠ يضيف قيمة.',
+            'القاعدة: يُقبل الطلب إذا تجاوزت مساهمته مساهمة الإنتاج المُزاح.'],
+   'a_en': ['At 38: 2,000 × (8 − 20) = −24,000, so rejection is correct.',
+            'At 52: unit contribution 22, so the effect is 2,000 × (22 − 20) = +4,000 and acceptance pays.',
+            'The break-even order price is 30 + 20 = 50, so any price above 50 adds value.',
+            'The rule: accept if the order contribution exceeds the contribution of the production it displaces.']},
+  {'type_ar': 'سحب وإفلات', 'type_en': 'Drag and drop', 'marks': 6,
+   'q_ar': 'صنّف البنود إلى «ذات صلة» و«غير ذات صلة» بقرار الطلب الخاص: التكلفة المتغيرة ٣٠ للوحدة، سعر الطلب ٣٨، التكاليف الثابتة الموزعة على أساس ساعات الآلة، مساهمة إنتاج A المُزاح.',
+   'q_en': 'Classify as relevant or irrelevant to the special order decision: the 30 unit variable cost, the 38 order price, the fixed costs allocated on machine hours, the displaced A contribution.',
+   'a_ar': ['ذات صلة: التكلفة المتغيرة ٣٠، سعر الطلب ٣٨، ومساهمة A المُزاح (تكلفة فرصة ٢٠ للوحدة).',
+            'غير ذات صلة: التكاليف الثابتة الموزعة، لأنها لا تتغير بقبول الطلب أو رفضه.',
+            'النتيجة أن أساس التوزيع (ساعات الآلة) لا يجعل التكلفة الموزعة ذات صلة، وأن ظهور A خاسرة بعد التوزيع لا يعني أن إنتاجه خطأ.'],
+   'a_en': ['Relevant: the 30 variable cost, the 38 order price and the displaced A contribution of 20 per unit.',
+            'Irrelevant: the allocated fixed costs, because they do not change with acceptance or rejection.',
+            'The allocation basis does not make the allocated cost relevant, and A looking loss-making after allocation does not mean producing it is wrong.']},
+ ],
+},
 ]
 
 CBQ['exam2'] = [
@@ -300,6 +376,82 @@ CBQ['exam2'] = [
             'لا يخفضها: منح العملاء ٩٠ يومًا، لأنه يطيل مدة التحصيل ويزيد الاحتياج للتمويل.'],
    'a_en': ['Reducing: shorter customer terms, lower inventory, longer supplier terms provided no discount larger than the financing cost is lost.',
             'Not reducing: granting customers 90 days, which lengthens collection and raises the financing need.']},
+ ],
+},
+{
+ 'title_ar': 'المجموعة ٣: شركة أفق — المتوسط المرجح وصافي القيمة الحالية',
+ 'title_en': 'Set 3: Ufuq — WACC and net present value',
+ 'case_ar': ('شركة أفق تدرس شراء معدات بـ٢٬٠٠٠٬٠٠٠ عمرها ٤ سنوات بلا قيمة إنقاذ، تُستهلك بالقسط الثابت. '
+   'تتوقع الشركة إيرادًا إضافيًا ١٬٦٠٠٬٠٠٠ سنويًا وتكاليف تشغيل نقدية إضافية ٩٠٠٬٠٠٠. '
+   'تحتاج المشروع رأس مال عامل ٢٠٠٬٠٠٠ يُجمَّد في البداية ويُسترد بالكامل في نهاية السنة الرابعة. '
+   'هيكل رأس المال المستهدف ٥٠٪ دين و٥٠٪ حقوق ملكية. تكلفة الدين قبل الضريبة ٨٪ ومعدل الضريبة ٢٥٪، وتكلفة حقوق الملكية ١٤٪. '
+   'معامل القسط لأربع سنوات بمعدل الخصم المناسب ٣٫١٧٠، ومعامل الخصم للسنة الرابعة ٠٫٦٨٣. '
+   'أنفقت الشركة ١٥٠٬٠٠٠ على دراسة جدوى قبل سنة، وتُحمَّل على المشروع حصة إدارية ٨٠٬٠٠٠ لن تتغير بقرار التنفيذ. '
+   'المدير المالي يطلب حساب المتوسط المرجح لتكلفة رأس المال من المكونات، والتدفق النقدي التشغيلي بعد الضريبة، وصافي القيمة الحالية، والتوصية النهائية مع توضيح البنود التي تدخل والبنود التي تُستبعد.'),
+ 'case_en': ('Ufuq is considering equipment costing 2,000,000 with a four-year life and no salvage value, depreciated straight line. '
+   'The company expects additional revenue of 1,600,000 a year and additional cash operating costs of 900,000. '
+   'The project needs working capital of 200,000 tied up at the start and fully recovered at the end of year four. '
+   'The target capital structure is 50% debt and 50% equity. The pre-tax cost of debt is 8% and the tax rate 25%, and the cost of equity is 14%. '
+   'The four-year annuity factor at the appropriate discount rate is 3.170 and the year-four discount factor is 0.683. '
+   'The company spent 150,000 on a feasibility study a year ago, and a head office charge of 80,000 is allocated to the project and will not change with the decision. '
+   'The finance director asks for the weighted average cost of capital from its components, the after-tax operating cash flow, the net present value, and a final recommendation identifying which items are included and which are excluded.'),
+ 'marks': 30,
+ 'questions': [
+  {'type_ar': 'حساب', 'type_en': 'Calculation', 'marks': 7,
+   'q_ar': 'احسب المتوسط المرجح لتكلفة رأس المال من مكوناته.',
+   'q_en': 'Compute the weighted average cost of capital from its components.',
+   'a_ar': ['تكلفة الدين بعد الضريبة = ٨٪ × (١ − ٠٫٢٥) = ٦٪.',
+            'الوزن: دين ٥٠٪ وحقوق ٥٠٪.',
+            'المتوسط = ٠٫٥ × ٦٪ + ٠٫٥ × ١٤٪ = ٣٪ + ٧٪ = ١٠٪.',
+            'هذا هو معدل الخصم المستخدم لأن مخاطرة المشروع مماثلة لمخاطرة الشركة الحالية.'],
+   'a_en': ['After-tax cost of debt = 8% × (1 − 0.25) = 6%.',
+            'Weights: 50% debt and 50% equity.',
+            'WACC = 0.5 × 6% + 0.5 × 14% = 3% + 7% = 10%.',
+            'This is the discount rate used because project risk matches the current risk of the company.']},
+  {'type_ar': 'حساب', 'type_en': 'Calculation', 'marks': 6,
+   'q_ar': 'احسب التدفق النقدي التشغيلي السنوي بعد الضريبة.',
+   'q_en': 'Compute the annual after-tax operating cash flow.',
+   'a_ar': ['الاستهلاك السنوي = ٢٬٠٠٠٬٠٠٠ ÷ ٤ = ٥٠٠٬٠٠٠.',
+            'الربح قبل الضريبة = ١٬٦٠٠٬٠٠٠ − ٩٠٠٬٠٠٠ − ٥٠٠٬٠٠٠ = ٢٠٠٬٠٠٠.',
+            'الضريبة = ٥٠٬٠٠٠، وصافي الربح ١٥٠٬٠٠٠.',
+            'التدفق = ١٥٠٬٠٠٠ + ٥٠٠٬٠٠٠ = ٦٥٠٬٠٠٠ سنويًا، ويمكن حسابه مباشرة (٧٠٠٬٠٠٠ − ٥٠٠٬٠٠٠) × ٠٫٧٥ + ٥٠٠٬٠٠٠.'],
+   'a_en': ['Annual depreciation = 2,000,000 ÷ 4 = 500,000.',
+            'Pre-tax profit = 1,600,000 − 900,000 − 500,000 = 200,000.',
+            'Tax = 50,000 and net profit 150,000.',
+            'Cash flow = 150,000 + 500,000 = 650,000 a year, or directly (700,000 − 500,000) × 0.75 + 500,000.']},
+  {'type_ar': 'ملء فراغ', 'type_en': 'Fill in the blank', 'marks': 6,
+   'q_ar': 'احسب صافي القيمة الحالية باستخدام معامل القسط ٣٫١٧٠ ومعامل خصم السنة الرابعة ٠٫٦٨٣، ثم اذكر مؤشر الربحية.',
+   'q_en': 'Compute the NPV using the annuity factor 3.170 and the year-four discount factor 0.683, then state the profitability index.',
+   'a_ar': ['القيمة الحالية للتدفق التشغيلي = ٦٥٠٬٠٠٠ × ٣٫١٧٠ = ٢٬٠٦٠٬٥٠٠.',
+            'القيمة الحالية لاسترداد رأس المال العامل = ٢٠٠٬٠٠٠ × ٠٫٦٨٣ = ١٣٦٬٦٠٠.',
+            'إجمالي القيمة الحالية ٢٬١٩٧٬١٠٠، والتكلفة الأولية ٢٬٠٠٠٬٠٠٠ + ٢٠٠٬٠٠٠ = ٢٬٢٠٠٬٠٠٠.',
+            'صافي القيمة الحالية ٢٬١٩٧٬١٠٠ − ٢٬٢٠٠٬٠٠٠ = ٢٬٩٠٠−، ومؤشر الربحية ٢٬١٩٧٬١٠٠ ÷ ٢٬٢٠٠٬٠٠٠ = ٠٫٩٩٩.'],
+   'a_en': ['Present value of the operating flow = 650,000 × 3.170 = 2,060,500.',
+            'Present value of working capital recovery = 200,000 × 0.683 = 136,600.',
+            'Total present value 2,197,100 against an initial cost of 2,000,000 + 200,000 = 2,200,000.',
+            'NPV = 2,197,100 − 2,200,000 = −2,900, and the profitability index is 2,197,100 ÷ 2,200,000 = 0.999.']},
+  {'type_ar': 'اختيار من قائمة', 'type_en': 'Select from list', 'marks': 5,
+   'q_ar': 'اختر التوصية الصحيحة مع التعليل.',
+   'q_en': 'Select the correct recommendation with the reason.',
+   'a_ar': ['التوصية: الرفض لأن صافي القيمة الحالية سالب، ولو كان الفرق ضئيلًا فإنه لا يضيف قيمة.',
+            'السبب: المشروع يعيد أقل من تكلفة رأس المال بقليل، فأي ارتفاع طفيف في المعدل أو انخفاض في التدفق يجعله خاسرًا.',
+            'الأفضل إعادة النظر في الافتراضات: هل يمكن خفض التكلفة أو تحسين السعر أو تمديد العمر؟ لأن المشروع على حد التعادل تقريبًا.',
+            'الاستهلاك ليس تدفقًا لكنه يخفض الضريبة، وقد أُخذ في الحساب عبر الدرع الضريبي.'],
+   'a_en': ['Recommendation: reject, because NPV is negative and a marginal shortfall adds no value.',
+            'Reason: the project returns slightly less than the cost of capital, so a small rise in the rate or fall in the flow makes it loss-making.',
+            'Better to revisit the assumptions on cost, price or life, since the project sits almost exactly at break-even.',
+            'Depreciation is not a cash flow but it reduces tax, and it has been captured through the tax shield.']},
+  {'type_ar': 'سحب وإفلات', 'type_en': 'Drag and drop', 'marks': 6,
+   'q_ar': 'صنّف البنود إلى «تدخل في التقييم» و«تُستبعد»: ثمن المعدات ٢٬٠٠٠٬٠٠٠، رأس المال العامل ٢٠٠٬٠٠٠، دراسة الجدوى ١٥٠٬٠٠٠، التوزيع الإداري ٨٠٬٠٠٠، الفوائد على القرض.',
+   'q_en': 'Classify as included or excluded from the appraisal: the 2,000,000 equipment cost, the 200,000 working capital, the 150,000 feasibility study, the 80,000 head office charge, the loan interest.',
+   'a_ar': ['تدخل: ثمن المعدات، ورأس المال العامل (تجديد واسترداد).',
+            'تُستبعد: دراسة الجدوى لأنها تكلفة غارقة، والتوزيع الإداري لأنه لا يتغير بالقرار.',
+            'تُستبعد أيضًا: الفوائد على القرض، لأن أثر التمويل مدمج في معدل الخصم واحتسابها يضاعف التكلفة.',
+            'القاعدة: التدفق ذو الصلة مستقبلي ومختلف بين البدائل وقابل للتجنب.'],
+   'a_en': ['Included: the equipment cost and working capital (tied up and recovered).',
+            'Excluded: the feasibility study as a sunk cost, and the head office charge because it does not change with the decision.',
+            'Also excluded: loan interest, because the financing effect is in the discount rate and counting it double-charges the cost.',
+            'The rule: a relevant flow is future, differs between alternatives and is avoidable.']},
  ],
 },
 ]
