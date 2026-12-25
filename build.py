@@ -88,6 +88,23 @@ def block(b, lang):
         return '<ul class="tree">%s</ul>' % ''.join(node(n) for n in b['items'])
     return ''
 
+
+def _mcq_opts(opts, ans):
+    rows = []
+    for k, o in enumerate(opts):
+        ok = (k == ans)
+        style = 'margin:4px 0;' + ('color:#0b6b4f;font-weight:700' if ok else '')
+        rows.append('<div style="%s">%s) %s%s</div>' % (style, 'ABCD'[k], esc(o), '  ✓' if ok else ''))
+    return ''.join(rows)
+
+def _whyopt(q, ar=True):
+    wo = q.get('whyopt')
+    if not wo:
+        return ''
+    head = 'لماذا كل اختيار:' if ar else 'Why each option:'
+    items = ''.join('<li><b>%s)</b> %s</li>' % ('ABCD'[k], esc(x)) for k, x in enumerate(wo))
+    return '<div style="margin-top:8px"><b>%s</b><ul style="margin:6px 0 0;padding-inline-start:22px">%s</ul></div>' % (head, items)
+
 def render_topic(d):
     out = []
     slug = d['slug']
@@ -113,22 +130,22 @@ def render_topic(d):
     # questions
     q_ar = []
     for j, q in enumerate(ar['mcq'], 1):
-        opts = ''.join('<div style="margin:4px 0">%s) %s</div>' % ('ABCD'[k], esc(o)) for k, o in enumerate(q['opts']))
+        opts = _mcq_opts(q['opts'], q['a'])
         q_ar.append('<details style="margin:0 0 8px;background:rgba(0,0,0,.03);border-radius:10px;padding:10px 12px">'
                     '<summary style="cursor:pointer;font-weight:700">س%d: %s</summary><div style="margin-top:8px;line-height:1.85">%s'
-                    '<div style="margin-top:8px;color:#0b6b4f;font-weight:800">الإجابة: %s</div><div>%s</div></div></details>'
-                    % (j, esc(q['q']), opts, 'ABCD'[q['a']], esc(q['why'])))
+                    '<div style="margin-top:8px;color:#0b6b4f;font-weight:800">الإجابة: %s</div><div>%s</div>%s</div></details>'
+                    % (j, esc(q['q']), opts, 'ABCD'[q['a']], esc(q['why']), _whyopt(q, True)))
     for j, q in enumerate(ar['essay'], 1):
         q_ar.append('<details style="margin:0 0 8px;background:rgba(0,0,0,.03);border-radius:10px;padding:10px 12px">'
                     '<summary style="cursor:pointer;font-weight:700">سؤال مقالي %d: %s</summary><div style="margin-top:8px;line-height:1.85">%s</div></details>'
                     % (j, esc(q['q']), ''.join('<p>%s</p>' % esc(p) for p in q['a'])))
     q_en = []
     for j, q in enumerate(en['mcq'], 1):
-        opts = ''.join('<div style="margin:4px 0">%s) %s</div>' % ('ABCD'[k], esc(o)) for k, o in enumerate(q['opts']))
+        opts = _mcq_opts(q['opts'], q['a'])
         q_en.append('<details style="margin:0 0 8px;background:rgba(0,0,0,.03);border-radius:10px;padding:10px 12px">'
                     '<summary style="cursor:pointer;font-weight:700">Q%d: %s</summary><div style="margin-top:8px;line-height:1.85">%s'
-                    '<div style="margin-top:8px;color:#0b6b4f;font-weight:800">Answer: %s</div><div>%s</div></div></details>'
-                    % (j, esc(q['q']), opts, 'ABCD'[q['a']], esc(q['why'])))
+                    '<div style="margin-top:8px;color:#0b6b4f;font-weight:800">Answer: %s</div><div>%s</div>%s</div></details>'
+                    % (j, esc(q['q']), opts, 'ABCD'[q['a']], esc(q['why']), _whyopt(q, False)))
     for j, q in enumerate(en['essay'], 1):
         q_en.append('<details style="margin:0 0 8px;background:rgba(0,0,0,.03);border-radius:10px;padding:10px 12px">'
                     '<summary style="cursor:pointer;font-weight:700">Essay %d: %s</summary><div style="margin-top:8px;line-height:1.85">%s</div></details>'

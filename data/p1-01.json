@@ -1083,92 +1083,344 @@
   ],
   "mcq": [
    {
-    "q": "شركة مبيعاتها ١,٢٠٠,٠٠٠ وتكلفة مبيعاتها ٧٢٠,٠٠٠ ومصاريفها التشغيلية ١٨٠,٠٠٠. ما هامش الربح الإجمالي؟",
+    "q": "شركة مبيعاتها ١٬٢٠٠٬٠٠٠ وتكلفة مبيعاتها ٧٢٠٬٠٠٠ ومصاريفها التشغيلية ١٨٠٬٠٠٠. ما هامش الربح الإجمالي؟",
     "opts": [
-     "٦٠٪",
+     "٣٠٪",
      "٤٠٪",
-     "١٨٪",
-     "٢٥٪"
+     "٦٠٪",
+     "١٥٪"
     ],
     "a": 1,
-    "why": "الربح الإجمالي = ١,٢٠٠,٠٠٠ − ٧٢٠,٠٠٠ = ٤٨٠,٠٠٠، والهامش = ٤٨٠,٠٠٠ ÷ ١,٢٠٠,٠٠٠ = ٤٠٪. المصاريف التشغيلية لا تدخل في هذا الهامش، وإدخالها يعطي ٢٥٪ وهو هامش الربح التشغيلي."
+    "why": "الربح الإجمالي = ١٬٢٠٠٬٠٠٠ − ٧٢٠٬٠٠٠ = ٤٨٠٬٠٠٠، والهامش = ٤٨٠٬٠٠٠ ÷ ١٬٢٠٠٬٠٠٠ = ٤٠٪.",
+    "whyopt": [
+     "خطأ: ٣٠٪ هو هامش الربح التشغيلي (٤٨٠٬٠٠٠ − ١٨٠٬٠٠٠) ÷ ١٬٢٠٠٬٠٠٠، وفيه خصم المصاريف التشغيلية.",
+     "صحيح: ٤٨٠٬٠٠٠ ÷ ١٬٢٠٠٬٠٠٠ = ٤٠٪.",
+     "خطأ: ٦٠٪ هي نسبة تكلفة المبيعات إلى المبيعات لا هامش الربح.",
+     "خطأ: ١٥٪ ناتجة عن قسمة الربح التشغيلي على رقم خاطئ، وليست هامشًا إجماليًا."
+    ]
    },
    {
-    "q": "صافي الربح ٢١٦,٠٠٠، إهلاك ٤٠,٠٠٠، ربح بيع أصل ١٥,٠٠٠، زيادة المدينين ٦٠,٠٠٠، نقص المخزون ٢٥,٠٠٠، زيادة الدائنين ٣٠,٠٠٠، زيادة المصاريف المستحقة ١٠,٠٠٠. ما التدفق النقدي من التشغيل؟",
+    "q": "صافي الربح ٢١٦٬٠٠٠، الإهلاك ٤٠٬٠٠٠، ربح بيع أصل ١٥٬٠٠٠، زيادة المدينين ٦٠٬٠٠٠، نقص المخزون ٢٥٬٠٠٠، زيادة الدائنين ٣٠٬٠٠٠. ما التدفق النقدي التشغيلي بالطريقة غير المباشرة؟",
     "opts": [
-     "١٩١,٠٠٠",
-     "٢٢١,٠٠٠",
-     "٢٤٦,٠٠٠",
-     "١٥٦,٠٠٠"
+     "٢٣٦٬٠٠٠",
+     "٢٤٦٬٠٠٠",
+     "٢٠٦٬٠٠٠",
+     "٢٦٦٬٠٠٠"
     ],
-    "a": 2,
-    "why": "٢١٦,٠٠٠ + ٤٠,٠٠٠ − ١٥,٠٠٠ − ٦٠,٠٠٠ + ٢٥,٠٠٠ + ٣٠,٠٠٠ + ١٠,٠٠٠ = ٢٤٦,٠٠٠. الخطأ الشائع إضافة ربح البيع بدل خصمه فيعطي ٢٧٦,٠٠٠، أو نسيان الإهلاك."
+    "a": 0,
+    "why": "٢١٦٬٠٠٠ + ٤٠٬٠٠٠ − ١٥٬٠٠٠ − ٦٠٬٠٠٠ + ٢٥٬٠٠٠ + ٣٠٬٠٠٠ = ٢٣٦٬٠٠٠.",
+    "whyopt": [
+     "صحيح: تُضاف البنود غير النقدية وتُخصم الزيادة في الأصل المتداول وتُضاف الزيادة في الالتزام.",
+     "خطأ: ٢٤٦٬٠٠٠ ينتج عن إضافة ربح بيع الأصل بدل خصمه، وهو خطأ شائع.",
+     "خطأ: ٢٠٦٬٠٠٠ ينتج عن خصم زيادة الدائنين بدل إضافتها.",
+     "خطأ: ٢٦٦٬٠٠٠ ينتج عن تجاهل زيادة المدينين بالكامل."
+    ]
    },
    {
-    "q": "أي بند يُضاف إلى صافي الربح عند إعداد التدفق التشغيلي بالطريقة غير المباشرة؟",
+    "q": "أي بند يُعرض في قائمة الدخل الشامل الآخر ولا يمر بقائمة الدخل؟",
     "opts": [
      "مصروف الإهلاك",
-     "زيادة المدينين",
-     "سداد قرض طويل الأجل",
-     "ربح بيع أصل ثابت"
+     "خسارة بيع أصل ثابت",
+     "مصروف الضريبة",
+     "فروق ترجمة العملات الأجنبية"
     ],
-    "a": 0,
-    "why": "الإهلاك مصروف غير نقدي خُصم من الربح ولم يخرج نقدًا، فيُعاد إضافته. ربح بيع الأصل يُخصم، وزيادة المدينين تُخصم، وسداد القرض بند تمويلي لا يدخل التشغيل."
+    "a": 3,
+    "why": "الدخل الشامل الآخر يشمل بنودًا لم تتحقق بعد، وأبرزها فروق ترجمة العملات وإعادة قياس خطط المعاشات.",
+    "whyopt": [
+     "خطأ: الإهلاك مصروف تشغيلي يمر بقائمة الدخل.",
+     "خطأ: خسارة بيع الأصل تظهر في الأرباح والخسائر.",
+     "خطأ: الضريبة مصروف في قائمة الدخل.",
+     "صحيح: فروق الترجمة تُعرض في الدخل الشامل الآخر ولا تمر بالأرباح والخسائر."
+    ]
    },
    {
-    "q": "أرباح محتجزة أول المدة ٤٠٠,٠٠٠، صافي الربح ٢١٦,٠٠٠، توزيعات معلنة ٦٠,٠٠٠ منها ٤٥,٠٠٠ مدفوعة. ما رصيد الأرباح المحتجزة آخر المدة؟",
+    "q": "أرباح محتجزة أول المدة ٤٠٠٬٠٠٠، صافي الربح ٢١٦٬٠٠٠، توزيعات معلنة ٦٠٬٠٠٠ منها ٤٥٬٠٠٠ مدفوعة. ما رصيد الأرباح المحتجزة آخر المدة؟",
     "opts": [
-     "٥٥٦,٠٠٠",
-     "٥٤١,٠٠٠",
-     "٦١٦,٠٠٠",
-     "٥٧١,٠٠٠"
-    ],
-    "a": 0,
-    "why": "التوزيعات المعلنة تُخصم بالكامل من الأرباح المحتجزة عند الإعلان (تصبح التزامًا)، فيكون الرصيد ٤٠٠,٠٠٠ + ٢١٦,٠٠٠ − ٦٠,٠٠٠ = ٥٥٦,٠٠٠. المدفوع ٤٥,٠٠٠ يظهر في التمويل، والباقي ١٥,٠٠٠ يبقى ضمن توزيعات مستحقة."
-   },
-   {
-    "q": "أي مما يلي صحيح بشأن طريقة تكلفة المخزون؟",
-    "opts": [
-     "الطريقتان تمنعان LIFO",
-     "الطريقتان تسمحان LIFO",
-     "LIFO ممنوع في IFRS ومسموح في U.S. GAAP",
-     "LIFO مسموح في IFRS وممنوع في U.S. GAAP"
+     "٥٧١٬٠٠٠",
+     "٦١٦٬٠٠٠",
+     "٥٥٦٬٠٠٠",
+     "٥٤١٬٠٠٠"
     ],
     "a": 2,
-    "why": "IFRS (IAS 2) يمنع LIFO، بينما U.S. GAAP يسمح به. لذلك عند مقارنة شركتين تتبعان معيارين مختلفين يجب تعديل التكلفة والربح قبل المقارنة."
+    "why": "٤٠٠٬٠٠٠ + ٢١٦٬٠٠٠ − ٦٠٬٠٠٠ = ٥٥٦٬٠٠٠، والتوزيعات تُخصم بقيمتها المعلنة لا المدفوعة.",
+    "whyopt": [
+     "خطأ: ٥٧١٬٠٠٠ ينتج عن خصم المدفوع فقط (٤٥٬٠٠٠) وإهمال المعلن غير المدفوع.",
+     "خطأ: ٦١٦٬٠٠٠ ينتج عن إضافة التوزيعات بدل خصمها.",
+     "صحيح: تُخصم التوزيعات المعلنة كاملة بغض النظر عن الدفع.",
+     "خطأ: ٥٤١٬٠٠٠ لا ينتج عن أي معالجة صحيحة للبنود."
+    ]
    },
    {
-    "q": "أي بند يُعرض في الدخل الشامل الآخر لا في قائمة الدخل؟",
+    "q": "أي مما يلي صحيح بشأن طريقة تكلفة المخزون في المعايير الدولية والأمريكية؟",
     "opts": [
-     "مصروف الفائدة",
-     "ربح بيع آلة",
-     "فروق ترجمة العملات الأجنبية",
-     "خسارة انخفاض قيمة المخزون"
+     "LIFO مسموح في الاثنين",
+     "LIFO ممنوع في IFRS ومسموح في US GAAP",
+     "FIFO ممنوع في US GAAP",
+     "المتوسط المرجح ممنوع في IFRS"
+    ],
+    "a": 1,
+    "why": "IFRS تمنع LIFO، وUS GAAP تسمح بها، وهذا فرق جوهري يؤثر في المقارنة بين الشركات.",
+    "whyopt": [
+     "خطأ: IFRS تمنع LIFO صراحة.",
+     "صحيح: المنع في IFRS والسماح في US GAAP هو الفرق المعروف.",
+     "خطأ: FIFO مسموح في US GAAP.",
+     "خطأ: المتوسط المرجح مسموح في IFRS."
+    ]
+   },
+   {
+    "q": "عدد الأسهم العادية ١٠٠٬٠٠٠ في أول يناير، وأُصدر ٢٤٬٠٠٠ سهم في أول يوليو. ما المتوسط المرجح للأسهم؟",
+    "opts": [
+     "١٢٤٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "١١٢٬٠٠٠",
+     "١٠٦٬٠٠٠"
     ],
     "a": 2,
-    "why": "فروق ترجمة العملات الأجنبية وإعادة قياس خطط المنافع المحددة وإعادة تقييم الأصول تُعرض في الدخل الشامل الآخر. أما انخفاض قيمة المخزون والفائدة وربح بيع الأصل فتمر بقائمة الدخل."
+    "why": "١٠٠٬٠٠٠ + (٢٤٬٠٠٠ × ٦ ÷ ١٢) = ١١٢٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٢٤٬٠٠٠ يعامل الإصدار كأنه من أول السنة.",
+     "خطأ: ١٠٠٬٠٠٠ يتجاهل الإصدار تمامًا.",
+     "صحيح: الأسهم المصدرة وسط السنة تُوزن بجزء السنة المتبقي.",
+     "خطأ: ١٠٦٬٠٠٠ يستخدم ربع سنة بدل نصفها."
+    ]
    },
    {
-    "q": "عدد الأسهم العادية ١٠٠,٠٠٠ سهم في أول يناير، وأُصدر ٢٤,٠٠٠ سهم في أول يوليو. صافي الربح ٢١٦,٠٠٠ ولا توجد أسهم ممتازة. ما ربحية السهم؟",
+    "q": "في قائمة التدفقات النقدية وفق IFRS، أين يمكن عرض الفوائد المدفوعة؟",
     "opts": [
-     "١٫٩٣",
-     "١٫٦٢",
-     "١٫٧٧",
-     "٢٫١٦"
+     "في الأنشطة الاستثمارية فقط",
+     "في الأنشطة التشغيلية أو التمويلية بحسب السياسة المعلنة",
+     "لا تُعرض إطلاقًا",
+     "في الدخل الشامل الآخر"
+    ],
+    "a": 1,
+    "why": "IFRS تسمح بعرض الفوائد المدفوعة تشغيليًا أو تمويليًا بشرط الثبات والإفصاح، وUS GAAP تعرضها تشغيليًا.",
+    "whyopt": [
+     "خطأ: الاستثمارية مخصصة للفوائد المقبوضة في بعض السياسات لا المدفوعة.",
+     "صحيح: الاختيار مسموح مع الثبات والإفصاح.",
+     "خطأ: الفوائد المدفوعة نقد حقيقي يجب عرضه.",
+     "خطأ: الدخل الشامل الآخر لا يعرض تدفقات نقدية."
+    ]
+   },
+   {
+    "q": "زيادة المدينين خلال السنة بمقدار ٥٠٬٠٠٠ مع بقاء المبيعات ثابتة تعني في التدفق التشغيلي:",
+    "opts": [
+     "إضافة ٥٠٬٠٠٠ إلى صافي الربح",
+     "خصم ٥٠٬٠٠٠ من صافي الربح",
+     "لا أثر لأنها بند ميزانية",
+     "إضافة ٢٥٬٠٠٠ فقط"
+    ],
+    "a": 1,
+    "why": "زيادة الأصل المتداول تعني نقدًا محتجزًا لدى العملاء فيُخصم من الربح للوصول للتدفق.",
+    "whyopt": [
+     "خطأ: الإضافة تكون للالتزام المتداول لا للأصل.",
+     "صحيح: الزيادة في الأصل المتداول تُخصم.",
+     "خطأ: كل تغير في رأس المال العامل يؤثر في التدفق التشغيلي.",
+     "خطأ: لا يوجد تنصيف في التغير."
+    ]
+   },
+   {
+    "q": "الدخل الشامل الإجمالي يساوي:",
+    "opts": [
+     "صافي الربح + الدخل الشامل الآخر",
+     "صافي الربح − التوزيعات",
+     "الربح التشغيلي + الفائدة",
+     "الإيراد − المصروفات النقدية"
     ],
     "a": 0,
-    "why": "المتوسط المرجح = ١٠٠,٠٠٠ + (٢٤,٠٠٠ × ٦÷١٢) = ١١٢,٠٠٠. ربحية السهم = ٢١٦,٠٠٠ ÷ ١١٢,٠٠٠ = ١٫٩٣. استخدام عدد آخر السنة (١٢٤,٠٠٠) يعطي ١٫٧٤ وهو خطأ."
+    "why": "الدخل الشامل = صافي الربح + بنود الدخل الشامل الآخر، وهو ما ينتقل إلى حقوق الملكية.",
+    "whyopt": [
+     "صحيح: التعريف يشمل OCI.",
+     "خطأ: خصم التوزيعات يخص الأرباح المحتجزة لا الدخل الشامل.",
+     "خطأ: الربح التشغيلي لا يشمل البنود الأخرى.",
+     "خطأ: الإيراد ناقص المصروفات النقدية ليس مقياسًا محاسبيًا."
+    ]
    },
    {
-    "q": "شركة باعت آلة بتكلفة ٩٠,٠٠٠ ومجمع إهلاك ٥٥,٠٠٠ مقابل ٥٠,٠٠٠ نقدًا، واشترت أصولًا بـ٣٠٠,٠٠٠. ما صافي التدفق من أنشطة الاستثمار؟",
+    "q": "التدفق النقدي الحر يُحسب عادة بأن:",
     "opts": [
-     "(٢٦٥,٠٠٠)",
-     "(٢٣٥,٠٠٠)",
-     "(٢٥٠,٠٠٠)",
-     "(٣٠٠,٠٠٠)"
+     "صافي الربح + الإهلاك",
+     "التدفق التشغيلي + التوزيعات",
+     "المبيعات − المصروفات",
+     "التدفق التشغيلي − الإنفاق الرأسمالي"
+    ],
+    "a": 3,
+    "why": "التدفق الحر = التدفق التشغيلي ناقص الإنفاق الرأسمالي، وبعض التعريفات تخصم أيضًا التغير في رأس المال العامل.",
+    "whyopt": [
+     "خطأ: صافي الربح + الإهلاك هو تدفق تشغيلي مبسط قبل الاستثمار.",
+     "خطأ: التوزيعات تدفق تمويلي لا يُضاف.",
+     "خطأ: المبيعات ناقص المصروفات مقياس استحقاقي.",
+     "صحيح: الصيغة الأساسية تخصم الإنفاق الرأسمالي."
+    ]
+   },
+   {
+    "q": "أصول متداولة ٤٢٠٬٠٠٠ والتزامات متداولة ٢٨٠٬٠٠٠. ما نسبة التداول؟",
+    "opts": [
+     "١٫٥",
+     "٠٫٦٧",
+     "١٫٤",
+     "٢٫١"
+    ],
+    "a": 0,
+    "why": "٤٢٠٬٠٠٠ ÷ ٢٨٠٬٠٠٠ = ١٫٥.",
+    "whyopt": [
+     "صحيح: قسمة الأصول على الالتزامات المتداولة.",
+     "خطأ: ٠٫٦٧ هي المقلوب (الالتزامات ÷ الأصول).",
+     "خطأ: ١٫٤ ناتجة عن خطأ حسابي.",
+     "خطأ: ٢٫١ لا تنتج عن الأرقام المعطاة."
+    ]
+   },
+   {
+    "q": "قرض بنكي يُسدَّد بعد ١٨ شهرًا يُصنَّف في الميزانية:",
+    "opts": [
+     "التزام غير متداول",
+     "حقوق ملكية",
+     "أصل متداول",
+     "التزام متداول"
+    ],
+    "a": 3,
+    "why": "المعيار هو سنة واحدة من تاريخ الميزانية، و١٨ شهرًا تعني متداولًا لأنها مستحقة خلال دورة التشغيل/السنة.",
+    "whyopt": [
+     "خطأ: غير المتداول يتجاوز ١٢ شهرًا.",
+     "خطأ: القرض التزام لا حقوق ملكية.",
+     "خطأ: القرض مصدر تمويل لا أصل.",
+     "صحيح: ١٨ شهرًا تقع خلال سنة من تاريخ القوائم فتكون متداولة."
+    ]
+   },
+   {
+    "q": "استلمت الشركة ١٢٠٬٠٠٠ مقدمًا مقابل خدمة تُقدَّم في السنة القادمة. كيف تُعرض؟",
+    "opts": [
+     "إيراد فوري",
+     "أصل غير متداول",
+     "التزام تعاقدي مؤجل لا إيراد",
+     "خصم من حقوق الملكية"
     ],
     "a": 2,
-    "why": "المتحصلات ٥٠,٠٠٠ ناقص المدفوعات ٣٠٠,٠٠٠ = (٢٥٠,٠٠٠). ربح البيع ١٥,٠٠٠ لا يدخل الاستثمار؛ هو مجرد فرق بين الثمن والقيمة الدفترية ويُستبعد من التشغيل."
+    "why": "لم يتحقق التزام الأداء بعد، فيُعرض مبلغًا مؤجلًا ضمن الالتزامات.",
+    "whyopt": [
+     "خطأ: الاعتراف الفوري يخالف مبدأ تحقق الإيراد.",
+     "خطأ: النقد المستلم أصل لكن الالتزام المقابل هو ما يُعرض.",
+     "صحيح: الاعتراف بالإيراد ينتظر تنفيذ الالتزام.",
+     "خطأ: ليس تخفيضًا لحقوق الملكية."
+    ]
+   },
+   {
+    "q": "الضريبة المؤجلة تنشأ أساسًا من:",
+    "opts": [
+     "الفروق بين الإيراد النقدي والمبيعات",
+     "الفروق المؤقتة بين القيمة الدفترية والأساس الضريبي",
+     "مصروف الإهلاك فقط",
+     "توزيعات الأرباح"
+    ],
+    "a": 1,
+    "why": "الفروق المؤقتة تُنتج أصلًا أو التزامًا ضريبيًا مؤجلًا يُعكس في فترات لاحقة.",
+    "whyopt": [
+     "خطأ: فرق التوقيت النقدي وحده لا ينتج ضريبة مؤجلة بلا فرق في الأساس الضريبي.",
+     "صحيح: هذا هو أصل الضريبة المؤجلة.",
+     "خطأ: الإهلاك مثال لا الأصل.",
+     "خطأ: التوزيعات لا تُنتج ضريبة مؤجلة على المنشأة."
+    ]
+   },
+   {
+    "q": "أي العبارات صحيح عن الإهلاك في قائمة التدفقات؟",
+    "opts": [
+     "يُخصم لأنه مصروف",
+     "يُضاف إلى صافي الربح لأنه مصروف غير نقدي",
+     "لا يُذكر لأنه ليس نقدًا ولا يؤثر",
+     "يُضاف إلى التدفق الاستثماري"
+    ],
+    "a": 1,
+    "why": "الإهلاك مصروف غير نقدي، فإضافته تُزيل أثره من صافي الربح للوصول إلى النقد.",
+    "whyopt": [
+     "خطأ: الخصم يضاعف الأثر بدل إزالته.",
+     "صحيح: الإضافة تُلغي أثر المصروف غير النقدي.",
+     "خطأ: يجب ذكره لتفسير الفرق بين الربح والنقد.",
+     "خطأ: التدفق الاستثماري يعرض شراء الأصل نفسه."
+    ]
+   },
+   {
+    "q": "الفرق بين الربح الإجمالي والربح التشغيلي هو:",
+    "opts": [
+     "الفائدة والضريبة",
+     "تكلفة المبيعات",
+     "مصاريف البيع والإدارة",
+     "التوزيعات"
+    ],
+    "a": 2,
+    "why": "الربح التشغيلي = الإجمالي − مصاريف البيع والإدارة، والفائدة والضريبة تأتي بعده.",
+    "whyopt": [
+     "خطأ: الفائدة والضريبة بعد الربح التشغيلي.",
+     "خطأ: تكلفة المبيعات تُخصم قبل الربح الإجمالي.",
+     "صحيح: المصاريف التشغيلية هي الفارق.",
+     "خطأ: التوزيعات ليست مصروفًا."
+    ]
+   },
+   {
+    "q": "اكتشفت الشركة خطأً جوهريًا في قوائم السنة السابقة. المعالجة الصحيحة:",
+    "opts": [
+     "تسجيله في نتائج السنة الحالية فقط",
+     "تصحيح بأثر رجعي بتعديل رصيد أول المدة والمبالغ المقارنة",
+     "تجاهله لأنه جوهري",
+     "خصمه من الإيراد"
+    ],
+    "a": 1,
+    "why": "الأخطاء الجوهرية تُصحح بأثر رجعي حتى تُقارن القوائم بشكل صحيح.",
+    "whyopt": [
+     "خطأ: تحميل السنة الحالية يشوه نتيجتها.",
+     "صحيح: التصحيح الرجعي يعيد الأرقام المقارنة إلى ما كانت عليه.",
+     "خطأ: الجوهرية تفرض التصحيح لا التجاهل.",
+     "خطأ: الخصم من الإيراد ليس معالجة خطأ."
+    ]
+   },
+   {
+    "q": "توزيع أسهم مجانية (Stock split) أثره على ربحية السهم:",
+    "opts": [
+     "تُعدَّل ربحية السهم السابقة بأثر رجعي بمعامل التوزيع",
+     "لا أثر إطلاقًا",
+     "تزيد ربحية السهم الحالية",
+     "تُلغى المقارنة"
+    ],
+    "a": 0,
+    "why": "زيادة عدد الأسهم دون تغيّر الموارد تقتضي تعديل EPS السابقة بمعامل التوزيع للمقارنة.",
+    "whyopt": [
+     "صحيح: التعديل الرجعي يحفظ قابلية المقارنة.",
+     "خطأ: الأثر موجود لأن عدد الأسهم تغيّر.",
+     "خطأ: ربحية السهم تنخفض عادة لا تزيد.",
+     "خطأ: المقارنة ممكنة بعد التعديل."
+    ]
+   },
+   {
+    "q": "شركة باعت أصلًا بقيمته الدفترية. كيف يظهر البيع في التدفقات؟",
+    "opts": [
+     "تدفق داخل تشغيلي",
+     "لا يظهر لأنه بلا ربح",
+     "تدفق داخل تمويلي",
+     "تدفق داخل في الأنشطة الاستثمارية بلا ربح أو خسارة"
+    ],
+    "a": 3,
+    "why": "حصيلة البيع نقد من أنشطة استثمارية، وبما أن السعر يساوي القيمة الدفترية فلا ربح أو خسارة تُعدّل الربح.",
+    "whyopt": [
+     "خطأ: بيع الأصل ليس نشاطًا تشغيليًا.",
+     "خطأ: النقد المتحصل يجب عرضه.",
+     "خطأ: التمويلي يخص رأس المال والقروض.",
+     "صحيح: التصنيف استثماري والفرق صفر."
+    ]
+   },
+   {
+    "q": "نمت مبيعات شركة ٣٠٪ بينما نمت التحصيلات النقدية من العملاء ٥٪ فقط. ما القراءة التحليلية الأقرب؟",
+    "opts": [
+     "نمو صحي لأن المبيعات ارتفعت",
+     "أثر تضخم عام فقط",
+     "احتمال تخفيف سياسة التحصيل أو تضخيم الإيراد، ويجب فحص أعمار المدينين",
+     "خطأ في تصنيف النقد"
+    ],
+    "a": 2,
+    "why": "تباعد نمو الإيراد عن النقد مؤشر على ضعف جودة الإيراد ويستدعي فحص المدينين وسياسة الاعتراف.",
+    "whyopt": [
+     "خطأ: النمو بلا نقد ليس صحيًا بالضرورة.",
+     "خطأ: التضخم يرفع الاثنين معًا عادة.",
+     "صحيح: الفحص يشمل الأعمار وسياسة الاعتراف.",
+     "خطأ: احتمال الخطأ أقل من احتمال ضعف التحصيل."
+    ]
    }
   ],
   "essay": [
@@ -1262,70 +1514,344 @@
   ],
   "mcq": [
    {
-    "q": "Sales are 1,200,000, cost of sales 720,000 and operating expenses 180,000. What is the gross margin?",
+    "q": "Sales are 1,200,000, cost of sales 720,000 and operating expenses 180,000. What is the gross profit margin?",
     "opts": [
-     "25%",
-     "60%",
+     "30%",
      "40%",
-     "18%"
-    ],
-    "a": 2,
-    "why": "Gross profit = 480,000, margin = 480,000 ÷ 1,200,000 = 40%. Including operating expenses gives 25%, which is the operating margin."
-   },
-   {
-    "q": "Net income 216,000; depreciation 40,000; gain on disposal 15,000; receivables up 60,000; inventory down 25,000; payables up 30,000; accruals up 10,000. Operating cash flow is:",
-    "opts": [
-     "221,000",
-     "246,000",
-     "156,000",
-     "191,000"
+     "60%",
+     "15%"
     ],
     "a": 1,
-    "why": "216,000 + 40,000 − 15,000 − 60,000 + 25,000 + 30,000 + 10,000 = 246,000. Adding the gain instead of deducting it gives 276,000, a common error."
+    "why": "Gross profit = 1,200,000 − 720,000 = 480,000, and the margin = 480,000 ÷ 1,200,000 = 40%.",
+    "whyopt": [
+     "Wrong: 30% is the operating margin, (480,000 − 180,000) ÷ 1,200,000.",
+     "Correct: 480,000 ÷ 1,200,000 = 40%.",
+     "Wrong: 60% is cost of sales as a share of sales, not the gross margin.",
+     "Wrong: 15% comes from dividing the wrong figure and is not a gross margin."
+    ]
    },
    {
-    "q": "Which item is added back to net income in the indirect method?",
+    "q": "Net profit 216,000, depreciation 40,000, gain on sale of an asset 15,000, receivables up 60,000, inventory down 25,000, payables up 30,000. What is operating cash flow under the indirect method?",
     "opts": [
-     "Depreciation expense",
-     "Repayment of long-term debt",
-     "Gain on disposal of equipment",
-     "Increase in receivables"
+     "236,000",
+     "246,000",
+     "206,000",
+     "266,000"
     ],
     "a": 0,
-    "why": "Depreciation reduced profit without using cash, so it is added back. The gain is deducted, receivables are deducted, and debt repayment belongs to financing."
+    "why": "216,000 + 40,000 − 15,000 − 60,000 + 25,000 + 30,000 = 236,000.",
+    "whyopt": [
+     "Correct: add non-cash items, deduct the rise in a current asset, add the rise in a current liability.",
+     "Wrong: 246,000 adds the gain instead of deducting it, a common error.",
+     "Wrong: 206,000 deducts the payables rise instead of adding it.",
+     "Wrong: 266,000 ignores the receivables rise entirely."
+    ]
    },
    {
-    "q": "Opening retained earnings 400,000; net income 216,000; dividends declared 60,000 of which 45,000 paid. Closing retained earnings are:",
+    "q": "Which item is presented in other comprehensive income rather than in profit or loss?",
+    "opts": [
+     "Depreciation",
+     "Loss on disposal of an asset",
+     "Tax expense",
+     "Foreign currency translation differences"
+    ],
+    "a": 3,
+    "why": "OCI holds unrealized items, chiefly translation differences and pension remeasurements.",
+    "whyopt": [
+     "Wrong: depreciation is an operating expense in profit or loss.",
+     "Wrong: a disposal loss is in profit or loss.",
+     "Wrong: tax is an expense in profit or loss.",
+     "Correct: translation differences go to OCI."
+    ]
+   },
+   {
+    "q": "Opening retained earnings 400,000, net profit 216,000, dividends declared 60,000 of which 45,000 paid. Closing retained earnings?",
     "opts": [
      "571,000",
-     "541,000",
      "616,000",
-     "556,000"
+     "556,000",
+     "541,000"
     ],
-    "a": 3,
-    "why": "Declared dividends reduce retained earnings in full when declared, so 400,000 + 216,000 − 60,000 = 556,000. Only the 45,000 paid appears in financing."
+    "a": 2,
+    "why": "400,000 + 216,000 − 60,000 = 556,000; dividends are deducted when declared, not when paid.",
+    "whyopt": [
+     "Wrong: 571,000 deducts only the cash paid.",
+     "Wrong: 616,000 adds the dividends instead of deducting.",
+     "Correct: the full declared amount is deducted.",
+     "Wrong: 541,000 follows no valid treatment."
+    ]
    },
    {
-    "q": "Which statement about inventory costing is correct?",
+    "q": "Which statement on inventory cost methods is correct under IFRS and US GAAP?",
     "opts": [
-     "LIFO is allowed under IFRS and prohibited under U.S. GAAP",
-     "Both prohibit LIFO",
-     "Both allow LIFO",
-     "LIFO is prohibited under IFRS and allowed under U.S. GAAP"
+     "LIFO is permitted under both",
+     "LIFO is prohibited under IFRS and permitted under US GAAP",
+     "FIFO is prohibited under US GAAP",
+     "Weighted average is prohibited under IFRS"
     ],
-    "a": 3,
-    "why": "IAS 2 prohibits LIFO while U.S. GAAP permits it, so comparability requires an adjustment before analysis."
+    "a": 1,
+    "why": "IFRS prohibits LIFO while US GAAP allows it, a real obstacle to comparability.",
+    "whyopt": [
+     "Wrong: IFRS prohibits LIFO.",
+     "Correct: prohibition in IFRS, permission in US GAAP.",
+     "Wrong: FIFO is allowed under US GAAP.",
+     "Wrong: weighted average is allowed under IFRS."
+    ]
    },
    {
-    "q": "Equipment costing 90,000 with accumulated depreciation of 55,000 was sold for 50,000, and equipment of 300,000 was bought. Investing cash flow is:",
+    "q": "100,000 ordinary shares on 1 January and 24,000 issued on 1 July. What is the weighted average number of shares?",
     "opts": [
-     "(250,000)",
-     "(235,000)",
-     "(300,000)",
-     "(265,000)"
+     "124,000",
+     "100,000",
+     "112,000",
+     "106,000"
+    ],
+    "a": 2,
+    "why": "100,000 + (24,000 × 6 ÷ 12) = 112,000.",
+    "whyopt": [
+     "Wrong: 124,000 treats the issue as if it were on 1 January.",
+     "Wrong: 100,000 ignores the issue.",
+     "Correct: mid-year issues are weighted for the part of the year.",
+     "Wrong: 106,000 weights a quarter instead of a half."
+    ]
+   },
+   {
+    "q": "Under IFRS, where may interest paid be presented in the cash flow statement?",
+    "opts": [
+     "In investing activities only",
+     "In operating or financing activities, consistent with the disclosed policy",
+     "Not presented at all",
+     "In other comprehensive income"
+    ],
+    "a": 1,
+    "why": "IFRS permits operating or financing presentation with consistency and disclosure; US GAAP requires operating.",
+    "whyopt": [
+     "Wrong: investing is used for interest received under some policies.",
+     "Correct: the choice is allowed with consistency and disclosure.",
+     "Wrong: interest paid is cash and must be presented.",
+     "Wrong: OCI does not present cash flows."
+    ]
+   },
+   {
+    "q": "Receivables rose 50,000 during the year with sales unchanged. In operating cash flow this means:",
+    "opts": [
+     "Add 50,000 to net profit",
+     "Deduct 50,000 from net profit",
+     "No effect because it is a balance sheet item",
+     "Add only 25,000"
+    ],
+    "a": 1,
+    "why": "A rise in a current asset means cash tied up with customers, so it is deducted.",
+    "whyopt": [
+     "Wrong: additions apply to current liabilities.",
+     "Correct: a rise in a current asset is deducted.",
+     "Wrong: every working capital change affects operating cash flow.",
+     "Wrong: there is no half adjustment."
+    ]
+   },
+   {
+    "q": "Total comprehensive income equals:",
+    "opts": [
+     "Net profit plus other comprehensive income",
+     "Net profit less dividends",
+     "Operating profit plus interest",
+     "Revenue less cash expenses"
     ],
     "a": 0,
-    "why": "Proceeds of 50,000 less purchases of 300,000 = (250,000). The 15,000 gain is a profit or loss figure and is removed from operating, not added to investing."
+    "why": "Total comprehensive income = profit or loss + OCI, and it flows into equity.",
+    "whyopt": [
+     "Correct: the definition includes OCI.",
+     "Wrong: deducting dividends affects retained earnings.",
+     "Wrong: operating profit excludes other items.",
+     "Wrong: revenue less cash expenses is not an accounting measure."
+    ]
+   },
+   {
+    "q": "Free cash flow is normally computed as:",
+    "opts": [
+     "Net profit plus depreciation",
+     "Operating cash flow plus dividends",
+     "Sales less expenses",
+     "Operating cash flow less capital expenditure"
+    ],
+    "a": 3,
+    "why": "Free cash flow = operating cash flow − capital expenditure, sometimes also less working capital investment.",
+    "whyopt": [
+     "Wrong: profit plus depreciation is a simplified operating flow before investment.",
+     "Wrong: dividends are a financing flow.",
+     "Wrong: sales less expenses is an accrual measure.",
+     "Correct: the basic form deducts capital expenditure."
+    ]
+   },
+   {
+    "q": "Current assets 420,000 and current liabilities 280,000. What is the current ratio?",
+    "opts": [
+     "1.5",
+     "0.67",
+     "1.4",
+     "2.1"
+    ],
+    "a": 0,
+    "why": "420,000 ÷ 280,000 = 1.5.",
+    "whyopt": [
+     "Correct: current assets divided by current liabilities.",
+     "Wrong: 0.67 is the inverse.",
+     "Wrong: 1.4 is an arithmetic slip.",
+     "Wrong: 2.1 does not follow from the figures."
+    ]
+   },
+   {
+    "q": "A bank loan repayable in 18 months is classified as:",
+    "opts": [
+     "A non-current liability",
+     "Equity",
+     "A current asset",
+     "A current liability"
+    ],
+    "a": 3,
+    "why": "The test is one year from the reporting date, and 18 months falls within the operating cycle window used here.",
+    "whyopt": [
+     "Wrong: non-current is beyond 12 months.",
+     "Wrong: a loan is a liability.",
+     "Wrong: a loan is a source of finance.",
+     "Correct: due within the operating cycle window, so current."
+    ]
+   },
+   {
+    "q": "A company receives 120,000 in advance for a service to be delivered next year. How is it presented?",
+    "opts": [
+     "As revenue immediately",
+     "As a non-current asset",
+     "As a deferred contractual liability, not revenue",
+     "As a deduction from equity"
+    ],
+    "a": 2,
+    "why": "The performance obligation is unmet, so the amount is deferred.",
+    "whyopt": [
+     "Wrong: immediate recognition breaches revenue recognition.",
+     "Wrong: cash is an asset but the obligation is what is presented.",
+     "Correct: revenue waits for the obligation to be satisfied.",
+     "Wrong: it is not an equity deduction."
+    ]
+   },
+   {
+    "q": "Deferred tax arises mainly from:",
+    "opts": [
+     "Differences between cash receipts and sales",
+     "Temporary differences between carrying amount and tax base",
+     "Depreciation expense alone",
+     "Dividend distributions"
+    ],
+    "a": 1,
+    "why": "Temporary differences create a deferred tax asset or liability reversed in later periods.",
+    "whyopt": [
+     "Wrong: timing of cash alone does not create a temporary difference.",
+     "Correct: this is the source of deferred tax.",
+     "Wrong: depreciation is an example, not the source.",
+     "Wrong: dividends do not create entity deferred tax."
+    ]
+   },
+   {
+    "q": "Which statement about depreciation in the cash flow statement is correct?",
+    "opts": [
+     "It is deducted because it is an expense",
+     "It is added back to profit because it is non-cash",
+     "It is omitted because it has no effect",
+     "It is added to investing activities"
+    ],
+    "a": 1,
+    "why": "Depreciation is non-cash, so adding it back removes its effect from profit.",
+    "whyopt": [
+     "Wrong: deducting doubles the effect.",
+     "Correct: the add-back removes a non-cash expense.",
+     "Wrong: it must be shown to explain the profit-to-cash gap.",
+     "Wrong: investing shows the asset purchase itself."
+    ]
+   },
+   {
+    "q": "The difference between gross profit and operating profit is:",
+    "opts": [
+     "Interest and tax",
+     "Cost of sales",
+     "Selling and administrative expenses",
+     "Dividends"
+    ],
+    "a": 2,
+    "why": "Operating profit = gross profit − selling and administrative expenses; interest and tax come after.",
+    "whyopt": [
+     "Wrong: interest and tax follow operating profit.",
+     "Wrong: cost of sales is deducted before gross profit.",
+     "Correct: operating expenses are the difference.",
+     "Wrong: dividends are not an expense."
+    ]
+   },
+   {
+    "q": "A material error in last year statements is discovered. The correct treatment is:",
+    "opts": [
+     "Record it in the current year only",
+     "Retrospective correction of opening balances and comparatives",
+     "Ignore it because it is material",
+     "Deduct it from revenue"
+    ],
+    "a": 1,
+    "why": "Material errors are corrected retrospectively so comparatives remain valid.",
+    "whyopt": [
+     "Wrong: charging the current year distorts its result.",
+     "Correct: retrospective correction restores comparability.",
+     "Wrong: materiality requires correction.",
+     "Wrong: a deduction from revenue is not error correction."
+    ]
+   },
+   {
+    "q": "A share split affects earnings per share by:",
+    "opts": [
+     "Restating prior EPS retrospectively by the split factor",
+     "Having no effect",
+     "Raising current EPS",
+     "Making comparison impossible"
+    ],
+    "a": 0,
+    "why": "More shares with unchanged resources require restating prior EPS by the split factor.",
+    "whyopt": [
+     "Correct: retrospective restatement preserves comparability.",
+     "Wrong: the share count changed, so there is an effect.",
+     "Wrong: EPS normally falls.",
+     "Wrong: comparison is possible after restatement."
+    ]
+   },
+   {
+    "q": "An asset is sold at its carrying amount. How does the sale appear in the cash flow statement?",
+    "opts": [
+     "An operating inflow",
+     "Not shown because there is no gain",
+     "A financing inflow",
+     "An investing inflow with no gain or loss"
+    ],
+    "a": 3,
+    "why": "Proceeds are an investing inflow, and with no difference from carrying amount there is no gain or loss to adjust.",
+    "whyopt": [
+     "Wrong: asset sales are not operating.",
+     "Wrong: the cash received must be presented.",
+     "Wrong: financing covers capital and borrowings.",
+     "Correct: investing classification with a zero difference."
+    ]
+   },
+   {
+    "q": "Sales grew 30% while cash collected from customers grew only 5%. What is the closest analytical reading?",
+    "opts": [
+     "Healthy growth because sales rose",
+     "Only general inflation",
+     "Collection policy may have loosened or revenue inflated; examine receivables ageing",
+     "A cash classification error"
+    ],
+    "a": 2,
+    "why": "Divergence between revenue and cash signals weaker earnings quality and requires an ageing review.",
+    "whyopt": [
+     "Wrong: growth without cash is not necessarily healthy.",
+     "Wrong: inflation normally lifts both.",
+     "Correct: the review covers ageing and the recognition policy.",
+     "Wrong: a classification error is less likely than a collection issue."
+    ]
    }
   ],
   "essay": [
