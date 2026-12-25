@@ -861,92 +861,344 @@
   ],
   "mcq": [
    {
-    "q": "ربح تشغيلي ٢٠٠٬٠٠٠ وأصول ١٬٠٠٠٬٠٠٠ ومبيعات ٢٬٠٠٠٬٠٠٠. ما ROI؟",
+    "q": "ربح تشغيلي ١٨٠٬٠٠٠ وأصول مستخدمة ١٬٢٠٠٬٠٠٠. ما العائد على الاستثمار (ROI)؟",
     "opts": [
-     "٢٠٪",
-     "٥٪",
-     "١٠٪",
-     "٢٫٠"
-    ],
-    "a": 0,
-    "why": "٢٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ٢٠٪، وهو أيضًا هامش ١٠٪ × دوران ٢٫٠."
-   },
-   {
-    "q": "مشروع يعطي ١٨٪ وتكلفة رأس المال ١٢٪ وROI الحالي للقسم ٢٠٪. ماذا يفعل المدير المقاس بالـROI؟",
-    "opts": [
-     "يقبل لأن العائد أعلى من تكلفة رأس المال",
-     "يرفض لأن نسبته تنخفض",
-     "لا يستطيع التحديد",
-     "يقبل لأن RI يزيد"
-    ],
-    "a": 1,
-    "why": "المدير المقاس بالـROI يرفض المشروع لأن النسبة تنخفض من ٢٠٪ إلى ١٩٫٤٪، مع أن القرار يضر بالشركة لأن العائد أعلى من تكلفة رأس المال."
-   },
-   {
-    "q": "ما RI الحالي إذا كان الربح ٢٠٠٬٠٠٠ والأصول ١٬٠٠٠٬٠٠٠ وتكلفة رأس المال ١٢٪؟",
-    "opts": [
-     "٤٠٬٠٠٠",
-     "٨٠٬٠٠٠",
-     "١٢٠٬٠٠٠",
-     "٢٠٠٬٠٠٠"
-    ],
-    "a": 1,
-    "why": "٢٠٠٬٠٠٠ − (١٢٪ × ١٬٠٠٠٬٠٠٠ = ١٢٠٬٠٠٠) = ٨٠٬٠٠٠، وبعد المشروع يصبح ١٠٤٬٠٠٠ فيقبله المدير."
-   },
-   {
-    "q": "ما أكبر عيب في الدخل المتبقي كمقياس أداء؟",
-    "opts": [
-     "يشجع رفض المشروعات الجيدة",
-     "لا يأخذ تكلفة رأس المال",
-     "لا يمكن حسابه",
-     "مبلغ مطلق يصعّب المقارنة بين أقسام مختلفة الحجم"
+     "٦٫٦٧٪",
+     "٢١٫٦٪",
+     "١٢٪",
+     "١٥٪"
     ],
     "a": 3,
-    "why": "RI مبلغ لا نسبة، فقسم كبير قد يظهر RI أعلى مع كفاءة أقل. لذلك تُستخدم ROI للمقارنة وRI للقرار الاستثماري."
+    "why": "١٨٠٬٠٠٠ ÷ ١٬٢٠٠٬٠٠٠ = ١٥٪.",
+    "whyopt": [
+     "خطأ: ٦٫٦٧٪ هي المقلوب.",
+     "خطأ: ٢١٫٦٪ لا تنتج عن الحساب.",
+     "خطأ: ١٢٪ رقم مختلف.",
+     "صحيح: الربح ÷ الأصول."
+    ]
    },
    {
-    "q": "EVA = NOPAT − (WACC × رأس المال). إذا كان NOPAT ١٦٠٬٠٠٠ وWACC ١٢٪ ورأس المال ١٬٠٠٠٬٠٠٠، فما EVA؟",
+    "q": "ROI يساوي حاصل ضرب:",
     "opts": [
-     "٤٠٬٠٠٠",
-     "٢٨٠٬٠٠٠",
-     "١٢٠٬٠٠٠",
-     "١٦٠٬٠٠٠"
+     "هامش الربح × المبيعات",
+     "الربح × الأصول",
+     "هامش الربح × معدل دوران الأصول",
+     "التكلفة × الدوران"
     ],
-    "a": 0,
-    "why": "١٦٠٬٠٠٠ − ١٢٠٬٠٠٠ = ٤٠٬٠٠٠، أي أن القسم يخلق قيمة بعد تغطية تكلفة رأس المال."
+    "a": 2,
+    "why": "ROI = (الربح ÷ المبيعات) × (المبيعات ÷ الأصول)، وهو تحليل دوبونت.",
+    "whyopt": [
+     "خطأ: هامش × مبيعات لا يعطي ROI.",
+     "خطأ: ربح × أصول ليست صيغة ROI.",
+     "صحيح: هامش × دوران.",
+     "خطأ: التكلفة ليست عنصرًا هنا."
+    ]
    },
    {
-    "q": "أي مؤشر يُعد متقدمًا (leading)؟",
+    "q": "قسم ROI = ١٥٪ وربحه ١٨٠٬٠٠٠ وأصوله ١٬٢٠٠٬٠٠٠، وتكلفة رأس المال ١٢٪. ما الدخل المتبقي؟",
     "opts": [
-     "الربح التشغيلي",
-     "نسبة العيوب وزمن الدورة",
-     "التدفق النقدي",
-     "العائد على الأصول"
+     "١٨٠٬٠٠٠",
+     "٣٦٬٠٠٠",
+     "١٤٤٬٠٠٠",
+     "صفر"
     ],
     "a": 1,
-    "why": "نسبة العيوب وزمن الدورة مؤشرات تشغيلية تتنبأ بالنتيجة المالية، بينما الربح والعائد والتدفق النقدي نتائج متأخرة."
+    "why": "الدخل المتبقي = ١٨٠٬٠٠٠ − (١٬٢٠٠٬٠٠٠ × ١٢٪ = ١٤٤٬٠٠٠) = ٣٦٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٨٠٬٠٠٠ هو الربح قبل التكلفة.",
+     "صحيح: الربح ناقص تكلفة رأس المال.",
+     "خطأ: ١٤٤٬٠٠٠ هي تكلفة رأس المال.",
+     "خطأ: الفرق ليس صفرًا."
+    ]
    },
    {
-    "q": "في بطاقة الأداء المتوازن، ما العلاقة بين المنظورات؟",
+    "q": "مشروع جديد يعيد ١٤٪ وقسم حالي ROI = ١٦٪ وتكلفة رأس المال ١٠٪. ماذا يقرر مدير يُقاس بـROI؟",
     "opts": [
-     "كل منظور يُقاس شهريًا فقط",
-     "مؤشرات مستقلة تُجمع معًا",
-     "علاقة سببية من التعلم والنمو إلى العمليات فالعميل فالمالي",
-     "ترتيب أبجدي"
+     "يرفض المشروع لأنه يخفض ROI القسم",
+     "يقبل لأنه أعلى من تكلفة رأس المال",
+     "لا فرق",
+     "يقبل لأنه يزيد الربح"
     ],
-    "a": 2,
-    "why": "البطاقة فرضية سببية: تحسين التعلم يقود لتحسين العمليات، وهو يقود لرضا العميل، وهو يقود للنتيجة المالية."
+    "a": 0,
+    "why": "مدير ROI يرفض مشروعًا أعلى من تكلفة رأس المال لكنه أقل من متوسط القسم، وهذا ما يعالجه الدخل المتبقي.",
+    "whyopt": [
+     "صحيح: القبول يخفض المتوسط الحالي.",
+     "خطأ: المنطق الصحيح للمنشأة لكن ليس لحافز مدير ROI.",
+     "خطأ: الفرق موجود.",
+     "خطأ: يزيد الربح لكنه يخفض النسبة."
+    ]
    },
    {
-    "q": "لماذا ترتفع ROI أحيانًا مع تقادم الأصول؟",
+    "q": "الدخل المتبقي أفضل من ROI في تقييم الاستثمارات لأنه:",
     "opts": [
-     "لأن الربح يزيد",
-     "لأن تكلفة رأس المال تنخفض",
-     "لأن القيمة الدفترية تتناقص بالإهلاك",
-     "لأن المبيعات تزيد"
+     "أسهل في الحساب",
+     "لا يحتاج رأس مال",
+     "يعتمد على المبيعات",
+     "يشجع المشروعات التي تتجاوز تكلفة رأس المال ولو خفضت المتوسط"
+    ],
+    "a": 3,
+    "why": "الدخل المتبقي يقيس القيمة المضافة بالريال، فلا يرفض مشروعًا مربحًا بسبب أثره على النسبة.",
+    "whyopt": [
+     "خطأ: السهولة ليست المعيار.",
+     "خطأ: يعتمد على رأس المال بالطبع.",
+     "خطأ: لا يعتمد على المبيعات مباشرة.",
+     "صحيح: يشجع القيمة المضافة."
+    ]
+   },
+   {
+    "q": "عيب الدخل المتبقي أنه:",
+    "opts": [
+     "يصعب مقارنة أقسام بأحجام مختلفة لأنه مبلغ مطلق",
+     "لا يعتمد على تكلفة رأس المال",
+     "يتجاهل الربح",
+     "لا يصلح للقرارات"
+    ],
+    "a": 0,
+    "why": "كونه مبلغًا مطلقًا يجعل مقارنة قسم كبير بقسم صغير غير عادلة.",
+    "whyopt": [
+     "صحيح: مبلغ مطلق لا نسبة.",
+     "خطأ: يعتمد على تكلفة رأس المال.",
+     "خطأ: يبدأ من الربح.",
+     "خطأ: يصلح للقرارات."
+    ]
+   },
+   {
+    "q": "مبيعات ٨٠٠٬٠٠٠ وربح ٨٠٬٠٠٠ وأصول ٤٠٠٬٠٠٠. ما معدل دوران الأصول؟",
+    "opts": [
+     "٠٫٥",
+     "١٠٪",
+     "٤",
+     "٢"
+    ],
+    "a": 3,
+    "why": "٨٠٠٬٠٠٠ ÷ ٤٠٠٬٠٠٠ = ٢.",
+    "whyopt": [
+     "خطأ: ٠٫٥ هي المقلوب.",
+     "خطأ: ١٠٪ هامش الربح.",
+     "خطأ: ٤ لا ينتج عن الحساب.",
+     "صحيح: المبيعات ÷ الأصول."
+    ]
+   },
+   {
+    "q": "أي مما يلي مقياس أداء «متأخر» في بطاقة الأداء المتوازن؟",
+    "opts": [
+     "معدل دوران الموظفين",
+     "زمن دورة الإنتاج",
+     "عدد شكاوى العملاء",
+     "العائد على رأس المال المستثمر"
+    ],
+    "a": 3,
+    "why": "المقاييس المالية متأخرة بطبيعتها، والتشغيلية تسبقها.",
+    "whyopt": [
+     "خطأ: الدوران مؤشر مبكر.",
+     "خطأ: زمن الدورة مؤشر تشغيلي.",
+     "خطأ: الشكاوى مؤشر مبكر.",
+     "صحيح: مقياس مالي متأخر."
+    ]
+   },
+   {
+    "q": "منظورات بطاقة الأداء المتوازن الأربعة هي:",
+    "opts": [
+     "المالي والتسويقي والقانوني والبيئي",
+     "الإيراد والتكلفة والربح والنقد",
+     "المالي والعملاء والعمليات الداخلية والتعلّم والنمو",
+     "المبيعات والإنتاج والمخزون والتحصيل"
     ],
     "a": 2,
-    "why": "الأصول المستثمرة بالقيمة الدفترية تتناقص مع الإهلاك، فيرتفع العائد حسابيًا دون تحسن حقيقي، وهو أثر يجب مراعاته عند المقارنة."
+    "why": "المنظورات الأربعة: مالي، عملاء، عمليات داخلية، تعلّم ونمو.",
+    "whyopt": [
+     "خطأ: ليست التصنيف المعتمد.",
+     "خطأ: هذه بنود مالية.",
+     "صحيح: المنظورات الأربعة المعتمدة.",
+     "خطأ: هذه وظائف تشغيلية."
+    ]
+   },
+   {
+    "q": "إذا زاد القسم أصوله لزيادة الأرباح، فإن ROI:",
+    "opts": [
+     "يرتفع دائمًا",
+     "يرتفع فقط إذا زاد الربح بنسبة أكبر من زيادة الأصول",
+     "ينخفض دائمًا",
+     "لا يتأثر"
+    ],
+    "a": 1,
+    "why": "ROI نسبة، فزيادة الأصول ترفعه فقط إذا كانت الزيادة في الربح نسبيًا أكبر.",
+    "whyopt": [
+     "خطأ: ليس تلقائيًا.",
+     "صحيح: الشرط هو تجاوز نمو الربح لنمو الأصول.",
+     "خطأ: قد يرتفع.",
+     "خطأ: يتأثر بالمقام."
+    ]
+   },
+   {
+    "q": "أي مما يلي مقياس أداء مناسب لإدارة العملاء؟",
+    "opts": [
+     "العائد على الأصول",
+     "تكلفة المواد للوحدة",
+     "نسبة الاحتفاظ بالعملاء",
+     "معدل دوران المخزون"
+    ],
+    "a": 2,
+    "why": "منظور العملاء يقاس بالاحتفاظ والرضا والحصة، لا بالأصول أو المواد.",
+    "whyopt": [
+     "خطأ: العائد على الأصول مالي.",
+     "خطأ: تكلفة المواد تشغيلية.",
+     "صحيح: الاحتفاظ مؤشر عملاء.",
+     "خطأ: دوران المخزون عملياتي."
+    ]
+   },
+   {
+    "q": "مقياس KPI الجيد يجب أن يكون:",
+    "opts": [
+     "كثيرًا ليشمل كل شيء",
+     "قابلًا للقياس ومرتبطًا بهدف ومسؤول",
+     "مخفيًا عن الفريق",
+     "سنويًا فقط"
+    ],
+    "a": 1,
+    "why": "المؤشر الفعال قابل للقياس ومرتبط بهدف وله مسؤول ووقت.",
+    "whyopt": [
+     "خطأ: الكثرة تُشتت.",
+     "صحيح: قابلية القياس والربط بالهدف والمسؤول.",
+     "خطأ: الخفاء يمنع التصحيح.",
+     "خطأ: الدورية تعتمد على النشاط."
+    ]
+   },
+   {
+    "q": "قسم ربحه التشغيلي ١٢٠٬٠٠٠ وأصوله ٦٠٠٬٠٠٠ وتكلفة رأس المال ١٥٪. الدخل المتبقي:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "١٨٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٢٠٬٠٠٠ − (٦٠٠٬٠٠٠ × ١٥٪ = ٩٠٬٠٠٠) = ٣٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الربح ناقص التكلفة.",
+     "خطأ: ١٢٠٬٠٠٠ قبل الخصم.",
+     "خطأ: ٩٠٬٠٠٠ هي التكلفة.",
+     "خطأ: ١٨٠٬٠٠٠ جمع لا طرح."
+    ]
+   },
+   {
+    "q": "أي مما يلي يعتبر خطرًا في استخدام مؤشر واحد فقط للأداء؟",
+    "opts": [
+     "زيادة التركيز",
+     "تقليل البيانات",
+     "تحسين الجودة دائمًا",
+     "تشجيع سلوك غير مرغوب لتحسين المؤشر على حساب أهداف أخرى"
+    ],
+    "a": 3,
+    "why": "المؤشر الواحد يُحسّن على حساب غيره، ولهذا تُستخدم مجموعة متوازنة من المؤشرات.",
+    "whyopt": [
+     "خطأ: التركيز ليس الخطر الأساسي.",
+     "خطأ: تقليل البيانات ليس الخطر.",
+     "خطأ: الجودة قد تتضرر.",
+     "صحيح: تحسين المؤشر على حساب الأهداف."
+    ]
+   },
+   {
+    "q": "هامش الربح ١٢٪ ودوران الأصول ١٫٥. ما ROI؟",
+    "opts": [
+     "١٣٫٥٪",
+     "٨٪",
+     "٢٤٪",
+     "١٨٪"
+    ],
+    "a": 3,
+    "why": "١٢٪ × ١٫٥ = ١٨٪.",
+    "whyopt": [
+     "خطأ: ١٣٫٥٪ جمع جزئي.",
+     "خطأ: ٨٪ قسمة.",
+     "خطأ: ٢٤٪ ضرب خاطئ.",
+     "صحيح: حاصل ضرب الهامش في الدوران."
+    ]
+   },
+   {
+    "q": "لتقييم أداء مدير قسم استثمار على المدى الطويل، الأفضل:",
+    "opts": [
+     "استخدام مزيج من الدخل المتبقي ومؤشرات غير مالية",
+     "ROI فقط لسنة واحدة",
+     "الإيراد فقط",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "الجمع بين الدخل المتبقي والمؤشرات غير المالية يقلل تشويه القرارات قصيرة الأجل.",
+    "whyopt": [
+     "صحيح: مزيج من المالي وغير المالي.",
+     "خطأ: ROI لسنة واحدة يشجع القصير الأجل.",
+     "خطأ: الإيراد وحده ناقص.",
+     "خطأ: عدد الموظفين ليس مقياس أداء."
+    ]
+   },
+   {
+    "q": "إذا كانت تكلفة رأس المال ١٠٪ ومشروع يعيد ١٢٪، فإن الدخل المتبقي للمشروع:",
+    "opts": [
+     "سالب",
+     "صفر",
+     "لا يمكن حسابه",
+     "موجب"
+    ],
+    "a": 3,
+    "why": "عائد أعلى من التكلفة يعني دخلًا متبقيًا موجبًا.",
+    "whyopt": [
+     "خطأ: السالب يعني عائدًا أقل من التكلفة.",
+     "خطأ: الصفر يعني تساويًا.",
+     "خطأ: يمكن حسابه.",
+     "صحيح: الفرق الموجب في العائد."
+    ]
+   },
+   {
+    "q": "أي مما يلي يفسر انخفاض ROI رغم زيادة الربح؟",
+    "opts": [
+     "انخفاض المبيعات",
+     "زيادة التكاليف المتغيرة",
+     "زيادة الأصول بنسبة أكبر من زيادة الربح",
+     "انخفاض الضريبة"
+    ],
+    "a": 2,
+    "why": "ROI نسبة بين الربح والأصول، فنمو الأصول الأسرع يخفضها رغم زيادة الربح.",
+    "whyopt": [
+     "خطأ: انخفاض المبيعات يخفض الربح لا يرفعه.",
+     "خطأ: زيادة المتغيرة تخفض الربح.",
+     "صحيح: نمو الأصول أسرع من الربح.",
+     "خطأ: انخفاض الضريبة يرفع الربح."
+    ]
+   },
+   {
+    "q": "بطاقة الأداء المتوازن تربط المؤشرات بـ:",
+    "opts": [
+     "الموازنة الشهرية فقط",
+     "الاستراتيجية والأهداف طويلة الأجل",
+     "أسعار السوق",
+     "عدد الموظفين"
+    ],
+    "a": 1,
+    "why": "وظيفتها ترجمة الاستراتيجية إلى مؤشرات في المنظورات الأربعة.",
+    "whyopt": [
+     "خطأ: ليست شهرية فقط.",
+     "صحيح: ترجمة الاستراتيجية إلى مؤشرات.",
+     "خطأ: لا تحدد الأسعار.",
+     "خطأ: ليست مبنية على عدد الموظفين."
+    ]
+   },
+   {
+    "q": "قسمان: الأول ربح ٥٠٬٠٠٠ وأصول ٢٥٠٬٠٠٠، والثاني ربح ٩٠٬٠٠٠ وأصول ٦٠٠٬٠٠٠. أيهما أعلى ROI؟",
+    "opts": [
+     "الأول ٢٠٪ مقابل ١٥٪",
+     "الثاني لأن ربحه أكبر",
+     "متساويان",
+     "لا يمكن المقارنة"
+    ],
+    "a": 0,
+    "why": "٥٠٬٠٠٠ ÷ ٢٥٠٬٠٠٠ = ٢٠٪، و٩٠٬٠٠٠ ÷ ٦٠٠٬٠٠٠ = ١٥٪.",
+    "whyopt": [
+     "صحيح: الأول ٢٠٪ والثاني ١٥٪.",
+     "خطأ: الربح الأكبر لا يعني عائدًا أعلى.",
+     "خطأ: ليسا متساويين.",
+     "خطأ: المقارنة ممكنة بالنسبة."
+    ]
    }
   ],
   "essay": [
@@ -1023,92 +1275,344 @@
   ],
   "mcq": [
    {
-    "q": "Operating profit 200,000, assets 1,000,000 and sales 2,000,000. ROI is:",
+    "q": "Operating profit is 180,000 and assets employed are 1,200,000. What is ROI?",
     "opts": [
-     "20%",
-     "5%",
-     "2.0",
-     "10%"
+     "6.67%",
+     "21.6%",
+     "12%",
+     "15%"
     ],
-    "a": 0,
-    "why": "200,000 ÷ 1,000,000 = 20%, which is also a 10% margin times 2.0 asset turnover."
+    "a": 3,
+    "why": "180,000 ÷ 1,200,000 = 15%.",
+    "whyopt": [
+     "Wrong: 6.67% is the inverse.",
+     "Wrong: 21.6% does not follow.",
+     "Wrong: 12% is a different figure.",
+     "Correct: profit over assets."
+    ]
    },
    {
-    "q": "A project returns 18%, the cost of capital is 12% and the division’s current ROI is 20%. A manager measured on ROI will:",
+    "q": "ROI equals the product of:",
     "opts": [
-     "Reject because the ratio falls",
-     "Accept because the return beats the cost of capital",
-     "Be unable to decide",
-     "Accept because RI rises"
-    ],
-    "a": 0,
-    "why": "The ROI manager rejects because the ratio falls from 20% to 19.4%, although the decision harms the company since the return beats the cost of capital."
-   },
-   {
-    "q": "With profit of 200,000, assets of 1,000,000 and a 12% cost of capital, RI is:",
-    "opts": [
-     "200,000",
-     "120,000",
-     "80,000",
-     "40,000"
+     "Profit margin × sales",
+     "Profit × assets",
+     "Profit margin × asset turnover",
+     "Cost × turnover"
     ],
     "a": 2,
-    "why": "200,000 − (12% × 1,000,000 = 120,000) = 80,000, rising to 104,000 after the project, which is why the manager accepts."
+    "why": "ROI = (profit ÷ sales) × (sales ÷ assets), the DuPont breakdown.",
+    "whyopt": [
+     "Wrong: margin times sales does not give ROI.",
+     "Wrong: profit times assets is not ROI.",
+     "Correct: margin times turnover.",
+     "Wrong: cost is not part of it."
+    ]
    },
    {
-    "q": "The main weakness of residual income is that it:",
+    "q": "A division has ROI of 15%, profit of 180,000, assets of 1,200,000 and a 12% cost of capital. Residual income?",
     "opts": [
+     "180,000",
+     "36,000",
+     "144,000",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "Residual income = 180,000 − (1,200,000 × 12% = 144,000) = 36,000.",
+    "whyopt": [
+     "Wrong: 180,000 is profit before the charge.",
+     "Correct: profit less the capital charge.",
+     "Wrong: 144,000 is the capital charge.",
+     "Wrong: the difference is not zero."
+    ]
+   },
+   {
+    "q": "A new project returns 14% while the division earns 16% and the cost of capital is 10%. What does an ROI-measured manager decide?",
+    "opts": [
+     "Reject it, because it lowers the division ROI",
+     "Accept, because it beats the cost of capital",
+     "It makes no difference",
+     "Accept, because it raises profit"
+    ],
+    "a": 0,
+    "why": "An ROI manager rejects a project above the cost of capital but below the division average, the flaw residual income fixes.",
+    "whyopt": [
+     "Correct: accepting lowers the current average.",
+     "Wrong: right for the company, wrong for an ROI-incentivised manager.",
+     "Wrong: there is a difference.",
+     "Wrong: profit rises but the ratio falls."
+    ]
+   },
+   {
+    "q": "Residual income is better than ROI for investment decisions because it:",
+    "opts": [
+     "Is easier to compute",
+     "Needs no capital",
+     "Depends on sales",
+     "Encourages projects that beat the cost of capital even if they lower the average"
+    ],
+    "a": 3,
+    "why": "Residual income measures value added in money, so it does not reject a profitable project over its effect on a ratio.",
+    "whyopt": [
+     "Wrong: ease is not the criterion.",
+     "Wrong: it depends on capital.",
+     "Wrong: it does not depend directly on sales.",
+     "Correct: it rewards value added."
+    ]
+   },
+   {
+    "q": "A drawback of residual income is that it:",
+    "opts": [
+     "Is an absolute amount, so divisions of different sizes are hard to compare",
      "Ignores the cost of capital",
-     "Encourages rejecting good projects",
-     "Cannot be computed",
-     "Is an absolute amount, making comparison across sizes hard"
-    ],
-    "a": 3,
-    "why": "RI is an amount rather than a ratio, so a large division can show a higher RI with lower efficiency; ROI is used for comparison."
-   },
-   {
-    "q": "NOPAT is 160,000, WACC 12% and capital 1,000,000. EVA is:",
-    "opts": [
-     "40,000",
-     "280,000",
-     "160,000",
-     "120,000"
+     "Ignores profit",
+     "Cannot be used for decisions"
     ],
     "a": 0,
-    "why": "160,000 − 120,000 = 40,000, meaning the division creates value after covering its capital charge."
+    "why": "Being an absolute amount makes comparing a large division with a small one unfair.",
+    "whyopt": [
+     "Correct: an absolute amount rather than a ratio.",
+     "Wrong: it uses the cost of capital.",
+     "Wrong: it starts from profit.",
+     "Wrong: it is used for decisions."
+    ]
    },
    {
-    "q": "Which is a leading indicator?",
+    "q": "Sales 800,000, profit 80,000 and assets 400,000. Asset turnover?",
     "opts": [
-     "Defect rate and cycle time",
-     "Cash flow",
-     "Return on assets",
-     "Operating profit"
-    ],
-    "a": 0,
-    "why": "Defect rate and cycle time are operational measures that anticipate the financial result, while profit, return and cash flow are lagging."
-   },
-   {
-    "q": "In the balanced scorecard the perspectives are related by:",
-    "opts": [
-     "Monthly reporting only",
-     "Alphabetical order",
-     "Independent measures added together",
-     "A causal chain from learning and growth to processes, customers and financials"
+     "0.5",
+     "10%",
+     "4",
+     "2"
     ],
     "a": 3,
-    "why": "The scorecard is a causal hypothesis: better learning improves processes, which improves customer outcomes, which improves financial results."
+    "why": "800,000 ÷ 400,000 = 2.",
+    "whyopt": [
+     "Wrong: 0.5 is the inverse.",
+     "Wrong: 10% is the profit margin.",
+     "Wrong: 4 does not follow.",
+     "Correct: sales over assets."
+    ]
    },
    {
-    "q": "Why can ROI rise as assets age?",
+    "q": "Which is a lagging measure in a balanced scorecard?",
     "opts": [
-     "Because the cost of capital falls",
-     "Because sales rise",
-     "Because book value falls with depreciation",
-     "Because profit rises"
+     "Staff turnover",
+     "Production cycle time",
+     "Customer complaints",
+     "Return on invested capital"
+    ],
+    "a": 3,
+    "why": "Financial measures lag by nature; operational ones lead them.",
+    "whyopt": [
+     "Wrong: turnover is a leading signal.",
+     "Wrong: cycle time is operational.",
+     "Wrong: complaints are leading.",
+     "Correct: a lagging financial measure."
+    ]
+   },
+   {
+    "q": "The four balanced scorecard perspectives are:",
+    "opts": [
+     "Financial, marketing, legal, environmental",
+     "Revenue, cost, profit, cash",
+     "Financial, customer, internal process, learning and growth",
+     "Sales, production, inventory, collection"
     ],
     "a": 2,
-    "why": "Assets measured at book value fall with depreciation, so the ratio rises without any real improvement, an effect to consider when comparing divisions."
+    "why": "The four perspectives are financial, customer, internal process and learning and growth.",
+    "whyopt": [
+     "Wrong: not the standard set.",
+     "Wrong: those are financial lines.",
+     "Correct: the four standard perspectives.",
+     "Wrong: those are operating functions."
+    ]
+   },
+   {
+    "q": "If a division adds assets to raise profit, ROI:",
+    "opts": [
+     "Always rises",
+     "Rises only if profit grows by a larger percentage than assets",
+     "Always falls",
+     "Is unaffected"
+    ],
+    "a": 1,
+    "why": "ROI is a ratio, so added assets raise it only when profit grows faster in percentage terms.",
+    "whyopt": [
+     "Wrong: not automatic.",
+     "Correct: profit must outgrow assets.",
+     "Wrong: it can rise.",
+     "Wrong: the denominator matters."
+    ]
+   },
+   {
+    "q": "Which measure suits the customer perspective?",
+    "opts": [
+     "Return on assets",
+     "Material cost per unit",
+     "Customer retention rate",
+     "Inventory turnover"
+    ],
+    "a": 2,
+    "why": "The customer perspective is measured by retention, satisfaction and share, not assets or materials.",
+    "whyopt": [
+     "Wrong: return on assets is financial.",
+     "Wrong: material cost is operational.",
+     "Correct: retention is a customer measure.",
+     "Wrong: inventory turnover is operational."
+    ]
+   },
+   {
+    "q": "A good KPI should be:",
+    "opts": [
+     "Numerous enough to cover everything",
+     "Measurable and tied to an objective and an owner",
+     "Hidden from the team",
+     "Annual only"
+    ],
+    "a": 1,
+    "why": "An effective indicator is measurable, tied to an objective and has an owner and a time frame.",
+    "whyopt": [
+     "Wrong: too many indicators dilute focus.",
+     "Correct: measurable with an owner and objective.",
+     "Wrong: hiding it prevents correction.",
+     "Wrong: frequency depends on the activity."
+    ]
+   },
+   {
+    "q": "A division has operating profit of 120,000, assets of 600,000 and a 15% cost of capital. Residual income?",
+    "opts": [
+     "30,000",
+     "120,000",
+     "90,000",
+     "180,000"
+    ],
+    "a": 0,
+    "why": "120,000 − (600,000 × 15% = 90,000) = 30,000.",
+    "whyopt": [
+     "Correct: profit less the charge.",
+     "Wrong: 120,000 is before the charge.",
+     "Wrong: 90,000 is the charge.",
+     "Wrong: 180,000 adds rather than subtracts."
+    ]
+   },
+   {
+    "q": "What is the risk of relying on a single performance measure?",
+    "opts": [
+     "It increases focus",
+     "It reduces data needs",
+     "It always improves quality",
+     "It encourages behaviour that improves that measure at the expense of others"
+    ],
+    "a": 3,
+    "why": "A single measure gets optimised at the cost of other goals, which is why a balanced set is used.",
+    "whyopt": [
+     "Wrong: focus is not the main risk.",
+     "Wrong: data reduction is not the risk.",
+     "Wrong: quality may suffer.",
+     "Correct: gaming the single measure."
+    ]
+   },
+   {
+    "q": "Profit margin is 12% and asset turnover is 1.5. ROI?",
+    "opts": [
+     "13.5%",
+     "8%",
+     "24%",
+     "18%"
+    ],
+    "a": 3,
+    "why": "12% × 1.5 = 18%.",
+    "whyopt": [
+     "Wrong: 13.5% is a partial sum.",
+     "Wrong: 8% is a division.",
+     "Wrong: 24% is a multiplication error.",
+     "Correct: margin times turnover."
+    ]
+   },
+   {
+    "q": "To evaluate an investment centre manager over the long run, it is best to:",
+    "opts": [
+     "Combine residual income with non-financial measures",
+     "Use a single year ROI only",
+     "Use revenue only",
+     "Use headcount"
+    ],
+    "a": 0,
+    "why": "Combining residual income with non-financial measures reduces short-term distortion.",
+    "whyopt": [
+     "Correct: a mix of financial and non-financial measures.",
+     "Wrong: one-year ROI encourages short-termism.",
+     "Wrong: revenue alone is incomplete.",
+     "Wrong: headcount is not a performance measure."
+    ]
+   },
+   {
+    "q": "With a 10% cost of capital and a project returning 12%, residual income is:",
+    "opts": [
+     "Negative",
+     "Zero",
+     "Cannot be computed",
+     "Positive"
+    ],
+    "a": 3,
+    "why": "A return above the cost of capital gives positive residual income.",
+    "whyopt": [
+     "Wrong: negative means below the cost of capital.",
+     "Wrong: zero means equality.",
+     "Wrong: it can be computed.",
+     "Correct: a positive return spread."
+    ]
+   },
+   {
+    "q": "Which explains a falling ROI despite rising profit?",
+    "opts": [
+     "Sales fell",
+     "Variable costs rose",
+     "Assets grew faster than profit",
+     "Tax fell"
+    ],
+    "a": 2,
+    "why": "ROI is profit over assets, so faster asset growth lowers it even with higher profit.",
+    "whyopt": [
+     "Wrong: falling sales would cut profit.",
+     "Wrong: higher variable costs cut profit.",
+     "Correct: asset growth outpacing profit.",
+     "Wrong: lower tax raises profit."
+    ]
+   },
+   {
+    "q": "The balanced scorecard links measures to:",
+    "opts": [
+     "The monthly budget only",
+     "Strategy and long-term objectives",
+     "Market prices",
+     "Headcount"
+    ],
+    "a": 1,
+    "why": "Its purpose is to translate strategy into measures across the four perspectives.",
+    "whyopt": [
+     "Wrong: it is not monthly only.",
+     "Correct: translating strategy into measures.",
+     "Wrong: it does not set prices.",
+     "Wrong: it is not built on headcount."
+    ]
+   },
+   {
+    "q": "Division A: profit 50,000, assets 250,000. Division B: profit 90,000, assets 600,000. Which has the higher ROI?",
+    "opts": [
+     "A at 20% against 15%",
+     "B, because its profit is higher",
+     "They are equal",
+     "They cannot be compared"
+    ],
+    "a": 0,
+    "why": "50,000 ÷ 250,000 = 20% and 90,000 ÷ 600,000 = 15%.",
+    "whyopt": [
+     "Correct: A 20% and B 15%.",
+     "Wrong: higher profit does not mean higher return.",
+     "Wrong: they are not equal.",
+     "Wrong: comparison is possible as a ratio."
+    ]
    }
   ],
   "essay": [

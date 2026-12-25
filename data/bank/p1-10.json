@@ -1,0 +1,652 @@
+{
+ "ar": [
+  {
+   "q": "أي مركز مسؤولية يُحاسب مديره على التكاليف فقط؟",
+   "opts": [
+    "مركز التكلفة",
+    "مركز الإيراد",
+    "مركز الربح",
+    "مركز الاستثمار"
+   ],
+   "a": 0,
+   "why": "مركز التكلفة يُقاس بالتكاليف مقابل الموازنة، ومديره لا يتحكم في الإيراد أو الاستثمار.",
+   "whyopt": [
+    "صحيح: التكلفة فقط.",
+    "خطأ: مركز الإيراد يُقاس بالإيراد.",
+    "خطأ: مركز الربح يُقاس بالربح.",
+    "خطأ: مركز الاستثمار يُقاس بالعائد على الاستثمار."
+   ]
+  },
+  {
+   "q": "مركز الاستثمار يتميز عن مركز الربح بأن مديره مسؤول عن:",
+   "opts": [
+    "الأرباح والأصول المستخدمة معًا",
+    "الإيراد فقط",
+    "التكاليف فقط",
+    "السيولة فقط"
+   ],
+   "a": 0,
+   "why": "مركز الاستثمار يضيف مسؤولية الأصول المستخدمة، فيُقاس بالعائد على الاستثمار أو الدخل المتبقي.",
+   "whyopt": [
+    "صحيح: ربح وأصول معًا.",
+    "خطأ: الإيراد مركز إيراد.",
+    "خطأ: التكاليف مركز تكلفة.",
+    "خطأ: السيولة ليست أساس التصنيف."
+   ]
+  },
+  {
+   "q": "قسم مبيعاته ٥٠٠٬٠٠٠ وتكاليفه المتغيرة ٣٠٠٬٠٠٠ وتكاليفه الثابتة القابلة للتتبع ٨٠٬٠٠٠. ما هامش القسم بعد التكاليف الثابتة القابلة للتتبع؟",
+   "opts": [
+    "١٢٠٬٠٠٠",
+    "٢٠٠٬٠٠٠",
+    "٨٠٬٠٠٠",
+    "٥٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "هامش المساهمة ٢٠٠٬٠٠٠ ناقص ٨٠٬٠٠٠ = ١٢٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: خصم الثابتة القابلة للتتبع من هامش المساهمة.",
+    "خطأ: ٢٠٠٬٠٠٠ هو هامش المساهمة قبل الثابتة.",
+    "خطأ: ٨٠٬٠٠٠ هي التكاليف الثابتة.",
+    "خطأ: ٥٠٠٬٠٠٠ هو المبيعات."
+   ]
+  },
+  {
+   "q": "التكاليف الثابتة العامة غير القابلة للتتبع تُخصم عادة:",
+   "opts": [
+    "من إجمالي هوامش الأقسام لا من قسم بعينه",
+    "من أول قسم أبجديًا",
+    "من قسم المبيعات",
+    "لا تُخصم إطلاقًا"
+   ],
+   "a": 0,
+   "why": "التكاليف المشتركة لا تُنسب لقسم لأن نسبتها اعتباطية، فتُخصم على مستوى المنشأة.",
+   "whyopt": [
+    "صحيح: تُخصم على مستوى إجمالي المنشأة.",
+    "خطأ: التوزيع الأبجدي اعتباطي.",
+    "خطأ: لا تُحمّل على المبيعات تحديدًا.",
+    "خطأ: تُخصم لكن على مستوى أعلى."
+   ]
+  },
+  {
+   "q": "أقل سعر تحويل عادل لبائع داخلي له طاقة فائضة يساوي:",
+   "opts": [
+    "التكلفة المتغيرة",
+    "التكلفة الكاملة زائد هامش",
+    "سعر السوق",
+    "سعر السوق ناقص تكلفة البيع"
+   ],
+   "a": 0,
+   "why": "مع الطاقة الفائضة لا توجد تكلفة فرصة، فالتكلفة المتغيرة هي الحد الأدنى المقبول.",
+   "whyopt": [
+    "صحيح: بلا تكلفة فرصة يكون الحد الأدنى هو المتغيرة.",
+    "خطأ: التكلفة الكاملة زائد هامش أعلى من اللازم.",
+    "خطأ: سعر السوق يناسب وجود طاقة ممتلئة.",
+    "خطأ: صافي سعر السوق يناسب البيع الخارجي."
+   ]
+  },
+  {
+   "q": "إذا كان البائع الداخلي يعمل بكامل طاقته، فإن أقل سعر تحويل مقبول:",
+   "opts": [
+    "سعر السوق ناقص تكاليف البيع الخارجي المحتملة",
+    "التكلفة المتغيرة",
+    "التكلفة الكاملة",
+    "صفر"
+   ],
+   "a": 0,
+   "why": "البيع داخليًا يُفقد البائع المساهمة الخارجية، فالسعر يجب أن يعوّض صافي سعر السوق.",
+   "whyopt": [
+    "صحيح: تعويض صافي المساهمة الخارجية.",
+    "خطأ: التكلفة المتغيرة تتجاهل تكلفة الفرصة.",
+    "خطأ: التكلفة الكاملة قد تكون أقل من صافي السوق.",
+    "خطأ: صفر لا يغطي شيئًا."
+   ]
+  },
+  {
+   "q": "سعر التحويل على أساس التكلفة الكاملة زائد هامش يؤدي عادة إلى:",
+   "opts": [
+    "قرارات شراء داخلي أقل من الأمثل لأن السعر أعلى من التكلفة الحدية",
+    "تشجيع الشراء الداخلي دائمًا",
+    "إلغاء مركزية القرار",
+    "زيادة الطاقة الإنتاجية"
+   ],
+   "a": 0,
+   "why": "التكلفة الكاملة زائد هامش تُظهر تكاليف ثابتة لا تتغير بالطلب الداخلي، فقد يرفض المشتري شراءً مربحًا للمنشأة.",
+   "whyopt": [
+    "صحيح: السعر يبالغ في التكلفة الحدية فيقل الشراء الداخلي.",
+    "خطأ: قد يقل لا يزيد.",
+    "خطأ: لا علاقة بالمركزية.",
+    "خطأ: لا يزيد الطاقة."
+   ]
+  },
+  {
+   "q": "مركز الربح يُحاسب مديره على:",
+   "opts": [
+    "الإيراد والتكاليف معًا",
+    "التكاليف فقط",
+    "الأصول المستخدمة",
+    "التدفق النقدي فقط"
+   ],
+   "a": 0,
+   "why": "مركز الربح يجمع الإيراد والتكلفة، ومديره مسؤول عن الفرق بينهما.",
+   "whyopt": [
+    "صحيح: إيراد وتكلفة.",
+    "خطأ: التكاليف وحدها مركز تكلفة.",
+    "خطأ: الأصول مركز استثمار.",
+    "خطأ: التدفق النقدي ليس أساس التصنيف."
+   ]
+  },
+  {
+   "q": "أي مما يلي يضعف عدالة تقييم مراكز المسؤولية؟",
+   "opts": [
+    "توزيع تكاليف مشتركة على الأقسام بنسب اعتباطية",
+    "فصل التكاليف القابلة للتتبع",
+    "استخدام موازنة مرنة",
+    "تحديد مسؤولية واضحة"
+   ],
+   "a": 0,
+   "why": "التوزيع الاعتباطي يُحمّل المدير تكاليف لا يتحكم فيها، فيصبح التقييم غير عادل.",
+   "whyopt": [
+    "صحيح: تكاليف لا يتحكم فيها المدير.",
+    "خطأ: الفصل يحسّن العدالة.",
+    "خطأ: المرونة تحسّن التقييم.",
+    "خطأ: وضوح المسؤولية أساس العدالة."
+   ]
+  },
+  {
+   "q": "سعر التحويل على أساس سعر السوق يُفضّل عندما:",
+   "opts": [
+    "يوجد سوق تنافسي وسعر معلن",
+    "لا يوجد سعر خارجي",
+    "تكون الطاقة محدودة فقط",
+    "تكون التكاليف غير معروفة"
+   ],
+   "a": 0,
+   "why": "سعر السوق مرجع موضوعي عند وجود سوق تنافسي معلن، ويُعدّل بتكاليف البيع الداخلية.",
+   "whyopt": [
+    "صحيح: سوق تنافسي بسعر معلن.",
+    "خطأ: بلا سعر خارجي لا مرجع.",
+    "خطأ: القيد حالة خاصة لا شرط عام.",
+    "خطأ: الجهالة لا تُبرر السوق."
+   ]
+  },
+  {
+   "q": "تكلفة الفرصة في سعر التحويل تظهر عندما:",
+   "opts": [
+    "يكون للبائع بديل خارجي مربح وطاقة محدودة",
+    "تكون هناك طاقة فائضة",
+    "لا يوجد سوق خارجي",
+    "تكون التكلفة المتغيرة صفرًا"
+   ],
+   "a": 0,
+   "why": "تكلفة الفرصة هي المساهمة المفقودة من البديل الخارجي، وتوجد فقط عند محدودية الطاقة.",
+   "whyopt": [
+    "صحيح: بديل خارجي مع طاقة محدودة.",
+    "خطأ: الطاقة الفائضة تُلغي تكلفة الفرصة.",
+    "خطأ: بلا سوق لا بديل.",
+    "خطأ: التكلفة الصفرية لا علاقة لها."
+   ]
+  },
+  {
+   "q": "قسم يبيع ١٠٬٠٠٠ وحدة بسعر ٥٠ وتكلفة متغيرة ٣٠. لو طلب قسم آخر ٢٬٠٠٠ وحدة إضافية بطاقة فائضة، أقل سعر تحويل إجمالي:",
+   "opts": [
+    "٦٠٬٠٠٠",
+    "١٠٠٬٠٠٠",
+    "٤٠٬٠٠٠",
+    "٢٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٢٬٠٠٠ × ٣٠ = ٦٠٬٠٠٠، وهو الحد الأدنى مع الطاقة الفائضة.",
+   "whyopt": [
+    "صحيح: التكلفة المتغيرة للحجم الإضافي.",
+    "خطأ: ١٠٠٬٠٠٠ بسعر السوق.",
+    "خطأ: ٤٠٬٠٠٠ رقم غير مشتق.",
+    "خطأ: ٢٠٬٠٠٠ لا ينتج عن الحساب."
+   ]
+  },
+  {
+   "q": "تقرير القطاعات يختلف عن قائمة الدخل الكلية في أنه:",
+   "opts": [
+    "يفصل التكاليف القابلة للتتبع عن المشتركة",
+    "يحذف التكاليف الثابتة",
+    "يستخدم النقد لا الاستحقاق",
+    "لا يشمل الإيراد"
+   ],
+   "a": 0,
+   "why": "التقرير القطاعي يفصل ما يمكن تتبعه لقسم معين عن التكاليف المشتركة العامة.",
+   "whyopt": [
+    "صحيح: فصل التتبع عن المشترك.",
+    "خطأ: لا يحذف الثابتة بل يصنفها.",
+    "خطأ: الأساس الاستحقاق.",
+    "خطأ: يشمل الإيراد بالطبع."
+   ]
+  },
+  {
+   "q": "أي مما يلي يعد مقياسًا مناسبًا لمركز تكلفة في إدارة الصيانة؟",
+   "opts": [
+    "تكلفة الصيانة لكل ساعة تشغيل",
+    "الربح الصافي للقسم",
+    "العائد على الأصول",
+    "حصة السوق"
+   ],
+   "a": 0,
+   "why": "مركز التكلفة يُقاس بكفاءة التكلفة لوحدة نشاط، وليس بالربح أو الأصول.",
+   "whyopt": [
+    "صحيح: تكلفة لكل وحدة نشاط.",
+    "خطأ: الربح لمركز ربح.",
+    "خطأ: العائد على الأصول لمركز استثمار.",
+    "خطأ: حصة السوق مقياس سوقي."
+   ]
+  },
+  {
+   "q": "إذا رفض المشتري الداخلي الشراء بسعر السوق واشترى خارجيًا بسعر أعلى، فالنتيجة على المنشأة:",
+   "opts": [
+    "تدهور إجمالي لأن قرار القسم لم يكن أمثل للمنشأة",
+    "تحسّن دائمًا",
+    "لا أثر",
+    "تحسّن البائع فقط"
+   ],
+   "a": 0,
+   "why": "قرار فرعي أمثل لقسم قد يكون دون الأمثل للمنشأة، وهذا خطر أسعار التحويل.",
+   "whyopt": [
+    "صحيح: القرار الفرعي يضر الإجمالي.",
+    "خطأ: قد يتدهور.",
+    "خطأ: الأثر موجود.",
+    "خطأ: البائع قد يتضرر أيضًا."
+   ]
+  },
+  {
+   "q": "سعر التحويل المزدوج (Dual pricing) يعني:",
+   "opts": [
+    "تسجيل السعر بشكل مختلف لدى البائع والمشتري",
+    "سعرين للسوق",
+    "سعرًا موسميًا",
+    "سعرًا بالعملة الأجنبية"
+   ],
+   "a": 0,
+   "why": "التحويل المزدوج يسمح للبائع بالتسجيل بسعر السوق وللمشتري بالتكلفة، وتتحمل المنشأة الفرق.",
+   "whyopt": [
+    "صحيح: سعران في الدفاتر.",
+    "خطأ: ليس سعرين للسوق.",
+    "خطأ: ليس موسميًا.",
+    "خطأ: لا علاقة بالعملة."
+   ]
+  },
+  {
+   "q": "أي مما يلي يحد من استخدام سعر السوق في التحويل الداخلي؟",
+   "opts": [
+    "عدم وجود سعر سوقي معلن للمنتج الوسيط",
+    "وجود منافسين كثيرين",
+    "شفافية الأسعار",
+    "تداول المنتج في بورصة"
+   ],
+   "a": 0,
+   "why": "بلا سعر سوقي معلن لا يوجد مرجع موضوعي، فتُستخدم التكلفة أو التفاوض.",
+   "whyopt": [
+    "صحيح: غياب السعر المعلن.",
+    "خطأ: المنافسة تدعم السوق.",
+    "خطأ: الشفافية تدعمه.",
+    "خطأ: التداول يدعمه."
+   ]
+  },
+  {
+   "q": "مركز الإيراد يُقاس مديره بـ:",
+   "opts": [
+    "حجم الإيراد مقابل الموازنة",
+    "الربح الصافي",
+    "العائد على الأصول",
+    "التكلفة لكل وحدة"
+   ],
+   "a": 0,
+   "why": "مدير مركز الإيراد يتحكم في الإيراد لا في التكاليف أو الأصول.",
+   "whyopt": [
+    "صحيح: الإيراد مقابل الموازنة.",
+    "خطأ: الربح لمركز الربح.",
+    "خطأ: العائد لمركز استثمار.",
+    "خطأ: التكلفة لمركز تكلفة."
+   ]
+  },
+  {
+   "q": "عند تقييم أداء مدير قسم، الأفضل أن يُحاسب على:",
+   "opts": [
+    "البنود التي يتحكم فيها",
+    "كل تكاليف المنشأة",
+    "إجمالي الربح فقط",
+    "التدفق النقدي الكلي"
+   ],
+   "a": 0,
+   "why": "المسؤولية تُقاس بالتحكم؛ تحميل المدير ما لا يتحكم فيه يُفسد التقييم والتحفيز.",
+   "whyopt": [
+    "صحيح: ما يتحكم فيه فقط.",
+    "خطأ: كل التكاليف غير عادلة.",
+    "خطأ: الربح الكلي يشمل ما لا يتحكم فيه.",
+    "خطأ: التدفق الكلي خارج نطاقه."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Which responsibility centre holds a manager accountable for costs only?",
+   "opts": [
+    "A cost centre",
+    "A revenue centre",
+    "A profit centre",
+    "An investment centre"
+   ],
+   "a": 0,
+   "why": "A cost centre is measured on cost against budget; its manager controls neither revenue nor investment.",
+   "whyopt": [
+    "Correct: cost only.",
+    "Wrong: a revenue centre is measured on revenue.",
+    "Wrong: a profit centre is measured on profit.",
+    "Wrong: an investment centre is measured on return."
+   ]
+  },
+  {
+   "q": "An investment centre differs from a profit centre because its manager is responsible for:",
+   "opts": [
+    "Profit and the assets employed together",
+    "Revenue only",
+    "Costs only",
+    "Liquidity only"
+   ],
+   "a": 0,
+   "why": "An investment centre adds responsibility for assets used, measured by ROI or residual income.",
+   "whyopt": [
+    "Correct: profit and assets together.",
+    "Wrong: revenue only is a revenue centre.",
+    "Wrong: costs only is a cost centre.",
+    "Wrong: liquidity is not the basis."
+   ]
+  },
+  {
+   "q": "A division has sales of 500,000, variable costs of 300,000 and traceable fixed costs of 80,000. What is its segment margin?",
+   "opts": [
+    "120,000",
+    "200,000",
+    "80,000",
+    "500,000"
+   ],
+   "a": 0,
+   "why": "Contribution of 200,000 less 80,000 = 120,000.",
+   "whyopt": [
+    "Correct: traceable fixed costs deducted from contribution.",
+    "Wrong: 200,000 is contribution before fixed costs.",
+    "Wrong: 80,000 is the fixed cost itself.",
+    "Wrong: 500,000 is sales."
+   ]
+  },
+  {
+   "q": "Common fixed costs that cannot be traced are deducted:",
+   "opts": [
+    "From total segment margins, not from one segment",
+    "From the first segment alphabetically",
+    "From the sales segment",
+    "Never"
+   ],
+   "a": 0,
+   "why": "Shared costs cannot be attributed to a segment without an arbitrary basis, so they are deducted at company level.",
+   "whyopt": [
+    "Correct: deducted at total level.",
+    "Wrong: an alphabetical allocation is arbitrary.",
+    "Wrong: not charged to sales specifically.",
+    "Wrong: they are deducted, but higher up."
+   ]
+  },
+  {
+   "q": "The fair minimum transfer price for a selling division with idle capacity is:",
+   "opts": [
+    "Variable cost",
+    "Full cost plus a mark-up",
+    "Market price",
+    "Market price less selling costs"
+   ],
+   "a": 0,
+   "why": "With idle capacity there is no opportunity cost, so variable cost is the acceptable floor.",
+   "whyopt": [
+    "Correct: no opportunity cost means the floor is variable cost.",
+    "Wrong: full cost plus mark-up is higher than needed.",
+    "Wrong: market price fits full capacity.",
+    "Wrong: net market price fits external sales."
+   ]
+  },
+  {
+   "q": "If the selling division is at full capacity, the minimum transfer price is:",
+   "opts": [
+    "Market price less avoidable selling costs",
+    "Variable cost",
+    "Full cost",
+    "Zero"
+   ],
+   "a": 0,
+   "why": "Selling internally forgoes outside contribution, so the price must compensate the net market contribution.",
+   "whyopt": [
+    "Correct: compensating the lost outside contribution.",
+    "Wrong: variable cost ignores opportunity cost.",
+    "Wrong: full cost may be below net market.",
+    "Wrong: zero covers nothing."
+   ]
+  },
+  {
+   "q": "Cost-plus transfer pricing tends to:",
+   "opts": [
+    "Discourage internal buying because the price exceeds marginal cost",
+    "Always encourage internal buying",
+    "Remove decentralisation",
+    "Raise capacity"
+   ],
+   "a": 0,
+   "why": "Cost plus mark-up loads fixed costs that do not change with internal demand, so buyers may reject profitable internal trade.",
+   "whyopt": [
+    "Correct: the price overstates marginal cost.",
+    "Wrong: it can reduce internal buying.",
+    "Wrong: it is unrelated to decentralisation.",
+    "Wrong: it does not raise capacity."
+   ]
+  },
+  {
+   "q": "A profit centre manager is accountable for:",
+   "opts": [
+    "Revenue and costs together",
+    "Costs only",
+    "Assets employed",
+    "Cash flow only"
+   ],
+   "a": 0,
+   "why": "A profit centre combines revenue and cost, and the manager owns the difference.",
+   "whyopt": [
+    "Correct: revenue and cost.",
+    "Wrong: costs alone is a cost centre.",
+    "Wrong: assets is an investment centre.",
+    "Wrong: cash flow is not the classification basis."
+   ]
+  },
+  {
+   "q": "Which weakens the fairness of responsibility centre evaluation?",
+   "opts": [
+    "Allocating shared costs on an arbitrary basis",
+    "Separating traceable costs",
+    "Using a flexible budget",
+    "Defining responsibility clearly"
+   ],
+   "a": 0,
+   "why": "Arbitrary allocation charges managers for costs they do not control.",
+   "whyopt": [
+    "Correct: uncontrollable costs charged to managers.",
+    "Wrong: separation improves fairness.",
+    "Wrong: flexibility improves evaluation.",
+    "Wrong: clear responsibility is essential."
+   ]
+  },
+  {
+   "q": "Market-based transfer pricing is preferred when:",
+   "opts": [
+    "A competitive market with a published price exists",
+    "No external price exists",
+    "Capacity is limited only",
+    "Costs are unknown"
+   ],
+   "a": 0,
+   "why": "A market price is an objective reference where a competitive published market exists, adjusted for internal selling costs.",
+   "whyopt": [
+    "Correct: competitive market with a published price.",
+    "Wrong: no external price means no reference.",
+    "Wrong: a constraint is a special case.",
+    "Wrong: ignorance does not justify market price."
+   ]
+  },
+  {
+   "q": "Opportunity cost enters transfer pricing when:",
+   "opts": [
+    "The seller has a profitable external alternative and limited capacity",
+    "There is idle capacity",
+    "There is no external market",
+    "Variable cost is zero"
+   ],
+   "a": 0,
+   "why": "Opportunity cost is the contribution forgone from the outside alternative, present only when capacity is limited.",
+   "whyopt": [
+    "Correct: external alternative with limited capacity.",
+    "Wrong: idle capacity removes opportunity cost.",
+    "Wrong: no market means no alternative.",
+    "Wrong: zero variable cost is unrelated."
+   ]
+  },
+  {
+   "q": "A division sells 10,000 units at 50 with variable cost of 30. Another division requests 2,000 extra units while capacity is idle. Minimum total transfer price?",
+   "opts": [
+    "60,000",
+    "100,000",
+    "40,000",
+    "20,000"
+   ],
+   "a": 0,
+   "why": "2,000 × 30 = 60,000, the floor with idle capacity.",
+   "whyopt": [
+    "Correct: variable cost of the extra volume.",
+    "Wrong: 100,000 is at market price.",
+    "Wrong: 40,000 does not follow.",
+    "Wrong: 20,000 does not follow."
+   ]
+  },
+  {
+   "q": "A segment report differs from the total income statement because it:",
+   "opts": [
+    "Separates traceable from common costs",
+    "Deletes fixed costs",
+    "Uses cash rather than accrual",
+    "Excludes revenue"
+   ],
+   "a": 0,
+   "why": "Segment reporting separates what can be traced to a segment from common company costs.",
+   "whyopt": [
+    "Correct: traceable versus common.",
+    "Wrong: fixed costs are classified, not deleted.",
+    "Wrong: it stays on an accrual basis.",
+    "Wrong: it includes revenue."
+   ]
+  },
+  {
+   "q": "Which measure suits a maintenance cost centre?",
+   "opts": [
+    "Maintenance cost per operating hour",
+    "Division net profit",
+    "Return on assets",
+    "Market share"
+   ],
+   "a": 0,
+   "why": "A cost centre is measured by cost efficiency per unit of activity, not profit or assets.",
+   "whyopt": [
+    "Correct: cost per unit of activity.",
+    "Wrong: profit belongs to a profit centre.",
+    "Wrong: return on assets belongs to an investment centre.",
+    "Wrong: market share is a market measure."
+   ]
+  },
+  {
+   "q": "If the buying division refuses a market-priced internal purchase and buys outside at a higher price, the company result is:",
+   "opts": [
+    "Worse, because the divisional choice was not optimal for the company",
+    "Always better",
+    "Unchanged",
+    "Better only for the seller"
+   ],
+   "a": 0,
+   "why": "A sub-optimal decision for one division can hurt the company, the classic transfer pricing risk.",
+   "whyopt": [
+    "Correct: the sub-optimal decision harms the total.",
+    "Wrong: it can worsen.",
+    "Wrong: there is an effect.",
+    "Wrong: the seller may also lose."
+   ]
+  },
+  {
+   "q": "Dual transfer pricing means:",
+   "opts": [
+    "Recording different prices in the seller and buyer books",
+    "Two market prices",
+    "A seasonal price",
+    "A foreign currency price"
+   ],
+   "a": 0,
+   "why": "Dual pricing lets the seller record at market and the buyer at cost, with the company absorbing the difference.",
+   "whyopt": [
+    "Correct: two prices in the books.",
+    "Wrong: not two market prices.",
+    "Wrong: not seasonal.",
+    "Wrong: unrelated to currency."
+   ]
+  },
+  {
+   "q": "Which limits the use of market price in transfer pricing?",
+   "opts": [
+    "No published market price for the intermediate product",
+    "Many competitors",
+    "Price transparency",
+    "Exchange trading of the product"
+   ],
+   "a": 0,
+   "why": "Without a published market price there is no objective reference, so cost or negotiation is used.",
+   "whyopt": [
+    "Correct: absence of a published price.",
+    "Wrong: competition supports market pricing.",
+    "Wrong: transparency supports it.",
+    "Wrong: exchange trading supports it."
+   ]
+  },
+  {
+   "q": "A revenue centre manager is measured on:",
+   "opts": [
+    "Revenue against budget",
+    "Net profit",
+    "Return on assets",
+    "Cost per unit"
+   ],
+   "a": 0,
+   "why": "A revenue centre manager controls revenue, not cost or assets.",
+   "whyopt": [
+    "Correct: revenue against budget.",
+    "Wrong: profit belongs to a profit centre.",
+    "Wrong: return belongs to an investment centre.",
+    "Wrong: cost belongs to a cost centre."
+   ]
+  },
+  {
+   "q": "When evaluating a divisional manager, the fairest basis is:",
+   "opts": [
+    "The items the manager controls",
+    "All company costs",
+    "Total profit only",
+    "Total company cash flow"
+   ],
+   "a": 0,
+   "why": "Accountability follows control; charging uncontrollable costs distorts evaluation and motivation.",
+   "whyopt": [
+    "Correct: only what the manager controls.",
+    "Wrong: all costs would be unfair.",
+    "Wrong: total profit includes uncontrollable items.",
+    "Wrong: total cash flow is outside the scope."
+   ]
+  }
+ ]
+}
