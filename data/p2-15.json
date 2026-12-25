@@ -1225,6 +1225,180 @@
      "خطأ: لا علاقة بالاستهلاك.",
      "صحيح: تحرير النقد المجمد."
     ]
+   },
+   {
+    "q": "أصل بـ٥٠٠٬٠٠٠ يُستهلك ٥ سنوات بلا قيمة إنقاذ والضريبة ٢٥٪. ما الدرع الضريبي السنوي؟",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٢٥٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "١٢٬٥٠٠"
+    ],
+    "a": 1,
+    "why": "الاستهلاك ١٠٠٬٠٠٠ سنويًا، ودرعه الضريبي ١٠٠٬٠٠٠ × ٢٥٪ = ٢٥٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٠٠٬٠٠٠ هو الاستهلاك نفسه.",
+     "صحيح: الاستهلاك × الضريبة.",
+     "خطأ: ٧٥٬٠٠٠ هو صافي بعد الضريبة.",
+     "خطأ: ١٢٬٥٠٠ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "مشروع استثماره ٢٥٠٬٠٠٠ وصافي قيمته الحالية ٧٥٬٠٠٠. ما مؤشر الربحية؟",
+    "opts": [
+     "١٫٣",
+     "٠٫٣",
+     "٣٫٣",
+     "١٫٧٥"
+    ],
+    "a": 0,
+    "why": "القيمة الحالية للتدفقات ٣٢٥٬٠٠٠ ÷ ٢٥٠٬٠٠٠ = ١٫٣، وأي قيمة أكبر من ١ مقبولة.",
+    "whyopt": [
+     "صحيح: (الاستثمار + صافي القيمة) ÷ الاستثمار.",
+     "خطأ: ٠٫٣ هو صافي القيمة كنسبة.",
+     "خطأ: ٣٫٣ لا ينتج عن الحساب.",
+     "خطأ: ١٫٧٥ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "معدات ٦٠٠٬٠٠٠ ورأس مال عامل ٩٠٬٠٠٠ وحصيلة بيع أصل قديم ٤٠٬٠٠٠. ما التكلفة الأولية الملائمة؟",
+    "opts": [
+     "٦٩٠٬٠٠٠",
+     "٧٣٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٦٥٠٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "٦٠٠٬٠٠٠ + ٩٠٬٠٠٠ − ٤٠٬٠٠٠ = ٦٥٠٬٠٠٠، فرأس المال العامل تدفق خارج وحصيلة البيع تدفق داخل.",
+    "whyopt": [
+     "خطأ: ٦٩٠٬٠٠٠ أهمل الحصيلة.",
+     "خطأ: ٧٣٠٬٠٠٠ جمع الحصيلة.",
+     "خطأ: ٦٠٠٬٠٠٠ أهمل رأس المال العامل.",
+     "صحيح: معدات + رأس مال عامل − حصيلة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أصل قيمته الدفترية ١٢٠٬٠٠٠ ويُباع بـ١٦٠٬٠٠٠ والضريبة ٢٥٪. ما التدفق بعد الضريبة؟",
+    "opts": [
+     "١٦٠٬٠٠٠",
+     "١٣٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "١٤٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "الربح ٤٠٬٠٠٠ وضريبته ١٠٬٠٠٠، فالتدفق ١٦٠٬٠٠٠ − ١٠٬٠٠٠ = ١٥٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٦٠٬٠٠٠ أهمل الضريبة.",
+     "خطأ: ١٣٠٬٠٠٠ ضريبة خاطئة.",
+     "صحيح: الحصيلة ناقص ضريبة الربح.",
+     "خطأ: ١٤٠٬٠٠٠ ضريبة خاطئة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أصل قيمته الدفترية صفر ويُباع بـ٦٠٬٠٠٠ والضريبة ٢٥٪. ما التدفق بعد الضريبة؟",
+    "opts": [
+     "٦٠٬٠٠٠",
+     "١٥٬٠٠٠",
+     "٥٥٬٠٠٠",
+     "٤٥٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "كل الحصيلة ربح خاضع، فالضريبة ١٥٬٠٠٠ والتدفق ٤٥٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٦٠٬٠٠٠ أهمل الضريبة.",
+     "خطأ: ١٥٬٠٠٠ هي الضريبة.",
+     "خطأ: ٥٥٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: ٦٠٬٠٠٠ − ١٥٬٠٠٠."
+    ]
+   },
+   {
+    "q": "أي بند لا يدخل في التدفقات النقدية ذات الصلة بالمشروع؟",
+    "opts": [
+     "رأس المال العامل",
+     "قيمة بيع الأصل القديم",
+     "فوائد التمويل لأن معدل الخصم يعكس تكلفة التمويل",
+     "الدرع الضريبي للاستهلاك"
+    ],
+    "a": 2,
+    "why": "تكلفة التمويل مدمجة في معدل الخصم، فإدخال الفوائد في التدفقات يعدّها مرتين.",
+    "whyopt": [
+     "خطأ: رأس المال العامل تدفق.",
+     "خطأ: حصيلة البيع تدفق.",
+     "صحيح: تفادي الازدواج.",
+     "خطأ: الدرع الضريبي تدفق."
+    ]
+   },
+   {
+    "q": "لماذا تُستبعد فوائد التمويل من التدفقات النقدية للمشروع؟",
+    "opts": [
+     "لأنها غير نقدية",
+     "لأنها تُدفع بعد نهاية المشروع",
+     "لأن معدل الخصم يمثل تكلفة رأس المال بالفعل",
+     "لأنها لا تخضع للضريبة"
+    ],
+    "a": 2,
+    "why": "الخصم بالمتوسط المرجح يخصم تكلفة التمويل، فإدخالها في التدفقات يضاعف أثرها.",
+    "whyopt": [
+     "خطأ: الفوائد نقدية.",
+     "خطأ: تُدفع دوريًا.",
+     "صحيح: تفادي ازدواج الأثر.",
+     "خطأ: قد تخضع للضريبة."
+    ]
+   },
+   {
+    "q": "كيف يُعالج رأس المال العامل في تقييم المشروع؟",
+    "opts": [
+     "يُهمل لأنه متداول",
+     "تدفق خارج عند البداية ثم يُسترد في نهاية عمر المشروع",
+     "يُصرف بالكامل ولا يُسترد",
+     "يُعامل كمصروف دوري فقط"
+    ],
+    "a": 1,
+    "why": "الاستثمار في رأس المال العامل يجمد نقدًا خلال المشروع ثم يُسترد عند انتهائه.",
+    "whyopt": [
+     "خطأ: الإهمال يشوه التقييم.",
+     "صحيح: تدفق خارج ثم استرداد.",
+     "خطأ: الاسترداد يحدث.",
+     "خطأ: ليس مصروفًا دوريًا فقط."
+    ]
+   },
+   {
+    "q": "ما معالجة قيمة بيع أصل في نهاية عمر المشروع؟",
+    "opts": [
+     "تدفق داخل بلا ضريبة دائمًا",
+     "تدفق خارج لأنه بيع",
+     "تدفق داخل بعد الضريبة على الفرق بين الحصيلة والقيمة الدفترية",
+     "لا تدخل التقييم"
+    ],
+    "a": 2,
+    "why": "الحصيلة تدفق داخل، والربح أو الخسارة عن القيمة الدفترية يعدل الضريبة.",
+    "whyopt": [
+     "خطأ: الضريبة تُطبَّق على الربح.",
+     "خطأ: البيع تدفق داخل.",
+     "صحيح: تدفق داخل معدل ضريبيًا.",
+     "خطأ: تدخل التقييم."
+    ]
+   },
+   {
+    "q": "استخدام منتج جديد لمبنى مملوك كان سيؤجَّر بـ٦٠٬٠٠٠ سنويًا. كيف يُعالج؟",
+    "opts": [
+     "لا يُعالج لأنه مملوك",
+     "بتكلفة فرصة سنوية ٦٠٬٠٠٠ تُحمّل على المشروع",
+     "بإهلاك المبنى فقط",
+     "بإيجاره بالسعر السوقي مرة واحدة"
+    ],
+    "a": 1,
+    "why": "الاستخدام البديل المؤجر تكلفة فرصة، فتُحمّل على المشروع كما لو كان إيجارًا مفقودًا.",
+    "whyopt": [
+     "خطأ: الملكية لا تلغي التكلفة.",
+     "صحيح: تكلفة الفرصة الإيجارية.",
+     "خطأ: الإهلاك وحده لا يعكس الفرصة.",
+     "خطأ: التكلفة سنوية لا مرة واحدة."
+    ]
    }
   ],
   "essay": [
@@ -1643,6 +1817,180 @@
      "Wrong: it is not a tax saving.",
      "Wrong: depreciation is unrelated.",
      "Correct: release of tied-up cash."
+    ]
+   },
+   {
+    "q": "An asset costs 500,000 and is depreciated over five years with no residual value and a 25% tax rate. What is the annual tax shield?",
+    "opts": [
+     "100,000",
+     "25,000",
+     "75,000",
+     "12,500"
+    ],
+    "a": 1,
+    "why": "Depreciation is 100,000 a year, so the shield is 100,000 x 25% = 25,000.",
+    "whyopt": [
+     "Wrong: 100,000 is depreciation itself.",
+     "Correct: depreciation times the tax rate.",
+     "Wrong: 75,000 is the after-tax amount.",
+     "Wrong: 12,500 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A project invests 250,000 and has an NPV of 75,000. What is the profitability index?",
+    "opts": [
+     "1.3",
+     "0.3",
+     "3.3",
+     "1.75"
+    ],
+    "a": 0,
+    "why": "The present value of flows is 325,000, so 325,000 / 250,000 = 1.3, and anything above 1 is acceptable.",
+    "whyopt": [
+     "Correct: (investment + NPV) over investment.",
+     "Wrong: 0.3 is NPV as a ratio.",
+     "Wrong: 3.3 does not come from the calculation.",
+     "Wrong: 1.75 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Equipment costs 600,000, working capital 90,000 and the sale of an old asset raises 40,000. What is the relevant initial outlay?",
+    "opts": [
+     "690,000",
+     "730,000",
+     "600,000",
+     "650,000"
+    ],
+    "a": 3,
+    "why": "600,000 + 90,000 - 40,000 = 650,000, since working capital is an outflow and the sale an inflow.",
+    "whyopt": [
+     "Wrong: 690,000 ignores the proceeds.",
+     "Wrong: 730,000 adds the proceeds.",
+     "Wrong: 600,000 ignores working capital.",
+     "Correct: equipment plus working capital less proceeds."
+    ],
+    "exam": true
+   },
+   {
+    "q": "An asset with a book value of 120,000 is sold for 160,000 with a 25% tax rate. What is the after-tax cash flow?",
+    "opts": [
+     "160,000",
+     "130,000",
+     "150,000",
+     "140,000"
+    ],
+    "a": 2,
+    "why": "The gain is 40,000 and its tax 10,000, so the flow is 160,000 - 10,000 = 150,000.",
+    "whyopt": [
+     "Wrong: 160,000 ignores tax.",
+     "Wrong: 130,000 uses the wrong tax.",
+     "Correct: proceeds less tax on the gain.",
+     "Wrong: 140,000 uses the wrong tax."
+    ],
+    "exam": true
+   },
+   {
+    "q": "An asset with a book value of zero is sold for 60,000 with a 25% tax rate. What is the after-tax cash flow?",
+    "opts": [
+     "60,000",
+     "15,000",
+     "55,000",
+     "45,000"
+    ],
+    "a": 3,
+    "why": "The whole proceeds are taxable, so tax is 15,000 and the flow is 45,000.",
+    "whyopt": [
+     "Wrong: 60,000 ignores tax.",
+     "Wrong: 15,000 is the tax.",
+     "Wrong: 55,000 does not come from the calculation.",
+     "Correct: 60,000 less 15,000."
+    ]
+   },
+   {
+    "q": "Which item is excluded from the relevant cash flows of a project?",
+    "opts": [
+     "Working capital",
+     "The sale value of the old asset",
+     "Financing interest, because the discount rate already reflects the cost of finance",
+     "The depreciation tax shield"
+    ],
+    "a": 2,
+    "why": "The cost of finance is embedded in the discount rate, so including interest in the flows counts it twice.",
+    "whyopt": [
+     "Wrong: working capital is a flow.",
+     "Wrong: sale proceeds are a flow.",
+     "Correct: avoiding double counting.",
+     "Wrong: the tax shield is a flow."
+    ]
+   },
+   {
+    "q": "Why are financing interest charges excluded from project cash flows?",
+    "opts": [
+     "Because they are non-cash",
+     "Because they are paid after the project ends",
+     "Because the discount rate already represents the cost of capital",
+     "Because they are not taxable"
+    ],
+    "a": 2,
+    "why": "Discounting at the WACC charges the cost of finance, so adding interest to the flows double counts it.",
+    "whyopt": [
+     "Wrong: interest is cash.",
+     "Wrong: it is paid periodically.",
+     "Correct: avoiding double counting.",
+     "Wrong: it can be taxable."
+    ]
+   },
+   {
+    "q": "How is working capital treated in project appraisal?",
+    "opts": [
+     "Ignored because it is current",
+     "An outflow at the start, recovered at the end of the project life",
+     "Fully spent and never recovered",
+     "Treated as a recurring expense only"
+    ],
+    "a": 1,
+    "why": "The investment in working capital ties up cash during the project and is released at the end.",
+    "whyopt": [
+     "Wrong: ignoring it distorts the appraisal.",
+     "Correct: outflow then recovery.",
+     "Wrong: it is recovered.",
+     "Wrong: it is not just a recurring expense."
+    ]
+   },
+   {
+    "q": "How is the sale value of an asset at the end of the project treated?",
+    "opts": [
+     "As an inflow with no tax always",
+     "As an outflow because it is a sale",
+     "As an after-tax inflow based on the difference between proceeds and book value",
+     "It is excluded from appraisal"
+    ],
+    "a": 2,
+    "why": "Proceeds are an inflow, and the gain or loss against book value adjusts the tax.",
+    "whyopt": [
+     "Wrong: tax applies to the gain.",
+     "Wrong: a sale is an inflow.",
+     "Correct: an inflow adjusted for tax.",
+     "Wrong: it is included."
+    ]
+   },
+   {
+    "q": "A new product will use an owned building that could have been rented for 60,000 a year. How is that treated?",
+    "opts": [
+     "Not treated because it is owned",
+     "As a 60,000 annual opportunity cost charged to the project",
+     "As depreciation only",
+     "As a one-off rental at market price"
+    ],
+    "a": 1,
+    "why": "The forgone rental is an opportunity cost, so it is charged to the project as lost income.",
+    "whyopt": [
+     "Wrong: ownership does not remove the cost.",
+     "Correct: the forgone rental as an opportunity cost.",
+     "Wrong: depreciation alone does not capture it.",
+     "Wrong: the cost is annual, not one-off."
     ]
    }
   ],

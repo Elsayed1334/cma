@@ -1157,6 +1157,177 @@
      "صحيح: سلوك القيادة يحدد الثقافة.",
      "خطأ: عدد الاجتماعات ليس ثقافة."
     ]
+   },
+   {
+    "q": "خطر أثره ٤٠٠٬٠٠٠ واحتماله ١٢٪، وضابط يخفض الاحتمال إلى ٥٪ بتكلفة ١٨٬٠٠٠. ما صافي المنفعة؟",
+    "opts": [
+     "٢٨٬٠٠٠",
+     "١٠٬٠٠٠",
+     "٤٨٬٠٠٠",
+     "٣٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "الخسارة المتوقعة قبل ٤٨٬٠٠٠ وبعد ٢٠٬٠٠٠، فالمتجنب ٢٨٬٠٠٠ ناقص التكلفة ١٨٬٠٠٠ = ١٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٢٨٬٠٠٠ قبل خصم التكلفة.",
+     "صحيح: المتجنب − تكلفة الضابط.",
+     "خطأ: ٤٨٬٠٠٠ هي الخسارة المتوقعة قبل الضابط.",
+     "خطأ: ٣٠٬٠٠٠ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "ضابط تكلفته ٩٥٬٠٠٠ ويخفض خسارة متوقعة ٨٠٬٠٠٠. القرار السليم:",
+    "opts": [
+     "قبول المخاطرة لأن تكلفة الضابط أعلى من الخسارة المتجنبة",
+     "تنفيذ الضابط دائمًا",
+     "زيادة تكلفة الضابط",
+     "إلغاء سجل المخاطر"
+    ],
+    "a": 0,
+    "why": "الجدوى تقارن تكلفة الضابط بالخسارة المتجنبة، وهنا التكلفة أعلى فالقبول المدروس أرجح.",
+    "whyopt": [
+     "صحيح: مقارنة تكلفة ومنفعة.",
+     "خطأ: لا مبرر اقتصادي للتنفيذ.",
+     "خطأ: زيادة التكلفة تسوء القرار.",
+     "خطأ: السجل أداة حوكمة."
+    ]
+   },
+   {
+    "q": "أي مخاطرة يناسبها التأمين أكثر؟",
+    "opts": [
+     "مخاطرة عالية التكرار منخفضة الأثر",
+     "مخاطرة استراتيجية مرتبطة بالسمعة",
+     "مخاطرة تشغيلية داخلية بحتة",
+     "مخاطرة ذات احتمال منخفض وأثر مالي مرتفع ومستقل نسبيًا"
+    ],
+    "a": 3,
+    "why": "التأمين يناسب الأثر الكبير منخفض الاحتمال القابل للقياس والتجميع، أما المخاطر الاستراتيجية فتصعب تغطيتها.",
+    "whyopt": [
+     "خطأ: التكرار المرتفع يُدار داخليًا عادة.",
+     "خطأ: مخاطرة السمعة لا تُؤمَّن بسهولة.",
+     "خطأ: التشغيلية تُدار بالضوابط.",
+     "صحيح: أثر كبير واحتمال منخفض."
+    ]
+   },
+   {
+    "q": "ما التعريف الأدق لمخاطرة الأعمال؟",
+    "opts": [
+     "الخسارة المؤكدة",
+     "خطأ محاسبي",
+     "عدم التأكد من النتائج المستقبلية الذي قد ينتج عنه انحراف عن الأهداف",
+     "تقلب سعر الصرف فقط"
+    ],
+    "a": 2,
+    "why": "المخاطرة عدم تأكد يشمل فرصًا وتهديدات، وليست خسارة مؤكدة ولا نوعًا واحدًا من التقلب.",
+    "whyopt": [
+     "خطأ: الخسارة المؤكدة ليست مخاطرة.",
+     "خطأ: الخطأ المحاسبي فئة ضيقة.",
+     "صحيح: عدم تأكد في النتائج.",
+     "خطأ: تقلب الصرف نوع واحد."
+    ]
+   },
+   {
+    "q": "ضابط داخلي لم يُختبر منذ سنتين. ما الحكم السليم؟",
+    "opts": [
+     "يُعد فعالًا لعدم وجود ملاحظات",
+     "يُلغى فورًا",
+     "يُعتمد إذا صممه قسم تقني",
+     "لا يمكن الاعتماد عليه قبل اختبار فاعليته وتوثيق النتيجة"
+    ],
+    "a": 3,
+    "why": "الضابط غير المُختبَر لا يُفترض فعاليته، والمتابعة جزء من إطار الرقابة.",
+    "whyopt": [
+     "خطأ: غياب الملاحظات ليس دليلًا.",
+     "خطأ: الإلغاء غير مبرر.",
+     "خطأ: التصميم لا يكفي.",
+     "صحيح: يحتاج اختبارًا وتوثيقًا."
+    ]
+   },
+   {
+    "q": "ما وظيفة مؤشر المخاطر الرئيسي (KRI)؟",
+    "opts": [
+     "قياس الربحية",
+     "تحديد سعر السهم",
+     "إعطاء إنذار مبكر عن تزايد احتمال أو أثر مخاطرة قبل تحققها",
+     "حساب تكلفة رأس المال"
+    ],
+    "a": 2,
+    "why": "KRI يقيس تعرضًا تشغيليًا ينبئ بزيادة المخاطرة، فيسمح بالتدخل قبل الخسارة.",
+    "whyopt": [
+     "خطأ: ليست ربحية.",
+     "خطأ: ليست تسعيرًا.",
+     "صحيح: إنذار مبكر.",
+     "خطأ: ليست تكلفة رأس مال."
+    ]
+   },
+   {
+    "q": "ما البنود التي يتضمنها سجل المخاطر؟",
+    "opts": [
+     "أسماء العملاء فقط",
+     "قائمة الأصول فقط",
+     "وصف المخاطرة والمالك والاحتمال والأثر والضوابط والاستجابة والحالة",
+     "الميزانية السنوية فقط"
+    ],
+    "a": 2,
+    "why": "السجل يوثق المخاطرة ومالكها وتقييمها والضوابط والاستجابة وحالة المتابعة.",
+    "whyopt": [
+     "خطأ: أوسع من العملاء.",
+     "خطأ: أوسع من الأصول.",
+     "صحيح: عناصر إدارة المخاطرة.",
+     "خطأ: ليس ميزانية."
+    ]
+   },
+   {
+    "q": "ما أهمية «النغمة من القمة» في ثقافة المخاطر؟",
+    "opts": [
+     "أن تُصدر تعاميم فقط",
+     "أن تُظهر الإدارة العليا التزامًا سلوكيًا بالرقابة والمخاطر فيتأسى بها بقية العاملين",
+     "أن تُعاقب المبلّغين",
+     "أن تُفوّض كل شيء للمراجعة الداخلية"
+    ],
+    "a": 1,
+    "why": "السلوك الفعلي للقيادة يشكل الثقافة، فلا تنفع السياسات المكتوبة بلا التزام ظاهر.",
+    "whyopt": [
+     "خطأ: التعاميم وحدها لا تكفي.",
+     "صحيح: سلوك القيادة يصنع الثقافة.",
+     "خطأ: معاقبة المبلغين تهدم الثقافة.",
+     "خطأ: التفويض الكامل غير سليم."
+    ]
+   },
+   {
+    "q": "دخول منافس جديد بقوة إلى السوق يُصنف مخاطرة:",
+    "opts": [
+     "مخاطرة سيولة",
+     "مخاطرة تشغيلية داخلية",
+     "استراتيجية سوقية",
+     "مخاطرة محاسبية"
+    ],
+    "a": 2,
+    "why": "المنافسة الجديدة تهديد استراتيجي على الحصة والتسعير، لا مخاطرة سيولة أو محاسبة.",
+    "whyopt": [
+     "خطأ: ليست سيولة.",
+     "خطأ: ليست تشغيلية داخلية.",
+     "صحيح: تهديد استراتيجي.",
+     "خطأ: ليست محاسبية."
+    ]
+   },
+   {
+    "q": "ما الغرض من خريطة المخاطر (Heat map)؟",
+    "opts": [
+     "حساب الخسارة المتوقعة بدقة",
+     "ترتيب المخاطر بصريًا بحسب الاحتمال والأثر لتوجيه الأولويات",
+     "تحديد سعر التأمين",
+     "قياس رضا العملاء"
+    ],
+    "a": 1,
+    "why": "الخريطة تعرض الاحتمال مقابل الأثر فتبرز المخاطر التي تستحق الأولوية.",
+    "whyopt": [
+     "خطأ: ليست أداة حساب دقيقة.",
+     "صحيح: ترتيب بصري للأولويات.",
+     "خطأ: ليست تسعير تأمين.",
+     "خطأ: ليست قياس رضا."
+    ]
    }
   ],
   "essay": [
@@ -1575,6 +1746,177 @@
      "Wrong: an appointment alone is not enough.",
      "Correct: leadership behaviour sets the culture.",
      "Wrong: the number of meetings is not culture."
+    ]
+   },
+   {
+    "q": "A risk has an impact of 400,000 and a 12% probability; a control cuts probability to 5% at a cost of 18,000. What is the net benefit?",
+    "opts": [
+     "28,000",
+     "10,000",
+     "48,000",
+     "30,000"
+    ],
+    "a": 1,
+    "why": "Expected loss is 48,000 before and 20,000 after, so 28,000 is avoided and, less the 18,000 cost, the net benefit is 10,000.",
+    "whyopt": [
+     "Wrong: 28,000 is before the cost.",
+     "Correct: avoided loss less control cost.",
+     "Wrong: 48,000 is the expected loss before the control.",
+     "Wrong: 30,000 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A control costs 95,000 and reduces an expected loss of 80,000. The right decision is:",
+    "opts": [
+     "Accept the risk, because the control costs more than the loss avoided",
+     "Implement the control regardless",
+     "Increase the control cost",
+     "Delete the risk register"
+    ],
+    "a": 0,
+    "why": "Feasibility compares control cost with the loss avoided, and here the cost is higher, so considered acceptance is preferable.",
+    "whyopt": [
+     "Correct: comparing cost and benefit.",
+     "Wrong: there is no economic case.",
+     "Wrong: a higher cost worsens the decision.",
+     "Wrong: the register is a governance tool."
+    ]
+   },
+   {
+    "q": "Which risk best suits insurance?",
+    "opts": [
+     "A high-frequency, low-impact risk",
+     "A strategic reputation risk",
+     "A purely internal operating risk",
+     "A low-probability, high-impact risk that is relatively independent"
+    ],
+    "a": 3,
+    "why": "Insurance suits large, low-probability, measurable and poolable impact, while strategic risks are hard to cover.",
+    "whyopt": [
+     "Wrong: high frequency is usually managed internally.",
+     "Wrong: reputation risk is hard to insure.",
+     "Wrong: operating risk is managed by controls.",
+     "Correct: high impact and low probability."
+    ]
+   },
+   {
+    "q": "What is the most accurate definition of business risk?",
+    "opts": [
+     "A confirmed loss",
+     "An accounting error",
+     "Uncertainty about future outcomes that may cause a deviation from objectives",
+     "Currency volatility only"
+    ],
+    "a": 2,
+    "why": "Risk is uncertainty covering both opportunities and threats, not a certain loss or one type of volatility.",
+    "whyopt": [
+     "Wrong: a certain loss is not risk.",
+     "Wrong: an accounting error is a narrow category.",
+     "Correct: uncertainty about outcomes.",
+     "Wrong: FX volatility is one type."
+    ]
+   },
+   {
+    "q": "A control has not been tested for two years. What is the sound judgement?",
+    "opts": [
+     "It is effective because no issues were raised",
+     "It should be removed at once",
+     "It is effective if IT designed it",
+     "It cannot be relied on until its effectiveness is tested and documented"
+    ],
+    "a": 3,
+    "why": "An untested control cannot be assumed effective, and monitoring is part of the control framework.",
+    "whyopt": [
+     "Wrong: absence of findings is not evidence.",
+     "Wrong: removal is not justified.",
+     "Wrong: design alone is not enough.",
+     "Correct: it needs testing and documentation."
+    ]
+   },
+   {
+    "q": "What is the role of a key risk indicator?",
+    "opts": [
+     "To measure profitability",
+     "To set the share price",
+     "To give early warning of rising probability or impact before the risk occurs",
+     "To compute the cost of capital"
+    ],
+    "a": 2,
+    "why": "A KRI measures an operating exposure that signals rising risk, allowing action before a loss.",
+    "whyopt": [
+     "Wrong: it is not profitability.",
+     "Wrong: it is not pricing.",
+     "Correct: early warning.",
+     "Wrong: it is not the cost of capital."
+    ]
+   },
+   {
+    "q": "What does a risk register contain?",
+    "opts": [
+     "Only customer names",
+     "Only the asset list",
+     "The risk description, owner, probability, impact, controls, response and status",
+     "Only the annual budget"
+    ],
+    "a": 2,
+    "why": "The register documents the risk, its owner, assessment, controls, response and monitoring status.",
+    "whyopt": [
+     "Wrong: broader than customers.",
+     "Wrong: broader than assets.",
+     "Correct: the risk management elements.",
+     "Wrong: it is not a budget."
+    ]
+   },
+   {
+    "q": "Why does tone at the top matter to risk culture?",
+    "opts": [
+     "Because circulars alone are enough",
+     "Senior management visibly committing to control and risk sets the example others follow",
+     "Because whistle-blowers should be penalised",
+     "Because everything can be delegated to internal audit"
+    ],
+    "a": 1,
+    "why": "Leadership behaviour shapes culture, and written policy without visible commitment does not hold.",
+    "whyopt": [
+     "Wrong: circulars alone are insufficient.",
+     "Correct: leadership behaviour shapes culture.",
+     "Wrong: penalising whistle-blowers destroys culture.",
+     "Wrong: full delegation is unsound."
+    ]
+   },
+   {
+    "q": "A strong new competitor entering the market is classified as:",
+    "opts": [
+     "A liquidity risk",
+     "An internal operating risk",
+     "A strategic market risk",
+     "An accounting risk"
+    ],
+    "a": 2,
+    "why": "New competition threatens share and pricing, so it is strategic rather than liquidity or accounting risk.",
+    "whyopt": [
+     "Wrong: it is not liquidity.",
+     "Wrong: it is not internal operating risk.",
+     "Correct: a strategic threat.",
+     "Wrong: it is not accounting risk."
+    ]
+   },
+   {
+    "q": "What is the purpose of a risk heat map?",
+    "opts": [
+     "To compute expected loss precisely",
+     "To rank risks visually by probability and impact so priorities are clear",
+     "To set the insurance premium",
+     "To measure customer satisfaction"
+    ],
+    "a": 1,
+    "why": "A heat map plots probability against impact to highlight the risks deserving priority.",
+    "whyopt": [
+     "Wrong: it is not a precise calculation tool.",
+     "Correct: visual prioritisation.",
+     "Wrong: it is not insurance pricing.",
+     "Wrong: it is not satisfaction measurement."
     ]
    }
   ],
