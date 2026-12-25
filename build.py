@@ -19,7 +19,7 @@ HEAD = '''<!doctype html>
 <link rel="stylesheet" href="assets/explain.css?v=2">
 </head><body>
 <header class="top"><div class="nav">
-<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span class="ar">إتقان CMA</span><span class="en">Itqan CMA</span></a>
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt="CMA"><span class="ar">إتقان CMA</span><span class="en">Itqan CMA</span></a>
 <span class="sp"></span>
 <a class="l" href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a>
 <a class="l" href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a>
@@ -135,8 +135,8 @@ def render_topic(d):
                     % (j, esc(q['q']), ''.join('<p>%s</p>' % esc(p) for p in q['a'])))
     out.append('<section class="sec" id="q"><h2><span class="ar">أسئلة الفصل</span><span class="en">Chapter questions</span></h2>'
                '<div class="ar">%s</div><div class="en">%s</div></section>' % (''.join(q_ar), ''.join(q_en)))
-    out.append('<div class="printfoot"><span class="ar">من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span>'
-               '<span class="en">Prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div>')
+    out.append('<div class="printfoot"><span class="ar">إتقان CMA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span>'
+               '<span class="en">Itqan CMA — prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div>')
     return page('%s — إتقان CMA' % ar['title'], ar['sub'], '%s/%s.html' % (SITE, slug), ''.join(out))
 
 def build_topic(path):
