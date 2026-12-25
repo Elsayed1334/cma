@@ -1211,6 +1211,179 @@
      "خطأ: غياب التنسيق ينتج تعارضًا.",
      "خطأ: التغيير الشهري يمنع الاستقرار."
     ]
+   },
+   {
+    "q": "منتج جديد يُطرح في سوق جديد تمامًا. أي خلية في مصفوفة أنسوف؟",
+    "opts": [
+     "تطوير السوق",
+     "تطوير المنتج",
+     "التنويع",
+     "اختراق السوق"
+    ],
+    "a": 2,
+    "why": "الجديد في المنتج والسوق معًا هو التنويع، أعلى خلايا المصفوفة مخاطرة.",
+    "whyopt": [
+     "خطأ: تطوير السوق بمنتج حالي.",
+     "خطأ: تطوير المنتج في سوق حالي.",
+     "صحيح: منتج جديد + سوق جديد.",
+     "خطأ: الاختراق بالمنتج الحالي في السوق الحالي."
+    ]
+   },
+   {
+    "q": "وحدة تملك ٤٠٪ من السوق وأكبر منافس ٢٥٪ والسوق ينمو ١٢٪ سنويًا. كيف تُصنَّف؟",
+    "opts": [
+     "بقرة نقدية",
+     "نجم",
+     "علامة استفهام",
+     "كلب"
+    ],
+    "a": 1,
+    "why": "الحصة النسبية ٤٠ ÷ ٢٥ = ١٫٦ (أكبر من ١) والنمو مرتفع، فهي نجم يحتاج تمويلًا.",
+    "whyopt": [
+     "خطأ: البقرة النقدية بنمو منخفض.",
+     "صحيح: حصة نسبية عالية ونمو مرتفع.",
+     "خطأ: علامة الاستفهام بحصة منخفضة.",
+     "خطأ: الكلب بحصة منخفضة ونمو منخفض."
+    ],
+    "exam": true
+   },
+   {
+    "q": "استراتيجية تعطي ٥٠٠٬٠٠٠ باحتمال ٦٠٪ وخسارة ١٠٠٬٠٠٠ باحتمال ٤٠٪. ما القيمة المتوقعة؟",
+    "opts": [
+     "٢٦٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "(٠٫٦ × ٥٠٠٬٠٠٠) + (٠٫٤ × −١٠٠٬٠٠٠) = ٣٠٠٬٠٠٠ − ٤٠٬٠٠٠ = ٢٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: صافي القيمة المتوقعة.",
+     "خطأ: ٣٠٠٬٠٠٠ أغفل الخسارة.",
+     "خطأ: ٢٠٠٬٠٠٠ لا ينتج عن الحساب.",
+     "خطأ: ٤٠٠٬٠٠٠ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أي مما يلي نشاط مساند في سلسلة القيمة؟",
+    "opts": [
+     "الخدمات ما بعد البيع",
+     "اللوجستيات الداخلية",
+     "التسويق والبيع",
+     "إدارة الموارد البشرية"
+    ],
+    "a": 3,
+    "why": "الموارد البشرية نشاط مساند يدعم الأنشطة الأولية كلها، بينما الباقي أنشطة أولية.",
+    "whyopt": [
+     "خطأ: الخدمات نشاط أولي.",
+     "خطأ: اللوجستيات الداخلية نشاط أولي.",
+     "خطأ: التسويق والبيع نشاط أولي.",
+     "صحيح: نشاط مساند."
+    ]
+   },
+   {
+    "q": "قوة المشترين تزداد عندما:",
+    "opts": [
+     "تكون تكاليف التحول لديهم منخفضة وحجم مشترياتهم كبير",
+     "يكون المنتج فريدًا",
+     "يزداد عدد المشترين الصغار",
+     "ترتفع تكاليف التحول لديهم"
+    ],
+    "a": 0,
+    "why": "انخفاض تكاليف التحول وكبر حجم الشراء يمنحان المشتري قدرة تفاوضية أعلى.",
+    "whyopt": [
+     "صحيح: تحول رخيص وحجم كبير.",
+     "خطأ: التميّز يقلل قوة المشتري.",
+     "خطأ: تفتت المشترين يقلل قوتهم.",
+     "خطأ: ارتفاع تكاليف التحول يقلل القوة."
+    ]
+   },
+   {
+    "q": "«انخفاض سعر الصرف يفتح فرص تصدير» في تحليل SWOT يُصنَّف:",
+    "opts": [
+     "قوة",
+     "تهديد",
+     "ضعف",
+     "فرصة"
+    ],
+    "a": 3,
+    "why": "العامل خارجي إيجابي، فهو فرصة بيئية لا قوة داخلية.",
+    "whyopt": [
+     "خطأ: القوة عامل داخلي.",
+     "خطأ: التهديد عامل خارجي سلبي.",
+     "خطأ: الضعف عامل داخلي سلبي.",
+     "صحيح: عامل خارجي إيجابي."
+    ]
+   },
+   {
+    "q": "أي مقياس يعد «سابقًا» (Leading) لمؤشر رضا العملاء؟",
+    "opts": [
+     "نسبة العملاء المتكررين",
+     "نسبة نمو الإيراد",
+     "هامش الربح",
+     "متوسط زمن حل الشكوى"
+    ],
+    "a": 3,
+    "why": "زمن حل الشكوى يسبق رضا العميل ويسهم في التنبؤ به، بينما التكرار والنمو والهامش نتائج لاحقة.",
+    "whyopt": [
+     "خطأ: التكرار نتيجة لاحقة.",
+     "خطأ: نمو الإيراد نتيجة مالية.",
+     "خطأ: الهامش نتيجة مالية.",
+     "صحيح: يقود الرضا."
+    ]
+   },
+   {
+    "q": "وحدة ناضجة بحصة سوقية عالية ونمو منخفض تُنتج نقدًا وفيرًا. القرار الأنسب:",
+    "opts": [
+     "استثمار ضخم لتوسيع الطاقة",
+     "التخلص منها فورًا",
+     "حصاد النقد لتمويل الوحدات الواعدة دون استثمار كبير فيها",
+     "إيقاف أي تمويل منها"
+    ],
+    "a": 2,
+    "why": "البقرة النقدية تُحصد لتمويل النجوم وعلامات الاستفهام، لا تُوسَّع ولا تُبَاع بسرعة.",
+    "whyopt": [
+     "خطأ: التوسع يهدر النقد في سوق بطيء.",
+     "خطأ: التخلص الفوري يفقد المصدر النقدي.",
+     "صحيح: حصاد وتمويل الآخرين.",
+     "خطأ: الإيقاف يخالف دورها التمويلي."
+    ]
+   },
+   {
+    "q": "أي وصف يفرق التخطيط الاستراتيجي عن التشغيلي؟",
+    "opts": [
+     "الاستراتيجي قصير الأجل والتشغيلي طويل",
+     "لا فرق بينهما في الأفق الزمني",
+     "التشغيلي يحدده مجلس الإدارة فقط",
+     "الاستراتيجي طويل الأجل ويخص الاتجاه والموارد الكلية، والتشغيلي قصير الأجل تفصيلي"
+    ],
+    "a": 3,
+    "why": "الأفق والشمول هما الفارق الجوهري: سنوات مقابل أشهر، واتجاه مقابل تفاصيل تنفيذ.",
+    "whyopt": [
+     "خطأ: معكوس.",
+     "خطأ: الفرق جوهري.",
+     "خطأ: التشغيلي تنفيذي لا يقتصر على المجلس.",
+     "صحيح: أفق طويل وشمول مقابل تفصيل قصير."
+    ]
+   },
+   {
+    "q": "شركة تبيع منتجها الحالي لعملاء جدد في منطقة جديدة. أي استراتيجية أنسوف؟",
+    "opts": [
+     "التنويع",
+     "تطوير المنتج",
+     "تطوير السوق",
+     "اختراق السوق"
+    ],
+    "a": 2,
+    "why": "المنتج كما هو في سوق جديد أو لشرائح جديدة هو تطوير السوق.",
+    "whyopt": [
+     "خطأ: التنويع يتطلب منتجًا جديدًا.",
+     "خطأ: تطوير المنتج في السوق الحالي.",
+     "صحيح: منتج حالي في سوق جديد.",
+     "خطأ: الاختراق في السوق الحالي."
+    ],
+    "exam": true
    }
   ],
   "essay": [
@@ -1636,6 +1809,179 @@
      "Wrong: no coordination produces conflict.",
      "Wrong: monthly changes prevent stability."
     ]
+   },
+   {
+    "q": "A new product is launched into an entirely new market. Which Ansoff cell is this?",
+    "opts": [
+     "Market development",
+     "Product development",
+     "Diversification",
+     "Market penetration"
+    ],
+    "a": 2,
+    "why": "New on both the product and market dimensions is diversification, the highest-risk cell.",
+    "whyopt": [
+     "Wrong: market development keeps the current product.",
+     "Wrong: product development stays in the current market.",
+     "Correct: new product plus new market.",
+     "Wrong: penetration is the current product in the current market."
+    ]
+   },
+   {
+    "q": "A unit holds 40% of its market, its largest rival 25%, and the market grows 12% a year. How is it classified?",
+    "opts": [
+     "Cash cow",
+     "Star",
+     "Question mark",
+     "Dog"
+    ],
+    "a": 1,
+    "why": "Relative share is 40 / 25 = 1.6 (above 1) and growth is high, making it a star that needs funding.",
+    "whyopt": [
+     "Wrong: a cash cow has low growth.",
+     "Correct: high relative share with high growth.",
+     "Wrong: a question mark has a low share.",
+     "Wrong: a dog has low share and low growth."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A strategy yields 500,000 with 60% probability and a loss of 100,000 with 40% probability. What is the expected value?",
+    "opts": [
+     "260,000",
+     "300,000",
+     "200,000",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "(0.6 x 500,000) + (0.4 x -100,000) = 300,000 - 40,000 = 260,000.",
+    "whyopt": [
+     "Correct: the net expected value.",
+     "Wrong: 300,000 ignores the loss.",
+     "Wrong: 200,000 does not come from the calculation.",
+     "Wrong: 400,000 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Which is a support activity in the value chain?",
+    "opts": [
+     "After-sales service",
+     "Inbound logistics",
+     "Marketing and sales",
+     "Human resource management"
+    ],
+    "a": 3,
+    "why": "HR is a support activity underpinning all primary activities, while the others are primary.",
+    "whyopt": [
+     "Wrong: service is a primary activity.",
+     "Wrong: inbound logistics is a primary activity.",
+     "Wrong: marketing and sales is a primary activity.",
+     "Correct: a support activity."
+    ]
+   },
+   {
+    "q": "Buyer power increases when:",
+    "opts": [
+     "Their switching costs are low and their purchase volumes are large",
+     "The product is highly differentiated",
+     "There are many small buyers",
+     "Their switching costs are high"
+    ],
+    "a": 0,
+    "why": "Low switching costs and large volumes give the buyer stronger bargaining leverage.",
+    "whyopt": [
+     "Correct: cheap switching plus volume.",
+     "Wrong: differentiation reduces buyer power.",
+     "Wrong: fragmented buyers have less power.",
+     "Wrong: high switching costs reduce their power."
+    ]
+   },
+   {
+    "q": "In a SWOT analysis, \"a weaker currency opens export opportunities\" is classified as:",
+    "opts": [
+     "A strength",
+     "A threat",
+     "A weakness",
+     "An opportunity"
+    ],
+    "a": 3,
+    "why": "It is a positive external factor, so it is an environmental opportunity rather than an internal strength.",
+    "whyopt": [
+     "Wrong: a strength is internal.",
+     "Wrong: a threat is a negative external factor.",
+     "Wrong: a weakness is internal and negative.",
+     "Correct: a positive external factor."
+    ]
+   },
+   {
+    "q": "Which measure is a leading indicator of customer satisfaction?",
+    "opts": [
+     "Repeat customer rate",
+     "Revenue growth rate",
+     "Profit margin",
+     "Average complaint resolution time"
+    ],
+    "a": 3,
+    "why": "Resolution time precedes and predicts satisfaction, whereas repeat rates, growth and margin are outcomes.",
+    "whyopt": [
+     "Wrong: repeat rate is a lagging outcome.",
+     "Wrong: revenue growth is a financial outcome.",
+     "Wrong: margin is a financial outcome.",
+     "Correct: it drives satisfaction."
+    ]
+   },
+   {
+    "q": "A mature unit with a high share and low growth generates strong cash. The best decision is:",
+    "opts": [
+     "Invest heavily to expand capacity",
+     "Divest it immediately",
+     "Harvest its cash to fund promising units without heavy investment",
+     "Stop taking any cash from it"
+    ],
+    "a": 2,
+    "why": "A cash cow is harvested to fund stars and question marks; it is neither expanded nor sold off quickly.",
+    "whyopt": [
+     "Wrong: expanding wastes cash in a slow market.",
+     "Wrong: immediate divestment loses the cash source.",
+     "Correct: harvest and fund the others.",
+     "Wrong: refusing its cash contradicts its funding role."
+    ]
+   },
+   {
+    "q": "Which statement separates strategic from operational planning?",
+    "opts": [
+     "Strategic is short term and operational long term",
+     "They do not differ in time horizon",
+     "Operational planning is set only by the board",
+     "Strategic is long term and sets direction and overall resources; operational is short term and detailed"
+    ],
+    "a": 3,
+    "why": "Horizon and scope are the core difference: years versus months, direction versus execution detail.",
+    "whyopt": [
+     "Wrong: this is reversed.",
+     "Wrong: the difference is material.",
+     "Wrong: operational planning is managerial, not board-only.",
+     "Correct: long horizon and scope versus short detail."
+    ]
+   },
+   {
+    "q": "A company sells its existing product to new customers in a new region. Which Ansoff strategy?",
+    "opts": [
+     "Diversification",
+     "Product development",
+     "Market development",
+     "Market penetration"
+    ],
+    "a": 2,
+    "why": "The same product in a new market or to new segments is market development.",
+    "whyopt": [
+     "Wrong: diversification needs a new product.",
+     "Wrong: product development stays in the current market.",
+     "Correct: existing product in a new market.",
+     "Wrong: penetration is in the current market."
+    ],
+    "exam": true
    }
   ],
   "essay": [

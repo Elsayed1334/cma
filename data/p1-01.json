@@ -1421,6 +1421,179 @@
      "صحيح: الفحص يشمل الأعمار وسياسة الاعتراف.",
      "خطأ: احتمال الخطأ أقل من احتمال ضعف التحصيل."
     ]
+   },
+   {
+    "q": "أي قائمة تربط نتائج القوائم الأخرى وتشرح حركة حقوق الملكية خلال السنة؟",
+    "opts": [
+     "قائمة الدخل",
+     "قائمة التغيرات في حقوق الملكية",
+     "قائمة المركز المالي",
+     "الإيضاحات"
+    ],
+    "a": 1,
+    "why": "قائمة التغيرات في حقوق الملكية تبدأ برصيد أول المدة وتضيف الربح والدخل الشامل وإصدار الأسهم وتخصم التوزيعات للوصول لرصيد آخر المدة.",
+    "whyopt": [
+     "خطأ: قائمة الدخل تعرض نتيجة الفترة فقط.",
+     "صحيح: تربط الربح والدخل الشامل والتوزيعات بحقوق الملكية.",
+     "خطأ: المركز المالي لقطة في تاريخ.",
+     "خطأ: الإيضاحات تشرح ولا تربط الحركة."
+    ]
+   },
+   {
+    "q": "صافي الربح ٤٨٠٬٠٠٠ والإهلاك ٦٠٬٠٠٠ وزيادة المدينين ٤٠٬٠٠٠ ونقص الدائنين ٢٥٬٠٠٠ وربح بيع أصل ١٥٬٠٠٠. ما التدفق التشغيلي؟",
+    "opts": [
+     "٤٦٠٬٠٠٠",
+     "٤٩٠٬٠٠٠",
+     "٥٢٠٬٠٠٠",
+     "٤٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٨٠٬٠٠٠ + ٦٠٬٠٠٠ − ٤٠٬٠٠٠ − ٢٥٬٠٠٠ − ١٥٬٠٠٠ = ٤٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الربح معدلًا بالبنود غير النقدية وتغيرات رأس المال العامل.",
+     "خطأ: ٤٩٠٬٠٠٠ أهمل نقص الدائنين.",
+     "خطأ: ٥٢٠٬٠٠٠ جمع الزيادة في المدينين بدل طرحها.",
+     "خطأ: ٤٤٠٬٠٠٠ أهمل ربح بيع الأصل."
+    ],
+    "exam": true
+   },
+   {
+    "q": "حقوق الملكية أول المدة ١٬٢٠٠٬٠٠٠، صافي الربح ٣٠٠٬٠٠٠، توزيعات معلنة ٨٠٬٠٠٠، إصدار أسهم ٢٠٠٬٠٠٠، وخسارة دخل شامل آخر ٢٠٬٠٠٠. ما رصيد آخر المدة؟",
+    "opts": [
+     "١٬٦٨٠٬٠٠٠",
+     "١٬٤٢٠٬٠٠٠",
+     "١٬٥٨٠٬٠٠٠",
+     "١٬٦٠٠٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "١٬٢٠٠٬٠٠٠ + ٣٠٠٬٠٠٠ − ٨٠٬٠٠٠ + ٢٠٠٬٠٠٠ − ٢٠٬٠٠٠ = ١٬٦٠٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٬٦٨٠٬٠٠٠ أهملت التوزيعات.",
+     "خطأ: ١٬٤٢٠٬٠٠٠ أهملت إصدار الأسهم.",
+     "خطأ: ١٬٥٨٠٬٠٠٠ أهملت خسارة الدخل الشامل.",
+     "صحيح: كل حركات حقوق الملكية محتسبة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أي بند يُعرض في الدخل الشامل الآخر ويُعاد تصنيفه لاحقًا إلى قائمة الدخل؟",
+    "opts": [
+     "إعادة تقييم الأصول الثابتة",
+     "الربح من بيع أصل",
+     "فروق ترجمة العملات الأجنبية وأدوات التحوط للتدفقات النقدية",
+     "خسارة اضمحلال الشهرة"
+    ],
+    "a": 2,
+    "why": "بعض بنود الدخل الشامل تُعاد تصنيفها عند تحقق الشرط، كفروق الترجمة والتحوط النقدي، بخلاف إعادة التقييم التي تبقى في الحقوق.",
+    "whyopt": [
+     "خطأ: إعادة التقييم لا تُعاد للدخل عادةً.",
+     "خطأ: ربح البيع يمر بالدخل مباشرة.",
+     "صحيح: بنود قابلة لإعادة التصنيف.",
+     "خطأ: اضمحلال الشهرة يمر بالدخل."
+    ]
+   },
+   {
+    "q": "مخزون أول ٨٠٬٠٠٠ ومشتريات ٥٠٠٬٠٠٠ ومخزون آخر ٦٠٬٠٠٠. ما تكلفة المبيعات؟",
+    "opts": [
+     "٥٠٠٬٠٠٠",
+     "٥٤٠٬٠٠٠",
+     "٤٨٠٬٠٠٠",
+     "٥٢٠٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "٨٠٬٠٠٠ + ٥٠٠٬٠٠٠ − ٦٠٬٠٠٠ = ٥٢٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٥٠٠٬٠٠٠ أهملت المخزون.",
+     "خطأ: ٥٤٠٬٠٠٠ جمعت آخر المدة بدل طرحها.",
+     "خطأ: ٤٨٠٬٠٠٠ لا تنتج عن الحساب.",
+     "صحيح: أول المدة + المشتريات − آخر المدة."
+    ]
+   },
+   {
+    "q": "كيف يُصنَّف النقد المدفوع فوائد وفق IFRS مقابل US GAAP؟",
+    "opts": [
+     "كلاهما تمويلي",
+     "IFRS: تمويلي فقط، وUS GAAP: تشغيلي أو تمويلي",
+     "IFRS: تشغيلي أو تمويلي بحسب السياسة، وUS GAAP: تشغيلي",
+     "كلاهما تشغيلي دائمًا"
+    ],
+    "a": 2,
+    "why": "IFRS تسمح بعرض الفوائد المدفوعة في التشغيلي أو التمويلي بشرط الثبات، بينما US GAAP تضعها في التشغيلي.",
+    "whyopt": [
+     "خطأ: US GAAP ليست تمويلية.",
+     "خطأ: IFRS ليست تمويلية فقط.",
+     "صحيح: مرونة في IFRS والتزام في US GAAP.",
+     "خطأ: IFRS تسمح بالتمويلي."
+    ]
+   },
+   {
+    "q": "التدفق التشغيلي ٤٦٠٬٠٠٠ والإنفاق الرأسمالي ١٨٠٬٠٠٠. ما التدفق الحر؟",
+    "opts": [
+     "٦٤٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "٢٨٠٬٠٠٠",
+     "٢٬٥٥٥"
+    ],
+    "a": 2,
+    "why": "٤٦٠٬٠٠٠ − ١٨٠٬٠٠٠ = ٢٨٠٬٠٠٠، وهو ما يتاح لخدمة الدين والتوزيعات.",
+    "whyopt": [
+     "خطأ: ٦٤٠٬٠٠٠ جمع لا طرح.",
+     "خطأ: ١٨٠٬٠٠٠ هو الإنفاق فقط.",
+     "صحيح: التشغيلي ناقص الإنفاق الرأسمالي.",
+     "خطأ: ٢٬٥٥٥ لا معنى له."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أصول ٢٬٤٠٠٬٠٠٠ والتزامات ٩٠٠٬٠٠٠. ما حقوق الملكية؟",
+    "opts": [
+     "٣٬٣٠٠٬٠٠٠",
+     "١٬٥٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "٢٬٤٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٢٬٤٠٠٬٠٠٠ − ٩٠٠٬٠٠٠ = ١٬٥٠٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٣٬٣٠٠٬٠٠٠ جمع لا طرح.",
+     "صحيح: الأصول ناقص الالتزامات.",
+     "خطأ: ٩٠٠٬٠٠٠ هي الالتزامات.",
+     "خطأ: ٢٬٤٠٠٬٠٠٠ هي الأصول."
+    ]
+   },
+   {
+    "q": "أي قائمة تعتمد على أساس الاستحقاق وأيها على الأساس النقدي؟",
+    "opts": [
+     "كلتاهما على الاستحقاق",
+     "كلتاهما على الأساس النقدي",
+     "قائمة الدخل على الاستحقاق وقائمة التدفقات على الأساس النقدي",
+     "قائمة الدخل نقدية والتدفقات استحقاق"
+    ],
+    "a": 2,
+    "why": "الدخل يعترف بالإيراد والمصروف عند تحققه، والتدفقات تعرض الحركة النقدية الفعلية، ولذلك تختلفان ويتطلب التحليل الربط بينهما.",
+    "whyopt": [
+     "خطأ: التدفقات نقدية.",
+     "خطأ: الدخل استحقاق.",
+     "صحيح: استحقاق مقابل نقدي.",
+     "خطأ: الوصف معكوس."
+    ]
+   },
+   {
+    "q": "صافي الربح ٥٠٠٬٠٠٠ وتوزيعات الأسهم الممتازة ٥٠٬٠٠٠ والمتوسط المرجح للأسهم ١٥٠٬٠٠٠. ما ربحية السهم؟",
+    "opts": [
+     "٣٫٣٣",
+     "٣٫٠٠",
+     "٢٫٧٠",
+     "٢٫٥٠"
+    ],
+    "a": 1,
+    "why": "(٥٠٠٬٠٠٠ − ٥٠٬٠٠٠) ÷ ١٥٠٬٠٠٠ = ٣٫٠٠.",
+    "whyopt": [
+     "خطأ: ٣٫٣٣ أهملت توزيعات الممتازة.",
+     "صحيح: الربح المتاح للعادية ÷ الأسهم.",
+     "خطأ: ٢٫٧٠ لا تنتج عن الحساب.",
+     "خطأ: ٢٫٥٠ لا تنتج عن الحساب."
+    ]
    }
   ],
   "essay": [
@@ -1851,6 +2024,179 @@
      "Wrong: inflation normally lifts both.",
      "Correct: the review covers ageing and the recognition policy.",
      "Wrong: a classification error is less likely than a collection issue."
+    ]
+   },
+   {
+    "q": "Which statement links the results of the other statements and explains the movement in equity during the year?",
+    "opts": [
+     "The income statement",
+     "The statement of changes in equity",
+     "The statement of financial position",
+     "The notes"
+    ],
+    "a": 1,
+    "why": "The statement of changes in equity starts from opening equity and adds profit, other comprehensive income and share issues, and deducts dividends to reach closing equity.",
+    "whyopt": [
+     "Wrong: the income statement shows only the period result.",
+     "Correct: it links profit, OCI and distributions to equity.",
+     "Wrong: the position statement is a snapshot at a date.",
+     "Wrong: the notes explain, they do not link the movement."
+    ]
+   },
+   {
+    "q": "Net profit 480,000, depreciation 60,000, an increase in receivables of 40,000, a decrease in payables of 25,000 and a gain on disposal of 15,000. What is operating cash flow?",
+    "opts": [
+     "460,000",
+     "490,000",
+     "520,000",
+     "440,000"
+    ],
+    "a": 0,
+    "why": "480,000 + 60,000 - 40,000 - 25,000 - 15,000 = 460,000.",
+    "whyopt": [
+     "Correct: profit adjusted for non-cash items and working capital.",
+     "Wrong: 490,000 omits the fall in payables.",
+     "Wrong: 520,000 adds the receivables increase instead of deducting it.",
+     "Wrong: 440,000 omits the disposal gain."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Opening equity 1,200,000, net profit 300,000, dividends declared 80,000, shares issued 200,000 and an OCI loss of 20,000. What is closing equity?",
+    "opts": [
+     "1,680,000",
+     "1,420,000",
+     "1,580,000",
+     "1,600,000"
+    ],
+    "a": 3,
+    "why": "1,200,000 + 300,000 - 80,000 + 200,000 - 20,000 = 1,600,000.",
+    "whyopt": [
+     "Wrong: 1,680,000 omits the dividends.",
+     "Wrong: 1,420,000 omits the share issue.",
+     "Wrong: 1,580,000 omits the OCI loss.",
+     "Correct: every equity movement is included."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Which item is presented in other comprehensive income and later reclassified to the income statement?",
+    "opts": [
+     "Revaluation of property, plant and equipment",
+     "A gain on disposal of an asset",
+     "Foreign currency translation differences and cash flow hedges",
+     "Goodwill impairment"
+    ],
+    "a": 2,
+    "why": "Some OCI items are recycled when the condition is met, such as translation differences and cash flow hedges, unlike revaluation surplus which stays in equity.",
+    "whyopt": [
+     "Wrong: revaluation is not recycled to profit.",
+     "Wrong: a disposal gain goes straight to profit.",
+     "Correct: items that can be reclassified.",
+     "Wrong: goodwill impairment goes to profit."
+    ]
+   },
+   {
+    "q": "Opening inventory 80,000, purchases 500,000 and closing inventory 60,000. What is cost of sales?",
+    "opts": [
+     "500,000",
+     "540,000",
+     "480,000",
+     "520,000"
+    ],
+    "a": 3,
+    "why": "80,000 + 500,000 - 60,000 = 520,000.",
+    "whyopt": [
+     "Wrong: 500,000 ignores inventory.",
+     "Wrong: 540,000 adds closing instead of deducting it.",
+     "Wrong: 480,000 does not come from the calculation.",
+     "Correct: opening plus purchases less closing."
+    ]
+   },
+   {
+    "q": "How is interest paid classified under IFRS versus US GAAP?",
+    "opts": [
+     "Both financing",
+     "IFRS: financing only; US GAAP: operating or financing",
+     "IFRS: operating or financing by policy; US GAAP: operating",
+     "Both always operating"
+    ],
+    "a": 2,
+    "why": "IFRS allows interest paid in operating or financing provided the choice is consistent, while US GAAP places it in operating.",
+    "whyopt": [
+     "Wrong: US GAAP is not financing.",
+     "Wrong: IFRS is not financing only.",
+     "Correct: choice under IFRS, fixed under US GAAP.",
+     "Wrong: IFRS permits financing."
+    ]
+   },
+   {
+    "q": "Operating cash flow 460,000 and capital expenditure 180,000. What is free cash flow?",
+    "opts": [
+     "640,000",
+     "180,000",
+     "280,000",
+     "2,555"
+    ],
+    "a": 2,
+    "why": "460,000 - 180,000 = 280,000, the cash available for debt service and distributions.",
+    "whyopt": [
+     "Wrong: 640,000 adds instead of deducting.",
+     "Wrong: 180,000 is the capex only.",
+     "Correct: operating flow less capital expenditure.",
+     "Wrong: 2,555 is meaningless."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Assets 2,400,000 and liabilities 900,000. What is equity?",
+    "opts": [
+     "3,300,000",
+     "1,500,000",
+     "900,000",
+     "2,400,000"
+    ],
+    "a": 1,
+    "why": "2,400,000 - 900,000 = 1,500,000.",
+    "whyopt": [
+     "Wrong: 3,300,000 adds instead of deducting.",
+     "Correct: assets less liabilities.",
+     "Wrong: 900,000 is the liabilities.",
+     "Wrong: 2,400,000 is the assets."
+    ]
+   },
+   {
+    "q": "Which statement uses accrual accounting and which uses cash accounting?",
+    "opts": [
+     "Both accrual",
+     "Both cash",
+     "The income statement is accrual and the cash flow statement is cash",
+     "The income statement is cash and the cash flow is accrual"
+    ],
+    "a": 2,
+    "why": "Profit recognises revenue and expense when earned or incurred, while the cash flow statement shows actual cash movements, so the two differ and analysis reconciles them.",
+    "whyopt": [
+     "Wrong: the cash flow is cash.",
+     "Wrong: the income statement is accrual.",
+     "Correct: accrual versus cash.",
+     "Wrong: the description is reversed."
+    ]
+   },
+   {
+    "q": "Net profit 500,000, preferred dividends 50,000 and weighted average shares 150,000. What is earnings per share?",
+    "opts": [
+     "3.33",
+     "3.00",
+     "2.70",
+     "2.50"
+    ],
+    "a": 1,
+    "why": "(500,000 - 50,000) / 150,000 = 3.00.",
+    "whyopt": [
+     "Wrong: 3.33 ignores preferred dividends.",
+     "Correct: profit available to ordinary holders over shares.",
+     "Wrong: 2.70 does not come from the calculation.",
+     "Wrong: 2.50 does not come from the calculation."
     ]
    }
   ],

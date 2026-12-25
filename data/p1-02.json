@@ -1359,6 +1359,180 @@
      "خطأ: تغيير أساس القياس سياسة.",
      "صحيح: تعديل تقدير بأثر مستقبلي."
     ]
+   },
+   {
+    "q": "ما الترتيب الصحيح لخطوات الاعتراف بالإيراد؟",
+    "opts": [
+     "تخصيص السعر ثم تحديد العقد ثم الاعتراف",
+     "الاعتراف ثم التخصيص ثم تحديد العقد",
+     "تحديد العقد ثم التزامات الأداء ثم سعر المعاملة ثم تخصيص السعر ثم الاعتراف عند الإيفاء",
+     "تحديد التزامات الأداء ثم الاعتراف ثم تحديد السعر"
+    ],
+    "a": 2,
+    "why": "النموذج الخمس خطوات يبدأ بالعقد وينتهي بالاعتراف عند إيفاء كل التزام أداء بنصيبه من السعر.",
+    "whyopt": [
+     "خطأ: التخصيص لا يسبق تحديد العقد.",
+     "خطأ: الاعتراف في النهاية.",
+     "صحيح: عقد، التزامات، سعر، تخصيص، اعتراف.",
+     "خطأ: الاعتراف لا يسبق تخصيص السعر."
+    ]
+   },
+   {
+    "q": "عقد بـ٢٠٠٬٠٠٠ يشمل آلة وتركيبًا، وسعر الآلة المستقل ١٨٠٬٠٠٠ والتركيب ٤٥٬٠٠٠. ما المبلغ المخصص للآلة؟",
+    "opts": [
+     "١٨٠٬٠٠٠",
+     "١٦٠٬٠٠٠",
+     "١٤٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٢٠٠٬٠٠٠ × (١٨٠٬٠٠٠ ÷ ٢٢٥٬٠٠٠) = ١٦٠٬٠٠٠ للآلة و٤٠٬٠٠٠ للتركيب.",
+    "whyopt": [
+     "خطأ: ١٨٠٬٠٠٠ هو السعر المستقل لا المخصص.",
+     "صحيح: تخصيص نسبي للأسعار المستقلة.",
+     "خطأ: ١٤٠٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ٢٠٠٬٠٠٠ هو إجمالي العقد."
+    ],
+    "exam": true
+   },
+   {
+    "q": "مبيعات ٢٬٠٠٠٬٠٠٠ ونسبة مطالبات الضمان المتوقعة ٢٪. ما المخصص السنوي؟",
+    "opts": [
+     "٤٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٤٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٬٠٠٠٬٠٠٠ × ٢٪ = ٤٠٬٠٠٠، يُعترف به التزامًا ومصروفًا في سنة البيع.",
+    "whyopt": [
+     "صحيح: النسبة من المبيعات.",
+     "خطأ: ٢٠٬٠٠٠ نسبة ١٪.",
+     "خطأ: ٢٠٠٬٠٠٠ نسبة ١٠٪.",
+     "خطأ: ٤٬٠٠٠ نسبة ٠٫٢٪."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أي تكلفة تُصرف ولا تُرسمل ضمن تكلفة الأصل؟",
+    "opts": [
+     "تكاليف النقل والتركيب",
+     "أتعاب الاستشارة الفنية اللازمة للتشغيل",
+     "تكاليف الاختبار قبل التشغيل",
+     "تدريب العاملين على تشغيل الأصل الجديد"
+    ],
+    "a": 3,
+    "why": "التدريب لا يضيف منفعة مستقبلية قابلة للقياس للأصل نفسه، فيُصرف، بخلاف النقل والتركيب والاختبار.",
+    "whyopt": [
+     "خطأ: النقل والتركيب يُرسملان.",
+     "خطأ: الاستشارة اللازمة تُرسمل.",
+     "خطأ: الاختبار قبل التشغيل يُرسمل.",
+     "صحيح: التدريب مصروف."
+    ]
+   },
+   {
+    "q": "أصل قيمته الدفترية ٥٠٠٬٠٠٠ وقيمته القابلة للاسترداد ٤٣٠٬٠٠٠. ما خسارة الاضمحلال؟",
+    "opts": [
+     "٧٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٤٣٠٬٠٠٠",
+     "٣٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠٠٬٠٠٠ − ٤٣٠٬٠٠٠ = ٧٠٬٠٠٠ تُعترف خسارة في الدخل.",
+    "whyopt": [
+     "صحيح: الفرق بين الدفترية والقابلة للاسترداد.",
+     "خطأ: ٥٠٠٬٠٠٠ هي القيمة الدفترية.",
+     "خطأ: ٤٣٠٬٠٠٠ هي القابلة للاسترداد.",
+     "خطأ: ٣٥٬٠٠٠ لا تنتج عن الطرح."
+    ],
+    "exam": true
+   },
+   {
+    "q": "كيف يُعالج تغير العمر الإنتاجي المقدر للأصل؟",
+    "opts": [
+     "بأثر رجعي على كل السنوات",
+     "بتسويته في حقوق الملكية",
+     "بتجاهله",
+     "بأثر مستقبلي على مدى العمر المتبقي دون إعادة عرض الفترات السابقة"
+    ],
+    "a": 3,
+    "why": "تغير التقدير ليس تصحيح خطأ، فيُطبق مستقبلًا على القيمة الدفترية على العمر المتبقي.",
+    "whyopt": [
+     "خطأ: الأثر الرجعي للخطأ لا للتقدير.",
+     "خطأ: لا يمر بالحقوق.",
+     "خطأ: لا يُهمل.",
+     "صحيح: أثر مستقبلي."
+    ]
+   },
+   {
+    "q": "سند يُلزم الشركة بالسداد في تاريخ محدد ويحمل توزيعات إلزامية. كيف يُصنَّف؟",
+    "opts": [
+     "حقوق ملكية",
+     "أصل غير ملموس",
+     "إيراد مؤجل",
+     "التزام مالي"
+    ],
+    "a": 3,
+    "why": "وجود التزام تعاقدي بسداد أصل المبلغ يجعل الأداة التزامًا ماليًا لا حقوق ملكية.",
+    "whyopt": [
+     "خطأ: الحقوق لا تشمل التزام سداد.",
+     "خطأ: ليس أصلًا.",
+     "خطأ: ليس إيرادًا مؤجلًا.",
+     "صحيح: التزام سداد قائم."
+    ]
+   },
+   {
+    "q": "أصل ١٠٠٬٠٠٠ وعمر ٥ سنوات بلا قيمة متبقية. ما إهلاك السنة الأولى بطريقة القسط المتناقص المضاعف؟",
+    "opts": [
+     "٢٠٬٠٠٠",
+     "٢٤٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "المعدل المضاعف ٤٠٪ × ١٠٠٬٠٠٠ = ٤٠٬٠٠٠ في السنة الأولى.",
+    "whyopt": [
+     "خطأ: ٢٠٬٠٠٠ هو القسط الثابت.",
+     "خطأ: ٢٤٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: ٢ × (١÷٥) × القيمة الدفترية.",
+     "خطأ: ٥٠٬٠٠٠ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أي أصل يُقاس عادةً بالقيمة العادلة من خلال الأرباح والخسائر؟",
+    "opts": [
+     "المباني المستخدمة في التشغيل",
+     "الشهرة",
+     "المخزون",
+     "الاستثمارات المقتناة لغرض المتاجرة"
+    ],
+    "a": 3,
+    "why": "الأدوات المتاجر بها تُقاس عادةً بالقيمة العادلة من خلال الدخل، بينما المباني بالنموذج التكلفي أو إعادة التقييم والمخزون بالأقل.",
+    "whyopt": [
+     "خطأ: المباني نموذج آخر.",
+     "خطأ: الشهرة بالتكلفة بعد الاضمحلال.",
+     "خطأ: المخزون بالأقل من التكلفة والقيمة القابلة للتحقق.",
+     "صحيح: المتاجرة بالقيمة العادلة."
+    ]
+   },
+   {
+    "q": "ما الفرق بين أصل العقد والمدينين؟",
+    "opts": [
+     "لا فرق بينهما",
+     "أصل العقد دائم والمدين مؤقت",
+     "أصل العقد حق مقابل أداء أُوفي بلا فاتورة بعد، والمدين حق غير مشروط بفاتورة صادرة",
+     "المدين يظهر في الدخل فقط"
+    ],
+    "a": 2,
+    "why": "أصل العقد ينشأ عندما يسبق الأداء إصدار الفاتورة، ويتحول إلى مدين عند استحقاق غير مشروط.",
+    "whyopt": [
+     "خطأ: الفرق جوهري في العرض.",
+     "خطأ: ليس فرقًا زمنيًا بهذا الوصف.",
+     "صحيح: فرق في شرط الفاتورة.",
+     "خطأ: المدين أصل في الميزانية."
+    ]
    }
   ],
   "essay": [
@@ -1788,6 +1962,180 @@
      "Wrong: a recognition basis change is a policy.",
      "Wrong: a measurement basis change is a policy.",
      "Correct: an estimate, applied prospectively."
+    ]
+   },
+   {
+    "q": "What is the correct order of the revenue recognition steps?",
+    "opts": [
+     "Allocate the price, identify the contract, then recognise",
+     "Recognise, allocate, then identify the contract",
+     "Identify the contract, identify performance obligations, determine the price, allocate it, then recognise on satisfaction",
+     "Identify obligations, recognise, then set the price"
+    ],
+    "a": 2,
+    "why": "The five-step model starts with the contract and ends with recognition as each obligation is satisfied for its allocated share.",
+    "whyopt": [
+     "Wrong: allocation does not precede identifying the contract.",
+     "Wrong: recognition comes last.",
+     "Correct: contract, obligations, price, allocation, recognition.",
+     "Wrong: recognition does not precede price allocation."
+    ]
+   },
+   {
+    "q": "A contract of 200,000 covers equipment and installation; the standalone prices are 180,000 and 45,000. What amount is allocated to the equipment?",
+    "opts": [
+     "180,000",
+     "160,000",
+     "140,000",
+     "200,000"
+    ],
+    "a": 1,
+    "why": "200,000 x (180,000 / 225,000) = 160,000 for the equipment and 40,000 for installation.",
+    "whyopt": [
+     "Wrong: 180,000 is the standalone price, not the allocation.",
+     "Correct: allocation on relative standalone prices.",
+     "Wrong: 140,000 does not come from the calculation.",
+     "Wrong: 200,000 is the whole contract."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Sales are 2,000,000 and expected warranty claims are 2%. What is the annual provision?",
+    "opts": [
+     "40,000",
+     "20,000",
+     "200,000",
+     "4,000"
+    ],
+    "a": 0,
+    "why": "2,000,000 x 2% = 40,000, recognised as a liability and expense in the year of sale.",
+    "whyopt": [
+     "Correct: the rate applied to sales.",
+     "Wrong: 20,000 is 1%.",
+     "Wrong: 200,000 is 10%.",
+     "Wrong: 4,000 is 0.2%."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Which cost is expensed rather than capitalised as part of the asset?",
+    "opts": [
+     "Transport and installation costs",
+     "Technical consultancy needed to bring it into use",
+     "Testing costs before operation",
+     "Training staff to operate the new asset"
+    ],
+    "a": 3,
+    "why": "Training does not add a measurable future benefit to the asset itself, so it is expensed, unlike transport, installation and testing.",
+    "whyopt": [
+     "Wrong: transport and installation are capitalised.",
+     "Wrong: necessary consultancy is capitalised.",
+     "Wrong: pre-operation testing is capitalised.",
+     "Correct: training is expensed."
+    ]
+   },
+   {
+    "q": "An asset has a carrying amount of 500,000 and a recoverable amount of 430,000. What is the impairment loss?",
+    "opts": [
+     "70,000",
+     "500,000",
+     "430,000",
+     "35,000"
+    ],
+    "a": 0,
+    "why": "500,000 - 430,000 = 70,000, recognised as a loss in profit or loss.",
+    "whyopt": [
+     "Correct: carrying amount less recoverable amount.",
+     "Wrong: 500,000 is the carrying amount.",
+     "Wrong: 430,000 is the recoverable amount.",
+     "Wrong: 35,000 does not come from the subtraction."
+    ],
+    "exam": true
+   },
+   {
+    "q": "How is a change in the estimated useful life treated?",
+    "opts": [
+     "Retrospectively over all years",
+     "Through equity",
+     "It is ignored",
+     "Prospectively over the remaining life, without restating prior periods"
+    ],
+    "a": 3,
+    "why": "A change in estimate is not an error correction, so it applies prospectively to the carrying amount over the remaining life.",
+    "whyopt": [
+     "Wrong: retrospective treatment is for errors.",
+     "Wrong: it does not go through equity.",
+     "Wrong: it is not ignored.",
+     "Correct: a prospective effect."
+    ]
+   },
+   {
+    "q": "A bond obliges the company to repay principal on a set date and carries mandatory distributions. How is it classified?",
+    "opts": [
+     "Equity",
+     "An intangible asset",
+     "Deferred revenue",
+     "A financial liability"
+    ],
+    "a": 3,
+    "why": "A contractual obligation to deliver cash makes the instrument a financial liability rather than equity.",
+    "whyopt": [
+     "Wrong: equity does not carry an obligation to repay.",
+     "Wrong: it is not an asset.",
+     "Wrong: it is not deferred revenue.",
+     "Correct: an obligation to pay cash exists."
+    ]
+   },
+   {
+    "q": "An asset costs 100,000 with a five-year life and no residual value. What is first-year depreciation under double declining balance?",
+    "opts": [
+     "20,000",
+     "24,000",
+     "40,000",
+     "50,000"
+    ],
+    "a": 2,
+    "why": "The doubled rate of 40% x 100,000 = 40,000 in year one.",
+    "whyopt": [
+     "Wrong: 20,000 is straight line.",
+     "Wrong: 24,000 does not come from the calculation.",
+     "Correct: 2 x (1/5) x carrying amount.",
+     "Wrong: 50,000 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Which asset is normally measured at fair value through profit or loss?",
+    "opts": [
+     "Owner-occupied buildings",
+     "Goodwill",
+     "Inventory",
+     "Investments held for trading"
+    ],
+    "a": 3,
+    "why": "Trading instruments are normally at fair value through profit or loss, while buildings use cost or revaluation and inventory uses the lower of cost and net realisable value.",
+    "whyopt": [
+     "Wrong: buildings follow another model.",
+     "Wrong: goodwill is at cost less impairment.",
+     "Wrong: inventory is at the lower of cost and NRV.",
+     "Correct: trading instruments at fair value."
+    ]
+   },
+   {
+    "q": "What is the difference between a contract asset and a receivable?",
+    "opts": [
+     "There is no difference",
+     "A contract asset is permanent and a receivable temporary",
+     "A contract asset is a right for performance already delivered but not yet billed, while a receivable is an unconditional right once invoiced",
+     "A receivable appears only in profit or loss"
+    ],
+    "a": 2,
+    "why": "A contract asset arises where performance precedes billing and becomes a receivable when the right to payment is unconditional.",
+    "whyopt": [
+     "Wrong: the presentation difference is material.",
+     "Wrong: it is not a timing split of that kind.",
+     "Correct: the billing condition differs.",
+     "Wrong: a receivable is an asset on the balance sheet."
     ]
    }
   ],

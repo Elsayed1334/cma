@@ -97,7 +97,7 @@ def build_part(part):
                 'x': [{'ar': a, 'en': b} for a, b in zip(wa, we)],
                 'lv': LEVEL[df],
                 'df': df,
-                'src': 'topic',
+                'src': 'exam' if aq.get('exam') else 'topic',
             })
         topics.append({'no': slug, 'part': pnum, 'ar': tar, 'en': ten, 'count': len(ar_list)})
     return recs, topics
