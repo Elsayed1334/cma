@@ -865,92 +865,361 @@
   ],
   "mcq": [
    {
-    "q": "منتج هامش مساهمته ١٢٠ ويستهلك ٤ ساعات آلة، وآخر هامشه ٩٠ ويستهلك ساعتين. عند وجود قيد على ساعات الآلة، أي المنتجين يُنتج أولًا؟",
+    "q": "منتج هامش مساهمته ١٢٠ ويستهلك ٤ ساعات آلة، وآخر هامشه ٩٠ ويستهلك ساعتين. أي المنتجين أولى عند وجود قيد على ساعات الآلة؟",
     "opts": [
-     "الثاني لأن هامشه لكل ساعة أعلى (٤٥ مقابل ٣٠)",
-     "الأول لأن هامشه أعلى",
-     "لا فرق بينهما",
-     "يُنتج كلاهما بنسب متساوية"
+     "الثاني لأن مساهمته للساعة ٤٥ مقابل ٣٠ للأول",
+     "الأول لأن مساهمته للوحدة أعلى",
+     "الثاني لأن ساعاته أقل",
+     "لا فرق بينهما"
     ],
     "a": 0,
-    "why": "الترتيب الصحيح بهامش المساهمة لكل وحدة قيد: ٩٠ ÷ ٢ = ٤٥ و١٢٠ ÷ ٤ = ٣٠، فيُنتج صاحب الـ٤٥ أولًا لأن كل ساعة تُستخدم فيه تعطي مساهمة أعلى."
+    "why": "عند وجود قيد، الترتيب بالمساهمة لكل وحدة من المورد النادر: ١٢٠ ÷ ٤ = ٣٠ مقابل ٩٠ ÷ ٢ = ٤٥.",
+    "whyopt": [
+     "صحيح: المساهمة لكل ساعة آلة هي المعيار عند القيد.",
+     "خطأ: مساهمة الوحدة مضللة عند وجود مورد نادر.",
+     "خطأ: قلة الساعات وحدها ليست معيارًا بل نسبة المساهمة إليها.",
+     "خطأ: الفرق واضح ٣٠ مقابل ٤٥."
+    ]
    },
    {
     "q": "أي مما يلي ليس من أغراض الموازنة؟",
     "opts": [
-     "التنبؤ بما سيحدث في الاقتصاد",
-     "الرقابة على الأداء",
+     "التخطيط وتوزيع الموارد",
      "التنسيق بين الإدارات",
-     "توزيع الموارد"
+     "الرقابة بتقويم الأداء",
+     "تحديد سعر السهم في السوق"
     ],
-    "a": 0,
-    "why": "التنبؤ بوظيفة التوقعات الاقتصادية، والموازنة تحدد ما نخطط لفعله. التخطيط والتنسيق والرقابة والتحفيز وتوزيع الموارد هي أغراضها."
+    "a": 3,
+    "why": "الموازنة تخطط وتنسق وتراقب وتحفّز، لكنها لا تحدد سعر السهم.",
+    "whyopt": [
+     "خطأ: التخطيط غرض أساسي.",
+     "خطأ: التنسيق غرض أساسي.",
+     "خطأ: الرقابة غرض أساسي.",
+     "صحيح: سعر السهم يتحدد بالسوق لا بالموازنة."
+    ]
    },
    {
-    "q": "قسم طلب ١٢٠٬٠٠٠ بينما استهلاكه الفعلي في سنة مماثلة ١٠٠٬٠٠٠. الفرق ٢٠٬٠٠٠ يُسمى:",
+    "q": "قسم طلب ١٢٠٬٠٠٠ بينما استهلاكه الفعلي في سنة مماثلة ١٠٠٬٠٠٠. ما التفسير الأقرب؟",
     "opts": [
-     "انحراف موازنة",
-     "تكلفة فرصة بديلة",
-     "فائض موازنة",
-     "تكلفة غارقة"
+     "خطأ حسابي دائمًا",
+     "زيادة حقيقية في الأسعار",
+     "بناء احتياطي في الطلب (Budgetary slack)",
+     "نقص في الطاقة"
     ],
     "a": 2,
-    "why": "الفائض هو الفرق بين الموارد المطلوبة والحاجة الفعلية، وهو سلوك يهدف لحماية المدير من عدم تحقيق الموازنة."
+    "why": "الفجوة المنتظمة بين الطلب والاستهلاك مؤشر على احتياطي متعمد يُضعف دقة الموازنة.",
+    "whyopt": [
+     "خطأ: الخطأ الحسابي ممكن لكن النمط المنتظم يشير للاحتياطي.",
+     "خطأ: ارتفاع الأسعار قد يفسر جزءًا لا الفجوة كلها.",
+     "صحيح: الاحتياطي المتعمد هو التفسير المعتاد.",
+     "خطأ: نقص الطاقة يخفض الإنفاق لا يرفع الطلب."
+    ]
    },
    {
     "q": "ما دور لجنة الموازنة؟",
     "opts": [
-     "التوفيق بين الموازنات وإقرار الأولويات",
-     "تنفيذ الموازنة",
-     "تدقيق الحسابات",
-     "إعداد كل الموازنات الفرعية"
+     "إعداد كل بنود الموازنة بنفسها",
+     "مراجعة الموازنات وتنسيقها ورفعها للإدارة العليا",
+     "تدقيق القوائم المالية",
+     "تحديد أسعار البيع فقط"
     ],
-    "a": 0,
-    "why": "اللجنة توفّق بين خطط الإدارات وتحدد الأولويات وتقر التعديلات، أما الإعداد فيقوم به مديرو المراكز."
+    "a": 1,
+    "why": "اللجنة جهة تنسيق ومراجعة بين الإدارات ثم ترفع الموازنة المجمعة للاعتماد.",
+    "whyopt": [
+     "خطأ: الإعداد من الإدارات التشغيلية.",
+     "صحيح: تنسيق ومراجعة ثم رفع للاعتماد.",
+     "خطأ: التدقيق وظيفة المراجع.",
+     "خطأ: التسعير قرار منفصل."
+    ]
    },
    {
     "q": "الموازنة التي تُعدّ من أعلى لأسفل تتميز بـ:",
     "opts": [
-     "فائض موازنة أكبر",
-     "دقة تفصيلية أعلى",
-     "اتساق مع الاستراتيجية وسرعة",
-     "التزام أكبر من المديرين"
+     "سرعة الإعداد لكن ضعف الالتزام بها من المستويات التنفيذية",
+     "دقة عالية والتزام قوي",
+     "بطء شديد دائمًا",
+     "إلغاء الحاجة للرقابة"
     ],
-    "a": 2,
-    "why": "الإعداد من أعلى لأسفل يضمن الاتساق مع الاستراتيجية والسرعة، لكنه يضعف الالتزام ويقلل الدقة التشغيلية. الفائض عادةً يرتبط بالإعداد من أسفل لأعلى."
+    "a": 0,
+    "why": "الموازنة من أعلى سريعة وموحدة لكنها قد تفتقد ملكية الإدارات التنفيذية.",
+    "whyopt": [
+     "صحيح: سرعة مقابل التزام أضعف.",
+     "خطأ: الدقة والالتزام أعلى في الاتجاه من أسفل لأعلى.",
+     "خطأ: ليست بطيئة عادة.",
+     "خطأ: الرقابة تبقى مطلوبة."
+    ]
    },
    {
     "q": "ما الفرق بين الموازنة والتنبؤ؟",
     "opts": [
-     "الموازنة تُعدّ بعد نهاية السنة",
      "التنبؤ أدق دائمًا",
-     "لا فرق",
-     "الموازنة خطة لما نريد تحقيقه والتنبؤ تقدير لما سيحدث"
+     "الموازنة خطة معتمدة ملزمة والتنبؤ تقدير لما سيحدث",
+     "الموازنة تُعدّ بعد السنة",
+     "لا فرق"
     ],
-    "a": 3,
-    "why": "الموازنة أداة تخطيط ورقابة تحدد المطلوب، والتنبؤ تقدير للنتيجة المتوقعة. الخلط بينهما يجعل المدير يعدّل الخطة لتطابق التوقع."
+    "a": 1,
+    "why": "الموازنة خطة إدارية معتمدة، والتنبؤ توقع للأحداث المستقبلية بلا التزام.",
+    "whyopt": [
+     "خطأ: الدقة ليست معيار الفرق.",
+     "صحيح: خطة ملزمة مقابل توقع.",
+     "خطأ: الموازنة قبل السنة.",
+     "خطأ: الفرق جوهري."
+    ]
    },
    {
-    "q": "عندما تزيد ساعات الآلة المطلوبة على المتاحة، فإن الإنتاج الأمثل:",
+    "q": "عندما تزيد ساعات الآلة المطلوبة على المتاحة، فإن الإنتاج الأمثل يحدده:",
     "opts": [
-     "يُنتج المنتج الأقل تكلفة",
-     "يُنتج المنتج الأعلى سعرًا",
-     "يُوزع بالتساوي",
-     "يُنتج المنتج الأعلى هامشًا لكل ساعة"
+     "أعلى مساهمة لكل ساعة آلة",
+     "أعلى سعر بيع للوحدة",
+     "أعلى حجم إنتاج",
+     "أقل تكلفة متغيرة للوحدة"
     ],
-    "a": 3,
-    "why": "القيد هو ساعات الآلة، فتُرتب البدائل بهامش المساهمة لكل ساعة. السعر أو الهامش للوحدة أو التكلفة وحدها لا يعطي الترتيب الصحيح."
+    "a": 0,
+    "why": "المورد النادر هو القيد، فيُرتَّب بالأرباح لكل وحدة من القيد.",
+    "whyopt": [
+     "صحيح: العائد على المورد النادر.",
+     "خطأ: السعر الأعلى قد يقابله استهلاك أكبر.",
+     "خطأ: الحجم لا يقيس الربحية.",
+     "خطأ: التكلفة الأقل لا تعني مساهمة أعلى."
+    ]
    },
    {
     "q": "الموازنة المرنة تفيد في:",
     "opts": [
-     "إلغاء الحاجة إلى الموازنة السنوية",
-     "الفصل بين انحراف الحجم وانحراف الكفاءة",
-     "حساب الإهلاك",
-     "تحديد سعر البيع"
+     "مقارنة الفعلي بالموازنة عند الحجم الفعلي",
+     "إلغاء الحاجة للمعايير",
+     "تحديد الأسعار",
+     "تقييم المديرين بلا بيانات"
+    ],
+    "a": 0,
+    "why": "المرونة تعيد تقدير البنود المتغيرة عند الحجم الفعلي فتعزل أثر الحجم عن الأداء.",
+    "whyopt": [
+     "صحيح: تعيد التقدير على الحجم الفعلي.",
+     "خطأ: المعايير تبقى أساسًا.",
+     "خطأ: التسعير قرار مستقل.",
+     "خطأ: التقييم يحتاج بيانات لا استغناء عنها."
+    ]
+   },
+   {
+    "q": "الموازنة الصفرية (Zero-based) تعني:",
+    "opts": [
+     "تصفير الموازنة عند العجز",
+     "حذف بنود التطوير",
+     "إعداد الموازنة كل خمس سنوات",
+     "تبرير كل بند من الصفر بلا اعتماد على موازنة سابقة"
+    ],
+    "a": 3,
+    "why": "كل بند يُبرَّر بمنفعته من الصفر، وهو مكلف لكنه يكشف الإنفاق غير المبرر.",
+    "whyopt": [
+     "خطأ: ليست إجراءً عند العجز.",
+     "خطأ: لا تحذف التطوير تلقائيًا.",
+     "خطأ: الدورية ليست تعريفها.",
+     "صحيح: تبرير كل بند من الصفر."
+    ]
+   },
+   {
+    "q": "أي مما يلي موازنة رأسمالية لا تشغيلية؟",
+    "opts": [
+     "موازنة المواد المباشرة",
+     "موازنة المصاريف الإدارية",
+     "شراء خط إنتاج جديد",
+     "موازنة الأجور الشهرية"
+    ],
+    "a": 2,
+    "why": "الموازنة الرأسمالية للأصول طويلة الأجل، والباقي بنود تشغيلية.",
+    "whyopt": [
+     "خطأ: المواد بند تشغيلي.",
+     "خطأ: المصاريف الإدارية تشغيلية.",
+     "صحيح: أصل طويل الأجل.",
+     "خطأ: الأجور تشغيلية."
+    ]
+   },
+   {
+    "q": "الموازنة التقديرية (Rolling budget) تُحدَّث:",
+    "opts": [
+     "مرة واحدة سنويًا بلا تحديث",
+     "كل خمس سنوات",
+     "عند تغيّر الإدارة فقط",
+     "دوريًا بإضافة فترة جديدة عند انتهاء فترة"
+    ],
+    "a": 3,
+    "why": "الموازنة المتجددة تنزلق للأمام دائمًا فتبقى الأفق الزمني ثابتًا.",
+    "whyopt": [
+     "خطأ: التحديث الدوري هو جوهرها.",
+     "خطأ: ليست كل خمس سنوات.",
+     "خطأ: ليست مرتبطة بتغيّر الإدارة.",
+     "صحيح: إضافة فترة مع انقضاء فترة."
+    ]
+   },
+   {
+    "q": "أي مما يلي يعتبر قيدًا في توزيع الموارد؟",
+    "opts": [
+     "هامش المساهمة",
+     "صافي الربح",
+     "ساعات الآلة المتاحة",
+     "نسبة التداول"
+    ],
+    "a": 2,
+    "why": "القيد مورد محدود يحدد الإنتاج الممكن، أما الباقي فنتائج أو نسب.",
+    "whyopt": [
+     "خطأ: المساهمة نتيجة.",
+     "خطأ: الربح نتيجة.",
+     "صحيح: مورد محدود.",
+     "خطأ: نسبة التداول مؤشر مالي."
+    ]
+   },
+   {
+    "q": "من أغراض الرقابة بالموازنة:",
+    "opts": [
+     "إعداد القوائم المالية",
+     "كشف الانحرافات واتخاذ إجراء تصحيحي",
+     "تحديد الالتزامات الضريبية",
+     "اختيار الموردين"
     ],
     "a": 1,
-    "why": "الموازنة المرنة تُعاد على الحجم الفعلي، فيظهر الفرق بين ما كان يجب أن يُنفق على الحجم الفعلي وما أُنفق فعلًا، أي انحراف الكفاءة منفصلًا عن أثر الحجم."
+    "why": "الرقابة تقارن الفعلي بالمخطط وتفسر الفروق وتتحرك لتصحيح المسار.",
+    "whyopt": [
+     "خطأ: القوائم وظيفة المحاسبة المالية.",
+     "صحيح: كشف الانحراف والتصحيح.",
+     "خطأ: الضريبة تُحسب من النتائج.",
+     "خطأ: اختيار الموردين قرار شراء."
+    ]
+   },
+   {
+    "q": "في موازنة الإنتاج، الأسلوب الصحيح هو:",
+    "opts": [
+     "المبيعات المخططة + مخزون آخر المدة − مخزون أول المدة",
+     "المبيعات المخططة فقط",
+     "الطاقة القصوى للمصنع",
+     "المبيعات + المخزون الابتدائي"
+    ],
+    "a": 0,
+    "why": "الإنتاج يغطي المبيعات ويبني مخزونًا نهائيًا بعد خصم المتاح في البداية.",
+    "whyopt": [
+     "صحيح: الصيغة القياسية لموازنة الإنتاج.",
+     "خطأ: تتجاهل المخزون.",
+     "خطأ: الطاقة ليست الطلب.",
+     "خطأ: إضافة المخزون الابتدائي بدل خصمه."
+    ]
+   },
+   {
+    "q": "إذا كانت المبيعات المخططة ١٠٬٠٠٠ وحدة، ومخزون آخر المدة المطلوب ٢٬٠٠٠، ومخزون أول المدة ١٬٥٠٠، فالإنتاج المطلوب:",
+    "opts": [
+     "١٠٬٥٠٠ وحدة",
+     "١٢٬٠٠٠ وحدة",
+     "٨٬٥٠٠ وحدة",
+     "١٣٬٥٠٠ وحدة"
+    ],
+    "a": 0,
+    "why": "١٠٬٠٠٠ + ٢٬٠٠٠ − ١٬٥٠٠ = ١٠٬٥٠٠.",
+    "whyopt": [
+     "صحيح: تطبيق الصيغة.",
+     "خطأ: ١٢٬٠٠٠ يجمع المخزونين.",
+     "خطأ: ٨٬٥٠٠ يخصم المخزونين.",
+     "خطأ: ١٣٬٥٠٠ يجمع كل شيء."
+    ]
+   },
+   {
+    "q": "أي مما يلي يضعف فاعلية الموازنة كأداة تحفيز؟",
+    "opts": [
+     "مشاركة الإدارات في الإعداد",
+     "وضع أهداف غير قابلة للتحقيق بلا مشاركة الإدارات",
+     "مراجعة دورية للانحرافات",
+     "ربط المكافآت بأهداف واقعية"
+    ],
+    "a": 1,
+    "why": "الأهداف غير الواقعية وغير التشاركية تُفقد الموازنة مصداقيتها كأداة تحفيز.",
+    "whyopt": [
+     "خطأ: المشاركة تقوّي الالتزام.",
+     "صحيح: غياب المشاركة وواقعية الأهداف.",
+     "خطأ: المراجعة الدورية مفيدة.",
+     "خطأ: الربط الواقعي محفز."
+    ]
+   },
+   {
+    "q": "الموازنة الساكنة (Static) تُعدّ على أساس:",
+    "opts": [
+     "مستوى نشاط واحد مخطط",
+     "عدة مستويات نشاط",
+     "الحجم الفعلي دائمًا",
+     "بلا أي تقدير"
+    ],
+    "a": 0,
+    "why": "الموازنة الساكنة على مستوى واحد، والمرنة على عدة مستويات.",
+    "whyopt": [
+     "صحيح: مستوى نشاط واحد.",
+     "خطأ: تعدد المستويات هو المرنة.",
+     "خطأ: الفعلي يخص التقارير لا الإعداد.",
+     "خطأ: تحتاج تقديرات."
+    ]
+   },
+   {
+    "q": "أي مما يلي يعد تكلفة تُدرج في موازنة المصاريف الإدارية؟",
+    "opts": [
+     "المواد المباشرة",
+     "أجور العمال المباشرة",
+     "تكلفة الآلات",
+     "رواتب الإدارة وأتعاب المراجعة"
+    ],
+    "a": 3,
+    "why": "المصاريف الإدارية تشمل الإدارة والمراجعة، أما الباقي فتكاليف إنتاج أو رأسمالية.",
+    "whyopt": [
+     "خطأ: المواد المباشرة إنتاجية.",
+     "خطأ: الأجور المباشرة إنتاجية.",
+     "خطأ: الآلات رأسمالية.",
+     "صحيح: بنود إدارية."
+    ]
+   },
+   {
+    "q": "المشاركة في إعداد الموازنة (Participative) تؤدي عادة إلى:",
+    "opts": [
+     "التزام أقل مع دقة أعلى",
+     "إلغاء الحاجة للمراجعة",
+     "التزام أعلى مع احتمال احتياطي أكبر",
+     "تسريع الإعداد دائمًا"
+    ],
+    "a": 2,
+    "why": "المشاركة ترفع الالتزام لكنها قد تفتح الباب لاحتياطيات متعمدة إن لم تُراجع.",
+    "whyopt": [
+     "خطأ: الالتزام يرتفع لا ينخفض.",
+     "خطأ: المراجعة تبقى ضرورية.",
+     "صحيح: التزام أعلى مع خطر الاحتياطي.",
+     "خطأ: قد تبطئ الإعداد لا تسرعه."
+    ]
+   },
+   {
+    "q": "أفضل ممارسة عند وجود قيدين في الوقت نفسه (ساعات آلة وساعات عمل):",
+    "opts": [
+     "الترتيب بأعلى سعر بيع",
+     "مقارنة التوليفات الممكنة واختيار الأعلى مساهمة إجمالية",
+     "الترتيب بأقل تكلفة",
+     "تجاهل أحد القيدين"
+    ],
+    "a": 1,
+    "why": "مع تعدد القيود يصبح الاختيار مسألة برمجة تُحل بمقارنة التوليفات لا بترتيب بسيط.",
+    "whyopt": [
+     "خطأ: السعر لا يقيس الربحية.",
+     "صحيح: مقارنة التوليفات الممكنة.",
+     "خطأ: التكلفة وحدها لا تكفي.",
+     "خطأ: تجاهل قيد ينتج خطة غير قابلة للتنفيذ."
+    ]
+   },
+   {
+    "q": "ما الذي يميز الموازنة الجيدة عن قائمة أرقام؟",
+    "opts": [
+     "أن تكون طويلة ومفصلة فقط",
+     "أن تعدّها إدارة واحدة",
+     "أن تكون مرتبطة بأهداف ومسؤولين ومؤشرات متابعة",
+     "أن تبقى ثابتة سنوات"
+    ],
+    "a": 2,
+    "why": "الموازنة أداة إدارة: هدف ومسؤول ومؤشر ومتابعة، لا جدول أرقام.",
+    "whyopt": [
+     "خطأ: الطول ليس معيارًا.",
+     "خطأ: الإعداد يحتاج مشاركة.",
+     "صحيح: الأهداف والمسؤولية والمتابعة.",
+     "خطأ: الثبات سنوات يفقده الصلة."
+    ]
    }
   ],
   "essay": [
@@ -1049,92 +1318,361 @@
   ],
   "mcq": [
    {
-    "q": "Product A contributes 120 and uses 4 machine hours; product B contributes 90 and uses 2 hours. With a machine-hour constraint, which is produced first?",
+    "q": "Product A has a contribution of 120 and uses 4 machine hours; product B has 90 and uses 2 hours. Under a machine-hour constraint, which ranks first?",
     "opts": [
-     "B, because its contribution per hour is 45 against 30",
-     "Both in equal quantities",
-     "No difference",
-     "A, because its unit contribution is higher"
+     "B, at 45 per hour against 30 for A",
+     "A, because its unit contribution is higher",
+     "B, because it uses fewer hours",
+     "They are equal"
     ],
     "a": 0,
-    "why": "Rank by contribution per unit of constraint: 90 ÷ 2 = 45 against 120 ÷ 4 = 30, so B goes first because each hour earns more."
+    "why": "Rank by contribution per unit of the scarce resource: 120 ÷ 4 = 30 against 90 ÷ 2 = 45.",
+    "whyopt": [
+     "Correct: contribution per machine hour is the ranking test.",
+     "Wrong: unit contribution misleads under a scarce resource.",
+     "Wrong: fewer hours alone is not the criterion.",
+     "Wrong: 30 against 45 is a clear gap."
+    ]
    },
    {
-    "q": "Which is not a purpose of a budget?",
+    "q": "Which is not a purpose of budgeting?",
     "opts": [
-     "Coordination between departments",
-     "Forecasting the economy",
-     "Resource allocation",
-     "Control of performance"
+     "Planning and allocating resources",
+     "Coordinating departments",
+     "Control through performance evaluation",
+     "Setting the share price"
     ],
-    "a": 1,
-    "why": "Forecasting the economy is the job of economic forecasting; the budget sets what the organisation plans to do."
+    "a": 3,
+    "why": "Budgets plan, coordinate, control and motivate; the market sets the share price.",
+    "whyopt": [
+     "Wrong: planning is a core purpose.",
+     "Wrong: coordination is a core purpose.",
+     "Wrong: control is a core purpose.",
+     "Correct: the market sets the price."
+    ]
    },
    {
-    "q": "A department requests 120,000 while actual spend at a similar level was 100,000. The 20,000 gap is called:",
+    "q": "A department requests 120,000 while its actual spend in a comparable year was 100,000. The closest explanation?",
     "opts": [
-     "A variance",
-     "Budget slack",
-     "An opportunity cost",
-     "A sunk cost"
-    ],
-    "a": 1,
-    "why": "Slack is the gap between requested resources and the real need, used to protect the manager from missing the budget."
-   },
-   {
-    "q": "What is the budget committee’s role?",
-    "opts": [
-     "Executing the budget",
-     "Auditing the accounts",
-     "Reconciling plans and approving priorities",
-     "Preparing every departmental budget"
+     "Always an arithmetic error",
+     "A genuine price increase",
+     "Budgetary slack built into the request",
+     "A capacity shortfall"
     ],
     "a": 2,
-    "why": "The committee reconciles departmental plans, sets priorities and approves changes; preparation belongs to responsibility centre managers."
+    "why": "A systematic gap between request and spend signals deliberate slack that weakens budget accuracy.",
+    "whyopt": [
+     "Wrong: an error is possible, but a repeated pattern suggests slack.",
+     "Wrong: prices explain part of it at most.",
+     "Correct: deliberate slack is the usual explanation.",
+     "Wrong: a capacity shortfall lowers spending."
+    ]
    },
    {
-    "q": "A top-down budget is characterised by:",
+    "q": "What is the role of the budget committee?",
     "opts": [
-     "Strategic consistency and speed",
-     "More slack",
-     "Greater commitment from managers",
-     "More operational detail"
+     "Prepare every budget line itself",
+     "Review and coordinate budgets, then submit them to senior management",
+     "Audit the financial statements",
+     "Set selling prices only"
+    ],
+    "a": 1,
+    "why": "The committee coordinates and reviews departmental budgets and submits the consolidated budget for approval.",
+    "whyopt": [
+     "Wrong: preparation belongs to operating departments.",
+     "Correct: coordinate, review, submit.",
+     "Wrong: auditing is the auditor role.",
+     "Wrong: pricing is a separate decision."
+    ]
+   },
+   {
+    "q": "A top-down budget is characterized by:",
+    "opts": [
+     "Fast preparation but weaker commitment from operating levels",
+     "High accuracy and strong commitment",
+     "Always very slow",
+     "No need for control"
     ],
     "a": 0,
-    "why": "Top-down budgets keep consistency with strategy and are fast, but reduce commitment and operational detail. Slack is more associated with bottom-up preparation."
+    "why": "Top-down is fast and consistent but may lack ownership lower down.",
+    "whyopt": [
+     "Correct: speed traded against commitment.",
+     "Wrong: bottom-up scores better on both.",
+     "Wrong: it is usually fast.",
+     "Wrong: control is still needed."
+    ]
    },
    {
-    "q": "The difference between a budget and a forecast is that:",
+    "q": "What distinguishes a budget from a forecast?",
     "opts": [
-     "A budget is prepared after year end",
      "A forecast is always more accurate",
-     "There is none",
-     "A budget plans what we intend to achieve while a forecast estimates what will happen"
+     "A budget is an approved binding plan; a forecast estimates what will happen",
+     "A budget is prepared after the year",
+     "There is no difference"
     ],
-    "a": 3,
-    "why": "A budget is a planning and control tool setting what is required; a forecast estimates the likely outcome."
+    "a": 1,
+    "why": "A budget is an approved management plan; a forecast is an expectation without commitment.",
+    "whyopt": [
+     "Wrong: accuracy is not the distinction.",
+     "Correct: binding plan versus expectation.",
+     "Wrong: budgets precede the year.",
+     "Wrong: the difference is fundamental."
+    ]
    },
    {
-    "q": "When machine hours are short, the optimal plan produces:",
+    "q": "When machine hours demanded exceed those available, the optimal mix is set by:",
     "opts": [
-     "Equal quantities of each",
-     "The highest-priced product",
-     "The lowest-cost product",
-     "The highest contribution per machine hour"
+     "Highest contribution per machine hour",
+     "Highest unit selling price",
+     "Largest production volume",
+     "Lowest unit variable cost"
     ],
-    "a": 3,
-    "why": "The constraint is machine hours, so alternatives rank by contribution per machine hour; price, unit margin or cost alone mislead."
+    "a": 0,
+    "why": "The scarce resource is the constraint, so rank by profit per unit of the constraint.",
+    "whyopt": [
+     "Correct: return on the scarce resource.",
+     "Wrong: a higher price may consume more hours.",
+     "Wrong: volume does not measure profitability.",
+     "Wrong: lower cost does not mean higher contribution."
+    ]
    },
    {
-    "q": "A flexible budget helps by:",
+    "q": "A flexible budget is useful for:",
     "opts": [
-     "Computing depreciation",
-     "Setting the selling price",
-     "Separating volume effects from efficiency effects",
-     "Removing the need for an annual budget"
+     "Comparing actual results with the budget at actual volume",
+     "Removing the need for standards",
+     "Setting prices",
+     "Evaluating managers without data"
+    ],
+    "a": 0,
+    "why": "Flexing restates variable lines at actual volume, separating volume effects from performance.",
+    "whyopt": [
+     "Correct: restating at actual volume.",
+     "Wrong: standards remain the basis.",
+     "Wrong: pricing is a separate decision.",
+     "Wrong: evaluation needs data."
+    ]
+   },
+   {
+    "q": "Zero-based budgeting means:",
+    "opts": [
+     "Zeroing the budget when cash is short",
+     "Deleting development spending",
+     "Budgeting once every five years",
+     "Justifying every line from zero without relying on last year"
+    ],
+    "a": 3,
+    "why": "Every line is justified on its own merit from zero, which is costly but exposes unjustified spending.",
+    "whyopt": [
+     "Wrong: it is not a cash-shortage measure.",
+     "Wrong: development is not automatically cut.",
+     "Wrong: frequency is not the definition.",
+     "Correct: justification from zero."
+    ]
+   },
+   {
+    "q": "Which is a capital rather than an operating budget?",
+    "opts": [
+     "Direct material budget",
+     "Administrative expense budget",
+     "Purchase of a new production line",
+     "Monthly wage budget"
     ],
     "a": 2,
-    "why": "A flexible budget is restated at actual volume, so the difference between what should have been spent and what was spent isolates efficiency from volume."
+    "why": "Capital budgets cover long-term assets; the others are operating lines.",
+    "whyopt": [
+     "Wrong: materials are operating.",
+     "Wrong: administrative costs are operating.",
+     "Correct: a long-term asset.",
+     "Wrong: wages are operating."
+    ]
+   },
+   {
+    "q": "A rolling budget is updated:",
+    "opts": [
+     "Once a year with no update",
+     "Every five years",
+     "Only when management changes",
+     "Periodically by adding a new period as one expires"
+    ],
+    "a": 3,
+    "why": "A rolling budget slides forward so the planning horizon stays constant.",
+    "whyopt": [
+     "Wrong: periodic updating is its essence.",
+     "Wrong: not a five-year cycle.",
+     "Wrong: unrelated to management changes.",
+     "Correct: add a period as one expires."
+    ]
+   },
+   {
+    "q": "Which of these is a resource constraint in allocating resources?",
+    "opts": [
+     "Contribution margin",
+     "Net profit",
+     "Available machine hours",
+     "Current ratio"
+    ],
+    "a": 2,
+    "why": "A constraint is a limited resource that caps feasible output; the others are results or ratios.",
+    "whyopt": [
+     "Wrong: contribution is a result.",
+     "Wrong: profit is a result.",
+     "Correct: a limited resource.",
+     "Wrong: the current ratio is a financial indicator."
+    ]
+   },
+   {
+    "q": "One purpose of budgetary control is:",
+    "opts": [
+     "Preparing the financial statements",
+     "Detecting variances and taking corrective action",
+     "Determining tax liabilities",
+     "Selecting suppliers"
+    ],
+    "a": 1,
+    "why": "Control compares actual with plan, explains the gap and corrects course.",
+    "whyopt": [
+     "Wrong: statements are financial accounting.",
+     "Correct: detect the variance and correct it.",
+     "Wrong: tax follows the results.",
+     "Wrong: supplier selection is procurement."
+    ]
+   },
+   {
+    "q": "The production budget is built as:",
+    "opts": [
+     "Planned sales + closing inventory − opening inventory",
+     "Planned sales only",
+     "Maximum plant capacity",
+     "Sales + opening inventory"
+    ],
+    "a": 0,
+    "why": "Production covers sales and builds closing inventory after deducting what is already on hand.",
+    "whyopt": [
+     "Correct: the standard production budget formula.",
+     "Wrong: it ignores inventory.",
+     "Wrong: capacity is not demand.",
+     "Wrong: opening inventory should be deducted."
+    ]
+   },
+   {
+    "q": "Planned sales 10,000 units, required closing inventory 2,000 and opening inventory 1,500. Required production?",
+    "opts": [
+     "10,500 units",
+     "12,000 units",
+     "8,500 units",
+     "13,500 units"
+    ],
+    "a": 0,
+    "why": "10,000 + 2,000 − 1,500 = 10,500.",
+    "whyopt": [
+     "Correct: applying the formula.",
+     "Wrong: 12,000 adds both inventories.",
+     "Wrong: 8,500 deducts both.",
+     "Wrong: 13,500 adds everything."
+    ]
+   },
+   {
+    "q": "Which weakens a budget as a motivational tool?",
+    "opts": [
+     "Involving departments in preparation",
+     "Setting unattainable targets without departmental participation",
+     "Reviewing variances periodically",
+     "Linking rewards to realistic targets"
+    ],
+    "a": 1,
+    "why": "Unrealistic, non-participative targets destroy the budget credibility that motivation depends on.",
+    "whyopt": [
+     "Wrong: participation strengthens commitment.",
+     "Correct: no participation and unrealistic targets.",
+     "Wrong: periodic review helps.",
+     "Wrong: realistic reward links motivate."
+    ]
+   },
+   {
+    "q": "A static budget is prepared for:",
+    "opts": [
+     "One planned level of activity",
+     "Several activity levels",
+     "Actual volume only",
+     "No estimate at all"
+    ],
+    "a": 0,
+    "why": "Static is one level; flexible covers several levels.",
+    "whyopt": [
+     "Correct: a single activity level.",
+     "Wrong: multiple levels describe the flexible budget.",
+     "Wrong: actual volume belongs to reporting.",
+     "Wrong: estimates are required."
+    ]
+   },
+   {
+    "q": "Which cost belongs in an administrative expense budget?",
+    "opts": [
+     "Direct materials",
+     "Direct labour wages",
+     "Machine cost",
+     "Management salaries and audit fees"
+    ],
+    "a": 3,
+    "why": "Administrative costs cover management and audit; the rest are production or capital costs.",
+    "whyopt": [
+     "Wrong: direct materials are production.",
+     "Wrong: direct wages are production.",
+     "Wrong: machines are capital.",
+     "Correct: administrative items."
+    ]
+   },
+   {
+    "q": "Participative budgeting usually leads to:",
+    "opts": [
+     "Weaker commitment with greater accuracy",
+     "No need for review",
+     "Stronger commitment with a greater risk of slack",
+     "Always faster preparation"
+    ],
+    "a": 2,
+    "why": "Participation raises commitment but can open the door to deliberate slack unless reviewed.",
+    "whyopt": [
+     "Wrong: commitment rises.",
+     "Wrong: review remains necessary.",
+     "Correct: more commitment, more slack risk.",
+     "Wrong: it can slow preparation."
+    ]
+   },
+   {
+    "q": "Best practice with two binding constraints (machine hours and labour hours) is to:",
+    "opts": [
+     "Rank by selling price",
+     "Compare feasible combinations and choose the highest total contribution",
+     "Rank by lowest cost",
+     "Ignore one constraint"
+    ],
+    "a": 1,
+    "why": "With several constraints the choice becomes a programming problem solved by comparing combinations.",
+    "whyopt": [
+     "Wrong: price does not measure profitability.",
+     "Correct: compare feasible combinations.",
+     "Wrong: cost alone is insufficient.",
+     "Wrong: ignoring a constraint yields an infeasible plan."
+    ]
+   },
+   {
+    "q": "What separates a good budget from a list of numbers?",
+    "opts": [
+     "Being long and detailed only",
+     "Being prepared by one department",
+     "Being tied to objectives, owners and follow-up measures",
+     "Staying unchanged for years"
+    ],
+    "a": 2,
+    "why": "A budget is a management tool: objective, owner, measure and follow-up.",
+    "whyopt": [
+     "Wrong: length is not a criterion.",
+     "Wrong: preparation needs participation.",
+     "Correct: objectives, ownership and follow-up.",
+     "Wrong: years of no change make it irrelevant."
+    ]
    }
   ],
   "essay": [
