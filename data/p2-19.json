@@ -807,90 +807,359 @@
    {
     "q": "ما أهم إشارة على ضعف الثقافة الأخلاقية؟",
     "opts": [
-     "وجود مدونة مكتوبة",
-     "إعفاء المستويات العليا من قواعد طُبقت على غيرهم",
-     "تدريب سنوي إلزامي",
-     "قناة إبلاغ سرية"
+     "وجود مدونة سلوك مكتوبة",
+     "كثرة البلاغات في القناة الآمنة",
+     "تسامح القيادة مع المخالفات وعدم مساءلة المسؤولين",
+     "تدريب سنوي إلزامي"
+    ],
+    "a": 2,
+    "why": "الثقافة تُقاس بما يُسامح ويُساءل عليه فعليًا، لا بوجود وثائق أو تدريب؛ التسامح مع المخالفات أهم إشارة على الضعف.",
+    "whyopt": [
+     "خطأ: المدونة مؤشر على وجود برنامج.",
+     "خطأ: كثرة البلاغات مؤشر صحة.",
+     "صحيح: التسامح وغياب المساءلة.",
+     "خطأ: التدريب مؤشر إيجابي."
+    ]
+   },
+   {
+    "q": "التزام بيئي ٦٠٠٬٠٠٠ بعد ٥ سنوات ومعامل الخصم ٠٫٦٨١. ما القيمة المعترف بها؟",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٤٠٨٬٦٠٠",
+     "٩١٠٬٤٠٠",
+     "٢٤٠٬٠٠٠"
     ],
     "a": 1,
-    "why": "الاستثناء لكبار المسؤولين يقول إن القواعد للمستويات الدنيا."
+    "why": "٦٠٠٬٠٠٠ × ٠٫٦٨١ = ٤٠٨٬٦٠٠، وهي القيمة الحالية للالتزام الذي يُخصم إلى تاريخه.",
+    "whyopt": [
+     "خطأ: ٦٠٠٬٠٠٠ بلا خصم.",
+     "صحيح: الالتزام بالقيمة الحالية.",
+     "خطأ: ٩١٠٬٤٠٠ لا تنتج عن الحساب.",
+     "خطأ: ٢٤٠٬٠٠٠ لا تنتج عن الحساب."
+    ]
    },
    {
-    "q": "التزام بيئي ٦٠٠٬٠٠٠ بعد ٥ سنوات ومعامل الخصم ٠٫٦٨١. القيمة المعترف بها؟",
+    "q": "ما الغسل الأخضر (Greenwashing)؟",
     "opts": [
-     "٤٠٨٬٦٠٠",
-     "٦٠٠٬٠٠٠",
-     "٩١٢٬٠٠٠",
-     "٣٠٠٬٠٠٠"
+     "إظهار المنشأة بمظهر صديق للبيئة أكثر من حقيقة أدائها",
+     "استخدام مواد معاد تدويرها",
+     "الإفصاح عن الانبعاثات",
+     "خفض استهلاك الطاقة"
     ],
     "a": 0,
-    "why": "الالتزام يُقاس بالقيمة الحالية لا بالاسمية."
-   },
-   {
-    "q": "ما الغسل الأخضر؟",
-    "opts": [
-     "إفصاح كامل عن الانبعاثات",
-     "تدقيق بيئي مستقل",
-     "خفض استهلاك الطاقة",
-     "ادعاء استدامة بلا تغيير في العمليات"
-    ],
-    "a": 3,
-    "why": "الادعاء الذي لا يقابله رقم وميزانية ومسؤول."
+    "why": "الغسل الأخضر تضليل تسويقي يبالغ في الادعاء البيئي بلا أساس، ويسبب مخاطر سمعة وتنظيمية.",
+    "whyopt": [
+     "صحيح: مبالغة في الادعاء البيئي.",
+     "خطأ: إعادة التدوير ممارسة حقيقية.",
+     "خطأ: الإفصاح شفافية.",
+     "خطأ: خفض الاستهلاك أداء فعلي."
+    ]
    },
    {
     "q": "ماذا تعني كثرة البلاغات في قناة آمنة؟",
     "opts": [
-     "علامة فساد متزايد",
-     "فشل البرنامج الأخلاقي",
-     "علامة ثقة وفاعلية القناة",
-     "ضرورة إغلاق القناة"
+     "ضعفًا في الثقافة",
+     "كثرة الاحتيال بالضرورة",
+     "خطأً في القناة",
+     "مؤشرًا على ثقافة صحية وثقة في القناة لا على ضعف أخلاقي"
     ],
-    "a": 2,
-    "why": "تُقرأ مع نسبة التحقيق وزمن الإغلاق لا منفردة."
+    "a": 3,
+    "why": "ارتفاع البلاغات في قناة موثوقة يعني أن العاملين يبلغون، وهو علامة على ثقة ورقابة كشفية تعمل.",
+    "whyopt": [
+     "خطأ: الضعف يظهر في انعدام البلاغات أو تجاهلها.",
+     "خطأ: البلاغ ليس احتيالًا مثبتًا.",
+     "خطأ: ليس خطأً.",
+     "صحيح: مؤشر ثقة وثقافة صحية."
+    ]
    },
    {
     "q": "من المسؤول عن قرار اتُّخذ بنموذج آلي فيه تحيّز؟",
     "opts": [
-     "النموذج نفسه",
-     "من اعتمد النموذج واستخدمه",
-     "مزوّد البيانات فقط",
+     "مطور النموذج وحده",
+     "المستخدم الذي شغّله",
+     "المنشأة والإدارة التي اعتمدت النموذج ومراقبته",
      "لا أحد لأن القرار آلي"
     ],
-    "a": 1,
-    "why": "القرار الآلي لا ينقل المسؤولية إلى الآلة."
+    "a": 2,
+    "why": "المنشأة مسؤولة عن النماذج التي تستخدمها، وعليها اختبار التحيّز والتوثيق والمراجعة، والأداة لا تحمل المسؤولية.",
+    "whyopt": [
+     "خطأ: المطور جزء من السلسلة لا كلها.",
+     "خطأ: المستخدم ينفذ لا يعتمد.",
+     "صحيح: مسؤولية المنشأة والإدارة.",
+     "خطأ: الأتمتة لا تلغي المسؤولية."
+    ]
    },
    {
-    "q": "مشروع أخضر صافي قيمته سالب ٣١٢٬١٠٠ بلا منفعة قابلة للقياس. ما التصنيف الصحيح؟",
+    "q": "مشروع أخضر صافي قيمته الحالية سالب ٣١٢٬١٠٠ بلا منفعة قابلة للقياس. ما التصنيف الصحيح؟",
     "opts": [
-     "قرار استثماري مرفوض أو امتثال إلزامي يُقيَّم بأقل تكلفة",
-     "قرار مقبول لأن الاستدامة أولوية",
-     "قرار بلا حاجة للتقييم",
-     "قرار تشغيلي لا رأسمالي"
+     "أصل غير ملموس بقيمته الكاملة",
+     "إيراد مؤجل",
+     "لا يُسجل",
+     "تكلفة بيئية أو اجتماعية تُعرض كالتزام أو مصروف لا كأصل بقيمة"
     ],
-    "a": 0,
-    "why": "تسمية القرار تحدد معياره، والتبرير العام بالاستدامة خطأ."
+    "a": 3,
+    "why": "ما لا ينتج منفعة اقتصادية قابلة للقياس لا يُرسمل كأصل، ويُعرض تكلفة أو التزامًا بحسب طبيعته.",
+    "whyopt": [
+     "خطأ: الرسملة تشترط منفعة مستقبلية.",
+     "خطأ: ليس إيرادًا.",
+     "خطأ: يُسجل لا يُهمل.",
+     "صحيح: تكلفة أو التزام لا أصل."
+    ]
    },
    {
     "q": "أي بند يظهر في القوائم بسبب المسؤولية البيئية؟",
     "opts": [
-     "إيراد مؤجل",
-     "رأس مال مدفوع",
-     "شهرة",
-     "مخصص إعادة تأهيل الموقع"
+     "رأس المال المدفوع",
+     "الاحتياطي القانوني",
+     "مخصص للالتزامات البيئية وتكاليف المعالجة",
+     "حصة الأقلية"
     ],
-    "a": 3,
-    "why": "الالتزام البيئي يظهر كمخصص وزيادة على الالتزام."
+    "a": 2,
+    "why": "الالتزام البيئي المحتمل يُعترف به مخصصًا عند وجود التزام حالي وتقدير معقول، وتُعرض تكاليف المعالجة في الدخل.",
+    "whyopt": [
+     "خطأ: رأس المال بند تمويل.",
+     "خطأ: الاحتياطي القانوني بند توزيع.",
+     "صحيح: مخصص وتكاليف معالجة.",
+     "خطأ: حصة الأقلية بند تجميع."
+    ]
    },
    {
     "q": "ما الحد الأدنى لقياس فعالية برنامج أخلاقي؟",
     "opts": [
      "عدد صفحات المدونة",
      "عدد الاجتماعات",
-     "عدد البلاغات مع نسبة التحقيق وزمن الإغلاق والتكرار",
-     "قيمة الميزانية فقط"
+     "مؤشرات مثل البلاغات ومعالجتها وزمن الاستجابة والتدريب ونتائج استبيان الثقافة",
+     "عدد الموظفين"
     ],
     "a": 2,
-    "why": "القياس يحتاج مؤشرات نتائج لا مؤشرات نشاط."
+    "why": "الفعالية تُقاس بمؤشرات سلوكية ونتائجية، لا بحجم الوثائق أو عدد الاجتماعات.",
+    "whyopt": [
+     "خطأ: طول المدونة ليس فعالية.",
+     "خطأ: عدد الاجتماعات ليس فعالية.",
+     "صحيح: مؤشرات سلوك ونتائج.",
+     "خطأ: عدد الموظفين ليس فعالية."
+    ]
+   },
+   {
+    "q": "لماذا تُعد «نبرة القيادة» أهم عنصر في البرنامج الأخلاقي؟",
+    "opts": [
+     "لأنها مطلوبة في التقرير السنوي",
+     "لأن سلوك القيادة وقراراتها يحدد ما يُعد مقبولًا فعليًا في المنشأة",
+     "لأنها تقلل تكلفة التدريب",
+     "لأنها تلغي الحاجة للسياسات"
+    ],
+    "a": 1,
+    "why": "العاملون يقلدون ما يرونه من القيادة، فسلوكها يحدد الثقافة الحقيقية أكثر من أي وثيقة.",
+    "whyopt": [
+     "خطأ: ليس لمجرد التقرير.",
+     "صحيح: السلوك يحدد المقبول فعليًا.",
+     "خطأ: ليست أداة تخفيض تكلفة.",
+     "خطأ: لا تلغي السياسات."
+    ]
+   },
+   {
+    "q": "ما مكونات البرنامج الأخلاقي الفعال؟",
+    "opts": [
+     "مدونة وقناة بلاغات وتدريب وإنفاذ ومتابعة وقياس",
+     "مدونة فقط",
+     "تدريب فقط",
+     "قناة بلاغات فقط"
+    ],
+    "a": 0,
+    "why": "البرنامج الفعال يجمع الوثيقة والقناة والتدريب والإنفاذ والمراقبة والقياس، وأي عنصر منفرد لا يكفي.",
+    "whyopt": [
+     "صحيح: منظومة متكاملة.",
+     "خطأ: المدونة وحدها حبر على ورق.",
+     "خطأ: التدريب وحده لا يكفي.",
+     "خطأ: القناة وحدها لا تكفي."
+    ]
+   },
+   {
+    "q": "ما تعريف الاستدامة؟",
+    "opts": [
+     "زيادة الأرباح بأي وسيلة",
+     "تلبية احتياجات الحاضر دون الإضرار بقدرة الأجيال القادمة على تلبية احتياجاتها",
+     "تقليل عدد الموظفين",
+     "الامتثال القانوني فقط"
+    ],
+    "a": 1,
+    "why": "الاستدامة توازن بين الأبعاد الاقتصادية والبيئية والاجتماعية دون استنزاف الموارد للأجيال القادمة.",
+    "whyopt": [
+     "خطأ: الربح بأي وسيلة ليس استدامة.",
+     "صحيح: توازن بين الأجيال.",
+     "خطأ: تقليل الموظفين ليس استدامة.",
+     "خطأ: الامتثال جزء لا التعريف."
+    ]
+   },
+   {
+    "q": "ما أبعاد المحصلة الثلاثية (Triple bottom line)؟",
+    "opts": [
+     "الناس والكوكب والربح",
+     "الإيراد والتكلفة والربح",
+     "الأصول والخصوم والحقوق",
+     "الجودة والوقت والتكلفة"
+    ],
+    "a": 0,
+    "why": "المحصلة الثلاثية تجمع الأداء الاجتماعي والبيئي والمالي في تقييم واحد للأداء.",
+    "whyopt": [
+     "صحيح: اجتماعي وبيئي ومالي.",
+     "خطأ: هذه بنود مالية.",
+     "خطأ: هذه مكونات الميزانية.",
+     "خطأ: هذه أبعاد تشغيلية."
+    ]
+   },
+   {
+    "q": "أي إطار يُستخدم لإفصاح الاستدامة؟",
+    "opts": [
+     "IFRS 15 فقط",
+     "Basel III",
+     "ISO 9001",
+     "GRI وISSB/SASB وTCFD"
+    ],
+    "a": 3,
+    "why": "أطر إفصاح الاستدامة تشمل GRI وISSB/SASB وTCFD، وتتجه المعايير نحو توحيدها دوليًا.",
+    "whyopt": [
+     "خطأ: IFRS 15 يخص الإيراد.",
+     "خطأ: بازل يخص البنوك.",
+     "خطأ: ISO 9001 يخص الجودة.",
+     "صحيح: أطر إفصاح الاستدامة."
+    ]
+   },
+   {
+    "q": "أي بند يُعد تكلفة بيئية؟",
+    "opts": [
+     "رواتب البيع",
+     "استهلاك الأثاث",
+     "معالجة الانبعاثات والتخلص من النفايات",
+     "أتعاب المراجعة"
+    ],
+    "a": 2,
+    "why": "التكاليف البيئية تخص منع التلوث أو معالجته والتخلص من النفايات والامتثال البيئي.",
+    "whyopt": [
+     "خطأ: رواتب البيع تكلفة بيع.",
+     "خطأ: استهلاك الأثاث تكلفة إدارية.",
+     "صحيح: معالجة وتخلص بيئي.",
+     "خطأ: أتعاب المراجعة تكلفة مهنية."
+    ]
+   },
+   {
+    "q": "أي بند يُعد من البعد الاجتماعي؟",
+    "opts": [
+     "حاكمية المجلس",
+     "استقلال أعضاء المراجعة",
+     "ممارسات العمل والسلامة والمساهمة المجتمعية",
+     "سياسة مكافآت الإدارة"
+    ],
+    "a": 2,
+    "why": "البعد الاجتماعي يخص العاملين والمجتمع وسلامة المنتج، أما الحاكمية فبعد مستقل.",
+    "whyopt": [
+     "خطأ: حاكمية المجلس بعد G.",
+     "خطأ: استقلال الأعضاء حاكمية.",
+     "صحيح: عمل وسلامة ومجتمع.",
+     "خطأ: مكافآت الإدارة حاكمية."
+    ]
+   },
+   {
+    "q": "أي بند يُعد من بعد الحاكمية؟",
+    "opts": [
+     "انبعاثات الكربون",
+     "سلامة العاملين",
+     "المساهمة المجتمعية",
+     "استقلال المجلس وسياسة مكافآت التنفيذيين"
+    ],
+    "a": 3,
+    "why": "الحاكمية تخص هيكل الإدارة والإشراف والحقوق والمكافآت والشفافية، لا الأثر البيئي أو الاجتماعي.",
+    "whyopt": [
+     "خطأ: الانبعاثات بعد بيئي.",
+     "خطأ: السلامة بعد اجتماعي.",
+     "خطأ: المساهمة بعد اجتماعي.",
+     "صحيح: استقلال ومكافآت."
+    ]
+   },
+   {
+    "q": "أي مبدأ من أخلاقيات البيانات يمنع استخدام بيانات العملاء لغرض لم يوافقوا عليه؟",
+    "opts": [
+     "الشفافية فقط",
+     "الدقة فقط",
+     "الموافقة والغرض المحدد",
+     "الأمان فقط"
+    ],
+    "a": 2,
+    "why": "أخلاقيات البيانات تشترط موافقة صحيحة واستخدامًا في حدود الغرض المعلن، مع الأمان والدقة والشفافية.",
+    "whyopt": [
+     "خطأ: الشفافية وحدها لا تكفي.",
+     "خطأ: الدقة تخص جودة البيانات.",
+     "صحيح: موافقة وحدود الغرض.",
+     "خطأ: الأمان يحمي لا يجيز الاستخدام."
+    ]
+   },
+   {
+    "q": "انبعاثات ١٢٬٠٠٠ طن وتكلفة الطن ٦٠. ما التكلفة السنوية؟",
+    "opts": [
+     "٧٢٬٠٠٠",
+     "٧٢٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "١٢٬٠٠٠ × ٦٠ = ٧٢٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٧٢٬٠٠٠ خطأ في موضع الفاصلة.",
+     "صحيح: الكمية × تكلفة الطن.",
+     "خطأ: ١٢٠٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ٢٠٠٬٠٠٠ لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "استثمار لخفض الكربون ١٬٢٠٠٬٠٠٠ يوفر ٢٤٠٬٠٠٠ طاقة و٦٠٬٠٠٠ تكلفة كربون سنويًا. ما فترة الاسترداد؟",
+    "opts": [
+     "٤ سنوات",
+     "٥ سنوات",
+     "٢٠ سنة",
+     "٣ سنوات"
+    ],
+    "a": 0,
+    "why": "الوفر السنوي ٣٠٠٬٠٠٠، والاسترداد ١٬٢٠٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠ = ٤ سنوات.",
+    "whyopt": [
+     "صحيح: التكلفة ÷ الوفر الكلي.",
+     "خطأ: ٥ سنوات أهملت وفر الكربون.",
+     "خطأ: ٢٠ سنة لا تنتج عن الحساب.",
+     "خطأ: ٣ سنوات لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "لماذا يفشل البرنامج الأخلاقي رغم وجود مدونة وتدريب؟",
+    "opts": [
+     "لأن المدونة طويلة",
+     "لأن التدريب مكلف",
+     "لأن الموظفين لا يقرأون",
+     "لأنه لا يُنفذ ولا يُساءل عليه أحد فيصبح شكليًا"
+    ],
+    "a": 3,
+    "why": "غياب الإنفاذ والمساءلة يجعل البرنامج شكليًا، ويعلّم العاملين أن السلوك غير مهم عمليًا.",
+    "whyopt": [
+     "خطأ: الطول ليس السبب الجوهري.",
+     "خطأ: التكلفة ليست السبب.",
+     "خطأ: القراءة ليست جوهر الفشل.",
+     "صحيح: غياب الإنفاذ والمساءلة."
+    ]
+   },
+   {
+    "q": "ما خطر الغسل الأخضر على المنشأة؟",
+    "opts": [
+     "مخاطر سمعة ومساءلة تنظيمية ودعاوى من المستثمرين",
+     "زيادة التكاليف فقط",
+     "انخفاض الضريبة",
+     "لا خطر"
+    ],
+    "a": 0,
+    "why": "الادعاء البيئي غير المدعوم يضر الثقة ويجلب مساءلة تنظيمية ودعاوى، فالمخاطرة أكبر من تكلفة إعلامية.",
+    "whyopt": [
+     "صحيح: سمعة ومساءلة ودعاوى.",
+     "خطأ: الخطر أوسع من التكاليف.",
+     "خطأ: لا يخفض الضريبة.",
+     "خطأ: الخطر موجود."
+    ]
    }
   ],
   "essay": [
@@ -973,92 +1242,361 @@
   ],
   "mcq": [
    {
-    "q": "What is the strongest sign of a weak ethical culture?",
+    "q": "What is the strongest signal of a weak ethical culture?",
     "opts": [
-     "Having a written code",
-     "Senior levels exempt from rules applied to others",
-     "Mandatory annual training",
-     "A confidential reporting channel"
+     "A written code of conduct",
+     "Many reports on the secure line",
+     "Leadership tolerating violations and not holding people accountable",
+     "Mandatory annual training"
     ],
-    "a": 1,
-    "why": "Exempting senior officers says the rules are for lower levels."
+    "a": 2,
+    "why": "Culture is shown by what is tolerated and punished in practice, not by documents or training; tolerance of violations is the clearest signal of weakness.",
+    "whyopt": [
+     "Wrong: a code shows a programme exists.",
+     "Wrong: many reports are a healthy sign.",
+     "Correct: tolerance and absent accountability.",
+     "Wrong: training is a positive sign."
+    ]
    },
    {
-    "q": "An environmental obligation of 600,000 in five years with a factor of 0.681. Amount recognized?",
+    "q": "An environmental obligation of 600,000 falls due in five years and the discount factor is 0.681. What amount is recognised?",
     "opts": [
-     "408,600",
      "600,000",
-     "912,000",
-     "300,000"
+     "408,600",
+     "910,400",
+     "240,000"
     ],
-    "a": 0,
-    "why": "The obligation is measured at present value, not nominal cost."
+    "a": 1,
+    "why": "600,000 x 0.681 = 408,600, the present value of the obligation discounted to its date.",
+    "whyopt": [
+     "Wrong: 600,000 is undiscounted.",
+     "Correct: the obligation at present value.",
+     "Wrong: 910,400 does not come from the calculation.",
+     "Wrong: 240,000 does not come from the calculation."
+    ]
    },
    {
     "q": "What is greenwashing?",
     "opts": [
-     "Full disclosure of emissions",
-     "An independent environmental audit",
-     "Reducing energy use",
-     "A sustainability claim with no change in operations"
-    ],
-    "a": 3,
-    "why": "A claim with no number, budget or owner behind it."
-   },
-   {
-    "q": "What does a high number of reports to a safe channel mean?",
-    "opts": [
-     "Growing corruption",
-     "A failed ethics programme",
-     "Trust and an effective channel",
-     "The channel should close"
-    ],
-    "a": 2,
-    "why": "It is read with investigation rate and closure time, never alone."
-   },
-   {
-    "q": "Who is accountable for a biased automated decision?",
-    "opts": [
-     "The model itself",
-     "Whoever approved and used the model",
-     "Only the data provider",
-     "No one, because it is automated"
-    ],
-    "a": 1,
-    "why": "An automated decision does not move responsibility to the machine."
-   },
-   {
-    "q": "A green project has an NPV of negative 312,100 with no measurable benefit. What is the right classification?",
-    "opts": [
-     "A rejected investment, or a mandatory compliance decision judged at least cost",
-     "Acceptable because sustainability comes first",
-     "Needing no evaluation",
-     "An operating not a capital decision"
+     "Presenting the company as greener than its actual performance",
+     "Using recycled materials",
+     "Disclosing emissions",
+     "Cutting energy use"
     ],
     "a": 0,
-    "why": "Naming the decision sets its criterion, and general justification is a mistake."
+    "why": "Greenwashing is marketing that overstates an environmental claim without basis, creating reputational and regulatory risk.",
+    "whyopt": [
+     "Correct: an overstated environmental claim.",
+     "Wrong: recycling is a real practice.",
+     "Wrong: disclosure is transparency.",
+     "Wrong: cutting use is real performance."
+    ]
    },
    {
-    "q": "Which item appears in the statements because of environmental responsibility?",
+    "q": "What do many reports on a secure line indicate?",
     "opts": [
-     "Deferred revenue",
-     "Paid-in capital",
-     "Goodwill",
-     "A site restoration provision"
+     "A weak culture",
+     "Widespread fraud by definition",
+     "A faulty channel",
+     "A healthy culture and trust in the channel, not ethical weakness"
     ],
     "a": 3,
-    "why": "An environmental obligation appears as a provision and its unwinding."
+    "why": "High reporting through a trusted channel shows people speak up, a sign of trust and a working detective control.",
+    "whyopt": [
+     "Wrong: weakness shows as silence or ignored reports.",
+     "Wrong: a report is not proven fraud.",
+     "Wrong: it is not a fault.",
+     "Correct: a sign of trust and health."
+    ]
    },
    {
-    "q": "What is the minimum to measure ethics programme effectiveness?",
+    "q": "Who is responsible for a decision made by a biased automated model?",
     "opts": [
-     "Number of code pages",
-     "Number of meetings",
-     "Reports with investigation rate, closure time and recurrence",
-     "Budget size alone"
+     "The developer alone",
+     "The user who ran it",
+     "The organization and the management that approved and monitored the model",
+     "Nobody, because the decision was automated"
     ],
     "a": 2,
-    "why": "Measurement needs outcome indicators, not activity indicators."
+    "why": "The organization is responsible for the models it uses, including bias testing, documentation and review; the tool carries no responsibility.",
+    "whyopt": [
+     "Wrong: the developer is one link, not all of it.",
+     "Wrong: the user runs, not approves.",
+     "Correct: the organization and its management.",
+     "Wrong: automation does not remove accountability."
+    ]
+   },
+   {
+    "q": "A green project has an NPV of negative 312,100 with no measurable benefit. How is it classified?",
+    "opts": [
+     "An intangible asset at full value",
+     "Deferred revenue",
+     "Not recorded",
+     "An environmental or social cost shown as a liability or expense, not an asset at full value"
+    ],
+    "a": 3,
+    "why": "Something that produces no measurable economic benefit is not capitalised as an asset and is shown as a cost or liability according to its nature.",
+    "whyopt": [
+     "Wrong: capitalising requires future benefit.",
+     "Wrong: it is not revenue.",
+     "Wrong: it is recorded, not omitted.",
+     "Correct: a cost or liability, not an asset."
+    ]
+   },
+   {
+    "q": "Which item appears in the statements because of an environmental obligation?",
+    "opts": [
+     "Paid-in capital",
+     "The legal reserve",
+     "A provision for environmental obligations and remediation costs",
+     "Minority interest"
+    ],
+    "a": 2,
+    "why": "An environmental obligation is recognised as a provision where a present obligation exists and can be reliably estimated, with remediation costs in income.",
+    "whyopt": [
+     "Wrong: capital is a financing item.",
+     "Wrong: the legal reserve is a distribution item.",
+     "Correct: a provision and remediation costs.",
+     "Wrong: minority interest is a consolidation item."
+    ]
+   },
+   {
+    "q": "What is the minimum for measuring the effectiveness of an ethics programme?",
+    "opts": [
+     "The number of pages in the code",
+     "The number of meetings",
+     "Indicators such as reports and their handling, response time, training and culture survey results",
+     "The number of employees"
+    ],
+    "a": 2,
+    "why": "Effectiveness is measured with behavioural and outcome indicators, not the volume of documents or meetings.",
+    "whyopt": [
+     "Wrong: code length is not effectiveness.",
+     "Wrong: meeting counts are not effectiveness.",
+     "Correct: behavioural and outcome indicators.",
+     "Wrong: headcount is not effectiveness."
+    ]
+   },
+   {
+    "q": "Why is tone at the top the most important element of an ethics programme?",
+    "opts": [
+     "Because it is required in the annual report",
+     "Because leadership behaviour and decisions define what is actually acceptable in the organization",
+     "Because it cuts training cost",
+     "Because it removes the need for policies"
+    ],
+    "a": 1,
+    "why": "People copy what they see from leadership, so its behaviour defines the real culture more than any document.",
+    "whyopt": [
+     "Wrong: it is not for the report.",
+     "Correct: behaviour defines what is acceptable.",
+     "Wrong: it is not a cost-cutting tool.",
+     "Wrong: it does not remove policies."
+    ]
+   },
+   {
+    "q": "What are the components of an effective ethics programme?",
+    "opts": [
+     "A code, a reporting channel, training, enforcement, monitoring and measurement",
+     "A code only",
+     "Training only",
+     "A reporting channel only"
+    ],
+    "a": 0,
+    "why": "An effective programme combines the document, the channel, training, enforcement, oversight and measurement, and no single part is enough.",
+    "whyopt": [
+     "Correct: an integrated system.",
+     "Wrong: a code alone is paper.",
+     "Wrong: training alone is not enough.",
+     "Wrong: a channel alone is not enough."
+    ]
+   },
+   {
+    "q": "How is sustainability defined?",
+    "opts": [
+     "Maximising profit by any means",
+     "Meeting present needs without harming the ability of future generations to meet theirs",
+     "Reducing headcount",
+     "Legal compliance only"
+    ],
+    "a": 1,
+    "why": "Sustainability balances economic, environmental and social dimensions without depleting resources for future generations.",
+    "whyopt": [
+     "Wrong: profit by any means is not sustainability.",
+     "Correct: a balance across generations.",
+     "Wrong: cutting headcount is not sustainability.",
+     "Wrong: compliance is a part, not the definition."
+    ]
+   },
+   {
+    "q": "What are the dimensions of the triple bottom line?",
+    "opts": [
+     "People, planet and profit",
+     "Revenue, cost and profit",
+     "Assets, liabilities and equity",
+     "Quality, time and cost"
+    ],
+    "a": 0,
+    "why": "The triple bottom line combines social, environmental and financial performance in one assessment.",
+    "whyopt": [
+     "Correct: social, environmental and financial.",
+     "Wrong: those are financial lines.",
+     "Wrong: those are balance sheet elements.",
+     "Wrong: those are operational dimensions."
+    ]
+   },
+   {
+    "q": "Which frameworks are used for sustainability disclosure?",
+    "opts": [
+     "IFRS 15 only",
+     "Basel III",
+     "ISO 9001",
+     "GRI, ISSB/SASB and TCFD"
+    ],
+    "a": 3,
+    "why": "Sustainability disclosure frameworks include GRI, ISSB/SASB and TCFD, and the standards are converging internationally.",
+    "whyopt": [
+     "Wrong: IFRS 15 covers revenue.",
+     "Wrong: Basel covers banks.",
+     "Wrong: ISO 9001 covers quality.",
+     "Correct: sustainability disclosure frameworks."
+    ]
+   },
+   {
+    "q": "Which item is an environmental cost?",
+    "opts": [
+     "Selling salaries",
+     "Furniture depreciation",
+     "Emissions treatment and waste disposal",
+     "Audit fees"
+    ],
+    "a": 2,
+    "why": "Environmental costs cover pollution prevention or treatment, waste disposal and environmental compliance.",
+    "whyopt": [
+     "Wrong: selling salaries are a selling cost.",
+     "Wrong: furniture depreciation is administrative.",
+     "Correct: treatment and disposal.",
+     "Wrong: audit fees are a professional cost."
+    ]
+   },
+   {
+    "q": "Which item belongs to the social dimension?",
+    "opts": [
+     "Board governance",
+     "Audit committee independence",
+     "Labour practices, safety and community contribution",
+     "Executive pay policy"
+    ],
+    "a": 2,
+    "why": "The social dimension covers employees, community and product safety, while governance is a separate dimension.",
+    "whyopt": [
+     "Wrong: board governance is the G dimension.",
+     "Wrong: committee independence is governance.",
+     "Correct: labour, safety and community.",
+     "Wrong: executive pay is governance."
+    ]
+   },
+   {
+    "q": "Which item belongs to the governance dimension?",
+    "opts": [
+     "Carbon emissions",
+     "Employee safety",
+     "Community contribution",
+     "Board independence and executive pay policy"
+    ],
+    "a": 3,
+    "why": "Governance covers management structure, oversight, rights, pay and transparency, not environmental or social impact.",
+    "whyopt": [
+     "Wrong: emissions are environmental.",
+     "Wrong: safety is social.",
+     "Wrong: community is social.",
+     "Correct: independence and pay."
+    ]
+   },
+   {
+    "q": "Which data ethics principle prevents using customer data for a purpose they did not agree to?",
+    "opts": [
+     "Transparency only",
+     "Accuracy only",
+     "Consent and purpose limitation",
+     "Security only"
+    ],
+    "a": 2,
+    "why": "Data ethics requires valid consent and use within the stated purpose, alongside security, accuracy and transparency.",
+    "whyopt": [
+     "Wrong: transparency alone is not enough.",
+     "Wrong: accuracy concerns data quality.",
+     "Correct: consent and purpose limits.",
+     "Wrong: security protects but does not authorise use."
+    ]
+   },
+   {
+    "q": "Emissions are 12,000 tonnes and the cost per tonne is 60. What is the annual cost?",
+    "opts": [
+     "72,000",
+     "720,000",
+     "120,000",
+     "200,000"
+    ],
+    "a": 1,
+    "why": "12,000 x 60 = 720,000.",
+    "whyopt": [
+     "Wrong: 72,000 misplaces the decimal point.",
+     "Correct: volume times cost per tonne.",
+     "Wrong: 120,000 does not come from the calculation.",
+     "Wrong: 200,000 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "A carbon reduction investment of 1,200,000 saves 240,000 in energy and 60,000 in carbon cost a year. What is the payback?",
+    "opts": [
+     "4 years",
+     "5 years",
+     "20 years",
+     "3 years"
+    ],
+    "a": 0,
+    "why": "Annual saving is 300,000, so payback is 1,200,000 / 300,000 = 4 years.",
+    "whyopt": [
+     "Correct: cost over total annual saving.",
+     "Wrong: 5 years ignores the carbon saving.",
+     "Wrong: 20 years does not come from the calculation.",
+     "Wrong: 3 years does not come from the calculation."
+    ]
+   },
+   {
+    "q": "Why does an ethics programme fail despite a code and training?",
+    "opts": [
+     "Because the code is long",
+     "Because training is expensive",
+     "Because employees do not read",
+     "Because it is not enforced and nobody is held accountable, so it becomes symbolic"
+    ],
+    "a": 3,
+    "why": "Without enforcement and accountability the programme is symbolic and teaches staff that conduct does not matter in practice.",
+    "whyopt": [
+     "Wrong: length is not the core cause.",
+     "Wrong: cost is not the cause.",
+     "Wrong: reading is not the core failure.",
+     "Correct: no enforcement or accountability."
+    ]
+   },
+   {
+    "q": "What is the risk of greenwashing to the company?",
+    "opts": [
+     "Reputational damage, regulatory scrutiny and investor litigation",
+     "Only higher costs",
+     "A lower tax bill",
+     "No risk"
+    ],
+    "a": 0,
+    "why": "An unsupported environmental claim damages trust and invites regulatory scrutiny and litigation, so the risk exceeds a marketing cost.",
+    "whyopt": [
+     "Correct: reputation, scrutiny and litigation.",
+     "Wrong: the risk is broader than cost.",
+     "Wrong: it does not lower tax.",
+     "Wrong: the risk is real."
+    ]
    }
   ],
   "essay": [
