@@ -144,6 +144,22 @@
     {
      "type": "p",
      "t": "تُبنى لكل مشروع على حدة بدل السنة المالية، وتُقسم على مراحل (مرحلة التصميم، التنفيذ، التسليم) مع نقاط اعتماد بين المراحل. تناسب المشروعات الطويلة التي تتجاوز السنة المالية، وتحتاج ربطًا واضحًا بالموازنة الرأسمالية والتدفقات النقدية."
+    },
+    {
+     "type": "h",
+     "t": "٧) كيف تختار المنهجية: مصفوفة القرار"
+    },
+    {
+     "type": "p",
+     "t": "عمليًا تُختار المنهجية بثلاثة أسئلة: ما طبيعة التكلفة؟ هل النشاط مستقر أم متغير؟ وما تكلفة الإعداد مقارنة بالقيمة المتوقعة؟ فالتكلفة الاختيارية المتكررة بلا سؤال تحتاج ZBB أو مراجعة صارمة، والتكلفة المرتبطة بمحرك واضح تحتاج ABB، والتكلفة المتغيرة مع الحجم تحتاج موازنة مرنة للرقابة، والبيئة المتغيرة تحتاج موازنة مستمرة."
+    },
+    {
+     "type": "p",
+     "t": "ويمكن الجمع بين أكثر من منهجية في نفس المنشأة: موازنة تزايدية للأقسام المستقرة، وصفرية لقسم التسويق والتدريب، وأنشطة لقسم الصيانة والخدمات المساندة، ومرنة للرقابة الشهرية على الإنتاج. هذا المزيج هو ما تفعله الشركات الكبيرة فعليًا، لأن تطبيق منهجية واحدة على الكل إما مكلف جدًا أو ضعيف الرقابة."
+    },
+    {
+     "type": "p",
+     "t": "وهناك اعتبار رابع يُغفل كثيرًا: قدرة النظام المحاسبي على توفير البيانات. الموازنة على أساس الأنشطة تحتاج تتبع تكاليف الأنشطة ومحركاتها، والموازنة المستمرة تحتاج دورة إعداد سريعة ومصادر بيانات آلية. اختيار منهجية لا يستطيع النظام دعمها يعني موازنة على الورق لا تُنفّذ."
     }
    ],
    "en": [
@@ -210,6 +226,22 @@
     {
      "type": "p",
      "t": "Built for a project rather than a financial year, divided into stages (design, execution, handover) with approval gates between them. It suits long projects that cross the year end and must link to capital budgeting and cash flow forecasts."
+    },
+    {
+     "type": "h",
+     "t": "7) Choosing a method: a decision matrix"
+    },
+    {
+     "type": "p",
+     "t": "In practice three questions settle it: what is the nature of the cost, is the activity stable or volatile, and what does preparation cost compared with the value it adds? A recurring discretionary cost needs ZBB or strict review, a cost with a clear driver needs ABB, a cost that varies with volume needs a flexible budget for control, and a volatile environment needs a rolling budget."
+    },
+    {
+     "type": "p",
+     "t": "Methods are combined within one organisation: incremental for stable departments, zero-based for marketing and training, activity-based for maintenance and support services, and flexible for monthly production control. That mix is what large companies actually do, because one method applied to everything is either too expensive or too weak on control."
+    },
+    {
+     "type": "p",
+     "t": "A fourth consideration is often ignored: whether the accounting system can supply the data. Activity-based budgeting needs activity and driver costs to be captured, and rolling budgets need a fast preparation cycle and automated data. Choosing a method the system cannot support produces a budget on paper that is never executed."
     }
    ]
   },
