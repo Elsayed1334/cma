@@ -939,90 +939,342 @@
    {
     "q": "أصول متداولة ٣٥٠٬٠٠٠ منها مخزون ١٨٠٬٠٠٠، والتزامات متداولة ١٥٠٬٠٠٠. ما النسبة السريعة؟",
     "opts": [
-     "١٫١٣",
      "٢٫٣٣",
-     "٠٫٣٣",
-     "١٫٥٠"
+     "٠٫٤٣",
+     "١٫٨٧",
+     "١٫١٣"
     ],
-    "a": 0,
-    "why": "(٣٥٠٬٠٠٠ − ١٨٠٬٠٠٠) ÷ ١٥٠٬٠٠٠ = ١٫١٣."
+    "a": 3,
+    "why": "(٣٥٠٬٠٠٠ − ١٨٠٬٠٠٠) ÷ ١٥٠٬٠٠٠ = ١٧٠٬٠٠٠ ÷ ١٥٠٬٠٠٠ = ١٫١٣.",
+    "whyopt": [
+     "خطأ: ٢٫٣٣ هي النسبة المتداولة.",
+     "خطأ: ٠٫٤٣ مقلوب النسبة.",
+     "خطأ: ١٫٨٧ لا تنتج عن الحساب.",
+     "صحيح: الأصول السريعة ÷ الالتزامات المتداولة."
+    ]
+   },
+   {
+    "q": "أصول متداولة ٣٥٠٬٠٠٠ والتزامات متداولة ١٥٠٬٠٠٠. ما النسبة المتداولة؟",
+    "opts": [
+     "١٫١٣",
+     "٠٫٤٣",
+     "٢٫٣٣",
+     "٢٫٠٠"
+    ],
+    "a": 2,
+    "why": "٣٥٠٬٠٠٠ ÷ ١٥٠٬٠٠٠ = ٢٫٣٣.",
+    "whyopt": [
+     "خطأ: ١٫١٣ هي النسبة السريعة.",
+     "خطأ: ٠٫٤٣ مقلوب النسبة.",
+     "صحيح: الأصول المتداولة ÷ الالتزامات المتداولة.",
+     "خطأ: ٢٫٠٠ لا تنتج عن الحساب."
+    ]
    },
    {
     "q": "تكلفة مبيعات ٧٢٠٬٠٠٠ ومخزون ١٨٠٬٠٠٠. كم يومًا يستغرق المخزون تقريبًا؟",
     "opts": [
-     "٤ أيام",
-     "١٢٠ يومًا",
-     "٦٠ يومًا",
-     "٩١ يومًا"
+     "٤٥ يومًا",
+     "٩١ يومًا",
+     "١٨٢ يومًا",
+     "٧٦ يومًا"
     ],
-    "a": 3,
-    "why": "الدوران ٤ مرات، و٣٦٥ ÷ ٤ ≈ ٩١ يومًا."
+    "a": 1,
+    "why": "١٨٠٬٠٠٠ ÷ ٧٢٠٬٠٠٠ × ٣٦٥ = ٩١ يومًا.",
+    "whyopt": [
+     "خطأ: ٤٥ يومًا نصف المدة.",
+     "صحيح: المخزون منسوبًا لتكلفة المبيعات.",
+     "خطأ: ١٨٢ يومًا ضعف المدة.",
+     "خطأ: ٧٦ يومًا هي دورة التحويل النقدي لا أيام المخزون."
+    ]
    },
    {
     "q": "أيام المخزون ٩١ وأيام التحصيل ٣٦ وأيام السداد ٥١. ما دورة التحويل النقدي؟",
     "opts": [
-     "١٢٧ يومًا",
-     "٥ يومًا",
      "٧٦ يومًا",
-     "١٧٨ يومًا"
+     "٨٧ يومًا",
+     "١٢٧ يومًا",
+     "٥١ يومًا"
     ],
-    "a": 2,
-    "why": "٩١ + ٣٦ − ٥١ = ٧٦ يومًا."
+    "a": 0,
+    "why": "٩١ + ٣٦ − ٥١ = ٧٦ يومًا.",
+    "whyopt": [
+     "صحيح: المخزون + التحصيل − السداد.",
+     "خطأ: ٨٧ أهملت السداد.",
+     "خطأ: ١٢٧ جمعت السداد بدل طرحه.",
+     "خطأ: ٥١ أيام السداد وحدها."
+    ]
+   },
+   {
+    "q": "مدينون ١٢٠٬٠٠٠ ومبيعات آجلة ١٬٠٩٥٬٠٠٠. كم يوم تحصيل؟",
+    "opts": [
+     "٣٦ يومًا",
+     "٩٠ يومًا",
+     "١٢ يومًا",
+     "٤٠ يومًا"
+    ],
+    "a": 3,
+    "why": "١٢٠٬٠٠٠ ÷ ١٬٠٩٥٬٠٠٠ × ٣٦٥ = ٤٠ يومًا.",
+    "whyopt": [
+     "خطأ: ٣٦ يومًا لا تنتج عن الحساب.",
+     "خطأ: ٩٠ يومًا ضعف المدة.",
+     "خطأ: ١٢ يومًا لا تنتج عن الحساب.",
+     "صحيح: المدينون منسوبين للمبيعات الآجلة."
+    ]
+   },
+   {
+    "q": "دائنون ٩٠٬٠٠٠ وتكلفة مبيعات ٧٢٠٬٠٠٠. كم يوم سداد تقريبًا؟",
+    "opts": [
+     "٤٥٫٦ يومًا",
+     "٩١ يومًا",
+     "٢٥ يومًا",
+     "٦٠ يومًا"
+    ],
+    "a": 0,
+    "why": "٩٠٬٠٠٠ ÷ ٧٢٠٬٠٠٠ × ٣٦٥ = ٤٥٫٦ يومًا.",
+    "whyopt": [
+     "صحيح: الدائنون منسوبين لتكلفة المبيعات.",
+     "خطأ: ٩١ يومًا ضعف المدة.",
+     "خطأ: ٢٥ يومًا لا تنتج عن الحساب.",
+     "خطأ: ٦٠ يومًا لا تنتج عن الحساب."
+    ]
    },
    {
     "q": "شركتان بعائد على الحقوق ٢٦٫٧٪، إحداهما بهامش ١٠٪ وأخرى ٥٪. ما الذي يفسر الفرق؟",
     "opts": [
-     "الرفع المالي المختلف",
-     "دوران الأصول الأعلى في الشركة ذات الهامش الأقل",
-     "عدد الأسهم",
-     "الضريبة"
+     "الهامش وحده",
+     "نفس المبيعات",
+     "الضرائب فقط",
+     "دوران الأصول والرفع المالي المختلفان"
     ],
-    "a": 1,
-    "why": "دوبونت: الهامش الأقل يُعوَّض بدوران أصول أعلى، والعائد نفسه بمخاطرة مختلفة."
+    "a": 3,
+    "why": "دوبونت يفكك العائد إلى هامش × دوران × رفع، فالهامش الأقل قد يُعوَّض بدوران أعلى أو رفع أكبر.",
+    "whyopt": [
+     "خطأ: الهامش وحده لا يفسر تساوي العائد.",
+     "خطأ: تساوي المبيعات غير مفترض.",
+     "خطأ: الضرائب ليست التفسير.",
+     "صحيح: الدوران والرفع يعوضان الهامش."
+    ]
    },
    {
     "q": "سداد مورد نقدًا بمبلغ ٥٠٬٠٠٠ والنسبة المتداولة كانت ٢٫٣٣. ماذا يحدث؟",
     "opts": [
-     "ترتفع النسبة المتداولة والنقد ينخفض",
-     "تنخفض النسبة المتداولة",
+     "تنخفض النسبة",
      "لا تتغير",
-     "ترتفع السيولة النقدية"
+     "تصبح صفرًا",
+     "ترتفع النسبة المتداولة لأن الأصل والالتزام ينقصان بنفس المبلغ"
     ],
-    "a": 0,
-    "why": "انخفاض البسط والمقام بالقيمة نفسها يرفع النسبة حين تكون أكبر من واحد، والنقد خرج."
+    "a": 3,
+    "why": "٣٠٠٬٠٠٠ ÷ ١٠٠٬٠٠٠ = ٣٫٠، فالنقص المتساوي في الطرفين يرفع النسبة عندما تكون أكبر من ١.",
+    "whyopt": [
+     "خطأ: النقص المتساوي يرفعها لا يخفضها.",
+     "خطأ: تتغير فعليًا.",
+     "خطأ: لا تصبح صفرًا.",
+     "صحيح: ٢٫٣٣ تصبح ٣٫٠."
+    ]
    },
    {
     "q": "ما الذي تقيسه تغطية الفوائد؟",
     "opts": [
-     "نسبة الدين إلى الأصول",
-     "سرعة تحصيل المدينين",
-     "ربحية السهم",
-     "القدرة على خدمة الدين من التشغيل"
-    ],
-    "a": 3,
-    "why": "تقارن الربح قبل الفوائد والضريبة بمصروف الفوائد."
-   },
-   {
-    "q": "لماذا تُستبعد النسبة المتداولة وحدها للحكم على السيولة؟",
-    "opts": [
-     "لأنها تُحسب بالتكلفة",
-     "لأنها تعتمد على الضريبة",
-     "لأنها تقيس رصيدًا لا سرعة تحويل",
-     "لأنها لا تشمل النقد"
+     "قدرة النقد على سداد أصل القرض",
+     "نسبة الدين إلى الحقوق",
+     "قدرة الربح التشغيلي على تغطية الفوائد",
+     "ربحية السهم"
     ],
     "a": 2,
-    "why": "المخزون والمدينون قد يكونان بطيئين، فتُقرأ مع الدوران والأعمار."
+    "why": "تغطية الفوائد = الربح قبل الفوائد والضرائب ÷ الفائدة، فتقيس هامش الأمان في خدمة الدين.",
+    "whyopt": [
+     "خطأ: سداد الأصل يخص السيولة والاستحقاقات.",
+     "خطأ: الدين إلى الحقوق نسبة هيكل.",
+     "صحيح: الربح التشغيلي ÷ الفائدة.",
+     "خطأ: ربحية السهم مقياس مختلف."
+    ]
    },
    {
-    "q": "أي رقم يُعد الأهم في إدارة رأس المال العامل؟",
+    "q": "لماذا لا تكفي النسبة المتداولة وحدها للحكم على السيولة؟",
     "opts": [
-     "النسبة النقدية",
-     "دورة التحويل النقدي",
-     "مكرر الربحية",
-     "هامش الربح الإجمالي"
+     "لأنها تُحسب بالخطأ",
+     "لأن الأصول المتداولة قد تكون بطيئة التحول إلى نقد مثل مخزون راكد",
+     "لأنها لا تحتاج مقامًا",
+     "لأنها تعتمد على الأرباح"
     ],
     "a": 1,
-    "why": "دورة التحويل النقدي تقيس مدة احتجاز النقد وتقصيرها يحرر نقدًا بلا تمويل جديد."
+    "why": "النسبة تعتمد على قابلية التحول إلى نقد، ومخزون بطيء الحركة يرفع النسبة بلا سيولة حقيقية.",
+    "whyopt": [
+     "خطأ: الحساب سليم لكن الدلالة محدودة.",
+     "صحيح: جودة الأصول المتداولة تحكم.",
+     "خطأ: لها مقام.",
+     "خطأ: لا تعتمد على الأرباح."
+    ]
+   },
+   {
+    "q": "ما الرقم الأهم في إدارة رأس المال العامل؟",
+    "opts": [
+     "إجمالي الأصول",
+     "هامش الربح الصافي",
+     "دورة التحويل النقدي",
+     "عدد الأيام في السنة"
+    ],
+    "a": 2,
+    "why": "دورة التحويل النقدي تجمع أيام المخزون والتحصيل وتخصم أيام السداد، فتقيس المدة التي يبقى فيها النقد محتجزًا.",
+    "whyopt": [
+     "خطأ: إجمالي الأصول ليس مؤشر إدارة يومية.",
+     "خطأ: الهامش مقياس ربحية.",
+     "صحيح: المدة التي يبقى فيها النقد محتجزًا.",
+     "خطأ: عدد الأيام ثابت."
+    ]
+   },
+   {
+    "q": "التزامات ٤٠٠٬٠٠٠ وحقوق ملكية ٥٠٠٬٠٠٠. ما نسبة الدين إلى الحقوق؟",
+    "opts": [
+     "١٫٢٥",
+     "٠٫٨",
+     "٠٫٤٤",
+     "٨٠٪ من الأصول"
+    ],
+    "a": 1,
+    "why": "٤٠٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠ = ٠٫٨.",
+    "whyopt": [
+     "خطأ: ١٫٢٥ مقلوب النسبة.",
+     "صحيح: الالتزامات ÷ الحقوق.",
+     "خطأ: ٠٫٤٤ نسبة الالتزامات إلى الأصول.",
+     "خطأ: ٨٠٪ ليست هذه النسبة."
+    ]
+   },
+   {
+    "q": "إيراد ١٬٠٠٠٬٠٠٠ وتكلفة مبيعات ٦٠٠٬٠٠٠. ما الهامش الإجمالي؟",
+    "opts": [
+     "٤٠٪",
+     "٦٠٪",
+     "٤٠٠٬٠٠٠٪",
+     "٢٥٪"
+    ],
+    "a": 0,
+    "why": "(١٬٠٠٠٬٠٠٠ − ٦٠٠٬٠٠٠) ÷ ١٬٠٠٠٬٠٠٠ = ٤٠٪.",
+    "whyopt": [
+     "صحيح: الربح الإجمالي ÷ الإيراد.",
+     "خطأ: ٦٠٪ نسبة التكلفة.",
+     "خطأ: ٤٠٠٬٠٠٠ مقدار لا نسبة.",
+     "خطأ: ٢٥٪ لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "صافي الربح ١٢٠٬٠٠٠ ومتوسط الأصول ٨٠٠٬٠٠٠. ما العائد على الأصول؟",
+    "opts": [
+     "٦٫٧٪",
+     "١٢٪",
+     "٢٠٪",
+     "١٥٪"
+    ],
+    "a": 3,
+    "why": "١٢٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠ = ١٥٪.",
+    "whyopt": [
+     "خطأ: ٦٫٧٪ مقلوب النسبة.",
+     "خطأ: ١٢٪ لا تنتج عن الحساب.",
+     "خطأ: ٢٠٪ لا تنتج عن الحساب.",
+     "صحيح: الربح ÷ متوسط الأصول."
+    ]
+   },
+   {
+    "q": "إيراد ١٬٠٠٠٬٠٠٠ وأصول ٨٠٠٬٠٠٠. ما دوران الأصول؟",
+    "opts": [
+     "٠٫٨",
+     "١٫٨",
+     "٢٫٥",
+     "١٫٢٥"
+    ],
+    "a": 3,
+    "why": "١٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠ = ١٫٢٥ دورة.",
+    "whyopt": [
+     "خطأ: ٠٫٨ مقلوب النسبة.",
+     "خطأ: ١٫٨ لا تنتج عن الحساب.",
+     "خطأ: ٢٫٥ لا تنتج عن الحساب.",
+     "صحيح: الإيراد ÷ الأصول."
+    ]
+   },
+   {
+    "q": "هامش صافي ٥٪ ودوران أصول ١٫٢٥ ورفع مالي ٢٫٠. ما العائد على الحقوق بدوبونت؟",
+    "opts": [
+     "١٢٫٥٪",
+     "٨٫٢٥٪",
+     "١٠٪",
+     "٢٥٪"
+    ],
+    "a": 0,
+    "why": "٠٫٠٥ × ١٫٢٥ × ٢٫٠ = ٠٫١٢٥ أي ١٢٫٥٪.",
+    "whyopt": [
+     "صحيح: ضرب العوامل الثلاثة.",
+     "خطأ: ٨٫٢٥٪ أهمل الرفع.",
+     "خطأ: ١٠٪ لا ينتج عن الضرب.",
+     "خطأ: ٢٥٪ ضعف الناتج."
+    ]
+   },
+   {
+    "q": "سعر السهم ٥٠ وربحية السهم ٤. ما مضاعف الربحية؟",
+    "opts": [
+     "٥٤",
+     "٠٫٠٨",
+     "٨",
+     "١٢٫٥"
+    ],
+    "a": 3,
+    "why": "٥٠ ÷ ٤ = ١٢٫٥ مرة.",
+    "whyopt": [
+     "خطأ: ٥٤ ناتج جمع.",
+     "خطأ: ٠٫٠٨ مقلوب النسبة.",
+     "خطأ: ٨ لا ينتج عن القسمة.",
+     "صحيح: السعر ÷ ربحية السهم."
+    ]
+   },
+   {
+    "q": "توزيعات ١٫٢ للسهم وربحية السهم ٤. ما نسبة التوزيع؟",
+    "opts": [
+     "٣٣٪",
+     "١٢٠٪",
+     "٣٠٪",
+     "٧٠٪"
+    ],
+    "a": 2,
+    "why": "١٫٢ ÷ ٤ = ٣٠٪، والباقي ٧٠٪ يُحتجز للنمو.",
+    "whyopt": [
+     "خطأ: ٣٣٪ مقلوب النسبة تقريبًا.",
+     "خطأ: ١٢٠٪ خطأ في الحساب.",
+     "صحيح: التوزيع ÷ الربحية.",
+     "خطأ: ٧٠٪ نسبة الاحتجاز لا التوزيع."
+    ]
+   },
+   {
+    "q": "شراء مخزون بالأجل في شركة نسبتها المتداولة ٢٫٣٣. ما أثر العملية؟",
+    "opts": [
+     "ترتفع النسبة",
+     "تنخفض النسبة قليلًا لأن الأصل والالتزام يزيدان بنفس المبلغ",
+     "لا تتغير إطلاقًا",
+     "تصبح النسبة صفرًا"
+    ],
+    "a": 1,
+    "why": "إضافة مبلغ متساوٍ للطرفين تخفض النسبة إذا كانت أكبر من ١، مثال ٢٥٠٬٠٠٠ ÷ ١٠٠٬٠٠٠ = ٢٫٥ عند إضافة ٥٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: لا ترتفع.",
+     "صحيح: الزيادة المتساوية تخفض النسبة فوق ١.",
+     "خطأ: تتغير ولو قليلًا.",
+     "خطأ: لا تصبح صفرًا."
+    ]
+   },
+   {
+    "q": "أي نسبة تقيس هيكل التمويل ومخاطر الرفع؟",
+    "opts": [
+     "نسبة الدين إلى الحقوق",
+     "النسبة السريعة",
+     "دوران المخزون",
+     "هامش الربح الإجمالي"
+    ],
+    "a": 0,
+    "why": "الدين إلى الحقوق يقارن تمويل الدائنين بتمويل المالكين، وهو جوهر مخاطر الرفع المالي.",
+    "whyopt": [
+     "صحيح: نسبة هيكل التمويل.",
+     "خطأ: السريعة تقيس سيولة.",
+     "خطأ: دوران المخزون نشاط.",
+     "خطأ: الهامش ربحية."
+    ]
    }
   ],
   "essay": [
@@ -1102,92 +1354,344 @@
   ],
   "mcq": [
    {
-    "q": "Current assets 350,000 including inventory 180,000, current liabilities 150,000. What is the quick ratio?",
+    "q": "Current assets are 350,000 including inventory of 180,000, and current liabilities 150,000. What is the quick ratio?",
     "opts": [
-     "1.13",
      "2.33",
-     "0.33",
-     "1.50"
-    ],
-    "a": 0,
-    "why": "(350,000 − 180,000) ÷ 150,000 = 1.13."
-   },
-   {
-    "q": "Cost of sales 720,000 and inventory 180,000. Roughly how many days of inventory?",
-    "opts": [
-     "4 days",
-     "120 days",
-     "60 days",
-     "91 days"
+     "0.43",
+     "1.87",
+     "1.13"
     ],
     "a": 3,
-    "why": "Turnover of 4 times, and 365 ÷ 4 ≈ 91 days."
+    "why": "(350,000 - 180,000) / 150,000 = 170,000 / 150,000 = 1.13.",
+    "whyopt": [
+     "Wrong: 2.33 is the current ratio.",
+     "Wrong: 0.43 is the inverse ratio.",
+     "Wrong: 1.87 does not come from the calculation.",
+     "Correct: quick assets over current liabilities."
+    ]
+   },
+   {
+    "q": "Current assets are 350,000 and current liabilities 150,000. What is the current ratio?",
+    "opts": [
+     "1.13",
+     "0.43",
+     "2.33",
+     "2.00"
+    ],
+    "a": 2,
+    "why": "350,000 / 150,000 = 2.33.",
+    "whyopt": [
+     "Wrong: 1.13 is the quick ratio.",
+     "Wrong: 0.43 is the inverse ratio.",
+     "Correct: current assets over current liabilities.",
+     "Wrong: 2.00 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "Cost of sales is 720,000 and inventory 180,000. How many days of inventory, approximately?",
+    "opts": [
+     "45 days",
+     "91 days",
+     "182 days",
+     "76 days"
+    ],
+    "a": 1,
+    "why": "180,000 / 720,000 x 365 = 91 days.",
+    "whyopt": [
+     "Wrong: 45 days is half the period.",
+     "Correct: inventory relative to cost of sales.",
+     "Wrong: 182 days is double the period.",
+     "Wrong: 76 days is the cash conversion cycle, not inventory days."
+    ]
    },
    {
     "q": "Inventory days 91, collection days 36 and payment days 51. What is the cash conversion cycle?",
     "opts": [
-     "127 days",
-     "5 days",
      "76 days",
-     "178 days"
-    ],
-    "a": 2,
-    "why": "91 + 36 − 51 = 76 days."
-   },
-   {
-    "q": "Two companies have a 26.7% return on equity, one with a 10% margin and one with 5%. What explains it?",
-    "opts": [
-     "Different leverage",
-     "Higher asset turnover in the lower-margin company",
-     "Number of shares",
-     "Tax"
-    ],
-    "a": 1,
-    "why": "DuPont: the lower margin is offset by higher asset turnover, same return with different risk."
-   },
-   {
-    "q": "Paying a supplier 50,000 in cash when the current ratio was 2.33. What happens?",
-    "opts": [
-     "The current ratio rises and cash falls",
-     "The current ratio falls",
-     "Nothing changes",
-     "Cash liquidity improves"
+     "87 days",
+     "127 days",
+     "51 days"
     ],
     "a": 0,
-    "why": "Reducing numerator and denominator by the same amount raises a ratio above one, while cash leaves."
+    "why": "91 + 36 - 51 = 76 days.",
+    "whyopt": [
+     "Correct: inventory plus collection less payment.",
+     "Wrong: 87 ignores payment days.",
+     "Wrong: 127 adds payment days instead of deducting them.",
+     "Wrong: 51 is payment days alone."
+    ]
+   },
+   {
+    "q": "Receivables are 120,000 and credit sales 1,095,000. How many collection days?",
+    "opts": [
+     "36 days",
+     "90 days",
+     "12 days",
+     "40 days"
+    ],
+    "a": 3,
+    "why": "120,000 / 1,095,000 x 365 = 40 days.",
+    "whyopt": [
+     "Wrong: 36 days does not come from the calculation.",
+     "Wrong: 90 days is double the period.",
+     "Wrong: 12 days does not come from the calculation.",
+     "Correct: receivables relative to credit sales."
+    ]
+   },
+   {
+    "q": "Payables are 90,000 and cost of sales 720,000. How many payment days, approximately?",
+    "opts": [
+     "45.6 days",
+     "91 days",
+     "25 days",
+     "60 days"
+    ],
+    "a": 0,
+    "why": "90,000 / 720,000 x 365 = 45.6 days.",
+    "whyopt": [
+     "Correct: payables relative to cost of sales.",
+     "Wrong: 91 days is double the period.",
+     "Wrong: 25 days does not come from the calculation.",
+     "Wrong: 60 days does not come from the calculation."
+    ]
+   },
+   {
+    "q": "Two companies both return 26.7% on equity, one with a 10% margin and the other 5%. What explains the difference?",
+    "opts": [
+     "The margin alone",
+     "Identical sales",
+     "Taxes only",
+     "Different asset turnover and financial leverage"
+    ],
+    "a": 3,
+    "why": "DuPont splits the return into margin x turnover x leverage, so a lower margin can be offset by higher turnover or leverage.",
+    "whyopt": [
+     "Wrong: the margin alone cannot explain an equal return.",
+     "Wrong: equal sales are not assumed.",
+     "Wrong: taxes are not the explanation.",
+     "Correct: turnover and leverage offset the margin."
+    ]
+   },
+   {
+    "q": "A supplier is paid 50,000 in cash and the current ratio was 2.33. What happens?",
+    "opts": [
+     "The ratio falls",
+     "It does not change",
+     "It becomes zero",
+     "The current ratio rises, since an asset and a liability fall by the same amount"
+    ],
+    "a": 3,
+    "why": "300,000 / 100,000 = 3.0, so an equal reduction on both sides raises the ratio when it is above 1.",
+    "whyopt": [
+     "Wrong: an equal reduction raises it, not lowers it.",
+     "Wrong: it does change.",
+     "Wrong: it does not become zero.",
+     "Correct: 2.33 becomes 3.0."
+    ]
    },
    {
     "q": "What does interest coverage measure?",
     "opts": [
-     "Debt to assets",
-     "Speed of collection",
-     "Earnings per share",
-     "Ability to service debt from operations"
-    ],
-    "a": 3,
-    "why": "It compares EBIT with the interest expense."
-   },
-   {
-    "q": "Why is the current ratio alone insufficient for liquidity?",
-    "opts": [
-     "Because it is computed at cost",
-     "Because it depends on tax",
-     "Because it measures a balance, not speed of conversion",
-     "Because it excludes cash"
+     "The ability of cash to repay principal",
+     "The ratio of debt to equity",
+     "The ability of operating profit to cover interest",
+     "Earnings per share"
     ],
     "a": 2,
-    "why": "Inventory and receivables may be slow, so it is read with turnover and ageing."
+    "why": "Interest coverage is EBIT divided by interest, measuring the margin of safety in servicing debt.",
+    "whyopt": [
+     "Wrong: principal repayment is a liquidity and maturity matter.",
+     "Wrong: debt to equity is a structure ratio.",
+     "Correct: operating profit over interest.",
+     "Wrong: EPS is a different measure."
+    ]
    },
    {
-    "q": "Which figure is the most important in working capital management?",
+    "q": "Why is the current ratio alone not enough to judge liquidity?",
     "opts": [
-     "The cash ratio",
-     "The cash conversion cycle",
-     "The price-earnings ratio",
-     "The gross margin"
+     "Because it is calculated wrongly",
+     "Because current assets may convert to cash slowly, such as stale inventory",
+     "Because it needs no denominator",
+     "Because it depends on profit"
     ],
     "a": 1,
-    "why": "The cash conversion cycle measures how long cash is tied up, and shortening it releases cash without new funding."
+    "why": "The ratio depends on how quickly assets convert to cash, and slow-moving inventory raises it without real liquidity.",
+    "whyopt": [
+     "Wrong: the calculation is sound but the meaning is limited.",
+     "Correct: the quality of current assets decides.",
+     "Wrong: it has a denominator.",
+     "Wrong: it does not depend on profit."
+    ]
+   },
+   {
+    "q": "Which figure matters most in working capital management?",
+    "opts": [
+     "Total assets",
+     "Net profit margin",
+     "The cash conversion cycle",
+     "The number of days in a year"
+    ],
+    "a": 2,
+    "why": "The cash conversion cycle combines inventory and collection days less payment days, measuring how long cash stays tied up.",
+    "whyopt": [
+     "Wrong: total assets is not a daily management measure.",
+     "Wrong: margin is a profitability measure.",
+     "Correct: how long cash is tied up.",
+     "Wrong: days in a year is a constant."
+    ]
+   },
+   {
+    "q": "Liabilities are 400,000 and equity 500,000. What is the debt-to-equity ratio?",
+    "opts": [
+     "1.25",
+     "0.8",
+     "0.44",
+     "80% of assets"
+    ],
+    "a": 1,
+    "why": "400,000 / 500,000 = 0.8.",
+    "whyopt": [
+     "Wrong: 1.25 is the inverse ratio.",
+     "Correct: liabilities over equity.",
+     "Wrong: 0.44 is liabilities to assets.",
+     "Wrong: 80% is not this ratio."
+    ]
+   },
+   {
+    "q": "Revenue is 1,000,000 and cost of sales 600,000. What is the gross margin?",
+    "opts": [
+     "40%",
+     "60%",
+     "400,000%",
+     "25%"
+    ],
+    "a": 0,
+    "why": "(1,000,000 - 600,000) / 1,000,000 = 40%.",
+    "whyopt": [
+     "Correct: gross profit over revenue.",
+     "Wrong: 60% is the cost ratio.",
+     "Wrong: 400,000 is an amount, not a ratio.",
+     "Wrong: 25% does not come from the calculation."
+    ]
+   },
+   {
+    "q": "Net profit is 120,000 and average assets 800,000. What is return on assets?",
+    "opts": [
+     "6.7%",
+     "12%",
+     "20%",
+     "15%"
+    ],
+    "a": 3,
+    "why": "120,000 / 800,000 = 15%.",
+    "whyopt": [
+     "Wrong: 6.7% is the inverse ratio.",
+     "Wrong: 12% does not come from the calculation.",
+     "Wrong: 20% does not come from the calculation.",
+     "Correct: profit over average assets."
+    ]
+   },
+   {
+    "q": "Revenue is 1,000,000 and assets 800,000. What is asset turnover?",
+    "opts": [
+     "0.8",
+     "1.8",
+     "2.5",
+     "1.25"
+    ],
+    "a": 3,
+    "why": "1,000,000 / 800,000 = 1.25 turns.",
+    "whyopt": [
+     "Wrong: 0.8 is the inverse ratio.",
+     "Wrong: 1.8 does not come from the calculation.",
+     "Wrong: 2.5 does not come from the calculation.",
+     "Correct: revenue over assets."
+    ]
+   },
+   {
+    "q": "Net margin 5%, asset turnover 1.25 and leverage 2.0. What is return on equity by DuPont?",
+    "opts": [
+     "12.5%",
+     "8.25%",
+     "10%",
+     "25%"
+    ],
+    "a": 0,
+    "why": "0.05 x 1.25 x 2.0 = 0.125, or 12.5%.",
+    "whyopt": [
+     "Correct: multiply the three factors.",
+     "Wrong: 8.25% ignores leverage.",
+     "Wrong: 10% does not come from the multiplication.",
+     "Wrong: 25% is double the answer."
+    ]
+   },
+   {
+    "q": "The share price is 50 and earnings per share 4. What is the price-earnings ratio?",
+    "opts": [
+     "54",
+     "0.08",
+     "8",
+     "12.5"
+    ],
+    "a": 3,
+    "why": "50 / 4 = 12.5 times.",
+    "whyopt": [
+     "Wrong: 54 comes from adding.",
+     "Wrong: 0.08 is the inverse ratio.",
+     "Wrong: 8 does not come from the division.",
+     "Correct: price over earnings per share."
+    ]
+   },
+   {
+    "q": "Dividends are 1.2 per share and earnings per share 4. What is the payout ratio?",
+    "opts": [
+     "33%",
+     "120%",
+     "30%",
+     "70%"
+    ],
+    "a": 2,
+    "why": "1.2 / 4 = 30%, and the remaining 70% is retained for growth.",
+    "whyopt": [
+     "Wrong: 33% is roughly the inverse.",
+     "Wrong: 120% is a calculation error.",
+     "Correct: dividends over earnings.",
+     "Wrong: 70% is the retention ratio."
+    ]
+   },
+   {
+    "q": "Inventory is bought on credit by a company with a current ratio of 2.33. What is the effect?",
+    "opts": [
+     "The ratio rises",
+     "The ratio falls slightly, since the asset and the liability rise by the same amount",
+     "It does not change at all",
+     "The ratio becomes zero"
+    ],
+    "a": 1,
+    "why": "Adding an equal amount to both sides lowers the ratio when it is above 1, for example 250,000 / 100,000 = 2.5 after adding 50,000 to each side.",
+    "whyopt": [
+     "Wrong: it does not rise.",
+     "Correct: an equal increase lowers a ratio above 1.",
+     "Wrong: it changes, even if slightly.",
+     "Wrong: it does not become zero."
+    ]
+   },
+   {
+    "q": "Which ratio measures the financing structure and leverage risk?",
+    "opts": [
+     "Debt to equity",
+     "Quick ratio",
+     "Inventory turnover",
+     "Gross profit margin"
+    ],
+    "a": 0,
+    "why": "Debt to equity compares creditor funding with owner funding, the core of financial leverage risk.",
+    "whyopt": [
+     "Correct: a financing structure ratio.",
+     "Wrong: the quick ratio measures liquidity.",
+     "Wrong: inventory turnover is activity.",
+     "Wrong: the margin is profitability."
+    ]
    }
   ],
   "essay": [
