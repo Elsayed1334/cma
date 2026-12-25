@@ -140,6 +140,10 @@
     {
      "type": "p",
      "t": "لا تُراجع كل الانحرافات: تُحدد حدود أهمية (نسبة أو مبلغ) ويُراجع ما تجاوزها فقط، مع مراعاة الاتجاه والتكرار. والانحراف الصغير المتكرر في نفس الاتجاه أهم من انحراف كبير لمرة واحدة، لأنه مؤشر على مشكلة هيكلية لا حادثة."
+    },
+    {
+     "type": "p",
+     "t": "وهناك تفصيل يغفله كثيرون: انحراف السعر يُحسب عادةً على الكمية المشتراة كلها في الفترة، لا على الكمية المستخدمة فقط، لأن قرار الشراء اتُّخذ على الكمية المشتراة. أما إذا كانت الكمية المشتراة تُخزن لفترات قادمة، فإن تحميلها كاملة على إنتاج الفترة الحالية يُشوّه مقارنة الأداء، ويُفضّل في هذه الحالة فصل الانحراف إلى جزء يخص الاستخدام وجزء يبقى في المخزون."
     }
    ],
    "en": [
@@ -202,6 +206,10 @@
     {
      "type": "p",
      "t": "Not every variance is investigated: materiality thresholds are set in money or percentage terms and only breaches are reviewed, weighted by direction and repetition. A small adverse variance that repeats is more important than a large one-off, because it signals a structural problem rather than an incident."
+    },
+    {
+     "type": "p",
+     "t": "One detail is often missed: the price variance is normally computed on the whole quantity purchased in the period, not only the quantity used, because the purchase decision was taken on that quantity. Where purchased quantities are held for future periods, charging them all to current output distorts the performance comparison, and the variance is better split between the part used and the part carried in inventory."
     }
    ]
   },
