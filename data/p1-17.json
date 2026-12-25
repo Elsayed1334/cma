@@ -796,90 +796,342 @@
    {
     "q": "احتمالية الاختلاس ١٥٪ والأثر ٤٠٠٬٠٠٠. ما الخسارة المتوقعة الكامنة؟",
     "opts": [
-     "٦٠٬٠٠٠",
-     "٤٠٬٠٠٠",
-     "٦٬٠٠٠",
-     "١٢٬٠٠٠"
-    ],
-    "a": 0,
-    "why": "١٥٪ × ٤٠٠٬٠٠٠ = ٦٠٬٠٠٠."
-   },
-   {
-    "q": "بعد الضوابط انخفضت الاحتمالية إلى ٣٪ وتكلفة الضوابط ٣٠٬٠٠٠. ما المنفعة الصافية؟",
-    "opts": [
-     "١٨٬٠٠٠",
-     "٣٠٬٠٠٠",
-     "١٢٬٠٠٠",
-     "٤٨٬٠٠٠"
-    ],
-    "a": 0,
-    "why": "الكامنة ٦٠٬٠٠٠ والمتبقية ١٢٬٠٠٠، فانخفاض ٤٨٬٠٠٠ ناقص ٣٠٬٠٠٠ = ١٨٬٠٠٠."
-   },
-   {
-    "q": "أي مكون من مكونات الرقابة يمثل الأساس الذي يقف عليه الباقي؟",
-    "opts": [
-     "المتابعة",
-     "المعلومات والتواصل",
-     "أنشطة الضبط",
-     "بيئة الرقابة"
+     "٤٠٠٬٠٠٠",
+     "١٥٬٠٠٠",
+     "٤٦٠٬٠٠٠",
+     "٦٠٬٠٠٠"
     ],
     "a": 3,
-    "why": "بيئة الرقابة تحدد النزاهة والهيكل والسلطات، وهي أساس بقية المكونات."
+    "why": "الخسارة المتوقعة = الاحتمالية × الأثر = ٠٫١٥ × ٤٠٠٬٠٠٠ = ٦٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٤٠٠٬٠٠٠ هو الأثر وحده.",
+     "خطأ: ١٥٬٠٠٠ لا ينتج عن الحساب.",
+     "خطأ: ٤٦٠٬٠٠٠ جمع لا ضرب.",
+     "صحيح: الاحتمالية مضروبة في الأثر."
+    ]
+   },
+   {
+    "q": "بعد الضوابط انخفضت الاحتمالية إلى ٣٪ وتكلفة الضوابط ٣٠٬٠٠٠. ما المنفعة الصافية السنوية؟",
+    "opts": [
+     "٤٨٬٠٠٠",
+     "١٢٬٠٠٠",
+     "١٨٬٠٠٠",
+     "٣٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "الخسارة الكامنة ٦٠٬٠٠٠ والمتبقية ١٢٬٠٠٠، فالوفر ٤٨٬٠٠٠ ناقص التكلفة ٣٠٬٠٠٠ = ١٨٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٤٨٬٠٠٠ قبل خصم تكلفة الضوابط.",
+     "خطأ: ١٢٬٠٠٠ هو الخسارة المتبقية لا المنفعة.",
+     "صحيح: ٤٨٬٠٠٠ − ٣٠٬٠٠٠ = ١٨٬٠٠٠.",
+     "خطأ: ٣٠٬٠٠٠ هي التكلفة."
+    ]
+   },
+   {
+    "q": "أي مكوّن من مكونات الرقابة الخمسة يمثل الأساس الذي يقف عليه الباقي؟",
+    "opts": [
+     "تقييم المخاطر",
+     "بيئة الرقابة",
+     "أنشطة الرقابة",
+     "المتابعة"
+    ],
+    "a": 1,
+    "why": "بيئة الرقابة (النزاهة، الهيكل، السلطة والمسؤولية، التزام الإدارة) هي الإطار الذي تعمل فيه بقية المكونات.",
+    "whyopt": [
+     "خطأ: تقييم المخاطر يبني على البيئة.",
+     "صحيح: بيئة الرقابة هي الأساس.",
+     "خطأ: أنشطة الرقابة تنفيذ لا أساس.",
+     "خطأ: المتابعة تقييم لاحق."
+    ]
    },
    {
     "q": "موظف يستلم النقد ويسجله ويُعد التسوية البنكية. ما الضابط الأدنى تكلفة في منشأة صغيرة؟",
     "opts": [
-     "نقل التسوية البنكية إلى المالك",
+     "فصل إعداد التسوية عن الاستلام والتسجيل، مع مراجعة المالك",
      "توظيف مراجع داخلي كامل",
      "إلغاء استلام النقد",
-     "زيادة عدد الموظفين"
+     "تغيير الموظف شهريًا"
     ],
     "a": 0,
-    "why": "نقل التسوية يكسر الجمع بين الوظائف المتعارضة بأقل تكلفة."
+    "why": "فصل التسوية عن الاستلام والتسجيل يعيد وجود شخص ثانٍ، ومراجعة المالك ضابط تعويضي رخيص.",
+    "whyopt": [
+     "صحيح: فصل + مراجعة المالك أرخص حل فعّال.",
+     "خطأ: مراجع داخلي كامل مكلف على منشأة صغيرة.",
+     "خطأ: إلغاء الاستلام غير عملي.",
+     "خطأ: التغيير الشهري لا يعالج تجميع المهام."
+    ]
    },
    {
     "q": "ما الفرق بين المخاطرة الكامنة والمتبقية؟",
     "opts": [
-     "الكامنة قبل الضوابط والمتبقية بعدها",
-     "الكامنة المالية والمتبقية التشغيلية",
-     "الكامنة داخلية والمتبقية خارجية",
-     "لا فرق بينهما"
+     "الكامنة بعد الضوابط والمتبقية قبلها",
+     "لا فرق بينهما",
+     "المتبقية تخص المخاطر المالية فقط",
+     "الكامنة قبل الضوابط والمتبقية بعدها"
     ],
-    "a": 0,
-    "why": "الفرق هو أثر الضوابط، وهو ما يبرر تكلفتها."
+    "a": 3,
+    "why": "الكامنة تفترض غياب الضوابط، والمتبقية ما يتبقى بعد عمل الضوابط القائمة.",
+    "whyopt": [
+     "خطأ: الترتيب معكوس.",
+     "خطأ: الفرق جوهري في القياس.",
+     "خطأ: لا تخص المالية فقط.",
+     "صحيح: قبل الضوابط ثم بعدها."
+    ]
    },
    {
-    "q": "أي الاستجابات تنقل جزءًا من المخاطرة إلى طرف آخر؟",
+    "q": "أي استجابة للمخاطرة تنقل جزءًا منها إلى طرف آخر؟",
     "opts": [
-     "التخفيض",
-     "المشاركة",
+     "التأمين",
      "التجنب",
+     "التخفيف بالضوابط الداخلية",
      "القبول"
     ],
-    "a": 1,
-    "why": "المشاركة كالتأمين أو التعاقد من الباطن تنقل جزءًا من الأثر."
+    "a": 0,
+    "why": "التأمين مشاركة/نقل للمخاطرة إلى شركة التأمين مقابل علاوة.",
+    "whyopt": [
+     "صحيح: نقل المخاطرة.",
+     "خطأ: التجنب يلغي النشاط.",
+     "خطأ: التخفيف يقلل الأثر داخليًا.",
+     "خطأ: القبول يتحمل المخاطرة."
+    ]
    },
    {
     "q": "لماذا لا تعطي الرقابة الداخلية تأكيدًا مطلقًا؟",
     "opts": [
-     "بسبب التواطؤ وتجاوز الإدارة والكلفة والخطأ البشري",
-     "لأن الأنظمة الآلية لا تُختبر",
-     "لأن المراجع الخارجي لا يعمل",
-     "لأن المجلس لا يقر الضوابط"
+     "لأن المراجعين لا يعملون بما يكفي",
+     "لأن الضوابط غير مكتوبة",
+     "لأن المخاطر لا تُقاس",
+     "لأن الخطأ البشري والتواطؤ وتجاوز الإدارة وحدود التكلفة تمنع اليقين المطلق"
     ],
-    "a": 0,
-    "why": "هذه الحدود تجعل التأكيد معقولًا لا مطلقًا."
+    "a": 3,
+    "why": "الرقابة تعطي تأكيدًا معقولًا فقط: تواطؤ، تجاوز إدارة، خطأ بشري، وقيود التكلفة والمنفعة.",
+    "whyopt": [
+     "خطأ: جهد المراجع ليس السبب.",
+     "خطأ: التوثيق لا يلغي الحدود.",
+     "خطأ: المخاطر تُقاس لكن لا تُلغى.",
+     "صحيح: حدود متأصلة في أي نظام رقابة."
+    ]
    },
    {
     "q": "كيف يُختبر عمل الضابط فعليًا؟",
     "opts": [
-     "بمراجعة الإجراء المكتوب",
-     "بعدد الضوابط الموجودة",
-     "باختبار عشوائي غير معلن على عينة من المعاملات",
-     "بتوقيع المدير على الإجراء"
+     "بسؤال الإدارة هل يعمل",
+     "بقراءة دليل السياسات فقط",
+     "بعدد الضوابط المكتوبة",
+     "بإعادة تنفيذ الضابط على عينة ومقارنة النتيجة"
+    ],
+    "a": 3,
+    "why": "اختبار التشغيل يعني إعادة الأداء أو المشاهدة أو الفحص المباشر على عينة، لا الاكتفاء بالإفادة.",
+    "whyopt": [
+     "خطأ: الإفادة وحدها دليل ضعيف.",
+     "خطأ: الدليل يثبت التصميم لا التشغيل.",
+     "خطأ: العدد ليس اختبارًا.",
+     "صحيح: إعادة تنفيذ على عينة."
+    ]
+   },
+   {
+    "q": "ما الفرق بين شهية المخاطرة وحدود التحمل؟",
+    "opts": [
+     "الشهية تخص الأهداف والحدود تخص الأرباح",
+     "لا فرق بينهما",
+     "الشهية مقدار المخاطرة المقبولة عمومًا، والحدود التباين المسموح في هدف محدد",
+     "الحدود تُحددها الإدارة والشهية يحددها المراجع"
     ],
     "a": 2,
-    "why": "الإجراء المكتوب لا يثبت أنه يعمل؛ الاختبار العشوائي هو الدليل."
+    "why": "الشهية توجيه عام على مستوى المنشأة، وحدود التحمل مستوى قابل للقياس حول هدف بعينه.",
+    "whyopt": [
+     "خطأ: كلتاهما تخص الأهداف.",
+     "خطأ: بينهما فرق في المستوى.",
+     "صحيح: شهية عامة وحدود محددة قابلة للقياس.",
+     "خطأ: المجلس يقر الشهية والإدارة تضع الحدود."
+    ]
+   },
+   {
+    "q": "أي وصف يخص لجنة المراجعة؟",
+    "opts": [
+     "إدارة يومية للعمليات المالية",
+     "أعضاء مستقلون غير تنفيذيين يشرفون على المراجعة الخارجية والرقابة الداخلية",
+     "تنفيذ خطة المبيعات",
+     "إعداد القوائم المالية بنفسها"
+    ],
+    "a": 1,
+    "why": "لجنة المراجعة تشرف ولا تنفذ: استقلال الأعضاء ووجود خبير مالي والإشراف على المراجعة والرقابة.",
+    "whyopt": [
+     "خطأ: الإدارة اليومية عمل تنفيذي.",
+     "صحيح: إشراف واستقلال.",
+     "خطأ: المبيعات ليست من اختصاصها.",
+     "خطأ: الإعداد عمل الإدارة."
+    ]
+   },
+   {
+    "q": "أي مما يلي ضابط وقائي (Preventive)؟",
+    "opts": [
+     "تسوية بنكية شهرية",
+     "تقرير الاستثناءات بعد نهاية الشهر",
+     "اعتماد المدير قبل صرف المبلغ",
+     "جرد المخزون سنويًا"
+    ],
+    "a": 2,
+    "why": "الوقائي يعمل قبل حدوث المعاملة أو عندها لمنع الخطأ، والاعتماد كذلك.",
+    "whyopt": [
+     "خطأ: التسوية كشفية.",
+     "خطأ: تقرير الاستثناءات كشفي.",
+     "صحيح: منع قبل الصرف.",
+     "خطأ: الجرد كشفي."
+    ]
+   },
+   {
+    "q": "أي مما يلي ضابط كشفي (Detective)؟",
+    "opts": [
+     "فصل المهام",
+     "تسوية الحساب البنكي شهريًا",
+     "صلاحيات الوصول المقيدة",
+     "الاعتماد المسبق للصرف"
+    ],
+    "a": 1,
+    "why": "الكشفي يظهر الخطأ بعد وقوعه، والتسوية البنكية تكشف الفرق بعد الشهر.",
+    "whyopt": [
+     "خطأ: فصل المهام وقائي.",
+     "صحيح: كشف الفرق بعد الحدوث.",
+     "خطأ: تقييد الوصول وقائي.",
+     "خطأ: الاعتماد المسبق وقائي."
+    ]
+   },
+   {
+    "q": "ما مكونات الرقابة الداخلية الخمسة؟",
+    "opts": [
+     "بيئة الرقابة وتقييم المخاطر وأنشطة الرقابة والمعلومات والاتصال والمتابعة",
+     "التخطيط والتنفيذ والمراجعة",
+     "المالية والتشغيلية والامتثال",
+     "الوقائي والكشفي والتصحيحي"
+    ],
+    "a": 0,
+    "why": "إطار كوزو يحدد خمسة مكونات تبدأ ببيئة الرقابة وتنتهي بالمتابعة.",
+    "whyopt": [
+     "صحيح: المكونات الخمسة المعتمدة.",
+     "خطأ: هذه مراحل إدارية لا مكونات إطار.",
+     "خطأ: هذه أنواع أهداف.",
+     "خطأ: هذه تصنيفات ضوابط."
+    ]
+   },
+   {
+    "q": "المتابعة في إطار الرقابة تتم بـ:",
+    "opts": [
+     "مراجعة سنوية للسياسات فقط",
+     "عدد الضوابط",
+     "استبيان للعملاء",
+     "تقييمات مستمرة وتقييمات منفصلة عند الحاجة"
+    ],
+    "a": 3,
+    "why": "المتابعة تجمع التقييم المستمر داخل العمل اليومي والتقييمات المنفصلة (مثل المراجعة الداخلية).",
+    "whyopt": [
+     "خطأ: مراجعة السياسات جزء صغير.",
+     "خطأ: العدد ليس متابعة.",
+     "خطأ: استبيان العملاء لا علاقة له.",
+     "صحيح: مستمرة ومنفصلة."
+    ]
+   },
+   {
+    "q": "في نموذج الخطوط الثلاثة، من يمثل الخط الثالث؟",
+    "opts": [
+     "الإدارة التنفيذية",
+     "إدارة المخاطر والامتثال",
+     "المراجعة الخارجية",
+     "المراجعة الداخلية"
+    ],
+    "a": 3,
+    "why": "الخط الأول الإدارة التنفيذية، والثاني إدارة المخاطر والامتثال، والثالث المراجعة الداخلية بتأكيد مستقل.",
+    "whyopt": [
+     "خطأ: التنفيذ هو الخط الأول.",
+     "خطأ: المخاطر والامتثال هو الخط الثاني.",
+     "خطأ: المراجعة الخارجية خارج النموذج.",
+     "صحيح: المراجعة الداخلية خط التأكيد الثالث."
+    ]
+   },
+   {
+    "q": "إلى من ترفع المراجعة الداخلية تقريرها وظيفيًا؟",
+    "opts": [
+     "لجنة المراجعة",
+     "المدير المالي",
+     "مدير العمليات",
+     "إدارة المبيعات"
+    ],
+    "a": 0,
+    "why": "الاستقلال يقتضي أن يكون التبعية الوظيفية للجنة المراجعة، حتى لا تُقيَّد نتائجها بيد الإدارة التنفيذية.",
+    "whyopt": [
+     "صحيح: استقلال عن الإدارة التنفيذية.",
+     "خطأ: المدير المالي موضوع المراجعة غالبًا.",
+     "خطأ: العمليات موضوع مراجعة.",
+     "خطأ: المبيعات ليست جهة الإشراف."
+    ]
+   },
+   {
+    "q": "ما الغرض الأساسي من سجل المخاطر (Risk Register)؟",
+    "opts": [
+     "تسجيل الإيرادات والمصروفات",
+     "توثيق السياسات المحاسبية",
+     "إعداد الموازنة السنوية",
+     "حصر المخاطر وتقييمها وتحديد المسؤول والاستجابة وحالة المتابعة"
+    ],
+    "a": 3,
+    "why": "السجل أداة تشغيلية لإدارة المخاطر: وصف، احتمال، أثر، تصنيف، مسؤول، استجابة، متابعة.",
+    "whyopt": [
+     "خطأ: ليس سجلًا محاسبيًا.",
+     "خطأ: السياسات المحاسبية وثيقة أخرى.",
+     "خطأ: الموازنة أداة تخطيط مالي.",
+     "صحيح: حصر وتقييم ومتابعة."
+    ]
+   },
+   {
+    "q": "خسارة متوقعة يمنعها ضابط ٤٥٬٠٠٠ وتكلفة الضابط ٦٠٬٠٠٠ سنويًا. ما القرار السليم؟",
+    "opts": [
+     "تنفيذ الضابط لأنه يمنع خسارة",
+     "إلغاء المخاطرة كليًا",
+     "البحث عن ضابط أرخص أو بديل لأن التكلفة تتجاوز المنفعة",
+     "زيادة تكلفة الضابط"
+    ],
+    "a": 2,
+    "why": "قاعدة التكلفة والمنفعة: ضابط تكلفته أعلى من الخسارة المتوقعة التي يمنعها غير مبرر اقتصاديًا كما هو.",
+    "whyopt": [
+     "خطأ: التنفيذ يهدر ١٥٬٠٠٠ سنويًا.",
+     "خطأ: الإلغاء الكامل غالبًا غير ممكن.",
+     "صحيح: تكلفة ٦٠٬٠٠٠ مقابل منفعة ٤٥٬٠٠٠.",
+     "خطأ: رفع التكلفة يزيد المشكلة."
+    ]
+   },
+   {
+    "q": "أي إجراء يعالج مخاطر تجاوز الإدارة للضوابط؟",
+    "opts": [
+     "زيادة عدد التقارير للإدارة",
+     "خط إبلاغ مستقل ولجنة مراجعة فاعلة ومدونة سلوك مطبقة",
+     "توسيع صلاحيات المدير المالي",
+     "تقليل أعضاء لجنة المراجعة"
+    ],
+    "a": 1,
+    "why": "تجاوز الإدارة يُعالج بالرقابة فوق مستوى الإدارة: إبلاغ مستقل ومجلس/لجنة مراجعة فاعلة وثقافة سلوك.",
+    "whyopt": [
+     "خطأ: التقارير للإدارة لا تكفي.",
+     "صحيح: رقابة فوق مستوى الإدارة.",
+     "خطأ: توسيع الصلاحيات يزيد المخاطرة.",
+     "خطأ: تقليل الأعضاء يضعف الإشراف."
+    ]
+   },
+   {
+    "q": "احتمالية المخاطرة قبل الضوابط ٤٠٪ وأثرها ٢٥٠٬٠٠٠، وبعدها ٢٠٪. ما مقدار المخاطرة التي خففتها الضوابط سنويًا؟",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "١٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الكامنة ٠٫٤ × ٢٥٠٬٠٠٠ = ١٠٠٬٠٠٠، والمتبقية ٠٫٢ × ٢٥٠٬٠٠٠ = ٥٠٬٠٠٠، فالتخفيف ٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: ١٠٠٬٠٠٠ − ٥٠٬٠٠٠ = ٥٠٬٠٠٠.",
+     "خطأ: ١٠٠٬٠٠٠ هي المخاطرة الكامنة.",
+     "خطأ: ٢٥٠٬٠٠٠ هي الأثر وليس الخسارة المتوقعة.",
+     "خطأ: ١٥٠٬٠٠٠ لا تنتج عن الحساب."
+    ]
    }
   ],
   "essay": [
@@ -963,92 +1215,344 @@
   ],
   "mcq": [
    {
-    "q": "Probability of misappropriation is 15% and impact 400,000. What is the inherent expected loss?",
+    "q": "Fraud probability is 15% and the impact 400,000. What is the inherent expected loss?",
     "opts": [
-     "40,000",
-     "6,000",
-     "12,000",
+     "400,000",
+     "15,000",
+     "460,000",
      "60,000"
     ],
     "a": 3,
-    "why": "15% × 400,000 = 60,000."
+    "why": "Expected loss = probability x impact = 0.15 x 400,000 = 60,000.",
+    "whyopt": [
+     "Wrong: 400,000 is the impact alone.",
+     "Wrong: 15,000 does not come from the calculation.",
+     "Wrong: 460,000 comes from adding, not multiplying.",
+     "Correct: probability times impact."
+    ]
    },
    {
-    "q": "After controls the probability falls to 3% and controls cost 30,000. What is the net benefit?",
+    "q": "After controls the probability falls to 3% and the controls cost 30,000. What is the annual net benefit?",
     "opts": [
-     "30,000",
-     "18,000",
+     "48,000",
      "12,000",
-     "48,000"
+     "18,000",
+     "30,000"
+    ],
+    "a": 2,
+    "why": "Inherent loss 60,000 and residual 12,000, so the saving is 48,000 less the 30,000 cost = 18,000.",
+    "whyopt": [
+     "Wrong: 48,000 is before deducting the control cost.",
+     "Wrong: 12,000 is the residual loss, not the benefit.",
+     "Correct: 48,000 - 30,000 = 18,000.",
+     "Wrong: 30,000 is the cost."
+    ]
+   },
+   {
+    "q": "Which of the five control components is the foundation the others stand on?",
+    "opts": [
+     "Risk assessment",
+     "Control environment",
+     "Control activities",
+     "Monitoring"
     ],
     "a": 1,
-    "why": "Inherent 60,000 and residual 12,000, so a reduction of 48,000 less 30,000 cost = 18,000."
-   },
-   {
-    "q": "Which internal control component is the foundation the others rest on?",
-    "opts": [
-     "Monitoring",
-     "Control activities",
-     "Information and communication",
-     "Control environment"
-    ],
-    "a": 3,
-    "why": "The control environment sets integrity, structure and authority, and underpins the rest."
+    "why": "The control environment (integrity, structure, authority and responsibility, management commitment) is the frame the other components operate in.",
+    "whyopt": [
+     "Wrong: risk assessment builds on the environment.",
+     "Correct: the control environment is the foundation.",
+     "Wrong: control activities are execution, not foundation.",
+     "Wrong: monitoring is later evaluation."
+    ]
    },
    {
     "q": "One employee receives cash, records it and prepares the bank reconciliation. What is the lowest-cost control in a small entity?",
     "opts": [
+     "Separate the reconciliation from receiving and recording, with owner review",
+     "Hire a full internal auditor",
      "Stop accepting cash",
-     "Add more staff",
-     "Hire a full-time internal auditor",
-     "Move the bank reconciliation to the owner"
+     "Rotate the employee monthly"
     ],
-    "a": 3,
-    "why": "Moving the reconciliation breaks the conflicting combination at the lowest cost."
+    "a": 0,
+    "why": "Separating the reconciliation from receiving and recording restores a second person, and owner review is a cheap compensating control.",
+    "whyopt": [
+     "Correct: separation plus owner review is the cheapest effective fix.",
+     "Wrong: a full internal auditor is costly for a small entity.",
+     "Wrong: refusing cash is impractical.",
+     "Wrong: monthly rotation does not fix combined duties."
+    ]
    },
    {
     "q": "What is the difference between inherent and residual risk?",
     "opts": [
-     "Inherent is before controls and residual after them",
-     "Inherent is financial and residual operational",
-     "Inherent is internal and residual external",
-     "There is no difference"
+     "Inherent is after controls and residual before",
+     "There is no difference",
+     "Residual applies only to financial risk",
+     "Inherent is before controls and residual is after them"
+    ],
+    "a": 3,
+    "why": "Inherent assumes no controls; residual is what remains after existing controls operate.",
+    "whyopt": [
+     "Wrong: the order is reversed.",
+     "Wrong: the difference is material to measurement.",
+     "Wrong: it is not financial risk only.",
+     "Correct: before controls, then after."
+    ]
+   },
+   {
+    "q": "Which risk response transfers part of the risk to another party?",
+    "opts": [
+     "Insurance",
+     "Avoidance",
+     "Mitigation through internal controls",
+     "Acceptance"
     ],
     "a": 0,
-    "why": "The difference is the effect of controls, which justifies their cost."
+    "why": "Insurance shares or transfers the risk to an insurer for a premium.",
+    "whyopt": [
+     "Correct: transferring the risk.",
+     "Wrong: avoidance stops the activity.",
+     "Wrong: mitigation reduces the impact internally.",
+     "Wrong: acceptance retains the risk."
+    ]
    },
    {
-    "q": "Which response transfers part of a risk to another party?",
+    "q": "Why does internal control give no absolute assurance?",
     "opts": [
-     "Avoid",
-     "Share",
-     "Accept",
-     "Reduce"
+     "Because auditors do not work hard enough",
+     "Because controls are not written down",
+     "Because risks cannot be measured",
+     "Because human error, collusion, management override and cost limits prevent certainty"
+    ],
+    "a": 3,
+    "why": "Control gives reasonable assurance only: collusion, override, human error and cost-benefit limits.",
+    "whyopt": [
+     "Wrong: auditor effort is not the cause.",
+     "Wrong: documentation does not remove the limits.",
+     "Wrong: risks are measured but not eliminated.",
+     "Correct: inherent limits of any control system."
+    ]
+   },
+   {
+    "q": "How is a control actually tested for operating effectiveness?",
+    "opts": [
+     "By asking management whether it works",
+     "By reading the policy manual only",
+     "By counting the controls written down",
+     "By reperforming the control on a sample and comparing the result"
+    ],
+    "a": 3,
+    "why": "Testing operation means reperformance, observation or direct inspection on a sample, not relying on assertion.",
+    "whyopt": [
+     "Wrong: assertion alone is weak evidence.",
+     "Wrong: a manual proves design, not operation.",
+     "Wrong: a count is not a test.",
+     "Correct: reperforming on a sample."
+    ]
+   },
+   {
+    "q": "What is the difference between risk appetite and risk tolerance?",
+    "opts": [
+     "Appetite is about goals and tolerance about profits",
+     "There is no difference",
+     "Appetite is the risk accepted overall; tolerance is the variation allowed on a specific objective",
+     "Tolerance is set by the auditor and appetite by management"
+    ],
+    "a": 2,
+    "why": "Appetite is entity-level direction; tolerance is a measurable level around a particular objective.",
+    "whyopt": [
+     "Wrong: both relate to objectives.",
+     "Wrong: they differ in level.",
+     "Correct: broad appetite, specific measurable tolerance.",
+     "Wrong: the board sets appetite and management sets tolerances."
+    ]
+   },
+   {
+    "q": "Which description fits the audit committee?",
+    "opts": [
+     "Day-to-day management of financial operations",
+     "Independent non-executive members overseeing external audit and internal control",
+     "Executing the sales plan",
+     "Preparing the financial statements itself"
     ],
     "a": 1,
-    "why": "Sharing, such as insurance or subcontracting, transfers part of the impact."
+    "why": "The audit committee oversees rather than executes: independent members, a financial expert, oversight of audit and control.",
+    "whyopt": [
+     "Wrong: daily management is an executive job.",
+     "Correct: oversight with independence.",
+     "Wrong: sales are not its remit.",
+     "Wrong: preparation is management work."
+    ]
    },
    {
-    "q": "Why does internal control give reasonable rather than absolute assurance?",
+    "q": "Which of these is a preventive control?",
     "opts": [
-     "Because external audit does not operate",
-     "Because the board does not approve controls",
-     "Because automated systems are untested",
-     "Because of collusion, management override, cost and human error"
+     "Monthly bank reconciliation",
+     "An exception report after month end",
+     "Manager approval before a payment is released",
+     "Annual inventory count"
     ],
-    "a": 3,
-    "why": "These limits keep assurance reasonable rather than absolute."
+    "a": 2,
+    "why": "A preventive control acts before or at the transaction to stop an error, and approval does exactly that.",
+    "whyopt": [
+     "Wrong: reconciliation is detective.",
+     "Wrong: exception reports are detective.",
+     "Correct: prevention before payment.",
+     "Wrong: the count is detective."
+    ]
    },
    {
-    "q": "How is a control actually tested?",
+    "q": "Which of these is a detective control?",
     "opts": [
-     "By counting the controls in place",
-     "By the manager signing the procedure",
-     "By reviewing the written procedure",
-     "By a surprise test on a sample of transactions"
+     "Segregation of duties",
+     "Monthly bank reconciliation",
+     "Restricted access rights",
+     "Advance approval of payments"
+    ],
+    "a": 1,
+    "why": "A detective control reveals an error after it happens, and a bank reconciliation reveals the difference after the month.",
+    "whyopt": [
+     "Wrong: segregation of duties is preventive.",
+     "Correct: detects the difference after the fact.",
+     "Wrong: access restriction is preventive.",
+     "Wrong: advance approval is preventive."
+    ]
+   },
+   {
+    "q": "What are the five components of internal control?",
+    "opts": [
+     "Control environment, risk assessment, control activities, information and communication, monitoring",
+     "Planning, execution, review",
+     "Financial, operational, compliance",
+     "Preventive, detective, corrective"
+    ],
+    "a": 0,
+    "why": "The COSO framework sets five components, starting with the control environment and ending with monitoring.",
+    "whyopt": [
+     "Correct: the five framework components.",
+     "Wrong: those are management stages, not framework components.",
+     "Wrong: those are objective categories.",
+     "Wrong: those are control types."
+    ]
+   },
+   {
+    "q": "Monitoring within the control framework is carried out through:",
+    "opts": [
+     "An annual policy review only",
+     "The number of controls",
+     "A customer survey",
+     "Ongoing evaluations and separate evaluations when needed"
     ],
     "a": 3,
-    "why": "A written procedure does not prove operation; a surprise sample is the evidence."
+    "why": "Monitoring combines ongoing evaluation inside daily work with separate evaluations such as internal audit.",
+    "whyopt": [
+     "Wrong: policy review is only a small part.",
+     "Wrong: a count is not monitoring.",
+     "Wrong: a customer survey is unrelated.",
+     "Correct: ongoing and separate evaluations."
+    ]
+   },
+   {
+    "q": "In the three lines model, who is the third line?",
+    "opts": [
+     "Executive management",
+     "Risk and compliance",
+     "External audit",
+     "Internal audit"
+    ],
+    "a": 3,
+    "why": "The first line is executive management, the second risk and compliance, and the third internal audit with independent assurance.",
+    "whyopt": [
+     "Wrong: execution is the first line.",
+     "Wrong: risk and compliance is the second line.",
+     "Wrong: external audit sits outside the model.",
+     "Correct: internal audit is the third assurance line."
+    ]
+   },
+   {
+    "q": "To whom does internal audit report functionally?",
+    "opts": [
+     "The audit committee",
+     "The CFO",
+     "The operations manager",
+     "Sales management"
+    ],
+    "a": 0,
+    "why": "Independence requires functional reporting to the audit committee so that executive management cannot constrain its findings.",
+    "whyopt": [
+     "Correct: independence from executive management.",
+     "Wrong: the CFO is often the subject of the audit.",
+     "Wrong: operations are audited.",
+     "Wrong: sales is not the oversight body."
+    ]
+   },
+   {
+    "q": "What is the main purpose of a risk register?",
+    "opts": [
+     "Recording revenue and expense",
+     "Documenting accounting policies",
+     "Preparing the annual budget",
+     "Listing risks, assessing them, and recording owner, response and follow-up status"
+    ],
+    "a": 3,
+    "why": "The register is an operating tool for risk management: description, probability, impact, rating, owner, response, tracking.",
+    "whyopt": [
+     "Wrong: it is not an accounting ledger.",
+     "Wrong: accounting policies are a separate document.",
+     "Wrong: the budget is a financial planning tool.",
+     "Correct: identify, assess, track."
+    ]
+   },
+   {
+    "q": "A control prevents an expected loss of 45,000 and costs 60,000 a year. What is the sound decision?",
+    "opts": [
+     "Implement it because it prevents a loss",
+     "Eliminate the risk entirely",
+     "Look for a cheaper or different control because the cost exceeds the benefit",
+     "Increase the cost of the control"
+    ],
+    "a": 2,
+    "why": "Cost-benefit: a control costing more than the expected loss it prevents is not economically justified as designed.",
+    "whyopt": [
+     "Wrong: implementing it wastes 15,000 a year.",
+     "Wrong: full elimination is usually impossible.",
+     "Correct: 60,000 cost against a 45,000 benefit.",
+     "Wrong: raising the cost worsens the problem."
+    ]
+   },
+   {
+    "q": "Which measure addresses the risk of management override of controls?",
+    "opts": [
+     "More reports to management",
+     "An independent reporting line, an effective audit committee and an enforced code of conduct",
+     "Widening the CFO authority",
+     "Reducing audit committee members"
+    ],
+    "a": 1,
+    "why": "Override is addressed by oversight above management: independent reporting, an effective board or audit committee and a compliance culture.",
+    "whyopt": [
+     "Wrong: reporting to management is not enough.",
+     "Correct: oversight above management level.",
+     "Wrong: wider authority increases the risk.",
+     "Wrong: fewer members weakens oversight."
+    ]
+   },
+   {
+    "q": "Risk probability before controls is 40% with a 250,000 impact, and 20% after controls. How much risk do the controls mitigate each year?",
+    "opts": [
+     "50,000",
+     "100,000",
+     "250,000",
+     "150,000"
+    ],
+    "a": 0,
+    "why": "Inherent is 0.4 x 250,000 = 100,000 and residual is 0.2 x 250,000 = 50,000, so mitigation is 50,000.",
+    "whyopt": [
+     "Correct: 100,000 - 50,000 = 50,000.",
+     "Wrong: 100,000 is the inherent risk.",
+     "Wrong: 250,000 is the impact, not the expected loss.",
+     "Wrong: 150,000 does not come from the calculation."
+    ]
    }
   ],
   "essay": [
