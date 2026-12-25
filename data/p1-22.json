@@ -854,90 +854,359 @@
    {
     "q": "أعلى نشاط ١٨٬٠٠٠ وحدة بتكلفة ٣٣٠٬٠٠٠، وأدنى ١٠٬٠٠٠ وحدة بتكلفة ٢٥٠٬٠٠٠. ما التكلفة المتغيرة للوحدة؟",
     "opts": [
-     "٨",
      "١٠",
-     "١٢",
-     "٢٠"
+     "١٨",
+     "٢٠",
+     "٨"
     ],
-    "a": 1,
-    "why": "(٣٣٠٬٠٠٠ − ٢٥٠٬٠٠٠) ÷ ٨٬٠٠٠ = ١٠ للوحدة."
+    "a": 0,
+    "why": "فرق التكلفة ٨٠٬٠٠٠ ÷ فرق الوحدات ٨٬٠٠٠ = ١٠ للوحدة.",
+    "whyopt": [
+     "صحيح: ٨٠٬٠٠٠ ÷ ٨٬٠٠٠ = ١٠.",
+     "خطأ: ١٨ لا ينتج عن القسمة.",
+     "خطأ: ٢٠ لا ينتج عن القسمة.",
+     "خطأ: ٨ هو فرق الوحدات بالآلاف."
+    ]
    },
    {
     "q": "بنفس البيانات، ما التكلفة الثابتة؟",
     "opts": [
-     "١٥٠٬٠٠٠",
-     "١٠٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "٣٣٠٬٠٠٠",
      "٢٥٠٬٠٠٠",
-     "٨٠٬٠٠٠"
-    ],
-    "a": 0,
-    "why": "٣٣٠٬٠٠٠ − (١٨٬٠٠٠ × ١٠) = ١٥٠٬٠٠٠."
-   },
-   {
-    "q": "معامل التحديد ٠٫٨٥ يعني أن",
-    "opts": [
-     "٨٥٪ من التكلفة ثابتة",
-     "العلاقة سببية",
-     "النموذج خاطئ في ١٥٪ من الحالات",
-     "٨٥٪ من تغير التكلفة يفسره حجم النشاط"
+     "١٥٠٬٠٠٠"
     ],
     "a": 3,
-    "why": "معامل التحديد يقيس نسبة التغير المفسر، ولا يثبت السببية."
+    "why": "٢٥٠٬٠٠٠ − (١٠ × ١٠٬٠٠٠) = ٢٥٠٬٠٠٠ − ١٠٠٬٠٠٠ = ١٥٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٨٠٬٠٠٠ فرق التكلفة الكلي.",
+     "خطأ: ٣٣٠٬٠٠٠ تكلفة أعلى نشاط.",
+     "خطأ: ٢٥٠٬٠٠٠ تكلفة أدنى نشاط قبل خصم المتغيرة.",
+     "صحيح: التكلفة عند أدنى نشاط ناقص المتغيرة."
+    ]
    },
    {
-    "q": "ما الذي لا يعالجه زيادة حجم العينة؟",
+    "q": "معامل التحديد ٠٫٨٥ يعني أن:",
     "opts": [
-     "الخطأ العشوائي",
-     "التشتت الطبيعي",
-     "تحيز الاختيار",
-     "الخطأ المعياري"
+     "٨٥٪ من التكلفة ثابتة",
+     "العلاقة ضعيفة",
+     "٨٥٪ من تغير التكلفة يفسره تغير مستوى النشاط",
+     "معادلة التكلفة خاطئة"
     ],
     "a": 2,
-    "why": "العينة الكبيرة المنحازة تبقى منحازة؛ التحيز عيب اختيار لا حجم."
+    "why": "R² يقيس نسبة التباين المفسر بالمستقل، فـ٠٫٨٥ يعني تفسير ٨٥٪ من التغير.",
+    "whyopt": [
+     "خطأ: R² لا يقيس نسبة الثبات.",
+     "خطأ: ٠٫٨٥ علاقة قوية لا ضعيفة.",
+     "صحيح: نسبة التباين المفسر.",
+     "خطأ: لا يعني خطأ المعادلة."
+    ]
    },
    {
-    "q": "ارتفاع مبيعات الآيس كريم مع ارتفاع حالات الغرق مثال على",
+    "q": "ما الذي لا تعالجه زيادة حجم العينة؟",
     "opts": [
-     "علاقة سببية مباشرة",
-     "ارتباط سببه متغير ثالث",
-     "خطأ في الحساب",
-     "عينة غير عشوائية"
+     "تقليل خطأ المعاينة",
+     "تحيّز اختيار العينة أو خطأ القياس في البيانات",
+     "زيادة دقة التقدير",
+     "تضييق فترة الثقة"
     ],
     "a": 1,
-    "why": "ارتفاع الحرارة يحرك الاثنين، فالعلاقة ارتباط لا سببية."
+    "why": "زيادة الحجم تقلل خطأ المعاينة لكنها لا تصلح تحيزًا منهجيًا في الاختيار أو خطأ في القياس.",
+    "whyopt": [
+     "خطأ: خطأ المعاينة يقل بالحجم.",
+     "صحيح: التحيز لا يُصلح بالحجم.",
+     "خطأ: الدقة تزيد بالحجم.",
+     "خطأ: فترة الثقة تضيق بالحجم."
+    ]
+   },
+   {
+    "q": "ارتفاع مبيعات الآيس كريم مع ارتفاع حالات الغرق مثال على:",
+    "opts": [
+     "ارتباط لا يعني سببية",
+     "علاقة سببية مباشرة",
+     "خطأ في القياس",
+     "عينة غير عشوائية"
+    ],
+    "a": 0,
+    "why": "المتغيران يرتبطان بعامل ثالث (الطقس الحار) فلا يعني الارتباط أن أحدهما يسبب الآخر.",
+    "whyopt": [
+     "صحيح: ارتباط بلا سببية.",
+     "خطأ: لا سببية مباشرة.",
+     "خطأ: لا علاقة بخطأ القياس.",
+     "خطأ: ليست مسألة عينة."
+    ]
    },
    {
     "q": "لماذا يُفضّل الانحدار على الطريقة العليا والدنيا؟",
     "opts": [
-     "لأنه يستخدم كل المشاهدات لا مشاهدتين",
-     "لأنه أسرع",
+     "لأنه أسرع دائمًا",
+     "لأنه يستخدم كل نقاط البيانات ويقدم مقياسًا لجودة التوفيق",
      "لأنه لا يحتاج بيانات",
-     "لأنه يثبت السببية"
+     "لأنه يعطي نتيجة مضمونة"
     ],
-    "a": 0,
-    "why": "الاعتماد على مشاهدتين يجعل التقدير حساسًا لأي شهر شاذ."
+    "a": 1,
+    "why": "العليا والدنيا تعتمدان على نقطتين قد تكونان شاذتين، والانحدار يستخدم الجميع ويقيس جودة التوفيق بـR².",
+    "whyopt": [
+     "خطأ: السرعة ليست السبب.",
+     "صحيح: كل البيانات مع مقياس جودة.",
+     "خطأ: يحتاج بيانات.",
+     "خطأ: لا نتيجة مضمونة في التقدير الإحصائي."
+    ]
    },
    {
-    "q": "متوسط زمن تسليم ٥ أيام والوسيط ٨ أيام. ما الاستنتاج؟",
+    "q": "متوسط زمن التسليم ٥ أيام والوسيط ٨ أيام. ما الاستنتاج؟",
     "opts": [
+     "التوزيع ملتوٍ لليسار بوجود قيم صغيرة شاذة تسحب المتوسط",
      "التوزيع متماثل",
-     "البيانات خاطئة",
-     "المتوسط هو المقياس الصحيح",
-     "وجود قيم شاذة منخفضة تسحب المتوسط"
+     "الوسيط خاطئ",
+     "لا استنتاج ممكن"
     ],
-    "a": 3,
-    "why": "بُعد المتوسط عن الوسيط يدل على انحراف أو شواذ يجب فحصها."
+    "a": 0,
+    "why": "المتوسط أقل من الوسيط يعني وجود قيم صغيرة تشد المتوسط، وهو التواء لليسار.",
+    "whyopt": [
+     "صحيح: متوسط أقل من وسيط يعني التواء لليسار.",
+     "خطأ: التماثل يعني تقاربهما.",
+     "خطأ: الوسيط ليس خاطئًا.",
+     "خطأ: الاستنتاج ممكن."
+    ]
    },
    {
     "q": "الطلب ١٢٬٠٠٠ باحتمال ٦٠٪ و٨٬٠٠٠ باحتمال ٤٠٪. ما الطلب المتوقع؟",
     "opts": [
-     "١٠٬٠٠٠",
-     "١١٬٠٠٠",
      "١٠٬٤٠٠",
+     "١٠٬٠٠٠",
+     "١٢٬٠٠٠",
      "٩٬٦٠٠"
     ],
+    "a": 0,
+    "why": "١٢٬٠٠٠ × ٠٫٦ = ٧٬٢٠٠، و٨٬٠٠٠ × ٠٫٤ = ٣٬٢٠٠، والمجموع ١٠٬٤٠٠.",
+    "whyopt": [
+     "صحيح: مجموع الاحتمال × القيمة.",
+     "خطأ: ١٠٬٠٠٠ المتوسط البسيط لا المرجح.",
+     "خطأ: ١٢٬٠٠٠ أحد الاحتمالين.",
+     "خطأ: ٩٬٦٠٠ مقلوب الاحتمالات."
+    ]
+   },
+   {
+    "q": "أي نوع تحليلات يجيب على سؤال «ماذا يجب أن نفعل؟»",
+    "opts": [
+     "الوصفية (Descriptive)",
+     "التشخيصية (Diagnostic)",
+     "التنبؤية (Predictive)",
+     "التحليلات التوجيهية (Prescriptive)"
+    ],
+    "a": 3,
+    "why": "الوصفية تشرح ما حدث، والتشخيصية لماذا، والتنبؤية ما سيحدث، والتوجيهية ما ينبغي فعله.",
+    "whyopt": [
+     "خطأ: الوصفية تعرض ما حدث.",
+     "خطأ: التشخيصية تفسر الأسباب.",
+     "خطأ: التنبؤية تتوقع المستقبل.",
+     "صحيح: التوجيهية تقترح القرار."
+    ]
+   },
+   {
+    "q": "تحليل يشرح لماذا انحرف الانحراف في التكلفة يندرج تحت:",
+    "opts": [
+     "التحليلات الوصفية",
+     "التحليلات التوجيهية",
+     "التحليلات التشخيصية",
+     "التحليلات التنبؤية"
+    ],
     "a": 2,
-    "why": "١٢٬٠٠٠ × ٠٫٦ + ٨٬٠٠٠ × ٠٫٤ = ١٠٬٤٠٠."
+    "why": "التشخيصية تبحث في الأسباب والعلاقات وراء ما لوحظ، بخلاف الوصفية التي تعرض النتيجة.",
+    "whyopt": [
+     "خطأ: الوصفية تعرض النتيجة فقط.",
+     "خطأ: التوجيهية تقترح الإجراء.",
+     "صحيح: تفسير الأسباب.",
+     "خطأ: التنبؤية تخص المستقبل."
+    ]
+   },
+   {
+    "q": "ما الذي يقيسه الانحراف المعياري؟",
+    "opts": [
+     "القيمة الأكثر تكرارًا",
+     "القيمة الوسطى",
+     "اتجاه العلاقة بين متغيرين",
+     "تشتت القيم حول المتوسط"
+    ],
+    "a": 3,
+    "why": "الانحراف المعياري جذر متوسط مربعات الانحرافات عن المتوسط، فيقيس التشتت.",
+    "whyopt": [
+     "خطأ: الأكثر تكرارًا هو المنوال.",
+     "خطأ: الوسطى هي الوسيط.",
+     "خطأ: الاتجاه يقيسه الارتباط.",
+     "صحيح: تشتت القيم."
+    ]
+   },
+   {
+    "q": "متوسط ١٠٠ وانحراف معياري ٢٠. ما معامل الاختلاف؟",
+    "opts": [
+     "٥٪",
+     "٨٠٪",
+     "٢٠٪",
+     "٢٠٠٪"
+    ],
+    "a": 2,
+    "why": "معامل الاختلاف = ٢٠ ÷ ١٠٠ = ٢٠٪، ويُستخدم لمقارنة التشتت بين مقاييس مختلفة.",
+    "whyopt": [
+     "خطأ: ٥٪ مقلوب النسبة.",
+     "خطأ: ٨٠٪ لا تنتج عن الحساب.",
+     "صحيح: الانحراف ÷ المتوسط.",
+     "خطأ: ٢٠٠٪ خطأ في الحساب."
+    ]
+   },
+   {
+    "q": "لماذا يُستخدم معامل الاختلاف بدل الانحراف المعياري عند المقارنة؟",
+    "opts": [
+     "لأنه أدق حسابيًا دائمًا",
+     "لأنه نسبة لا تتأثر بوحدات القياس المختلفة بين المتغيرات",
+     "لأنه لا يحتاج بيانات",
+     "لأنه يقيس الارتباط"
+    ],
+    "a": 1,
+    "why": "النسبة تعزل أثر حجم القيمة ووحدة القياس، فتصلح للمقارنة بين متغيرات مختلفة المقاييس.",
+    "whyopt": [
+     "خطأ: الدقة ليست السبب.",
+     "صحيح: نسبة تعزل الوحدات والمقياس.",
+     "خطأ: يحتاج بيانات.",
+     "خطأ: لا يقيس الارتباط."
+    ]
+   },
+   {
+    "q": "معامل ارتباط ٠٫٩− يعني:",
+    "opts": [
+     "علاقة عكسية قوية",
+     "علاقة طردية قوية",
+     "لا علاقة",
+     "خطأ في الحساب لأن الارتباط لا يكون سالبًا"
+    ],
+    "a": 0,
+    "why": "الإشارة تحدد الاتجاه والقيمة المطلقة تحدد القوة، و٠٫٩− علاقة عكسية قوية.",
+    "whyopt": [
+     "صحيح: عكسية وقوية.",
+     "خطأ: الموجب هو الطردي.",
+     "خطأ: ٠٫٩ ليست صفرًا.",
+     "خطأ: الارتباط يكون سالبًا."
+    ]
+   },
+   {
+    "q": "ما خطر المعاينة الأساسي؟",
+    "opts": [
+     "أن لا تمثل العينة المجتمع فيختلف الاستنتاج عن الحقيقة",
+     "أن العينة تكلف أكثر من الفحص الكامل",
+     "أن العينة تزيد البيانات",
+     "أن العينة تلغي الحاجة للحكم"
+    ],
+    "a": 0,
+    "why": "خطر المعاينة هو احتمال ألا تكون العينة ممثلة، ويُقلل بالعشوائية والحجم الكافي.",
+    "whyopt": [
+     "صحيح: عدم التمثيل.",
+     "خطأ: التكلفة ليست الخطر الأساسي.",
+     "خطأ: العينة تقلل البيانات.",
+     "خطأ: الحكم يبقى مطلوبًا."
+    ]
+   },
+   {
+    "q": "أي أسلوب معاينة يقلل التحيز أكثر؟",
+    "opts": [
+     "اختيار أول ٥٠ معاملة",
+     "المعاينة العشوائية البسيطة",
+     "اختيار المعاملات الكبيرة فقط",
+     "اختيار ما يسهل الوصول إليه"
+    ],
+    "a": 1,
+    "why": "العشوائية تعطي كل عنصر فرصة متساوية، فتمنع تحيز الاختيار الذي تسببه الطرق السهلة أو المقصودة.",
+    "whyopt": [
+     "خطأ: أول ٥٠ تتحيز للفترة الأولى.",
+     "صحيح: فرصة متساوية لكل عنصر.",
+     "خطأ: الكبيرة فقط تتحيز للحجم.",
+     "خطأ: السهولة تتحيز للوصول."
+    ]
+   },
+   {
+    "q": "رسم بياني يبدأ محور الصادات من ٩٥ بدل الصفر. ما المشكلة؟",
+    "opts": [
+     "يضخم الفروق الصغيرة بصريًا فيضلل القارئ",
+     "لا مشكلة إطلاقًا",
+     "يقلل الفروق",
+     "يمنع قراءة الأرقام"
+    ],
+    "a": 0,
+    "why": "قطع المحور يوسّع الفروق الصغيرة ويوحي بتباين أكبر مما هو، وهو خطأ عرض شائع.",
+    "whyopt": [
+     "صحيح: تضخيم بصري للفروق.",
+     "خطأ: المشكلة حقيقية.",
+     "خطأ: يضخم لا يقلل.",
+     "خطأ: الأرقام تُقرأ لكن الدلالة تضل."
+    ]
+   },
+   {
+    "q": "أي رسم أنسب لإظهار اتجاه مبيعات ١٢ شهرًا؟",
+    "opts": [
+     "رسم دائري",
+     "رسم أعمدة مكدسة",
+     "خريطة",
+     "رسم خطي"
+    ],
+    "a": 3,
+    "why": "الخطي يظهر الاتجاه الزمني بوضوح، والدائري يصلح للنسب لا للاتجاه.",
+    "whyopt": [
+     "خطأ: الدائري للنسب.",
+     "خطأ: المكدس يقارن مكونات.",
+     "خطأ: الخريطة للمكان.",
+     "صحيح: الخط يظهر الاتجاه."
+    ]
+   },
+   {
+    "q": "معادلة التكلفة ١٥٠٬٠٠٠ + ١٠ × عدد الوحدات. ما التكلفة المتوقعة عند ٢٠٬٠٠٠ وحدة؟",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٣٥٠٬٠٠٠",
+     "١٧٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "١٥٠٬٠٠٠ + (١٠ × ٢٠٬٠٠٠) = ١٥٠٬٠٠٠ + ٢٠٠٬٠٠٠ = ٣٥٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٢٠٠٬٠٠٠ المتغير فقط.",
+     "خطأ: ٣٠٠٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: الثابت زائد المتغير.",
+     "خطأ: ١٧٠٬٠٠٠ جمع خاطئ."
+    ]
+   },
+   {
+    "q": "ما القيد المهم عند استخدام الانحدار للتنبؤ بالتكلفة؟",
+    "opts": [
+     "أنه لا يحتاج بيانات تاريخية",
+     "صلاحيته داخل نطاق البيانات التاريخية، والحذر عند الاستقراء خارجها",
+     "أنه يعطي نتائج مؤكدة",
+     "أنه يلغي الحاجة للحكم المهني"
+    ],
+    "a": 1,
+    "why": "العلاقة المقدرة تاريخية، والاستقراء خارج النطاق المرصود قد يخالف سلوك التكلفة الفعلي.",
+    "whyopt": [
+     "خطأ: يحتاج بيانات تاريخية.",
+     "صحيح: الصلاحية داخل النطاق.",
+     "خطأ: لا نتائج مؤكدة.",
+     "خطأ: الحكم المهني يبقى."
+    ]
+   },
+   {
+    "q": "ثلاثة نتائج: ١٠٠٬٠٠٠ باحتمال ٥٠٪ و٦٠٬٠٠٠ باحتمال ٣٠٪ وخسارة ٢٠٬٠٠٠ باحتمال ٢٠٪. ما القيمة المتوقعة؟",
+    "opts": [
+     "٦٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "٦٤٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "٥٠٬٠٠٠ + ١٨٬٠٠٠ − ٤٬٠٠٠ = ٦٤٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٦٠٬٠٠٠ لا ينتج عن الحساب.",
+     "خطأ: ٨٠٬٠٠٠ أهمل الخسارة.",
+     "صحيح: مجموع الاحتمال × النتيجة.",
+     "خطأ: ٥٠٬٠٠٠ أول حد فقط."
+    ]
    }
   ],
   "essay": [
@@ -1018,92 +1287,361 @@
   ],
   "mcq": [
    {
-    "q": "Highest activity 18,000 units at 330,000 and lowest 10,000 at 250,000. What is the variable cost per unit?",
+    "q": "The highest activity level is 18,000 units at a cost of 330,000 and the lowest is 10,000 units at 250,000. What is the variable cost per unit?",
     "opts": [
-     "8",
      "10",
-     "12",
-     "20"
+     "18",
+     "20",
+     "8"
     ],
-    "a": 1,
-    "why": "(330,000 − 250,000) ÷ 8,000 = 10 per unit."
+    "a": 0,
+    "why": "Cost difference 80,000 / unit difference 8,000 = 10 per unit.",
+    "whyopt": [
+     "Correct: 80,000 / 8,000 = 10.",
+     "Wrong: 18 does not come from the division.",
+     "Wrong: 20 does not come from the division.",
+     "Wrong: 8 is the unit difference in thousands."
+    ]
    },
    {
     "q": "With the same data, what is the fixed cost?",
     "opts": [
-     "150,000",
-     "100,000",
+     "80,000",
+     "330,000",
      "250,000",
-     "80,000"
-    ],
-    "a": 0,
-    "why": "330,000 − (18,000 × 10) = 150,000."
-   },
-   {
-    "q": "A coefficient of determination of 0.85 means that",
-    "opts": [
-     "85% of cost is fixed",
-     "the relationship is causal",
-     "the model is wrong 15% of the time",
-     "85% of cost variation is explained by activity volume"
+     "150,000"
     ],
     "a": 3,
-    "why": "It measures explained variation and does not establish causation."
+    "why": "250,000 - (10 x 10,000) = 250,000 - 100,000 = 150,000.",
+    "whyopt": [
+     "Wrong: 80,000 is the total cost difference.",
+     "Wrong: 330,000 is the cost at the highest activity.",
+     "Wrong: 250,000 is the low-activity cost before the variable part.",
+     "Correct: cost at the lowest activity less the variable part."
+    ]
+   },
+   {
+    "q": "A coefficient of determination of 0.85 means that:",
+    "opts": [
+     "85% of the cost is fixed",
+     "The relationship is weak",
+     "85% of the variation in cost is explained by the change in activity level",
+     "The cost equation is wrong"
+    ],
+    "a": 2,
+    "why": "R-squared measures the share of variance explained by the independent variable, so 0.85 explains 85% of the variation.",
+    "whyopt": [
+     "Wrong: R-squared does not measure how much is fixed.",
+     "Wrong: 0.85 is a strong relationship, not a weak one.",
+     "Correct: the share of explained variance.",
+     "Wrong: it does not mean the equation is wrong."
+    ]
    },
    {
     "q": "What does a larger sample not fix?",
     "opts": [
-     "Random error",
-     "Natural spread",
-     "Selection bias",
-     "Standard error"
-    ],
-    "a": 2,
-    "why": "A large biased sample stays biased; bias is a selection defect, not a size one."
-   },
-   {
-    "q": "Ice cream sales rising with drowning incidents is an example of",
-    "opts": [
-     "direct causation",
-     "correlation driven by a third variable",
-     "a calculation error",
-     "a non-random sample"
+     "Sampling error",
+     "Selection bias in the sample or measurement error in the data",
+     "Estimate precision",
+     "The width of the confidence interval"
     ],
     "a": 1,
-    "why": "Higher temperature drives both, so the link is correlation, not causation."
+    "why": "A larger sample reduces sampling error but cannot correct a systematic bias in selection or an error in measurement.",
+    "whyopt": [
+     "Wrong: sampling error falls with size.",
+     "Correct: bias is not fixed by size.",
+     "Wrong: precision rises with size.",
+     "Wrong: the confidence interval narrows with size."
+    ]
    },
    {
-    "q": "Why is regression preferred to the high-low method?",
+    "q": "Ice cream sales rising along with drowning cases is an example of:",
     "opts": [
-     "Because it uses every observation rather than two",
-     "Because it is faster",
-     "Because it needs no data",
-     "Because it proves causation"
+     "Correlation without causation",
+     "A direct causal relationship",
+     "A measurement error",
+     "A non-random sample"
     ],
     "a": 0,
-    "why": "Relying on two observations makes the estimate sensitive to any unusual month."
+    "why": "Both variables move with a third factor (hot weather), so correlation does not mean one causes the other.",
+    "whyopt": [
+     "Correct: correlation, not causation.",
+     "Wrong: there is no direct causation.",
+     "Wrong: it is not a measurement error.",
+     "Wrong: sampling is not the issue."
+    ]
    },
    {
-    "q": "Mean delivery is 5 days and the median 8 days. What follows?",
+    "q": "Why prefer regression over the high-low method?",
     "opts": [
-     "The distribution is symmetric",
-     "The data are wrong",
-     "The mean is the right measure",
-     "Low outliers are pulling the mean down"
+     "Because it is always faster",
+     "Because it uses all the data points and gives a measure of fit quality",
+     "Because it needs no data",
+     "Because it gives a guaranteed result"
     ],
-    "a": 3,
-    "why": "A mean far from the median signals skew or outliers that must be examined."
+    "a": 1,
+    "why": "High-low relies on two points that may be outliers, while regression uses all points and measures fit with R-squared.",
+    "whyopt": [
+     "Wrong: speed is not the reason.",
+     "Correct: all data with a quality measure.",
+     "Wrong: it needs data.",
+     "Wrong: no statistical estimate is guaranteed."
+    ]
    },
    {
-    "q": "Demand 12,000 at 60% probability and 8,000 at 40%. What is expected demand?",
+    "q": "Average delivery time is 5 days and the median is 8 days. What do you conclude?",
     "opts": [
-     "10,000",
-     "11,000",
+     "The distribution is left-skewed, with small outlier values pulling the mean down",
+     "The distribution is symmetric",
+     "The median is wrong",
+     "No conclusion is possible"
+    ],
+    "a": 0,
+    "why": "A mean below the median means small values are pulling the mean down, which is left skew.",
+    "whyopt": [
+     "Correct: mean below median means left skew.",
+     "Wrong: symmetry means the two are close.",
+     "Wrong: the median is not wrong.",
+     "Wrong: a conclusion is possible."
+    ]
+   },
+   {
+    "q": "Demand is 12,000 with 60% probability and 8,000 with 40%. What is expected demand?",
+    "opts": [
      "10,400",
+     "10,000",
+     "12,000",
      "9,600"
     ],
+    "a": 0,
+    "why": "12,000 x 0.6 = 7,200 and 8,000 x 0.4 = 3,200, giving 10,400.",
+    "whyopt": [
+     "Correct: the sum of probability times value.",
+     "Wrong: 10,000 is the simple average, not the weighted one.",
+     "Wrong: 12,000 is one outcome.",
+     "Wrong: 9,600 swaps the probabilities."
+    ]
+   },
+   {
+    "q": "Which analytics type answers \"what should we do?\"",
+    "opts": [
+     "Descriptive analytics",
+     "Diagnostic analytics",
+     "Predictive analytics",
+     "Prescriptive analytics"
+    ],
+    "a": 3,
+    "why": "Descriptive explains what happened, diagnostic why, predictive what will happen, and prescriptive what should be done.",
+    "whyopt": [
+     "Wrong: descriptive shows what happened.",
+     "Wrong: diagnostic explains causes.",
+     "Wrong: predictive forecasts the future.",
+     "Correct: prescriptive recommends the decision."
+    ]
+   },
+   {
+    "q": "Analysis that explains why a cost variance occurred falls under:",
+    "opts": [
+     "Descriptive analytics",
+     "Prescriptive analytics",
+     "Diagnostic analytics",
+     "Predictive analytics"
+    ],
     "a": 2,
-    "why": "12,000 × 0.6 + 8,000 × 0.4 = 10,400."
+    "why": "Diagnostic analytics looks into the causes and relationships behind what was observed, unlike descriptive analytics, which reports the result.",
+    "whyopt": [
+     "Wrong: descriptive only reports the result.",
+     "Wrong: prescriptive recommends action.",
+     "Correct: explaining causes.",
+     "Wrong: predictive concerns the future."
+    ]
+   },
+   {
+    "q": "What does the standard deviation measure?",
+    "opts": [
+     "The most frequent value",
+     "The middle value",
+     "The direction of a relationship between two variables",
+     "The dispersion of values around the mean"
+    ],
+    "a": 3,
+    "why": "Standard deviation is the root mean square of deviations from the mean, so it measures dispersion.",
+    "whyopt": [
+     "Wrong: the most frequent value is the mode.",
+     "Wrong: the middle value is the median.",
+     "Wrong: direction is measured by correlation.",
+     "Correct: dispersion of values."
+    ]
+   },
+   {
+    "q": "The mean is 100 and the standard deviation 20. What is the coefficient of variation?",
+    "opts": [
+     "5%",
+     "80%",
+     "20%",
+     "200%"
+    ],
+    "a": 2,
+    "why": "Coefficient of variation = 20 / 100 = 20%, used to compare dispersion across different scales.",
+    "whyopt": [
+     "Wrong: 5% inverts the ratio.",
+     "Wrong: 80% does not come from the calculation.",
+     "Correct: standard deviation divided by the mean.",
+     "Wrong: 200% is a calculation error."
+    ]
+   },
+   {
+    "q": "Why use the coefficient of variation rather than the standard deviation when comparing?",
+    "opts": [
+     "Because it is always more accurate",
+     "Because it is a ratio unaffected by the different units of measurement across variables",
+     "Because it needs no data",
+     "Because it measures correlation"
+    ],
+    "a": 1,
+    "why": "A ratio strips out the effect of scale and units, so it compares variables measured on different scales.",
+    "whyopt": [
+     "Wrong: accuracy is not the reason.",
+     "Correct: a ratio that removes scale and units.",
+     "Wrong: it needs data.",
+     "Wrong: it does not measure correlation."
+    ]
+   },
+   {
+    "q": "A correlation coefficient of -0.9 means:",
+    "opts": [
+     "A strong inverse relationship",
+     "A strong direct relationship",
+     "No relationship",
+     "A calculation error, since correlation cannot be negative"
+    ],
+    "a": 0,
+    "why": "The sign sets the direction and the absolute value the strength, so -0.9 is a strong inverse relationship.",
+    "whyopt": [
+     "Correct: inverse and strong.",
+     "Wrong: positive is the direct relationship.",
+     "Wrong: 0.9 is not zero.",
+     "Wrong: correlation can be negative."
+    ]
+   },
+   {
+    "q": "What is the core risk of sampling?",
+    "opts": [
+     "That the sample does not represent the population, so the conclusion differs from the truth",
+     "That a sample costs more than a full check",
+     "That a sample adds data",
+     "That a sample removes the need for judgement"
+    ],
+    "a": 0,
+    "why": "Sampling risk is the chance the sample is not representative, reduced by random selection and adequate size.",
+    "whyopt": [
+     "Correct: non-representativeness.",
+     "Wrong: cost is not the core risk.",
+     "Wrong: sampling reduces data.",
+     "Wrong: judgement is still required."
+    ]
+   },
+   {
+    "q": "Which sampling method reduces bias most?",
+    "opts": [
+     "Taking the first 50 transactions",
+     "Simple random sampling",
+     "Taking only large transactions",
+     "Taking whatever is easy to reach"
+    ],
+    "a": 1,
+    "why": "Random selection gives every item an equal chance, preventing the bias that easy or deliberate selection introduces.",
+    "whyopt": [
+     "Wrong: the first 50 bias toward the early period.",
+     "Correct: an equal chance for every item.",
+     "Wrong: large items only bias toward size.",
+     "Wrong: convenience biases toward access."
+    ]
+   },
+   {
+    "q": "A chart starts the vertical axis at 95 instead of zero. What is the problem?",
+    "opts": [
+     "It visually exaggerates small differences and misleads the reader",
+     "There is no problem at all",
+     "It understates the differences",
+     "It prevents reading the numbers"
+    ],
+    "a": 0,
+    "why": "Truncating the axis stretches small differences and suggests far more variation than exists, a common presentation error.",
+    "whyopt": [
+     "Correct: a visual exaggeration of differences.",
+     "Wrong: the problem is real.",
+     "Wrong: it exaggerates rather than understates.",
+     "Wrong: the numbers are readable but the meaning misleads."
+    ]
+   },
+   {
+    "q": "Which chart best shows the trend of sales over 12 months?",
+    "opts": [
+     "A pie chart",
+     "A stacked bar chart",
+     "A map",
+     "A line chart"
+    ],
+    "a": 3,
+    "why": "A line chart shows a trend over time clearly, while a pie chart suits proportions, not trends.",
+    "whyopt": [
+     "Wrong: a pie chart is for proportions.",
+     "Wrong: stacked bars compare components.",
+     "Wrong: a map is for place.",
+     "Correct: the line shows the trend."
+    ]
+   },
+   {
+    "q": "The cost equation is 150,000 + 10 x units. What is the expected cost at 20,000 units?",
+    "opts": [
+     "200,000",
+     "300,000",
+     "350,000",
+     "170,000"
+    ],
+    "a": 2,
+    "why": "150,000 + (10 x 20,000) = 150,000 + 200,000 = 350,000.",
+    "whyopt": [
+     "Wrong: 200,000 is the variable part only.",
+     "Wrong: 300,000 does not come from the calculation.",
+     "Correct: fixed plus variable.",
+     "Wrong: 170,000 is an addition error."
+    ]
+   },
+   {
+    "q": "What is an important limit when using regression to forecast cost?",
+    "opts": [
+     "It needs no historical data",
+     "It is valid within the historical data range, so extrapolating beyond it needs caution",
+     "It gives certain results",
+     "It removes the need for professional judgement"
+    ],
+    "a": 1,
+    "why": "The estimated relationship is historical, and extrapolating outside the observed range may not match how cost actually behaves.",
+    "whyopt": [
+     "Wrong: it needs historical data.",
+     "Correct: valid within the range.",
+     "Wrong: there are no certain results.",
+     "Wrong: judgement remains necessary."
+    ]
+   },
+   {
+    "q": "Three outcomes: 100,000 at 50% probability, 60,000 at 30%, and a 20,000 loss at 20%. What is the expected value?",
+    "opts": [
+     "60,000",
+     "80,000",
+     "64,000",
+     "50,000"
+    ],
+    "a": 2,
+    "why": "50,000 + 18,000 - 4,000 = 64,000.",
+    "whyopt": [
+     "Wrong: 60,000 does not come from the calculation.",
+     "Wrong: 80,000 ignores the loss.",
+     "Correct: the sum of probability times outcome.",
+     "Wrong: 50,000 is only the first term."
+    ]
    }
   ],
   "essay": [
