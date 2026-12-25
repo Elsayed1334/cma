@@ -1132,6 +1132,178 @@
      "خطأ: ٢٥٠٬٠٠٠ هي الأثر وليس الخسارة المتوقعة.",
      "خطأ: ١٥٠٬٠٠٠ لا تنتج عن الحساب."
     ]
+   },
+   {
+    "q": "احتمالية خسارة ٢٠٪ والأثر ٥٠٠٬٠٠٠. ما الخسارة المتوقعة؟",
+    "opts": [
+     "٥٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "٢٠٪ × ٥٠٠٬٠٠٠ = ١٠٠٬٠٠٠ خسارة متوقعة سنويًا.",
+    "whyopt": [
+     "خطأ: ٥٠٠٬٠٠٠ هي الأثر.",
+     "خطأ: ٥٠٬٠٠٠ نسبة ١٠٪.",
+     "صحيح: الاحتمال × الأثر.",
+     "خطأ: ٢٠٠٬٠٠٠ نسبة ٤٠٪."
+    ],
+    "exam": true
+   },
+   {
+    "q": "ضابط يخفض الخسارة المتوقعة من ١٠٠٬٠٠٠ إلى ٣٠٬٠٠٠ وتكلفته ٤٥٬٠٠٠. ما المنفعة الصافية؟",
+    "opts": [
+     "٥٥٬٠٠٠",
+     "٢٥٬٠٠٠",
+     "٧٠٬٠٠٠",
+     "٤٥٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "الخسارة المتجنبة ٧٠٬٠٠٠ ناقص التكلفة ٤٥٬٠٠٠ = ٢٥٬٠٠٠ منفعة صافية.",
+    "whyopt": [
+     "خطأ: ٥٥٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: تجنب − تكلفة.",
+     "خطأ: ٧٠٬٠٠٠ هي الخسارة المتجنبة قبل التكلفة.",
+     "خطأ: ٤٥٬٠٠٠ هي التكلفة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "خسارة متوقعة ٤٥٬٠٠٠ وتكلفة الضابط ٦٠٬٠٠٠ سنويًا. القرار السليم:",
+    "opts": [
+     "قبول المخاطرة لأن تكلفة الضابط أعلى من الخسارة المتجنبة",
+     "تنفيذ الضابط دائمًا",
+     "زيادة تكلفة الضابط",
+     "إلغاء سجل المخاطر"
+    ],
+    "a": 0,
+    "why": "عندما تتجاوز التكلفة المنفعة، يكون القبول المدروس للمخاطرة هو القرار الاقتصادي.",
+    "whyopt": [
+     "صحيح: مقارنة تكلفة ومنفعة.",
+     "خطأ: التنفيذ بلا مبرر اقتصادي.",
+     "خطأ: زيادة التكلفة تزيد الخسارة.",
+     "خطأ: السجل أداة حوكمة."
+    ]
+   },
+   {
+    "q": "ما ترتيب مكونات الرقابة الداخلية الخمسة كما يبدأ به الإطار؟",
+    "opts": [
+     "المتابعة ثم بيئة الرقابة ثم أنشطة الرقابة",
+     "أنشطة الرقابة ثم المعلومات ثم بيئة الرقابة",
+     "تقييم المخاطر ثم المتابعة ثم بيئة الرقابة",
+     "بيئة الرقابة ثم تقييم المخاطر ثم أنشطة الرقابة ثم المعلومات والاتصال ثم المتابعة"
+    ],
+    "a": 3,
+    "why": "بيئة الرقابة هي الأساس الذي تقوم عليه بقية المكونات، والمتابعة تأتي في النهاية.",
+    "whyopt": [
+     "خطأ: المتابعة ليست أولًا.",
+     "خطأ: أنشطة الرقابة ليست الأساس.",
+     "خطأ: تقييم المخاطر يسبقه البيئة.",
+     "صحيح: البيئة أولًا والمتابعة آخرًا."
+    ]
+   },
+   {
+    "q": "مبدأ الفصل بين المهام (Segregation of duties) يهدف إلى:",
+    "opts": [
+     "منع شخص واحد من حفظ الأصل وتسجيله ومراجعته في الوقت نفسه",
+     "تقليل عدد الموظفين",
+     "تسريع العمليات",
+     "زيادة الإيراد"
+    ],
+    "a": 0,
+    "why": "توزيع المهام على أشخاص مختلفين يجعل إخفاء الخطأ أو الاختلاس أصعب.",
+    "whyopt": [
+     "صحيح: منع تجميع السلطة والرقابة.",
+     "خطأ: قد يزيد عدد الموظفين.",
+     "خطأ: قد يبطئ العمليات.",
+     "خطأ: هدفه رقابي لا ربحية."
+    ]
+   },
+   {
+    "q": "في نموذج الخطوط الثلاثة، ما دور الخط الثالث؟",
+    "opts": [
+     "الإدارة التشغيلية التي تملك المخاطر",
+     "وظائف الالتزام والرقابة المتخصصة",
+     "المراجع الخارجي",
+     "المراجعة الداخلية بتقديم تأكيد موضوعي ومستقل للإدارة واللجنة"
+    ],
+    "a": 3,
+    "why": "الخط الأول التشغيل والثاني الالتزام والثالث المراجعة الداخلية بتأكيد مستقل.",
+    "whyopt": [
+     "خطأ: التشغيل هو الخط الأول.",
+     "خطأ: الالتزام هو الخط الثاني.",
+     "خطأ: المراجع الخارجي خارج النموذج.",
+     "صحيح: تأكيد مستقل."
+    ]
+   },
+   {
+    "q": "أي استجابة للمخاطرة تنقل جزءًا من أثرها إلى طرف آخر؟",
+    "opts": [
+     "التجنب بإلغاء النشاط",
+     "التخفيف بضابط داخلي",
+     "القبول بلا إجراء",
+     "المشاركة عبر التأمين أو التعاقد"
+    ],
+    "a": 3,
+    "why": "التأمين ينقل الأثر المالي إلى شركة التأمين، فهو مشاركة لا تخفيف داخلي.",
+    "whyopt": [
+     "خطأ: التجنب يلغي النشاط.",
+     "خطأ: التخفيف يقلل الاحتمال أو الأثر داخليًا.",
+     "خطأ: القبول لا ينقل شيئًا.",
+     "صحيح: نقل الأثر لطرف آخر."
+    ]
+   },
+   {
+    "q": "ما الفرق بين المخاطرة الكامنة والمتبقية؟",
+    "opts": [
+     "الكامنة بعد الضوابط والمتبقية قبلها",
+     "لا فرق بينهما",
+     "الكامنة قبل الضوابط والمتبقية بعد تطبيقها",
+     "الكامنة تخص المخاطر المالية فقط"
+    ],
+    "a": 2,
+    "why": "الكامنة هي التعرض قبل الضوابط، والمتبقية ما يبقى بعد عمل الضوابط.",
+    "whyopt": [
+     "خطأ: معكوس.",
+     "خطأ: الفرق جوهري.",
+     "صحيح: قبل وبعد الضوابط.",
+     "خطأ: تشمل كل الأنواع."
+    ]
+   },
+   {
+    "q": "لماذا لا تعطي الرقابة الداخلية تأكيدًا مطلقًا؟",
+    "opts": [
+     "لأنها لا تُختبر",
+     "لأنها تخص النقد فقط",
+     "لأن المراجع الخارجي يمنعها",
+     "لأنها تعتمد على تقدير بشري وتواطؤ محتمل وتكلفة تقيد التغطية الكاملة"
+    ],
+    "a": 3,
+    "why": "حدود الرقابة تشمل الخطأ البشري والتواطؤ والتجاوز الإداري وقيد التكلفة والمنفعة.",
+    "whyopt": [
+     "خطأ: تُختبر دوريًا.",
+     "خطأ: تشمل كل العمليات.",
+     "خطأ: لا علاقة للمراجع الخارجي.",
+     "صحيح: حدود بشرية واقتصادية."
+    ]
+   },
+   {
+    "q": "أي مما يلي ضابط كشفي (Detective)؟",
+    "opts": [
+     "فصل مهام الصرف عن التسجيل",
+     "الموافقة المسبقة على المشتريات",
+     "مطابقة الحسابات البنكية شهريًا",
+     "تحديد صلاحيات الدخول للنظام"
+    ],
+    "a": 2,
+    "why": "المطابقة البنكية تكشف الفروق بعد حدوثها، بخلاف الفصل والموافقة والصلاحيات التي تمنع مسبقًا.",
+    "whyopt": [
+     "خطأ: الفصل وقائي.",
+     "خطأ: الموافقة وقائية.",
+     "صحيح: كشف بعد الحدوث.",
+     "خطأ: الصلاحيات وقائية."
+    ]
    }
   ],
   "essay": [
@@ -1552,6 +1724,178 @@
      "Wrong: 100,000 is the inherent risk.",
      "Wrong: 250,000 is the impact, not the expected loss.",
      "Wrong: 150,000 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "The probability of a loss is 20% and the impact 500,000. What is the expected loss?",
+    "opts": [
+     "500,000",
+     "50,000",
+     "100,000",
+     "200,000"
+    ],
+    "a": 2,
+    "why": "20% x 500,000 = 100,000 expected loss a year.",
+    "whyopt": [
+     "Wrong: 500,000 is the impact.",
+     "Wrong: 50,000 is 10%.",
+     "Correct: probability times impact.",
+     "Wrong: 200,000 is 40%."
+    ],
+    "exam": true
+   },
+   {
+    "q": "A control cuts expected loss from 100,000 to 30,000 and costs 45,000. What is the net benefit?",
+    "opts": [
+     "55,000",
+     "25,000",
+     "70,000",
+     "45,000"
+    ],
+    "a": 1,
+    "why": "The loss avoided is 70,000, less the 45,000 cost, giving a net benefit of 25,000.",
+    "whyopt": [
+     "Wrong: 55,000 does not come from the calculation.",
+     "Correct: avoided loss less cost.",
+     "Wrong: 70,000 is the avoided loss before cost.",
+     "Wrong: 45,000 is the cost."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Expected loss is 45,000 and the control costs 60,000 a year. The right decision is:",
+    "opts": [
+     "Accept the risk, because the control costs more than the loss it avoids",
+     "Implement the control regardless",
+     "Increase the control cost",
+     "Delete the risk register"
+    ],
+    "a": 0,
+    "why": "When cost exceeds benefit, a considered acceptance of the risk is the economic decision.",
+    "whyopt": [
+     "Correct: comparing cost and benefit.",
+     "Wrong: implementing has no economic case.",
+     "Wrong: a higher cost worsens the position.",
+     "Wrong: the register is a governance tool."
+    ]
+   },
+   {
+    "q": "What is the order of the five internal control components as the framework begins?",
+    "opts": [
+     "Monitoring, control environment, control activities",
+     "Control activities, information, control environment",
+     "Risk assessment, monitoring, control environment",
+     "Control environment, risk assessment, control activities, information and communication, monitoring"
+    ],
+    "a": 3,
+    "why": "The control environment is the foundation for the other components, and monitoring comes last.",
+    "whyopt": [
+     "Wrong: monitoring is not first.",
+     "Wrong: control activities are not the foundation.",
+     "Wrong: risk assessment follows the environment.",
+     "Correct: environment first, monitoring last."
+    ]
+   },
+   {
+    "q": "Segregation of duties aims to:",
+    "opts": [
+     "Prevent one person from custody, recording and review of an asset at the same time",
+     "Reduce headcount",
+     "Speed up processes",
+     "Increase revenue"
+    ],
+    "a": 0,
+    "why": "Spreading duties across different people makes concealing an error or a theft much harder.",
+    "whyopt": [
+     "Correct: preventing combined authority and review.",
+     "Wrong: it may add staff.",
+     "Wrong: it can slow processes.",
+     "Wrong: its aim is control, not profit."
+    ]
+   },
+   {
+    "q": "In the three lines model, what is the third line role?",
+    "opts": [
+     "Operational management that owns risk",
+     "Specialist compliance and control functions",
+     "The external auditor",
+     "Internal audit providing objective, independent assurance to management and the committee"
+    ],
+    "a": 3,
+    "why": "The first line is operations, the second compliance and the third internal audit with independent assurance.",
+    "whyopt": [
+     "Wrong: operations is the first line.",
+     "Wrong: compliance is the second line.",
+     "Wrong: the external auditor sits outside the model.",
+     "Correct: independent assurance."
+    ]
+   },
+   {
+    "q": "Which risk response transfers part of the impact to another party?",
+    "opts": [
+     "Avoidance by exiting the activity",
+     "Mitigation through an internal control",
+     "Acceptance with no action",
+     "Sharing through insurance or contracting"
+    ],
+    "a": 3,
+    "why": "Insurance moves the financial impact to the insurer, which is sharing rather than internal mitigation.",
+    "whyopt": [
+     "Wrong: avoidance exits the activity.",
+     "Wrong: mitigation reduces probability or impact internally.",
+     "Wrong: acceptance transfers nothing.",
+     "Correct: moving the impact to another party."
+    ]
+   },
+   {
+    "q": "What is the difference between inherent and residual risk?",
+    "opts": [
+     "Inherent is after controls and residual before",
+     "There is no difference",
+     "Inherent is before controls and residual after they are applied",
+     "Inherent applies only to financial risk"
+    ],
+    "a": 2,
+    "why": "Inherent exposure exists before controls, and residual is what remains once controls operate.",
+    "whyopt": [
+     "Wrong: this is reversed.",
+     "Wrong: the difference is material.",
+     "Correct: before and after controls.",
+     "Wrong: it covers all risk types."
+    ]
+   },
+   {
+    "q": "Why does internal control give no absolute assurance?",
+    "opts": [
+     "It is never tested",
+     "It covers cash only",
+     "The external auditor prevents it",
+     "It relies on human judgement, possible collusion and cost limits on coverage"
+    ],
+    "a": 3,
+    "why": "Control limits include human error, collusion, management override and the cost-benefit constraint.",
+    "whyopt": [
+     "Wrong: it is tested periodically.",
+     "Wrong: it covers all processes.",
+     "Wrong: the external auditor is unrelated.",
+     "Correct: human and economic limits."
+    ]
+   },
+   {
+    "q": "Which is a detective control?",
+    "opts": [
+     "Separating payment duties from recording",
+     "Advance approval of purchases",
+     "Monthly bank reconciliation",
+     "System access permissions"
+    ],
+    "a": 2,
+    "why": "Reconciliation finds differences after they occur, whereas segregation, approval and permissions prevent them beforehand.",
+    "whyopt": [
+     "Wrong: segregation is preventive.",
+     "Wrong: approval is preventive.",
+     "Correct: detection after the event.",
+     "Wrong: permissions are preventive."
     ]
    }
   ],

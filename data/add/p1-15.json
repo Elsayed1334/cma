@@ -1,0 +1,323 @@
+{
+ "ar": [
+  {
+   "q": "طلب سنوي ٢٥٬٠٠٠ وحدة، تكلفة الطلب ٥٠، تكلفة الحفظ ٤ للوحدة سنويًا. ما كمية الطلب الاقتصادية تقريبًا؟",
+   "opts": [
+    "٧٩١ وحدة",
+    "٥٠٠ وحدة",
+    "١٬٢٥٠ وحدة",
+    "٦٢٥ وحدة"
+   ],
+   "a": 0,
+   "why": "EOQ = جذر(٢ × ٢٥٬٠٠٠ × ٥٠ ÷ ٤) = جذر(٦٢٥٬٠٠٠) ≈ ٧٩١ وحدة.",
+   "whyopt": [
+    "صحيح: تطبيق صيغة EOQ.",
+    "خطأ: ٥٠٠ لا تنتج عن الصيغة.",
+    "خطأ: ١٬٢٥٠ لا تنتج عن الصيغة.",
+    "خطأ: ٦٢٥ نصف الرقم الصحيح."
+   ],
+   "exam": true
+  },
+  {
+   "q": "استهلاك يومي ١٢٠ وحدة، مدة التوريد ٥ أيام، مخزون الأمان ٢٠٠. ما نقطة إعادة الطلب؟",
+   "opts": [
+    "٨٠٠",
+    "٦٠٠",
+    "٥٥٠",
+    "١٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "(١٢٠ × ٥) + ٢٠٠ = ٦٠٠ + ٢٠٠ = ٨٠٠ وحدة.",
+   "whyopt": [
+    "صحيح: استهلاك المدة + الأمان.",
+    "خطأ: ٦٠٠ أهمل مخزون الأمان.",
+    "خطأ: ٥٥٠ لا ينتج عن الحساب.",
+    "خطأ: ١٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "منتجان على قيد واحد: أ هامشه ٦٠ ويستهلك ٤ دقائق، ب هامشه ٤٠ ويستهلك دقيقتين. أي يُنتج أولًا؟",
+   "opts": [
+    "ب لأن هامشه لكل دقيقة قيد ٢٠ مقابل ١٥ لأ",
+    "أ لأن هامشه أكبر",
+    "لا فرق",
+    "أ لأن زمنه أطول"
+   ],
+   "a": 0,
+   "why": "الترتيب في نظرية القيود بالهامش لكل وحدة من المورد المقيد: ب ٢٠ وأ ١٥، فب أولًا.",
+   "whyopt": [
+    "صحيح: الهامش لكل دقيقة قيد.",
+    "خطأ: الهامش المطلق لا يكفي.",
+    "خطأ: الفرق قائم.",
+    "خطأ: الزمن الأطول ليس ميزة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "تكلفة متغيرة ٢٢ للوحدة، وتكاليف ثابتة قابلة للتجنب ٩٠٬٠٠٠، وسعر الشراء ٣٠، والحجم ١٢٬٠٠٠ وحدة. الأفضل:",
+   "opts": [
+    "التصنيع بتوفير ٦٬٠٠٠",
+    "الشراء بتوفير ٦٬٠٠٠",
+    "التعادل التام",
+    "الشراء بتوفير ٩٦٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "التصنيع = ٢٦٤٬٠٠٠ + ٩٠٬٠٠٠ = ٣٥٤٬٠٠٠ مقابل شراء ٣٦٠٬٠٠٠، فالتصنيع أفضل بـ٦٬٠٠٠.",
+   "whyopt": [
+    "صحيح: مقارنة التكلفة الكلية الملائمة.",
+    "خطأ: الإشارة معكوسة.",
+    "خطأ: يوجد فرق.",
+    "خطأ: ٩٦٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "متوسط المخزون ٢٥٠٬٠٠٠ ومعدل تكلفة الحفظ ١٨٪ سنويًا. ما تكلفة الحفظ السنوية؟",
+   "opts": [
+    "٤٥٬٠٠٠",
+    "٢٥٠٬٠٠٠",
+    "١٨٬٠٠٠",
+    "٢٧٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٢٥٠٬٠٠٠ × ١٨٪ = ٤٥٬٠٠٠ سنويًا.",
+   "whyopt": [
+    "صحيح: متوسط المخزون × المعدل.",
+    "خطأ: ٢٥٠٬٠٠٠ هي قيمة المخزون.",
+    "خطأ: ١٨٬٠٠٠ هو المعدل بالمئات.",
+    "خطأ: ٢٧٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "«الأسطوانة والمخزن والحبل» (Drum-Buffer-Rope) في نظرية القيود تعني:",
+   "opts": [
+    "جدولة الإنتاج بوتيرة القيد مع مخزن وقائي قبله وربط الإطلاق بوتيرته",
+    "زيادة المخزون في كل المراحل",
+    "تشغيل كل الموارد بكامل طاقتها",
+    "تقليل عدد الموردين"
+   ],
+   "a": 0,
+   "why": "القيد هو الأسطوانة التي تحدد الوتيرة، والمخزن يحميها، والحبل يمنع الإطلاق الزائد قبلها.",
+   "whyopt": [
+    "صحيح: وتيرة القيد تحكم الإطلاق.",
+    "خطأ: المخزون يقيد عند القيد لا في كل المراحل.",
+    "خطأ: التشغيل الكامل يخلق مخزونًا.",
+    "خطأ: ليس سياسة موردين."
+   ]
+  },
+  {
+   "q": "مخزون الأمان ٢٠٠ وحدة وتكلفة حفظها ٥ للوحدة، وتكلفة النفاد المتوقعة بدونها ١٬٨٠٠. القرار السليم:",
+   "opts": [
+    "الإبقاء على مخزون الأمان لأن تكلفته ١٬٠٠٠ أقل من تكلفة النفاد",
+    "إلغاء مخزون الأمان لأن تكلفته أعلى",
+    "زيادة مخزون الأمان إلى الضعف",
+    "لا يمكن المقارنة"
+   ],
+   "a": 0,
+   "why": "تكلفة الحفظ ٢٠٠ × ٥ = ١٬٠٠٠ أقل من ١٬٨٠٠، فيُبقى على الأمان.",
+   "whyopt": [
+    "صحيح: مقارنة تكلفة الحفظ بتكلفة النفاد.",
+    "خطأ: ١٬٠٠٠ أقل لا أعلى.",
+    "خطأ: المضاعفة ترفع التكلفة بلا مبرر.",
+    "خطأ: المقارنة ممكنة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أي عامل نوعي يؤثر في اختيار المورد ولا يظهر في سعر الشراء؟",
+   "opts": [
+    "الموثوقية في مواعيد التسليم وجودة الدفعات",
+    "سعر الوحدة",
+    "خصم الكمية",
+    "شروط الدفع"
+   ],
+   "a": 0,
+   "why": "الموثوقية والجودة عوامل نوعية تُقاس بأثرها على التوقف وإعادة العمل لا بالسعر المعلن.",
+   "whyopt": [
+    "صحيح: عامل نوعي.",
+    "خطأ: السعر كمي.",
+    "خطأ: الخصم كمي.",
+    "خطأ: شروط الدفع كمّية."
+   ]
+  },
+  {
+   "q": "تقليل مدة التوريد مع ثبات الاستهلاك ومخزون الأمان يؤدي إلى:",
+   "opts": [
+    "انخفاض نقطة إعادة الطلب وانخفاض المخزون المطلوب",
+    "ارتفاع نقطة إعادة الطلب",
+    "زيادة مخزون الأمان حتمًا",
+    "لا أثر"
+   ],
+   "a": 0,
+   "why": "نقطة إعادة الطلب = الاستهلاك خلال مدة التوريد + الأمان، فقصر المدة يخفض الجزء الأول.",
+   "whyopt": [
+    "صحيح: مدة أقل = احتياج أقل.",
+    "خطأ: العكس.",
+    "خطأ: لا علاقة حتمية.",
+    "خطأ: الأثر قائم."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Annual demand is 25,000 units, order cost 50 and holding cost 4 per unit a year. What is the approximate EOQ?",
+   "opts": [
+    "791 units",
+    "500 units",
+    "1,250 units",
+    "625 units"
+   ],
+   "a": 0,
+   "why": "EOQ = sqrt(2 x 25,000 x 50 / 4) = sqrt(625,000), about 791 units.",
+   "whyopt": [
+    "Correct: applying the EOQ formula.",
+    "Wrong: 500 does not come from the formula.",
+    "Wrong: 1,250 does not come from the formula.",
+    "Wrong: 625 is half the correct figure."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Daily usage is 120 units, lead time 5 days and safety stock 200. What is the reorder point?",
+   "opts": [
+    "800",
+    "600",
+    "550",
+    "1,000"
+   ],
+   "a": 0,
+   "why": "(120 x 5) + 200 = 600 + 200 = 800 units.",
+   "whyopt": [
+    "Correct: usage over the lead time plus safety stock.",
+    "Wrong: 600 ignores safety stock.",
+    "Wrong: 550 does not come from the calculation.",
+    "Wrong: 1,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Two products use one constraint: A has a contribution of 60 and uses 4 minutes; B has 40 and uses 2 minutes. Which should be produced first?",
+   "opts": [
+    "B, because its contribution per constraint minute is 20 against 15 for A",
+    "A, because its contribution is larger",
+    "No difference",
+    "A, because it takes longer"
+   ],
+   "a": 0,
+   "why": "Theory of constraints ranks by contribution per unit of the constrained resource: B at 20 and A at 15, so B first.",
+   "whyopt": [
+    "Correct: contribution per constraint minute.",
+    "Wrong: absolute contribution is not enough.",
+    "Wrong: a difference exists.",
+    "Wrong: a longer time is not an advantage."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Variable cost is 22 per unit, avoidable fixed costs 90,000, the purchase price 30 and volume 12,000 units. Which is better?",
+   "opts": [
+    "Making, saving 6,000",
+    "Buying, saving 6,000",
+    "Exactly break even",
+    "Buying, saving 96,000"
+   ],
+   "a": 0,
+   "why": "Making costs 264,000 + 90,000 = 354,000 against 360,000 to buy, so making saves 6,000.",
+   "whyopt": [
+    "Correct: comparing relevant total cost.",
+    "Wrong: the direction is reversed.",
+    "Wrong: a difference exists.",
+    "Wrong: 96,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Average inventory is 250,000 and the holding cost rate is 18% a year. What is the annual holding cost?",
+   "opts": [
+    "45,000",
+    "250,000",
+    "18,000",
+    "27,000"
+   ],
+   "a": 0,
+   "why": "250,000 x 18% = 45,000 a year.",
+   "whyopt": [
+    "Correct: average inventory times the rate.",
+    "Wrong: 250,000 is the inventory value.",
+    "Wrong: 18,000 treats the rate as a value.",
+    "Wrong: 27,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "In theory of constraints, drum-buffer-rope means:",
+   "opts": [
+    "Scheduling production at the constraint pace, with a protective buffer before it and releasing work at that pace",
+    "Increasing inventory at every stage",
+    "Running every resource at full capacity",
+    "Reducing the number of suppliers"
+   ],
+   "a": 0,
+   "why": "The constraint is the drum setting the pace, the buffer protects it and the rope prevents releasing work faster than it can absorb.",
+   "whyopt": [
+    "Correct: the constraint pace governs release.",
+    "Wrong: buffers sit at the constraint, not everywhere.",
+    "Wrong: full utilisation builds inventory.",
+    "Wrong: it is not a supplier policy."
+   ]
+  },
+  {
+   "q": "Safety stock is 200 units with a holding cost of 5 per unit, and expected stockout cost without it is 1,800. The right decision is:",
+   "opts": [
+    "Keep the safety stock because its 1,000 cost is below the 1,800 stockout cost",
+    "Drop it because its cost is higher",
+    "Double the safety stock",
+    "No comparison is possible"
+   ],
+   "a": 0,
+   "why": "Holding cost is 200 x 5 = 1,000, below 1,800, so the safety stock is worth keeping.",
+   "whyopt": [
+    "Correct: holding cost against stockout cost.",
+    "Wrong: 1,000 is lower, not higher.",
+    "Wrong: doubling raises cost without justification.",
+    "Wrong: comparison is possible."
+   ]
+  },
+  {
+   "q": "Which qualitative factor affects supplier selection without appearing in the purchase price?",
+   "opts": [
+    "Reliability of delivery dates and batch quality",
+    "Unit price",
+    "Quantity discounts",
+    "Payment terms"
+   ],
+   "a": 0,
+   "why": "Reliability and quality are qualitative factors felt through downtime and rework rather than the quoted price.",
+   "whyopt": [
+    "Correct: a qualitative factor.",
+    "Wrong: price is quantitative.",
+    "Wrong: discounts are quantitative.",
+    "Wrong: payment terms are quantitative."
+   ]
+  },
+  {
+   "q": "Cutting lead time with unchanged usage and safety stock leads to:",
+   "opts": [
+    "A lower reorder point and lower inventory required",
+    "A higher reorder point",
+    "A higher safety stock for certain",
+    "No effect"
+   ],
+   "a": 0,
+   "why": "The reorder point is usage over the lead time plus safety stock, so a shorter lead time cuts the first part.",
+   "whyopt": [
+    "Correct: less time means less need.",
+    "Wrong: the opposite.",
+    "Wrong: no necessary link.",
+    "Wrong: the effect is real."
+   ]
+  }
+ ]
+}

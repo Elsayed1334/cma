@@ -1,0 +1,354 @@
+{
+ "ar": [
+  {
+   "q": "عملية بثلاث خطوات طاقتها ٢٠٠ و١٥٠ و١٨٠ وحدة في الساعة. ما طاقة العملية؟",
+   "opts": [
+    "١٥٠ وحدة في الساعة",
+    "٢٠٠ وحدة في الساعة",
+    "١٧٦ وحدة في الساعة",
+    "٥٣٠ وحدة في الساعة"
+   ],
+   "a": 0,
+   "why": "طاقة العملية تساوي طاقة أضعف حلقة، وهي ١٥٠ وحدة في الساعة.",
+   "whyopt": [
+    "صحيح: القيد يحدد الطاقة.",
+    "خطأ: ٢٠٠ أعلى خطوة.",
+    "خطأ: ١٧٦ متوسط مضلل.",
+    "خطأ: ٥٣٠ مجموع الخطوات."
+   ],
+   "exam": true
+  },
+  {
+   "q": "تكاليف الجودة: وقاية ٩٠٬٠٠٠ وتقييم ٧٠٬٠٠٠ وفشل داخلي ٦٠٬٠٠٠ وفشل خارجي ١٨٠٬٠٠٠. ما الإجمالي ونسبته من مبيعات ١٠٬٠٠٠٬٠٠٠؟",
+   "opts": [
+    "٤٠٠٬٠٠٠ و٤٪",
+    "٣١٠٬٠٠٠ و٣٫١٪",
+    "٤٠٠٬٠٠٠ و٤٠٪",
+    "٢٤٠٬٠٠٠ و٢٫٤٪"
+   ],
+   "a": 0,
+   "why": "الإجمالي ٤٠٠٬٠٠٠، ونسبته ٤٠٠٬٠٠٠ ÷ ١٠٬٠٠٠٬٠٠٠ = ٤٪.",
+   "whyopt": [
+    "صحيح: مجموع الفئات ونسبته للمبيعات.",
+    "خطأ: ٣١٠٬٠٠٠ أهمل الوقاية.",
+    "خطأ: النسبة ٤٠٪ خاطئة.",
+    "خطأ: ٢٤٠٬٠٠٠ مجموع جزئي."
+   ],
+   "exam": true
+  },
+  {
+   "q": "معدل الإنجاز من المرة الأولى ٩٥٪ والطلب ٢٠٬٠٠٠ وحدة. كم وحدة تحتاج إعادة عمل؟",
+   "opts": [
+    "١٬٠٠٠ وحدة",
+    "٥٠٠ وحدة",
+    "١٬٩٠٠ وحدة",
+    "٢٬٠٠٠ وحدة"
+   ],
+   "a": 0,
+   "why": "٥٪ × ٢٠٬٠٠٠ = ١٬٠٠٠ وحدة تحتاج إعادة عمل.",
+   "whyopt": [
+    "صحيح: نسبة العيب × الطلب.",
+    "خطأ: ٥٠٠ نسبة ٢٫٥٪.",
+    "خطأ: ١٬٩٠٠ لا تنتج عن الحساب.",
+    "خطأ: ٢٬٠٠٠ نسبة ١٠٪."
+   ],
+   "exam": true
+  },
+  {
+   "q": "قانون ليتل: معدل الإنتاج ٦٠ وحدة في الساعة وزمن الدورة ٢٫٥ ساعة. ما حجم العمل تحت التنفيذ؟",
+   "opts": [
+    "١٥٠ وحدة",
+    "٦٠ وحدة",
+    "٢٤ وحدة",
+    "١٢٠ وحدة"
+   ],
+   "a": 0,
+   "why": "WIP = المعدل × زمن الدورة = ٦٠ × ٢٫٥ = ١٥٠ وحدة.",
+   "whyopt": [
+    "صحيح: حاصل ضرب المعدل في الزمن.",
+    "خطأ: ٦٠ هو المعدل فقط.",
+    "خطأ: ٢٤ ناتج قسمة خاطئة.",
+    "خطأ: ١٢٠ يستخدم ساعتين."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أي مما يلي يُصنَّف تكلفة وقاية؟",
+   "opts": [
+    "تدريب العاملين وتصميم العملية لمنع العيب",
+    "فحص المنتج النهائي",
+    "إعادة العمل",
+    "معالجة شكوى عميل"
+   ],
+   "a": 0,
+   "why": "التدريب وتصميم العملية يمنعان العيب قبل حدوثه، فهو وقاية لا تقييم ولا فشل.",
+   "whyopt": [
+    "صحيح: منع قبل الحدوث.",
+    "خطأ: الفحص تقييم.",
+    "خطأ: إعادة العمل فشل داخلي.",
+    "خطأ: الشكوى فشل خارجي."
+   ]
+  },
+  {
+   "q": "أي مما يلي يُصنَّف تكلفة تقييم؟",
+   "opts": [
+    "فحص واختبار المنتج أثناء الإنتاج",
+    "ضبط العملية إحصائيًا لمنع الانحراف",
+    "التدريب على الجودة",
+    "سحب منتج معيب من السوق"
+   ],
+   "a": 0,
+   "why": "التقييم يقيس مدى المطابقة عبر الفحص والاختبار، بخلاف الوقاية التي تمنع العيب.",
+   "whyopt": [
+    "صحيح: قياس المطابقة.",
+    "خطأ: الضبط الإحصائي وقاية.",
+    "خطأ: التدريب وقاية.",
+    "خطأ: السحب فشل خارجي."
+   ]
+  },
+  {
+   "q": "ما الترتيب الصحيح لمراحل ستة سيجما (DMAIC)؟",
+   "opts": [
+    "التعريف ثم القياس ثم التحليل ثم التحسين ثم الضبط",
+    "التحليل ثم التعريف ثم القياس ثم الضبط ثم التحسين",
+    "القياس ثم التعريف ثم الضبط ثم التحليل ثم التحسين",
+    "الضبط ثم التحسين ثم التحليل ثم القياس ثم التعريف"
+   ],
+   "a": 0,
+   "why": "DMAIC يبدأ بتعريف المشكلة وينتهي بضبط المكسب واستمراريته.",
+   "whyopt": [
+    "صحيح: التعريف أولًا والضبط آخرًا.",
+    "خطأ: التحليل لا يسبق التعريف.",
+    "خطأ: الضبط ليس في المنتصف.",
+    "خطأ: ترتيب معكوس."
+   ]
+  },
+  {
+   "q": "ما الغرض من خريطة تدفق القيمة (Value Stream Mapping)؟",
+   "opts": [
+    "كشف الأنشطة غير المضيفة للقيمة وأزمنة الانتظار لتحسين التدفق",
+    "حساب تكلفة الوحدة بدقة محاسبية",
+    "تقييم أداء المديرين",
+    "تحديد سعر البيع"
+   ],
+   "a": 0,
+   "why": "الخريطة تُظهر تدفق المواد والمعلومات والانتظار، فتكشف الهدر قبل التحسين.",
+   "whyopt": [
+    "صحيح: كشف الهدر والانتظار.",
+    "خطأ: ليست أداة تكلفة دقيقة.",
+    "خطأ: ليست تقييم أداء.",
+    "خطأ: ليست تسعيرًا."
+   ]
+  },
+  {
+   "q": "أي مما يلي هدر (Muda) في التفكير الرشيق؟",
+   "opts": [
+    "الانتظار بين الخطوات",
+    "التدريب على الجودة",
+    "الصيانة الوقائية",
+    "قياس زمن الدورة"
+   ],
+   "a": 0,
+   "why": "الانتظار لا يضيف قيمة للعميل، وهو أحد أنواع الهدر السبعة.",
+   "whyopt": [
+    "صحيح: انتظار بلا قيمة.",
+    "خطأ: التدريب استثمار.",
+    "خطأ: الصيانة الوقائية تقلل التوقف.",
+    "خطأ: القياس أداة تحسين."
+   ]
+  },
+  {
+   "q": "عند زيادة الإنفاق على الوقاية إلى حد معقول، الأثر المتوقع:",
+   "opts": [
+    "انخفاض تكاليف الفشل الداخلي والخارجي وانخفاض إجمالي تكاليف الجودة",
+    "زيادة إجمالي تكاليف الجودة دائمًا",
+    "ارتفاع الفشل الخارجي",
+    "لا أثر على التكاليف"
+   ],
+   "a": 0,
+   "why": "الوقاية تمنع العيوب فينخفض الفشل بدرجة أكبر من الزيادة في الوقاية، فينخفض الإجمالي.",
+   "whyopt": [
+    "صحيح: منع أرخص من المعالجة.",
+    "خطأ: الإجمالي ينخفض عادةً.",
+    "خطأ: الفشل الخارجي ينخفض.",
+    "خطأ: الأثر قائم."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "A process has three steps with capacities of 200, 150 and 180 units an hour. What is the process capacity?",
+   "opts": [
+    "150 units an hour",
+    "200 units an hour",
+    "176 units an hour",
+    "530 units an hour"
+   ],
+   "a": 0,
+   "why": "Process capacity equals the weakest link, which is 150 units an hour.",
+   "whyopt": [
+    "Correct: the constraint sets capacity.",
+    "Wrong: 200 is the fastest step.",
+    "Wrong: 176 is a misleading average.",
+    "Wrong: 530 is the sum of the steps."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Quality costs are prevention 90,000, appraisal 70,000, internal failure 60,000 and external failure 180,000. What is the total and its share of sales of 10,000,000?",
+   "opts": [
+    "400,000 and 4%",
+    "310,000 and 3.1%",
+    "400,000 and 40%",
+    "240,000 and 2.4%"
+   ],
+   "a": 0,
+   "why": "The total is 400,000, which is 400,000 / 10,000,000 = 4% of sales.",
+   "whyopt": [
+    "Correct: the sum of the categories and its sales ratio.",
+    "Wrong: 310,000 omits prevention.",
+    "Wrong: 40% is the wrong ratio.",
+    "Wrong: 240,000 is a partial sum."
+   ],
+   "exam": true
+  },
+  {
+   "q": "First pass yield is 95% and demand is 20,000 units. How many units need rework?",
+   "opts": [
+    "1,000 units",
+    "500 units",
+    "1,900 units",
+    "2,000 units"
+   ],
+   "a": 0,
+   "why": "5% x 20,000 = 1,000 units need rework.",
+   "whyopt": [
+    "Correct: defect rate times demand.",
+    "Wrong: 500 is 2.5%.",
+    "Wrong: 1,900 does not come from the calculation.",
+    "Wrong: 2,000 is 10%."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Little law: output rate is 60 units an hour and cycle time 2.5 hours. What is work in process?",
+   "opts": [
+    "150 units",
+    "60 units",
+    "24 units",
+    "120 units"
+   ],
+   "a": 0,
+   "why": "WIP = rate x cycle time = 60 x 2.5 = 150 units.",
+   "whyopt": [
+    "Correct: rate times time.",
+    "Wrong: 60 is the rate alone.",
+    "Wrong: 24 comes from a wrong division.",
+    "Wrong: 120 uses two hours."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Which is classified as a prevention cost?",
+   "opts": [
+    "Staff training and process design to prevent defects",
+    "Final product inspection",
+    "Rework",
+    "Handling a customer complaint"
+   ],
+   "a": 0,
+   "why": "Training and process design stop defects before they occur, so they are prevention rather than appraisal or failure.",
+   "whyopt": [
+    "Correct: prevention before the event.",
+    "Wrong: inspection is appraisal.",
+    "Wrong: rework is internal failure.",
+    "Wrong: a complaint is external failure."
+   ]
+  },
+  {
+   "q": "Which is classified as an appraisal cost?",
+   "opts": [
+    "Inspecting and testing the product during production",
+    "Statistical process control to prevent drift",
+    "Quality training",
+    "Recalling a defective product"
+   ],
+   "a": 0,
+   "why": "Appraisal measures conformance through inspection and testing, unlike prevention which stops the defect.",
+   "whyopt": [
+    "Correct: measuring conformance.",
+    "Wrong: statistical control is prevention.",
+    "Wrong: training is prevention.",
+    "Wrong: a recall is external failure."
+   ]
+  },
+  {
+   "q": "What is the correct order of the six sigma DMAIC phases?",
+   "opts": [
+    "Define, Measure, Analyse, Improve, Control",
+    "Analyse, Define, Measure, Control, Improve",
+    "Measure, Define, Control, Analyse, Improve",
+    "Control, Improve, Analyse, Measure, Define"
+   ],
+   "a": 0,
+   "why": "DMAIC starts by defining the problem and ends by controlling and sustaining the gain.",
+   "whyopt": [
+    "Correct: define first, control last.",
+    "Wrong: analysis does not precede definition.",
+    "Wrong: control is not in the middle.",
+    "Wrong: the order is reversed."
+   ]
+  },
+  {
+   "q": "What is the purpose of value stream mapping?",
+   "opts": [
+    "To expose non-value-adding activities and waiting time in order to improve flow",
+    "To compute unit cost with accounting precision",
+    "To evaluate manager performance",
+    "To set the selling price"
+   ],
+   "a": 0,
+   "why": "The map shows material, information and waiting flow so waste is visible before improvement.",
+   "whyopt": [
+    "Correct: exposing waste and waiting.",
+    "Wrong: it is not a precise costing tool.",
+    "Wrong: it is not performance evaluation.",
+    "Wrong: it is not pricing."
+   ]
+  },
+  {
+   "q": "Which is waste (muda) in lean thinking?",
+   "opts": [
+    "Waiting between steps",
+    "Quality training",
+    "Preventive maintenance",
+    "Measuring cycle time"
+   ],
+   "a": 0,
+   "why": "Waiting adds no customer value and is one of the seven wastes.",
+   "whyopt": [
+    "Correct: waiting without value.",
+    "Wrong: training is an investment.",
+    "Wrong: preventive maintenance cuts downtime.",
+    "Wrong: measurement is an improvement tool."
+   ]
+  },
+  {
+   "q": "Raising prevention spending to a sensible level is expected to:",
+   "opts": [
+    "Lower internal and external failure costs and lower total quality cost",
+    "Always raise total quality cost",
+    "Raise external failure",
+    "Have no cost effect"
+   ],
+   "a": 0,
+   "why": "Prevention stops defects, so failure falls by more than prevention rises and the total declines.",
+   "whyopt": [
+    "Correct: prevention is cheaper than cure.",
+    "Wrong: the total usually falls.",
+    "Wrong: external failure falls.",
+    "Wrong: the effect is real."
+   ]
+  }
+ ]
+}
