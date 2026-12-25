@@ -1,0 +1,652 @@
+{
+ "ar": [
+  {
+   "q": "عرض ٦٬٠٠٠ وحدة بسعر ٦٨ وتكلفة متغيرة ٦٠ وتجهيز ١٨٬٠٠٠. ما صافي المساهمة الإضافية؟",
+   "opts": [
+    "٣٠٬٠٠٠",
+    "٤٨٬٠٠٠",
+    "١٨٬٠٠٠",
+    "١٢٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٦٬٠٠٠ × ٨ = ٤٨٬٠٠٠، ناقص ١٨٬٠٠٠ تجهيز = ٣٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: المساهمة ناقص التكلفة الإضافية.",
+    "خطأ: ٤٨٬٠٠٠ قبل خصم التجهيز.",
+    "خطأ: ١٨٬٠٠٠ هي التكلفة الإضافية.",
+    "خطأ: ١٢٬٠٠٠ لا تنتج عن الحساب."
+   ]
+  },
+  {
+   "q": "منتج مساهمته ٩٠٬٠٠٠ وحصته من الثابت المشترك ١٢٠٬٠٠٠. ما أثر سحبه على ربح الشركة؟",
+   "opts": [
+    "ينخفض ٩٠٬٠٠٠ لأن الثابت المشترك لا يتجنب بالسحب",
+    "يرتفع ٣٠٬٠٠٠",
+    "لا يتغير",
+    "ينخفض ١٢٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "الثابت المشترك يُدفع سواء بقي المنتج أو سُحب، فالسحب يفقد المساهمة ٩٠٬٠٠٠ ويزيد الخسارة.",
+   "whyopt": [
+    "صحيح: فقد المساهمة بلا تجنب للثابت.",
+    "خطأ: لا يرتفع بل ينخفض.",
+    "خطأ: يتغير بانخفاض.",
+    "خطأ: ١٢٠٬٠٠٠ توزيع لا أثر نقدي."
+   ]
+  },
+  {
+   "q": "إيراد إضافي ٦٠٬٠٠٠ وتكلفة إضافية ٨٠٬٠٠٠ للمعالجة. ما القرار؟",
+   "opts": [
+    "البيع عند نقطة الانفصال لأن المعالجة تخسر ٢٠٬٠٠٠",
+    "المعالجة لأن الإيراد يزيد",
+    "المعالجة لأن التكلفة ثابتة",
+    "لا يمكن التحديد"
+   ],
+   "a": 0,
+   "why": "تكلفة المعالجة تتجاوز الإيراد الإضافي بـ٢٠٬٠٠٠، فالبيع عند الانفصال أفضل.",
+   "whyopt": [
+    "صحيح: تكلفة إضافية أعلى من إيراد إضافي.",
+    "خطأ: زيادة الإيراد لا تعني زيادة الربح.",
+    "خطأ: التكلفة الإضافية هنا متغيرة.",
+    "خطأ: القرار واضح."
+   ]
+  },
+  {
+   "q": "أي تكلفة لا تدخل قرار استبدال أصل؟",
+   "opts": [
+    "القيمة الدفترية للأصل القديم",
+    "سعر الأصل الجديد",
+    "قيمة بيع الأصل القديم الآن",
+    "الوفر في تكلفة التشغيل"
+   ],
+   "a": 0,
+   "why": "القيمة الدفترية تكلفة ماضية غارقة لا تتغير بالقرار، فلا تدخل المقارنة.",
+   "whyopt": [
+    "صحيح: تكلفة غارقة.",
+    "خطأ: سعر الجديد تدفق مستقبلي.",
+    "خطأ: قيمة البيع تكلفة فرصة.",
+    "خطأ: الوفر تدفق مستقبلي."
+   ]
+  },
+  {
+   "q": "ما شرطا قبول الطلب الخاص؟",
+   "opts": [
+    "وجود طاقة فائضة وأن تكون المساهمة الإضافية موجبة بعد كل التكاليف الإضافية",
+    "أن يكون السعر أعلى من التكلفة الكاملة",
+    "أن يكون العميل جديدًا",
+    "أن يكون الطلب كبيرًا"
+   ],
+   "a": 0,
+   "why": "الطلب الخاص يُقبل إذا لم يزاحم البيع العادي (طاقة فائضة) وحقق مساهمة إضافية موجبة.",
+   "whyopt": [
+    "صحيح: طاقة فائضة ومساهمة موجبة.",
+    "خطأ: شرط التكلفة الكاملة يلغي فكرة القرار.",
+    "خطأ: نوع العميل ليس شرطًا.",
+    "خطأ: الحجم ليس شرطًا."
+   ]
+  },
+  {
+   "q": "كيف تُرتّب المنتجات عند مورد نادر؟",
+   "opts": [
+    "بالمساهمة لكل وحدة من المورد النادر",
+    "بالمساهمة للوحدة المنتج",
+    "بسعر البيع",
+    "بالتكلفة الكاملة"
+   ],
+   "a": 0,
+   "why": "المورد النادر هو القيد، فتُرتّب المنتجات بما تحققه من مساهمة لكل وحدة منه.",
+   "whyopt": [
+    "صحيح: المساهمة لكل وحدة من المورد.",
+    "خطأ: المساهمة للوحدة لا تحكم عند وجود قيد.",
+    "خطأ: السعر لا يعكس المساهمة.",
+    "خطأ: التكلفة الكاملة ليست أساس الترتيب."
+   ]
+  },
+  {
+   "q": "لماذا لا تُستخدم التكلفة الكاملة حدًا أدنى في القرار قصير الأجل؟",
+   "opts": [
+    "لأن التكاليف الثابتة لا تتغير بالقرار فتحميلها يرفض طلبات مربحة فعليًا",
+    "لأن التكلفة الكاملة غير دقيقة",
+    "لأن الأسعار لا تُحدد",
+    "لأن المتغيرة غير معروفة"
+   ],
+   "a": 0,
+   "why": "الحد الأدنى ذو الصلة هو التكلفة المتغيرة وما يتجنب، أما الثابت فمحمّل تحميلًا قد يرفض مساهمة موجبة.",
+   "whyopt": [
+    "صحيح: الثابت لا يتغير بالقرار.",
+    "خطأ: التكلفة الكاملة دقيقة لكن غير ملائمة هنا.",
+    "خطأ: الأسعار تُحدد.",
+    "خطأ: المتغيرة معروفة."
+   ]
+  },
+  {
+   "q": "ما التكلفة الفرصية في قرار يستخدم طاقة فائضة حقيقية؟",
+   "opts": [
+    "صفر لأن الطاقة لا بديل لها حاليًا",
+    "تكلفة الأصل الثابت",
+    "تكلفة الفرصة للعمالة",
+    "تكلفة المواد"
+   ],
+   "a": 0,
+   "why": "الطاقة الفائضة بلا استخدام بديل لا تكلفة فرصة لها، أما لو كان لها استخدام بديل فتُحتسب مساهمته الضائعة.",
+   "whyopt": [
+    "صحيح: لا بديل فلا تكلفة فرصة.",
+    "خطأ: الأصل الثابت ليس تكلفة فرصة.",
+    "خطأ: العمالة قد تكون ثابتة.",
+    "خطأ: المواد تكلفة متغيرة."
+   ]
+  },
+  {
+   "q": "أي خصائص تجعل التكلفة ذات صلة بالقرار؟",
+   "opts": [
+    "أن تكون مستقبلية ومختلفة بين البدائل وقابلة للتجنب",
+    "أن تكون ماضية ومؤكدة",
+    "أن تكون موزعة بالتساوي",
+    "أن تكون ثابتة دائمًا"
+   ],
+   "a": 0,
+   "why": "الصلة تقتضي أن تكون التكلفة مستقبلية وتختلف بين البدائل ويمكن تجنبها باتخاذ القرار.",
+   "whyopt": [
+    "صحيح: مستقبلية ومختلفة وقابلة للتجنب.",
+    "خطأ: الماضية غير ذات صلة.",
+    "خطأ: التوزيع المتساوي لا يعني الصلة.",
+    "خطأ: الثبات لا يعني الصلة."
+   ]
+  },
+  {
+   "q": "أي بند يُعد تكلفة غارقة؟",
+   "opts": [
+    "مصاريف بحث وتطوير أُنفقت في السنة الماضية",
+    "سعر المواد التي ستُشترى",
+    "أجر إضافي للعمل الإضافي",
+    "تكلفة شحن الطلب الجديد"
+   ],
+   "a": 0,
+   "why": "المصروف الماضي لا يمكن استرداده ولا يتغير بالقرار، فهو تكلفة غارقة.",
+   "whyopt": [
+    "صحيح: ماضية لا تتغير بالقرار.",
+    "خطأ: شراء المواد تدفق مستقبلي.",
+    "خطأ: الأجر الإضافي مستقبلي.",
+    "خطأ: الشحن مستقبلي."
+   ]
+  },
+  {
+   "q": "كيف تُعالج التكاليف الثابتة المشتركة الموزعة في قرار الاستمرار أو السحب؟",
+   "opts": [
+    "تُستبعد لأنها لا تتجنب بالسحب وتُعاد توزيعها على الباقي",
+    "تُحتسب كاملة ضد المنتج",
+    "تُضاعف",
+    "تُهمل كل التكاليف الثابتة"
+   ],
+   "a": 0,
+   "why": "المشترك الموزع يبقى بعد السحب وينتقل إلى المنتجات الباقية، فلا يدخل في مقارنة السحب.",
+   "whyopt": [
+    "صحيح: لا يتجنب بالسحب.",
+    "خطأ: تحميله كاملًا يشوه القرار.",
+    "خطأ: لا يُضاعف.",
+    "خطأ: الثابتة المتتبعة القابلة للتجنب تُحتسب."
+   ]
+  },
+  {
+   "q": "قطاع بهامش قطاع سالب بعد التكاليف المتتبعة. ما القرار المبدئي؟",
+   "opts": [
+    "دراسة السحب لأن تكاليفه المتتبعة تتجاوز إيراده",
+    "الاحتفاظ به دائمًا",
+    "رفع توزيع الثابت عليه",
+    "لا يمكن الحكم"
+   ],
+   "a": 0,
+   "why": "هامش القطاع السالب بعد المتتبعة يعني أن سحبه يحسن الربح، مع مراجعة الآثار غير المالية.",
+   "whyopt": [
+    "صحيح: المتتبعة تتجاوز الإيراد.",
+    "خطأ: الاحتفاظ الدائم يهدر الربح.",
+    "خطأ: رفع التوزيع لا يغير الواقع.",
+    "خطأ: يمكن الحكم."
+   ]
+  },
+  {
+   "q": "في قرار البيع أو التصنيع الإضافي، ما المقارنة الصحيحة؟",
+   "opts": [
+    "الإيراد الإضافي مقابل التكلفة الإضافية فقط",
+    "الإيراد الكلي مقابل التكلفة الكلية",
+    "سعر البيع مقابل التكلفة المتغيرة للوحدة",
+    "التكلفة الغارقة مقابل الإيراد"
+   ],
+   "a": 0,
+   "why": "التكاليف المشتركة الماضية لا تتغير بالمعالجة الإضافية، فالمقارنة تقتصر على الإضافي.",
+   "whyopt": [
+    "صحيح: الإضافي مقابل الإضافي.",
+    "خطأ: الكلي يشمل ما لا يتغير.",
+    "خطأ: هذا قرار تسعير لا معالجة.",
+    "خطأ: الغارقة لا تدخل."
+   ]
+  },
+  {
+   "q": "تكلفة الصنع ٥٠ للوحدة والشراء ٥٥، لكن الطاقة المستخدمة في الصنع يمكن تأجيرها بما يعادل ٨ للوحدة. ما القرار؟",
+   "opts": [
+    "الشراء لأن تكلفة الصنع ذات الصلة ٥٨ أعلى من ٥٥",
+    "الصنع لأن ٥٠ أقل من ٥٥",
+    "متساويان",
+    "لا يمكن التحديد"
+   ],
+   "a": 0,
+   "why": "تُضاف التكلفة الفرصية ٨ إلى تكلفة الصنع فتصبح ٥٨، وهي أعلى من سعر الشراء ٥٥.",
+   "whyopt": [
+    "صحيح: ٥٠ + ٨ = ٥٨ مقابل ٥٥.",
+    "خطأ: هذا يتجاهل التكلفة الفرصية.",
+    "خطأ: ٥٨ لا تساوي ٥٥.",
+    "خطأ: القرار ممكن."
+   ]
+  },
+  {
+   "q": "منتج A مساهمته ٣٠ ويستهلك ساعتين من مورد نادر، ومنتج B مساهمته ٢٠ ويستهلك نصف ساعة. أي يُنتج أولًا؟",
+   "opts": [
+    "B لأن مساهمته ٤٠ للساعة مقابل ١٥",
+    "A لأن مساهمته للوحدة أعلى",
+    "متساويان",
+    "لا يمكن الترتيب"
+   ],
+   "a": 0,
+   "why": "٣٠ ÷ ٢ = ١٥ و٢٠ ÷ ٠٫٥ = ٤٠، فالترتيب يتبع المساهمة لكل ساعة من المورد النادر.",
+   "whyopt": [
+    "صحيح: ٤٠ أعلى من ١٥ للساعة.",
+    "خطأ: المساهمة للوحدة لا تحكم.",
+    "خطأ: ٤٠ لا تساوي ١٥.",
+    "خطأ: الترتيب ممكن."
+   ]
+  },
+  {
+   "q": "أصل قديم قيمته الدفترية ١٠٠٬٠٠٠ وقيمة بيعه الآن ٦٠٬٠٠٠ وجديد بـ٤٠٠٬٠٠٠ ووفر سنوي ٩٠٬٠٠٠. ما التكلفة الأولية ذات الصلة بالاستبدال؟",
+   "opts": [
+    "٣٤٠٬٠٠٠ أي سعر الجديد ناقص حصيلة بيع القديم",
+    "٤٠٠٬٠٠٠",
+    "١٠٠٬٠٠٠",
+    "٥٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "الصافي المدفوع هو ٤٠٠٬٠٠٠ − ٦٠٬٠٠٠ = ٣٤٠٬٠٠٠، والقيمة الدفترية غارقة.",
+   "whyopt": [
+    "صحيح: التدفق الصافي للاستبدال.",
+    "خطأ: ٤٠٠٬٠٠٠ يتجاهل حصيلة البيع.",
+    "خطأ: ١٠٠٬٠٠٠ قيمة دفترية غارقة.",
+    "خطأ: ٥٠٠٬٠٠٠ جمع لا طرح."
+   ]
+  },
+  {
+   "q": "ما أقل سعر مقبول لطلب خاص مع طاقة فائضة؟",
+   "opts": [
+    "التكلفة المتغيرة للوحدة زائد أي تكاليف إضافية للطلب مقسومة على الوحدات",
+    "التكلفة الكاملة للوحدة",
+    "سعر البيع العادي",
+    "التكلفة الثابتة للوحدة"
+   ],
+   "a": 0,
+   "why": "الحد الأدنى هو التكلفة المتغيرة مع التكاليف الإضافية الخاصة بالطلب، لأن الثابت لا يتغير.",
+   "whyopt": [
+    "صحيح: المتغيرة مع الإضافي.",
+    "خطأ: الكاملة تشمل ثابتًا لا يتغير.",
+    "خطأ: السعر العادي أعلى من اللازم.",
+    "خطأ: الثابتة لا تدخل الحد الأدنى."
+   ]
+  },
+  {
+   "q": "أي بند غير مالي يجب مراعاته في قرار الطلب الخاص؟",
+   "opts": [
+    "أثر السعر المخفض على توقعات العملاء الحاليين",
+    "مقدار التكلفة المتغيرة",
+    "عدد الوحدات",
+    "تكلفة التجهيز"
+   ],
+   "a": 0,
+   "why": "قبول سعر منخفض قد يدفع العملاء الحاليين للمطالبة به أو يضر بسمعة التسعير، وهو أثر غير مالي جوهري.",
+   "whyopt": [
+    "صحيح: أثر على توقعات العملاء.",
+    "خطأ: المتغيرة بند مالي.",
+    "خطأ: عدد الوحدات مالي.",
+    "خطأ: تكلفة التجهيز مالية."
+   ]
+  },
+  {
+   "q": "ما الفرق بين القرار القابل للعكس وغير القابل للعكس في التحليل الحدّي؟",
+   "opts": [
+    "القرار غير القابل للعكس يحتاج وزنًا أكبر للآثار طويلة الأجل والتكاليف الغارقة المستقبلية",
+    "لا فرق بينهما",
+    "القابل للعكس يحتاج تحليلًا أعمق دائمًا",
+    "كلاهما يعتمد على التكلفة الكاملة"
+   ],
+   "a": 0,
+   "why": "كلما صعب التراجع ارتفعت أهمية الآثار الاستراتيجية والالتزامات المستقبلية في القرار.",
+   "whyopt": [
+    "صحيح: أثر أكبر للآثار طويلة الأجل.",
+    "خطأ: الفرق جوهري.",
+    "خطأ: غير القابل للعكس يحتاج تدقيقًا أكبر.",
+    "خطأ: التحليل الحدّي لا يعتمد على الكاملة."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "An order for 6,000 units at 68 with a variable cost of 60 and setup of 18,000. What is the net incremental contribution?",
+   "opts": [
+    "30,000",
+    "48,000",
+    "18,000",
+    "12,000"
+   ],
+   "a": 0,
+   "why": "6,000 x 8 = 48,000, less 18,000 setup = 30,000.",
+   "whyopt": [
+    "Correct: contribution less the incremental cost.",
+    "Wrong: 48,000 is before the setup cost.",
+    "Wrong: 18,000 is the incremental cost.",
+    "Wrong: 12,000 does not come from the calculation."
+   ]
+  },
+  {
+   "q": "A product contributes 90,000 and its share of common fixed cost is 120,000. What is the effect of dropping it on company profit?",
+   "opts": [
+    "It falls by 90,000 because the common fixed cost is not avoided by dropping",
+    "It rises by 30,000",
+    "It does not change",
+    "It falls by 120,000"
+   ],
+   "a": 0,
+   "why": "The common fixed cost is paid whether the product stays or goes, so dropping loses the 90,000 contribution and widens the loss.",
+   "whyopt": [
+    "Correct: contribution lost with no fixed cost avoided.",
+    "Wrong: it falls, not rises.",
+    "Wrong: it changes, downward.",
+    "Wrong: 120,000 is an allocation, not a cash effect."
+   ]
+  },
+  {
+   "q": "Additional revenue of 60,000 against additional processing cost of 80,000. What is the decision?",
+   "opts": [
+    "Sell at split-off, because further processing loses 20,000",
+    "Process further because revenue rises",
+    "Process further because cost is fixed",
+    "It cannot be determined"
+   ],
+   "a": 0,
+   "why": "The processing cost exceeds the additional revenue by 20,000, so selling at split-off is better.",
+   "whyopt": [
+    "Correct: incremental cost exceeds incremental revenue.",
+    "Wrong: higher revenue does not mean higher profit.",
+    "Wrong: the incremental cost here is variable.",
+    "Wrong: the decision is clear."
+   ]
+  },
+  {
+   "q": "Which cost is excluded from an asset replacement decision?",
+   "opts": [
+    "The book value of the old asset",
+    "The price of the new asset",
+    "The current sale value of the old asset",
+    "The operating cost saving"
+   ],
+   "a": 0,
+   "why": "Book value is a past, sunk cost that does not change with the decision, so it is excluded from the comparison.",
+   "whyopt": [
+    "Correct: a sunk cost.",
+    "Wrong: the new price is a future flow.",
+    "Wrong: the sale value is an opportunity cost.",
+    "Wrong: the saving is a future flow."
+   ]
+  },
+  {
+   "q": "What are the two conditions for accepting a special order?",
+   "opts": [
+    "Idle capacity and a positive incremental contribution after all incremental costs",
+    "A price above full cost",
+    "A new customer",
+    "A large order size"
+   ],
+   "a": 0,
+   "why": "A special order is accepted when it does not displace regular sales (idle capacity) and earns a positive incremental contribution.",
+   "whyopt": [
+    "Correct: idle capacity and positive contribution.",
+    "Wrong: a full-cost test defeats the decision logic.",
+    "Wrong: the customer type is not a condition.",
+    "Wrong: size is not a condition."
+   ]
+  },
+  {
+   "q": "How are products ranked when a resource is scarce?",
+   "opts": [
+    "By contribution per unit of the scarce resource",
+    "By contribution per unit of product",
+    "By selling price",
+    "By full cost"
+   ],
+   "a": 0,
+   "why": "The scarce resource is the constraint, so products are ranked by the contribution each unit of it generates.",
+   "whyopt": [
+    "Correct: contribution per unit of the scarce resource.",
+    "Wrong: unit contribution does not govern with a constraint.",
+    "Wrong: price does not reflect contribution.",
+    "Wrong: full cost is not the ranking basis."
+   ]
+  },
+  {
+   "q": "Why is full cost not a floor in a short-term decision?",
+   "opts": [
+    "Because fixed costs do not change with the decision, so loading them rejects orders that are genuinely profitable",
+    "Because full cost is inaccurate",
+    "Because prices are not set",
+    "Because variable cost is unknown"
+   ],
+   "a": 0,
+   "why": "The relevant floor is variable cost plus avoidable costs, and loading fixed cost can reject a positive contribution.",
+   "whyopt": [
+    "Correct: fixed cost does not change with the decision.",
+    "Wrong: full cost is accurate but unsuitable here.",
+    "Wrong: prices are set.",
+    "Wrong: variable cost is known."
+   ]
+  },
+  {
+   "q": "What is the opportunity cost when genuinely idle capacity is used?",
+   "opts": [
+    "Zero, because the capacity has no alternative use now",
+    "The fixed asset cost",
+    "The labour opportunity cost",
+    "The material cost"
+   ],
+   "a": 0,
+   "why": "Idle capacity with no alternative use has no opportunity cost, while capacity with an alternative use carries the lost contribution.",
+   "whyopt": [
+    "Correct: no alternative means no opportunity cost.",
+    "Wrong: fixed asset cost is not an opportunity cost.",
+    "Wrong: labour may be fixed.",
+    "Wrong: materials are variable cost."
+   ]
+  },
+  {
+   "q": "Which characteristics make a cost relevant to a decision?",
+   "opts": [
+    "Future, differing between alternatives and avoidable",
+    "Past and certain",
+    "Allocated equally",
+    "Always fixed"
+   ],
+   "a": 0,
+   "why": "Relevance requires the cost to be future, to differ between alternatives and to be avoidable by the decision.",
+   "whyopt": [
+    "Correct: future, differential and avoidable.",
+    "Wrong: a past cost is irrelevant.",
+    "Wrong: equal allocation does not create relevance.",
+    "Wrong: being fixed does not create relevance."
+   ]
+  },
+  {
+   "q": "Which item is a sunk cost?",
+   "opts": [
+    "Research and development spent last year",
+    "The price of materials to be bought",
+    "Extra wages for overtime",
+    "Shipping cost of a new order"
+   ],
+   "a": 0,
+   "why": "Past spending that cannot be recovered and does not change with the decision is a sunk cost.",
+   "whyopt": [
+    "Correct: past and unchanged by the decision.",
+    "Wrong: buying materials is a future flow.",
+    "Wrong: overtime wages are future.",
+    "Wrong: shipping is future."
+   ]
+  },
+  {
+   "q": "How are allocated common fixed costs treated in a keep-or-drop decision?",
+   "opts": [
+    "They are excluded because dropping does not avoid them and they are reallocated to the rest",
+    "They are charged in full against the product",
+    "They are doubled",
+    "All fixed costs are ignored"
+   ],
+   "a": 0,
+   "why": "The allocated common cost remains after a drop and moves to the remaining products, so it does not enter the drop comparison.",
+   "whyopt": [
+    "Correct: not avoided by the drop.",
+    "Wrong: charging it in full distorts the decision.",
+    "Wrong: it is not doubled.",
+    "Wrong: traceable avoidable fixed costs are included."
+   ]
+  },
+  {
+   "q": "A segment has a negative segment margin after traceable costs. What is the initial decision?",
+   "opts": [
+    "Consider dropping it, because its traceable costs exceed its revenue",
+    "Always keep it",
+    "Increase the allocation of common cost to it",
+    "No judgement is possible"
+   ],
+   "a": 0,
+   "why": "A negative segment margin after traceable costs means dropping it improves profit, subject to reviewing non-financial effects.",
+   "whyopt": [
+    "Correct: traceable costs exceed revenue.",
+    "Wrong: always keeping it wastes profit.",
+    "Wrong: more allocation does not change reality.",
+    "Wrong: judgement is possible."
+   ]
+  },
+  {
+   "q": "In a sell-or-process-further decision, what is the right comparison?",
+   "opts": [
+    "Incremental revenue against incremental cost only",
+    "Total revenue against total cost",
+    "Selling price against unit variable cost",
+    "Sunk cost against revenue"
+   ],
+   "a": 0,
+   "why": "Joint costs already incurred do not change with further processing, so only the incremental figures are compared.",
+   "whyopt": [
+    "Correct: incremental against incremental.",
+    "Wrong: totals include what does not change.",
+    "Wrong: that is a pricing decision, not processing.",
+    "Wrong: sunk costs are excluded."
+   ]
+  },
+  {
+   "q": "Making costs 50 per unit and buying costs 55, but the capacity used could be rented for the equivalent of 8 per unit. What is the decision?",
+   "opts": [
+    "Buy, because the relevant making cost of 58 exceeds 55",
+    "Make, because 50 is below 55",
+    "They are equal",
+    "It cannot be determined"
+   ],
+   "a": 0,
+   "why": "The opportunity cost of 8 is added to the making cost, giving 58 against a purchase price of 55.",
+   "whyopt": [
+    "Correct: 50 + 8 = 58 against 55.",
+    "Wrong: that ignores the opportunity cost.",
+    "Wrong: 58 is not equal to 55.",
+    "Wrong: the decision is possible."
+   ]
+  },
+  {
+   "q": "Product A contributes 30 and uses two hours of a scarce resource; product B contributes 20 and uses half an hour. Which is produced first?",
+   "opts": [
+    "B, at 40 per hour against 15",
+    "A, because its unit contribution is higher",
+    "They rank equally",
+    "No ranking is possible"
+   ],
+   "a": 0,
+   "why": "30 / 2 = 15 and 20 / 0.5 = 40, so ranking follows contribution per hour of the scarce resource.",
+   "whyopt": [
+    "Correct: 40 beats 15 per hour.",
+    "Wrong: unit contribution does not govern.",
+    "Wrong: 40 is not equal to 15.",
+    "Wrong: ranking is possible."
+   ]
+  },
+  {
+   "q": "An old asset has a book value of 100,000, a current sale value of 60,000, the new asset costs 400,000 and saves 90,000 a year. What is the relevant initial cost of replacement?",
+   "opts": [
+    "340,000, the new price less the proceeds from the old asset",
+    "400,000",
+    "100,000",
+    "500,000"
+   ],
+   "a": 0,
+   "why": "The net outlay is 400,000 - 60,000 = 340,000, and the book value is sunk.",
+   "whyopt": [
+    "Correct: the net cash flow of the replacement.",
+    "Wrong: 400,000 ignores the sale proceeds.",
+    "Wrong: 100,000 is a sunk book value.",
+    "Wrong: 500,000 adds instead of deducting."
+   ]
+  },
+  {
+   "q": "What is the minimum acceptable price for a special order with idle capacity?",
+   "opts": [
+    "The unit variable cost plus any order-specific incremental costs per unit",
+    "The full unit cost",
+    "The normal selling price",
+    "The fixed cost per unit"
+   ],
+   "a": 0,
+   "why": "The floor is variable cost plus the incremental costs specific to the order, since fixed cost does not change.",
+   "whyopt": [
+    "Correct: variable plus incremental cost.",
+    "Wrong: full cost includes fixed cost that does not change.",
+    "Wrong: the normal price is higher than needed.",
+    "Wrong: fixed cost is not part of the floor."
+   ]
+  },
+  {
+   "q": "Which non-financial factor must be considered in a special order decision?",
+   "opts": [
+    "The effect of the lower price on existing customers expectations",
+    "The amount of variable cost",
+    "The number of units",
+    "The setup cost"
+   ],
+   "a": 0,
+   "why": "Accepting a low price can push existing customers to demand it or damage pricing reputation, a material non-financial effect.",
+   "whyopt": [
+    "Correct: the effect on existing customer expectations.",
+    "Wrong: variable cost is a financial item.",
+    "Wrong: unit count is financial.",
+    "Wrong: setup cost is financial."
+   ]
+  },
+  {
+   "q": "What is the difference between a reversible and an irreversible decision in marginal analysis?",
+   "opts": [
+    "An irreversible decision needs more weight on long-term effects and future commitments",
+    "There is no difference",
+    "A reversible decision always needs deeper analysis",
+    "Both rely on full cost"
+   ],
+   "a": 0,
+   "why": "The harder a decision is to undo, the more the strategic effects and future commitments matter in it.",
+   "whyopt": [
+    "Correct: greater weight on long-term effects.",
+    "Wrong: the difference is material.",
+    "Wrong: the irreversible one needs more scrutiny.",
+    "Wrong: marginal analysis does not rely on full cost."
+   ]
+  }
+ ]
+}
