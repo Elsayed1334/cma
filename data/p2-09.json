@@ -789,92 +789,344 @@
   ],
   "mcq": [
    {
-    "q": "قيمة المشتري ٤٠٠ والهدف ١٢٠ وتآزر صافٍ ٣٠ والثمن ١٦٥. ما صافي القيمة للمشتري؟",
+    "q": "قيمة المشتري ٤٠٠ والهدف ١٢٠ وتآزر صافٍ ٣٠ والثمن المدفوع ١٦٥. ما صافي القيمة للمشتري؟",
     "opts": [
-     "+٣٠",
-     "+٤٥",
-     "+١٥",
-     "−١٥"
-    ],
-    "a": 3,
-    "why": "(١٢٠ + ٣٠) − ١٦٥ = −١٥، فالعلاوة أكلت التآزر وزيادة."
-   },
-   {
-    "q": "ربح المشتري ٦٠ على ١٠٠ سهم، والهدف ١٢ على ٢٠ سهمًا، وإصدار ٥ ملايين سهم. ما ربحية السهم بعد الصفقة؟",
-    "opts": [
-     "٠٫٦٠",
-     "٠٫٧٢",
-     "٠٫٦٨٦",
-     "٠٫٥٥"
+     "ربح ٣٠",
+     "ربح ٤٥",
+     "خسارة ١٥",
+     "خسارة ٤٥"
     ],
     "a": 2,
-    "why": "٧٢ ÷ ١٠٥ = ٠٫٦٨٦، وهي إضافة محاسبية بلا تآزر."
+    "why": "القيمة المدمجة ٥٥٠، ونصيب المشتري بعد دفع ١٦٥ = ٣٨٥ مقابل ٤٠٠ قبل الصفقة، أي خسارة ١٥.",
+    "whyopt": [
+     "خطأ: ٣٠ هو التآزر قبل خصم العلاوة.",
+     "خطأ: ٤٥ هي العلاوة المدفوعة.",
+     "صحيح: التآزر ٣٠ أقل من العلاوة ٤٥.",
+     "خطأ: ٤٥ العلاوة لا الخسارة."
+    ]
+   },
+   {
+    "q": "قيمة الهدف ١٢٠ والثمن ١٦٥. ما العلاوة المدفوعة؟",
+    "opts": [
+     "٤٥٪",
+     "٣٧٫٥٪",
+     "٢٧٪",
+     "١٦٥٪"
+    ],
+    "a": 1,
+    "why": "(١٦٥ − ١٢٠) ÷ ١٢٠ = ٣٧٫٥٪.",
+    "whyopt": [
+     "خطأ: ٤٥٪ قيمة العلاوة بالمبلغ لا نسبتها.",
+     "صحيح: العلاوة منسوبة لقيمة الهدف.",
+     "خطأ: ٢٧٪ لا تنتج عن الحساب.",
+     "خطأ: ١٦٥٪ هي الثمن كاملًا."
+    ]
+   },
+   {
+    "q": "شركة تربح ٥٠٠ على ٢٥٠ سهمًا وتشتري شركة تربح ١٠٠ بسعر ٢٬٤٠٠ مدفوعة بأسهم قيمتها ٤٠. كم ربحية السهم بعد الصفقة؟",
+    "opts": [
+     "١٫٩٤ مقابل ٢٫٠٠ قبلها، أي إضعاف",
+     "٢٫٠٠ بلا تغير",
+     "٢٫٤٠ تعزيز",
+     "١٫٦٧ إضعاف"
+    ],
+    "a": 0,
+    "why": "الأسهم الجديدة ٢٬٤٠٠ ÷ ٤٠ = ٦٠ سهمًا، فيصبح الربح ٦٠٠ على ٣١٠ سهمًا = ١٫٩٤ مقابل ٢٫٠٠.",
+    "whyopt": [
+     "صحيح: مضاعف سعر المشتري أعلى من مضاعف الهدف.",
+     "خطأ: لا يبقى ٢٫٠٠.",
+     "خطأ: لا تعزيز هنا.",
+     "خطأ: ١٫٦٧ مبالغة."
+    ]
    },
    {
     "q": "متى تكون الصفقة «مضيفة» لربحية السهم بلا خلق قيمة؟",
     "opts": [
-     "عندما يوجد تآزر كبير",
-     "عندما يُشترى ربح بمكرر أقل من مكرر أسهم المشتري",
      "عندما تكون العلاوة صفرًا",
-     "عندما يكون الهدف خاسرًا"
+     "عندما يكون التآزر كبيرًا",
+     "عندما تُدفع نقدًا",
+     "عندما يشتري المشتري أرباحًا بمضاعف أقل من مضاعفه بأسهمه المرتفعة التقييم"
     ],
-    "a": 1,
-    "why": "فرق المكرر يرفع ربحية السهم محاسبيًا دون أي تآزر اقتصادي."
+    "a": 3,
+    "why": "الإضافة الحسابية قد تأتي من فرق المضاعفات لا من تحسن تشغيلي، وهو ما يسمى هندسة مالية بلا قيمة.",
+    "whyopt": [
+     "خطأ: العلاوة الصفرية لا تضمن قيمة.",
+     "خطأ: التآزر الكبير يخلق قيمة فعلية.",
+     "خطأ: الدفع النقدي لا يحدد ذلك.",
+     "صحيح: فرق مضاعفات لا تآزر."
+    ]
    },
    {
     "q": "متى تُختار التصفية على إعادة التنظيم؟",
     "opts": [
-     "عندما تكون قيمة التصفية أعلى من قيمة الاستمرار",
-     "عندما يكون الدين كبيرًا",
-     "عندما يخسر النشاط شهرًا",
-     "عندما يطلب الدائنون ذلك دائمًا"
+     "عندما تكون الخسائر مؤقتة",
+     "عندما يوافق الدائنون على جدولة",
+     "عندما تكون قيمة الأصول عند التصفية أعلى من قيمة المنشأة مستمرة",
+     "عندما ترتفع المبيعات"
     ],
-    "a": 0,
-    "why": "القرار اقتصادي: أيهما أعلى قيمة للجميع."
+    "a": 2,
+    "why": "القرار يقارن قيمة الاستمرار مع قيمة التصفية، فإذا كانت التصفية أعلى فلا مبرر اقتصادي للاستمرار.",
+    "whyopt": [
+     "خطأ: الخسائر المؤقتة تدعم إعادة التنظيم.",
+     "خطأ: الموافقة على الجدولة تدعم التنظيم.",
+     "صحيح: مقارنة قيمة الاستمرار بالتصفية.",
+     "خطأ: ارتفاع المبيعات يدعم الاستمرار."
+    ]
    },
    {
     "q": "ما أكبر سبب لفشل الصفقات؟",
     "opts": [
-     "ارتفاع سعر السهم",
-     "قلة عدد الموظفين",
-     "تغير اسم الشركة",
-     "ضعف التنفيذ وتكامل الأنظمة والثقافات"
+     "صغر حجم الهدف",
+     "الدفع بالأسهم دائمًا",
+     "كثرة المستشارين",
+     "دفع علاوة كبيرة وإخفاق التكامل في تحقيق التآزر المتوقع"
     ],
     "a": 3,
-    "why": "التآزر يتحقق بالتنفيذ لا بالإعلان، والتنفيذ يستغرق وقتًا وتكلفة."
+    "why": "الدراسات تشير إلى أن العلاوة المبالغ فيها وضعف التكامل هما السبب الأغلب في تدمير قيمة الصفقة.",
+    "whyopt": [
+     "خطأ: الحجم ليس السبب الأغلب.",
+     "خطأ: الدفع بالأسهم ليس سببًا للفشل بذاته.",
+     "خطأ: المستشارون ليسوا السبب.",
+     "صحيح: علاوة مبالغ فيها وتكامل ضعيف."
+    ]
    },
    {
     "q": "كيف يُقيّم قرار بيع وحدة؟",
     "opts": [
-     "بربحها المحاسبي بعد التوزيع",
-     "بإيرادها فقط",
-     "بمساهمتها قبل توزيع التكاليف المشتركة وبالتكلفة الفرصية",
-     "بعدد موظفيها"
+     "بسعر الشراء التاريخي",
+     "بالقيمة الدفترية فقط",
+     "بمقارنة صافي الحصيلة بالقيمة الحالية للتدفقات إذا بقيت الوحدة، مع أثرها الاستراتيجي",
+     "بعدد الموظفين"
     ],
     "a": 2,
-    "why": "التكاليف المشتركة تبقى بعد البيع، والحصيلة تُقارن بالعائد البديل."
+    "why": "قرار البيع يُقاس بالبديل: الحصيلة الآن مقابل ما ستنتجه الوحدة لو بقيت، مع أثرها على بقية الأعمال.",
+    "whyopt": [
+     "خطأ: سعر الشراء التاريخي غير ملائم.",
+     "خطأ: الدفترية لا تعكس القيمة.",
+     "صحيح: الحصيلة مقابل قيمة البقاء.",
+     "خطأ: عدد الموظفين ليس معيارًا."
+    ]
    },
    {
     "q": "أي تكلفة للتعثر تكون عادة أكبر؟",
     "opts": [
-     "المباشرة كالرسوم القانونية",
-     "غير المباشرة كفقدان العملاء والموردين",
-     "تكلفة الطباعة",
-     "تكلفة الاجتماعات"
+     "أتعاب المحامين",
+     "رسوم المحكمة",
+     "التكاليف غير المباشرة كفقد العملاء والموردين والموظفين",
+     "أتعاب المصفي"
     ],
-    "a": 1,
-    "why": "فقدان الثقة والموظفين والموردين يتجاوز الرسوم القانونية عادة."
+    "a": 2,
+    "why": "التكاليف غير المباشرة (فقد ثقة العملاء والموردين والكفاءات) تفوق الرسوم المباشرة عادةً.",
+    "whyopt": [
+     "خطأ: الأتعاب المباشرة أصغر.",
+     "خطأ: رسوم المحكمة مباشرة وصغيرة.",
+     "صحيح: فقد الثقة والتشغيل.",
+     "خطأ: أتعاب المصفي مباشرة."
+    ]
    },
    {
     "q": "أين يظهر أثر العلاوة المدفوعة في القوائم؟",
     "opts": [
-     "في الشهرة التي تُختبر سنويًا للتخفيض",
      "في الإيراد",
+     "في الشهرة كأصل، وتُختبر سنويًا للاضمحلال",
      "في حقوق الملكية مباشرة",
-     "في الضريبة"
+     "في المخزون"
+    ],
+    "a": 1,
+    "why": "الفرق بين الثمن والقيمة العادلة لصافي الأصول يُسجل شهرة، تُختبر سنويًا ويُعترف بالاضمحلال عند الحاجة.",
+    "whyopt": [
+     "خطأ: لا تظهر في الإيراد.",
+     "صحيح: شهرة تُختبر للاضمحلال.",
+     "خطأ: لا تُقيد في الحقوق مباشرة.",
+     "خطأ: لا تخص المخزون."
+    ]
+   },
+   {
+    "q": "اندماج بين شركتين منافستين في الصناعة نفسها يُسمى:",
+    "opts": [
+     "اندماجًا أفقيًا",
+     "اندماجًا رأسيًا",
+     "تكتلًا",
+     "انفصالًا"
     ],
     "a": 0,
-    "why": "الشهرة هي فرق الثمن عن صافي القيمة العادلة، وتخفيضها يُعترف في النتيجة."
+    "why": "الأفقي يجمع منافسين في السوق نفسها، وهو الأكثر تعرضًا لفحص الجهات التنظيمية.",
+    "whyopt": [
+     "صحيح: منافسان في السوق نفسها.",
+     "خطأ: الرأسي يخص سلسلة التوريد.",
+     "خطأ: التكتل بين أنشطة غير مرتبطة.",
+     "خطأ: الانفصال عكس الاندماج."
+    ]
+   },
+   {
+    "q": "اندماج بين مصنع ومورد مواده الخام يُسمى:",
+    "opts": [
+     "اندماجًا أفقيًا",
+     "اندماجًا رأسيًا",
+     "تكتلًا",
+     "استحواذًا بالرفع"
+    ],
+    "a": 1,
+    "why": "الرأسي يجمع مراحل مختلفة في سلسلة التوريد، فيؤمن الإمداد أو المنفذ البيعي.",
+    "whyopt": [
+     "خطأ: الأفقي بين منافسين.",
+     "صحيح: مراحل متتابعة في السلسلة.",
+     "خطأ: التكتل غير مرتبط.",
+     "خطأ: الرفع أسلوب تمويل."
+    ]
+   },
+   {
+    "q": "ما التآزر التشغيلي في الاندماج؟",
+    "opts": [
+     "خفض التكاليف أو زيادة الإيراد من دمج العمليات والقنوات",
+     "خفض تكلفة رأس المال",
+     "زيادة الدين",
+     "إعادة شراء الأسهم"
+    ],
+    "a": 0,
+    "why": "التآزر التشغيلي ينتج عن اقتصاديات الحجم أو دمج القنوات أو الإدارة الأفضل، فيرفع التدفق التشغيلي.",
+    "whyopt": [
+     "صحيح: كفاءة تشغيلية وإيرادية.",
+     "خطأ: خفض تكلفة رأس المال تآزر مالي.",
+     "خطأ: زيادة الدين ليست تآزرًا.",
+     "خطأ: إعادة الشراء قرار توزيع."
+    ]
+   },
+   {
+    "q": "لماذا لا يتحقق التآزر المتوقع في كثير من الصفقات؟",
+    "opts": [
+     "لأن الاندماج يقلل الإيراد دائمًا",
+     "لأن التآزر لا يُقاس",
+     "لأن الأسهم لا تُصدر",
+     "لأن التقديرات متفائلة وتكاليف التكامل وفقد العملاء والكفاءات تُغفل"
+    ],
+    "a": 3,
+    "why": "التآزر يُقدَّر في ظروف مثالية، والتكامل يستنزف التكاليف والوقت ويؤدي إلى فقد عملاء وكفاءات.",
+    "whyopt": [
+     "خطأ: قد يزيد الإيراد.",
+     "خطأ: التآزر يُقاس.",
+     "خطأ: إصدار الأسهم ممكن.",
+     "صحيح: تقدير متفائل وتكامل مكلف."
+    ]
+   },
+   {
+    "q": "ما الفرق بين الانفصال (Spin-off) والتجزئة (Carve-out)؟",
+    "opts": [
+     "الانفصال بيع كامل نقدًا",
+     "التجزئة توزيع أسهم مجاني",
+     "الانفصال يوزع أسهم الوحدة على المساهمين، والتجزئة تبيع حصة جزئية نقدًا",
+     "لا فرق بينهما"
+    ],
+    "a": 2,
+    "why": "الانفصال يفصل الوحدة بشركة مستقلة تُوزع أسهمها، والتجزئة تطرح جزءًا منها للبيع مقابل نقد.",
+    "whyopt": [
+     "خطأ: الانفصال ليس بيعًا نقديًا.",
+     "خطأ: التجزئة ليست توزيعًا مجانيًا.",
+     "صحيح: توزيع مقابل بيع جزئي.",
+     "خطأ: الفرق جوهري."
+    ]
+   },
+   {
+    "q": "ما سمة الاستحواذ بالرفع (LBO) الأساسية؟",
+    "opts": [
+     "الدفع بأسهم المشتري فقط",
+     "الاعتماد على إصدار أسهم جديد",
+     "تمويل الصفقة بدرجة عالية من الدين يُسدد من تدفقات الهدف",
+     "شراء شركة مدرجة لتصفيتها فورًا"
+    ],
+    "a": 2,
+    "why": "الرفع يعني نسبة دين مرتفعة تُخدم من التدفق النقدي للهدف، مع تركيز على الكفاءة والخروج بعد سنوات.",
+    "whyopt": [
+     "خطأ: الدفع بالأسهم عكس ذلك.",
+     "خطأ: إصدار الأسهم يقلل الرفع.",
+     "صحيح: دين مرتفع يُسدد من تدفقات الهدف.",
+     "خطأ: التصفية الفورية ليست الهدف."
+    ]
+   },
+   {
+    "q": "لماذا تلجأ شركة إلى بيع وحدة غير أساسية؟",
+    "opts": [
+     "لزيادة تعقيد الهيكل",
+     "لتقليل الشفافية",
+     "لإلغاء المساءلة",
+     "للتركيز على نشاطها الأساسي وتحرير رأس مال يعمل في نشاط لا ميزة فيه"
+    ],
+    "a": 3,
+    "why": "التخلي عن غير الأساسي يحرر رأس المال ويسمح للإدارة بالتركيز حيث توجد الميزة التنافسية.",
+    "whyopt": [
+     "خطأ: الهدف تبسيط لا تعقيد.",
+     "خطأ: الشفافية تزيد عادةً.",
+     "خطأ: المساءلة لا تُلغى.",
+     "صحيح: تركيز وتحرير رأس مال."
+    ]
+   },
+   {
+    "q": "في التعثر، أي مطالبة تكون لها أولوية عادة؟",
+    "opts": [
+     "الأسهم العادية",
+     "الأسهم الممتازة",
+     "الدين المضمون بضمانات",
+     "الدين غير المضمون"
+    ],
+    "a": 2,
+    "why": "الدائنون المضمونون يُسددون أولًا من حصيلة الضمانات، ثم غير المضمونين، وأخيرًا المساهمون.",
+    "whyopt": [
+     "خطأ: العادية في النهاية.",
+     "خطأ: الممتازة تسبق العادية فقط.",
+     "صحيح: الأولوية للدين المضمون.",
+     "خطأ: غير المضمون يأتي بعد المضمون."
+    ]
+   },
+   {
+    "q": "ما شرط إعادة التنظيم بدل التصفية؟",
+    "opts": [
+     "أن تكون الشركة مدينة لكل الدائنين",
+     "أن تكون القيمة مستمرة أعلى من قيمة التصفية مع خطة قابلة للتنفيذ",
+     "أن تكون الأصول قديمة",
+     "أن ترتفع الأجور"
+    ],
+    "a": 1,
+    "why": "إعادة التنظيم تُختار حين توجد قيمة استمرار تفوق التصفية وخطة قابلة للتنفيذ توافق عليها الأطراف.",
+    "whyopt": [
+     "خطأ: المديونية الكاملة ليست شرطًا.",
+     "صحيح: قيمة استمرار أعلى وخطة.",
+     "خطأ: قدم الأصول لا يحكم.",
+     "خطأ: الأجور ليست المعيار."
+    ]
+   },
+   {
+    "q": "أي إجراء يُعد دفاعًا ضد استحواذ معادٍ؟",
+    "opts": [
+     "حبوب السموم وفارس أبيض وعروض إعادة الشراء الدفاعية",
+     "زيادة توزيعات الأسهم فقط",
+     "إصدار سندات عادية",
+     "تقليل الدين"
+    ],
+    "a": 0,
+    "why": "هذه الأدوات ترفع تكلفة الاستحواذ أو توفر بديلًا أوثق، وهي دفاعات شائعة ضد العروض المعادية.",
+    "whyopt": [
+     "صحيح: دفاعات معروفة ضد العروض المعادية.",
+     "خطأ: التوزيعات ليست دفاعًا رئيسيًا.",
+     "خطأ: السندات العادية ليست دفاعًا.",
+     "خطأ: تقليل الدين ليس دفاعًا."
+    ]
+   },
+   {
+    "q": "ما أثر صفقة مدفوعة بأسهم على ملكية مساهمي المشتري؟",
+    "opts": [
+     "لا تتغير نسبتهم",
+     "تزيد نسبتهم",
+     "تلغى ملكيتهم",
+     "تتخفف نسبتهم لأن عدد الأسهم يزيد ويصبح مساهمو الهدف شركاء"
+    ],
+    "a": 3,
+    "why": "إصدار أسهم جديدة للمستهدفين يوسع قاعدة الملكية فيقل نصيب كل مساهم قديم.",
+    "whyopt": [
+     "خطأ: النسبة تتغير.",
+     "خطأ: لا تزيد.",
+     "خطأ: لا تُلغى الملكية.",
+     "صحيح: تخفيف الملكية."
+    ]
    }
   ],
   "essay": [
@@ -954,92 +1206,344 @@
   ],
   "mcq": [
    {
-    "q": "Buyer value 400, target 120, net synergy 30, price 165. What is the net value to the buyer?",
+    "q": "Buyer value 400, target value 120, net synergy 30 and the price paid 165. What is the net value to the buyer?",
     "opts": [
-     "+30",
-     "+45",
-     "+15",
-     "−15"
-    ],
-    "a": 3,
-    "why": "(120 + 30) − 165 = −15, so the premium consumed the synergy and more."
-   },
-   {
-    "q": "Buyer profit 60 on 100 shares, target 12 on 20 shares, 5 million shares issued. What is earnings per share after?",
-    "opts": [
-     "0.60",
-     "0.72",
-     "0.686",
-     "0.55"
+     "A gain of 30",
+     "A gain of 45",
+     "A loss of 15",
+     "A loss of 45"
     ],
     "a": 2,
-    "why": "72 ÷ 105 = 0.686, an accounting accretion with no synergy."
+    "why": "Combined value is 550, so the buyer holds 385 after paying 165 against 400 before, a loss of 15.",
+    "whyopt": [
+     "Wrong: 30 is the synergy before the premium.",
+     "Wrong: 45 is the premium paid.",
+     "Correct: the 30 synergy is below the 45 premium.",
+     "Wrong: 45 is the premium, not the loss."
+    ]
    },
    {
-    "q": "When is a deal accretive to earnings per share without creating value?",
+    "q": "Target value is 120 and the price 165. What premium was paid?",
     "opts": [
-     "When synergy is large",
-     "When profit is bought at a multiple below the buyer's share multiple",
-     "When the premium is zero",
-     "When the target is loss-making"
+     "45%",
+     "37.5%",
+     "27%",
+     "165%"
     ],
     "a": 1,
-    "why": "The multiple difference raises earnings per share arithmetically with no economic synergy."
+    "why": "(165 - 120) / 120 = 37.5%.",
+    "whyopt": [
+     "Wrong: 45 is the premium amount, not its percentage.",
+     "Correct: the premium over target value.",
+     "Wrong: 27% does not come from the calculation.",
+     "Wrong: 165% is the whole price."
+    ]
+   },
+   {
+    "q": "A company earns 500 on 250 shares and buys a company earning 100 for 2,400 paid in shares priced at 40. What is EPS after the deal?",
+    "opts": [
+     "1.94 against 2.00 before, so dilutive",
+     "2.00, unchanged",
+     "2.40, accretive",
+     "1.67, dilutive"
+    ],
+    "a": 0,
+    "why": "New shares are 2,400 / 40 = 60, so earnings of 600 over 310 shares give 1.94 against 2.00.",
+    "whyopt": [
+     "Correct: the acquirer P/E is higher than the target P/E.",
+     "Wrong: it does not stay at 2.00.",
+     "Wrong: there is no accretion here.",
+     "Wrong: 1.67 overstates the dilution."
+    ]
+   },
+   {
+    "q": "When is a deal accretive to EPS without creating value?",
+    "opts": [
+     "When the premium is zero",
+     "When synergy is large",
+     "When it is paid in cash",
+     "When the buyer purchases earnings at a lower multiple than its own using highly valued shares"
+    ],
+    "a": 3,
+    "why": "Arithmetic accretion can come from a multiple difference rather than operating improvement, which is financial engineering without value.",
+    "whyopt": [
+     "Wrong: a zero premium does not ensure value.",
+     "Wrong: large synergy creates real value.",
+     "Wrong: cash payment does not decide it.",
+     "Correct: a multiple difference, not synergy."
+    ]
    },
    {
     "q": "When is liquidation chosen over reorganisation?",
     "opts": [
-     "When liquidation value exceeds going-concern value",
-     "When debt is large",
-     "When the business loses money for a month",
-     "When creditors ask"
-    ],
-    "a": 0,
-    "why": "The decision is economic: whichever is worth more to everyone."
-   },
-   {
-    "q": "What is the biggest reason deals fail?",
-    "opts": [
-     "A rising share price",
-     "Too few employees",
-     "A change of name",
-     "Weak execution and integrating systems and cultures"
-    ],
-    "a": 3,
-    "why": "Synergy is achieved in execution, which takes time and cost."
-   },
-   {
-    "q": "How is a decision to sell a unit assessed?",
-    "opts": [
-     "By its accounting profit after allocation",
-     "By its revenue alone",
-     "By its contribution before shared costs and by opportunity cost",
-     "By its headcount"
+     "When the losses are temporary",
+     "When creditors agree to reschedule",
+     "When the assets are worth more in liquidation than the business as a going concern",
+     "When sales are rising"
     ],
     "a": 2,
-    "why": "Shared costs remain after the sale, and proceeds are compared with the alternative return."
+    "why": "The decision compares going-concern value with liquidation value, and liquidation wins when it is higher.",
+    "whyopt": [
+     "Wrong: temporary losses support reorganisation.",
+     "Wrong: rescheduling supports reorganisation.",
+     "Correct: going-concern value against liquidation value.",
+     "Wrong: rising sales support continuing."
+    ]
    },
    {
-    "q": "Which distress cost is usually larger?",
+    "q": "What is the biggest cause of deal failure?",
     "opts": [
-     "Direct costs such as legal fees",
-     "Indirect costs such as losing customers and suppliers",
-     "Printing cost",
-     "Meeting cost"
+     "A small target",
+     "Always paying in shares",
+     "Too many advisers",
+     "Paying a large premium and failing in integration to deliver the expected synergy"
     ],
-    "a": 1,
-    "why": "Loss of confidence, employees and suppliers exceeds legal fees usually."
+    "a": 3,
+    "why": "Research points to an inflated premium and weak integration as the dominant causes of value destruction.",
+    "whyopt": [
+     "Wrong: size is not the main cause.",
+     "Wrong: share payment alone is not the failure cause.",
+     "Wrong: advisers are not the cause.",
+     "Correct: an inflated premium and weak integration."
+    ]
+   },
+   {
+    "q": "How is a decision to sell a unit evaluated?",
+    "opts": [
+     "By the historical purchase price",
+     "By book value only",
+     "By comparing net proceeds with the present value of the cash flows if retained, plus the strategic effect",
+     "By headcount"
+    ],
+    "a": 2,
+    "why": "A sale is judged against the alternative: cash now versus what the unit would generate if kept, with its strategic role.",
+    "whyopt": [
+     "Wrong: historical cost is not relevant.",
+     "Wrong: book value does not reflect value.",
+     "Correct: proceeds against the value of keeping it.",
+     "Wrong: headcount is not a criterion."
+    ]
+   },
+   {
+    "q": "Which cost of distress is usually the largest?",
+    "opts": [
+     "Legal fees",
+     "Court fees",
+     "Indirect costs such as losing customers, suppliers and employees",
+     "Liquidator fees"
+    ],
+    "a": 2,
+    "why": "Indirect costs from lost confidence of customers, suppliers and key staff usually exceed the direct fees.",
+    "whyopt": [
+     "Wrong: direct fees are smaller.",
+     "Wrong: court fees are direct and small.",
+     "Correct: lost confidence and operations.",
+     "Wrong: liquidator fees are direct."
+    ]
    },
    {
     "q": "Where does the premium paid appear in the statements?",
     "opts": [
-     "In goodwill, tested annually for impairment",
      "In revenue",
+     "As goodwill, an asset tested annually for impairment",
      "Directly in equity",
-     "In tax"
+     "In inventory"
+    ],
+    "a": 1,
+    "why": "The excess of price over the fair value of net assets is recorded as goodwill, tested annually with impairment recognised when needed.",
+    "whyopt": [
+     "Wrong: it does not appear in revenue.",
+     "Correct: goodwill tested for impairment.",
+     "Wrong: it is not booked directly to equity.",
+     "Wrong: it does not concern inventory."
+    ]
+   },
+   {
+    "q": "A merger between two competitors in the same industry is called:",
+    "opts": [
+     "A horizontal merger",
+     "A vertical merger",
+     "A conglomerate",
+     "A spin-off"
     ],
     "a": 0,
-    "why": "Goodwill is the excess of price over fair value of net assets, and its impairment hits profit."
+    "why": "A horizontal merger combines competitors in the same market, and it attracts the most regulatory scrutiny.",
+    "whyopt": [
+     "Correct: competitors in the same market.",
+     "Wrong: vertical concerns the supply chain.",
+     "Wrong: a conglomerate combines unrelated activities.",
+     "Wrong: a spin-off is the opposite of a merger."
+    ]
+   },
+   {
+    "q": "A merger between a factory and its raw material supplier is called:",
+    "opts": [
+     "A horizontal merger",
+     "A vertical merger",
+     "A conglomerate",
+     "A leveraged buyout"
+    ],
+    "a": 1,
+    "why": "A vertical merger joins different stages of the supply chain, securing supply or distribution.",
+    "whyopt": [
+     "Wrong: horizontal is between competitors.",
+     "Correct: consecutive stages in the chain.",
+     "Wrong: a conglomerate is unrelated.",
+     "Wrong: an LBO is a financing method."
+    ]
+   },
+   {
+    "q": "What is operating synergy in a merger?",
+    "opts": [
+     "Cost reduction or revenue gain from combining operations and channels",
+     "A lower cost of capital",
+     "More debt",
+     "A share buyback"
+    ],
+    "a": 0,
+    "why": "Operating synergy comes from economies of scale, channel combination or better management, raising operating cash flow.",
+    "whyopt": [
+     "Correct: operating and revenue efficiency.",
+     "Wrong: a lower cost of capital is financial synergy.",
+     "Wrong: more debt is not synergy.",
+     "Wrong: a buyback is a distribution decision."
+    ]
+   },
+   {
+    "q": "Why does expected synergy often fail to appear?",
+    "opts": [
+     "Because a merger always reduces revenue",
+     "Because synergy cannot be measured",
+     "Because shares cannot be issued",
+     "Because estimates are optimistic and integration costs, customer losses and staff departures are ignored"
+    ],
+    "a": 3,
+    "why": "Synergy is estimated under ideal conditions, while integration consumes cost and time and loses customers and talent.",
+    "whyopt": [
+     "Wrong: revenue can rise.",
+     "Wrong: synergy is measurable.",
+     "Wrong: shares can be issued.",
+     "Correct: optimistic estimates and costly integration."
+    ]
+   },
+   {
+    "q": "What is the difference between a spin-off and a carve-out?",
+    "opts": [
+     "A spin-off is a full cash sale",
+     "A carve-out distributes free shares",
+     "A spin-off distributes the unit shares to shareholders; a carve-out sells a partial stake for cash",
+     "There is no difference"
+    ],
+    "a": 2,
+    "why": "A spin-off separates the unit as a standalone company whose shares are distributed, while a carve-out offers part of it for sale for cash.",
+    "whyopt": [
+     "Wrong: a spin-off is not a cash sale.",
+     "Wrong: a carve-out is not a free distribution.",
+     "Correct: distribution against a partial sale.",
+     "Wrong: the difference is material."
+    ]
+   },
+   {
+    "q": "What is the defining feature of a leveraged buyout?",
+    "opts": [
+     "Payment only in the buyer shares",
+     "Reliance on a new share issue",
+     "A large share of debt financing the deal, serviced from the target cash flows",
+     "Buying a listed company to liquidate it immediately"
+    ],
+    "a": 2,
+    "why": "Leverage means a high debt share serviced from the target cash flow, with a focus on efficiency and an exit after some years.",
+    "whyopt": [
+     "Wrong: share payment is the opposite.",
+     "Wrong: a share issue reduces leverage.",
+     "Correct: high debt serviced from target cash flows.",
+     "Wrong: immediate liquidation is not the aim."
+    ]
+   },
+   {
+    "q": "Why does a company sell a non-core unit?",
+    "opts": [
+     "To make the structure more complex",
+     "To reduce transparency",
+     "To remove accountability",
+     "To focus on its core business and release capital employed where it has no advantage"
+    ],
+    "a": 3,
+    "why": "Divesting non-core activities releases capital and lets management focus where the competitive advantage lies.",
+    "whyopt": [
+     "Wrong: the aim is simplification.",
+     "Wrong: transparency usually rises.",
+     "Wrong: accountability is not removed.",
+     "Correct: focus and released capital."
+    ]
+   },
+   {
+    "q": "In distress, which claim normally has priority?",
+    "opts": [
+     "Ordinary shares",
+     "Preferred shares",
+     "Secured debt",
+     "Unsecured debt"
+    ],
+    "a": 2,
+    "why": "Secured creditors are paid first from collateral proceeds, then unsecured creditors, and shareholders last.",
+    "whyopt": [
+     "Wrong: ordinary shares come last.",
+     "Wrong: preferred shares rank ahead of ordinary only.",
+     "Correct: secured debt has priority.",
+     "Wrong: unsecured ranks after secured."
+    ]
+   },
+   {
+    "q": "What is required to reorganise rather than liquidate?",
+    "opts": [
+     "The company owing every creditor",
+     "Going-concern value above liquidation value with a workable plan",
+     "Old assets",
+     "Rising wages"
+    ],
+    "a": 1,
+    "why": "Reorganisation is chosen when continuing value exceeds liquidation and a workable plan is accepted by the parties.",
+    "whyopt": [
+     "Wrong: total indebtedness is not the test.",
+     "Correct: higher going-concern value and a plan.",
+     "Wrong: asset age does not decide.",
+     "Wrong: wages are not the criterion."
+    ]
+   },
+   {
+    "q": "Which measure counts as a defence against a hostile takeover?",
+    "opts": [
+     "Poison pills, a white knight and defensive buybacks",
+     "Only higher dividends",
+     "Issuing ordinary bonds",
+     "Reducing debt"
+    ],
+    "a": 0,
+    "why": "These tools raise the cost of a takeover, offer a friendlier alternative or signal resolve, and are common hostile-bid defences.",
+    "whyopt": [
+     "Correct: well-known hostile-bid defences.",
+     "Wrong: dividends are not a primary defence.",
+     "Wrong: ordinary bonds are not a defence.",
+     "Wrong: reducing debt is not a defence."
+    ]
+   },
+   {
+    "q": "What is the effect of a share-funded deal on the ownership of the buyer shareholders?",
+    "opts": [
+     "Their stake is unchanged",
+     "Their stake increases",
+     "Their ownership is cancelled",
+     "Their stake is diluted as the share count rises and target holders become partners"
+    ],
+    "a": 3,
+    "why": "Issuing new shares to the target holders widens the ownership base and lowers each existing holder share.",
+    "whyopt": [
+     "Wrong: the stake changes.",
+     "Wrong: it does not increase.",
+     "Wrong: ownership is not cancelled.",
+     "Correct: dilution of ownership."
+    ]
    }
   ],
   "essay": [
