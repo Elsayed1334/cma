@@ -839,16 +839,22 @@
    {
     "q": "الكمية ارتفعت من ١٠٬٠٠٠ إلى ١٢٬٠٠٠ والسعر انخفض من ١٠٠ إلى ٩٥. ما أثر السعر؟",
     "opts": [
-     "+٢٠٠٬٠٠٠",
-     "−٦٠٬٠٠٠",
-     "+١٤٠٬٠٠٠",
-     "−٥٠٬٠٠٠"
+     "انخفاض ٥٠٬٠٠٠",
+     "انخفاض ٦٠٬٠٠٠",
+     "زيادة ٢٠٠٬٠٠٠",
+     "لا أثر"
     ],
     "a": 1,
-    "why": "(٩٥ − ١٠٠) × ١٢٬٠٠٠ = −٦٠٬٠٠٠."
+    "why": "أثر السعر = (٩٥ − ١٠٠) × ١٢٬٠٠٠ = ٦٠٬٠٠٠−.",
+    "whyopt": [
+     "خطأ: ٥٠٬٠٠٠ تستخدم الكمية المخططة.",
+     "صحيح: فرق السعر × الكمية الفعلية.",
+     "خطأ: ٢٠٠٬٠٠٠ هو أثر الحجم.",
+     "خطأ: للسعر أثر واضح."
+    ]
    },
    {
-    "q": "تكاليف ثابتة ٤٨٠٬٠٠٠ وسعر ١٠٠ وتكلفة متغيرة ٦٠. ما نقطة التعادل؟",
+    "q": "تكاليف ثابتة ٤٨٠٬٠٠٠ وسعر ١٠٠ وتكلفة متغيرة ٦٠. ما نقطة التعادل بالوحدات؟",
     "opts": [
      "١٢٬٠٠٠ وحدة",
      "٨٬٠٠٠ وحدة",
@@ -856,73 +862,319 @@
      "١٥٬٠٠٠ وحدة"
     ],
     "a": 0,
-    "why": "هامش المساهمة ٤٠، و٤٨٠٬٠٠٠ ÷ ٤٠ = ١٢٬٠٠٠."
+    "why": "٤٨٠٬٠٠٠ ÷ (١٠٠ − ٦٠) = ٤٨٠٬٠٠٠ ÷ ٤٠ = ١٢٬٠٠٠ وحدة.",
+    "whyopt": [
+     "صحيح: الثابت ÷ هامش المساهمة للوحدة.",
+     "خطأ: ٨٬٠٠٠ لا تنتج عن القسمة.",
+     "خطأ: ٤٬٨٠٠ خطأ في موضع الفاصلة.",
+     "خطأ: ١٥٬٠٠٠ تشمل ربحًا مستهدفًا."
+    ]
    },
    {
-    "q": "مبيعات ١٥٬٠٠٠ وحدة وتعادي ١٢٬٠٠٠. ما هامش الأمان؟",
+    "q": "مبيعات ١٥٬٠٠٠ وحدة والتعادل ١٢٬٠٠٠. ما هامش الأمان كنسبة؟",
     "opts": [
      "٢٥٪",
      "٨٠٪",
-     "٣٬٠٠٠٪",
+     "٣٪",
      "٢٠٪"
     ],
     "a": 3,
-    "why": "(١٥٬٠٠٠ − ١٢٬٠٠٠) ÷ ١٥٬٠٠٠ = ٢٠٪."
+    "why": "(١٥٬٠٠٠ − ١٢٬٠٠٠) ÷ ١٥٬٠٠٠ = ٢٠٪.",
+    "whyopt": [
+     "خطأ: ٢٥٪ نسبة التعادل للمبيعات.",
+     "خطأ: ٨٠٪ مقلوب النسبة.",
+     "خطأ: ٣٪ فرق الوحدات بالآلاف.",
+     "صحيح: الفائض منسوبًا للمبيعات."
+    ]
    },
    {
     "q": "هامش مساهمة ٦٠٠٬٠٠٠ وربح تشغيلي ١٢٠٬٠٠٠. ما الرفع التشغيلي؟",
     "opts": [
-     "١٫٢",
+     "٢",
      "٠٫٢",
      "٥",
-     "١٢"
+     "١٢٠"
     ],
     "a": 2,
-    "why": "٦٠٠٬٠٠٠ ÷ ١٢٠٬٠٠٠ = ٥، فزيادة ١٠٪ في المبيعات ترفع الربح ٥٠٪."
+    "why": "٦٠٠٬٠٠٠ ÷ ١٢٠٬٠٠٠ = ٥، أي أن تغير المبيعات ١٠٪ يغير الربح ٥٠٪.",
+    "whyopt": [
+     "خطأ: ٢ لا ينتج عن القسمة.",
+     "خطأ: ٠٫٢ مقلوب النسبة.",
+     "صحيح: هامش المساهمة ÷ الربح التشغيلي.",
+     "خطأ: ١٢٠ هو الربح."
+    ]
    },
    {
-    "q": "تآكل الهامش الإجمالي مع ثبات الهامش التشغيلي يعني مشكلة في",
+    "q": "إذا زادت المبيعات ١٠٪ والرفع التشغيلي ٥، فما أثر ذلك على الربح التشغيلي؟",
     "opts": [
-     "المصروفات الإدارية",
-     "التسعير أو تكلفة الإنتاج",
-     "الفوائد",
-     "الضريبة"
+     "زيادة ١٠٪",
+     "زيادة ٥٠٪",
+     "زيادة ٥٪",
+     "لا تغير"
     ],
     "a": 1,
-    "why": "الإجمالي يقيس التسعير وتكلفة المبيعات، والتشغيلي يضيف المصروفات."
+    "why": "أثر الرفع يضرب نسبة تغير المبيعات: ١٠٪ × ٥ = ٥٠٪.",
+    "whyopt": [
+     "خطأ: ١٠٪ تتجاهل الرفع.",
+     "صحيح: نسبة المبيعات × الرفع.",
+     "خطأ: ٥٪ خلط بين الرفع والنسبة.",
+     "خطأ: الربح يتغير."
+    ]
    },
    {
-    "q": "العائد على الحقوق ٢٦٫٧٪ ونسبة التوزيع ٣٠٪. ما النمو المستدام؟",
+    "q": "العائد على الحقوق ٢٦٫٧٪ ونسبة التوزيع ٣٠٪. ما معدل النمو المستدام؟",
     "opts": [
-     "١٨٫٧٪",
      "٢٦٫٧٪",
      "٣٠٪",
+     "١٨٫٧٪",
      "٨٪"
     ],
-    "a": 0,
-    "why": "٢٦٫٧٪ × ٧٠٪ = ١٨٫٧٪."
+    "a": 2,
+    "why": "النمو المستدام = العائد على الحقوق × نسبة الاحتجاز = ٢٦٫٧٪ × ٧٠٪ = ١٨٫٧٪.",
+    "whyopt": [
+     "خطأ: ٢٦٫٧٪ تتجاهل الاحتجاز.",
+     "خطأ: ٣٠٪ نسبة التوزيع.",
+     "صحيح: العائد × نسبة الاحتجاز.",
+     "خطأ: ٨٪ لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "تآكل الهامش الإجمالي مع ثبات الهامش التشغيلي يعني مشكلة في:",
+    "opts": [
+     "المصروفات الإدارية",
+     "التسعير أو تكلفة المبيعات المباشرة",
+     "الفوائد",
+     "الضرائب"
+    ],
+    "a": 1,
+    "why": "الهامش الإجمالي يخص الإيراد وتكلفة المبيعات، وثبات التشغيلي يعني أن المصروفات الأخرى لم تتدهور.",
+    "whyopt": [
+     "خطأ: الإدارية تخص الهامش التشغيلي.",
+     "صحيح: التسعير أو التكلفة المباشرة.",
+     "خطأ: الفوائد بعد التشغيلي.",
+     "خطأ: الضرائب بعد ذلك."
+    ]
    },
    {
     "q": "لماذا يُفضل قياس ربحية القطاع بالتكلفة المتتبعة أولًا؟",
     "opts": [
-     "لأن التكاليف المشتركة لا تُدفع",
-     "لأن الإيراد غير معروف",
-     "لأن الضريبة تُحسب لاحقًا",
-     "لأن التوزيع بنسبة الإيراد يفترض تماثل الاستهلاك"
+     "لأن التكاليف المتتبعة لا تُقاس",
+     "لأن التكاليف المشتركة الموزعة تعتمد على أساس تحكمي يشوه الحكم على القطاع",
+     "لأن التوزيع ممنوع",
+     "لأن القطاع لا يحتاج تكاليف"
     ],
-    "a": 3,
-    "why": "التوزيع بنسبة الإيراد يحمّل القطاع الأكبر أكثر لا الأكثر استهلاكًا."
+    "a": 1,
+    "why": "هامش القطاع بعد التكاليف المتتبعة يعكس أداءه الحقيقي، والتوزيع التحكمي يأتي بعده ولا يبنى عليه قرار الإغلاق.",
+    "whyopt": [
+     "خطأ: المتتبعة تُقاس.",
+     "صحيح: عزل أثر التوزيع التحكمي.",
+     "خطأ: التوزيع مسموح لكنه ليس أساس القرار.",
+     "خطأ: القطاع يحتاج تكاليفه."
+    ]
    },
    {
     "q": "الربح ارتفع بسبب بيع أصل. كيف يُعرض في تحليل الربحية؟",
     "opts": [
-     "ضمن الهامش الإجمالي",
-     "ضمن هامش المساهمة",
-     "بند غير متكرر يُفصل عن الربح التشغيلي",
-     "لا يُعرض"
+     "كربح غير متكرر يُعزل عن ربح التشغيل",
+     "كتحسن في كفاءة التشغيل",
+     "كزيادة في الهامش الإجمالي",
+     "كتحسن في دوران المخزون"
+    ],
+    "a": 0,
+    "why": "بيع الأصل حدث غير متكرر لا يعكس التشغيل، فيُعزل ليبقى تحليل الربحية معبرًا عن الأداء المستمر.",
+    "whyopt": [
+     "صحيح: عزل البند غير المتكرر.",
+     "خطأ: ليس تحسنًا تشغيليًا.",
+     "خطأ: لا يرفع الهامش الإجمالي.",
+     "خطأ: لا علاقة بدوران المخزون."
+    ]
+   },
+   {
+    "q": "سعر ١٠٠ وتكلفة متغيرة ٦٠. ما نسبة هامش المساهمة؟",
+    "opts": [
+     "٦٠٪",
+     "٤٠",
+     "٢٥٪",
+     "٤٠٪"
+    ],
+    "a": 3,
+    "why": "(١٠٠ − ٦٠) ÷ ١٠٠ = ٤٠٪.",
+    "whyopt": [
+     "خطأ: ٦٠٪ نسبة التكلفة المتغيرة.",
+     "خطأ: ٤٠ مقدار لا نسبة.",
+     "خطأ: ٢٥٪ لا تنتج عن الحساب.",
+     "صحيح: هامش المساهمة ÷ السعر."
+    ]
+   },
+   {
+    "q": "تكاليف ثابتة ٤٨٠٬٠٠٠ ونسبة هامش مساهمة ٤٠٪. ما إيراد التعادل؟",
+    "opts": [
+     "١٬٢٠٠٬٠٠٠",
+     "٤٨٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "١٬٩٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٨٠٬٠٠٠ ÷ ٠٫٤ = ١٬٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الثابت ÷ نسبة الهامش.",
+     "خطأ: ٤٨٠٬٠٠٠ هو الثابت نفسه.",
+     "خطأ: ٨٠٠٬٠٠٠ لا تنتج عن القسمة.",
+     "خطأ: ١٬٩٢٠٬٠٠٠ ضرب لا قسمة."
+    ]
+   },
+   {
+    "q": "تكاليف ثابتة ٤٨٠٬٠٠٠ وربح مستهدف ١٢٠٬٠٠٠ وهامش مساهمة للوحدة ٤٠. كم وحدة مطلوبة؟",
+    "opts": [
+     "١٢٬٠٠٠ وحدة",
+     "٣٬٠٠٠ وحدة",
+     "١٨٬٠٠٠ وحدة",
+     "١٥٬٠٠٠ وحدة"
+    ],
+    "a": 3,
+    "why": "(٤٨٠٬٠٠٠ + ١٢٠٬٠٠٠) ÷ ٤٠ = ٦٠٠٬٠٠٠ ÷ ٤٠ = ١٥٬٠٠٠ وحدة.",
+    "whyopt": [
+     "خطأ: ١٢٬٠٠٠ نقطة التعادل بلا ربح.",
+     "خطأ: ٣٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ١٨٬٠٠٠ لا تنتج عن الحساب.",
+     "صحيح: الثابت والربح المستهدف ÷ الهامش."
+    ]
+   },
+   {
+    "q": "الميزانية ١٠٬٠٠٠ وحدة بسعر ١٠٠، والفعلي ١٢٬٠٠٠ بسعر ٩٥. ما أثر الحجم على الإيراد؟",
+    "opts": [
+     "زيادة ١٤٠٬٠٠٠",
+     "انخفاض ٦٠٬٠٠٠",
+     "زيادة ٢٠٠٬٠٠٠",
+     "زيادة ١٢٠٬٠٠٠"
     ],
     "a": 2,
-    "why": "البند غير المتكرر لا يُبنى عليه توقع، ويُعرض منفصلًا."
+    "why": "أثر الحجم = (١٢٬٠٠٠ − ١٠٬٠٠٠) × ١٠٠ = ٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٤٠٬٠٠٠ هو صافي الفرق الكلي.",
+     "خطأ: ٦٠٬٠٠٠ هو أثر السعر.",
+     "صحيح: فرق الكمية × السعر المخطط.",
+     "خطأ: ١٢٠٬٠٠٠ لا ينتج عن الحساب."
+    ]
+   },
+   {
+    "q": "تحول المزيج إلى منتجات ذات هامش أقل مع زيادة الكمية. ما النتيجة المحتملة؟",
+    "opts": [
+     "ارتفاع متوسط الهامش",
+     "انخفاض متوسط الهامش رغم زيادة الإيراد",
+     "ثبات الهامش",
+     "انخفاض الإيراد بالضرورة"
+    ],
+    "a": 1,
+    "why": "أثر المزيج يخفض الهامش المتوسط عندما يزيد وزن المنتجات الأقل ربحية، حتى لو نما الحجم.",
+    "whyopt": [
+     "خطأ: المنتجات الأقل هامشًا تخفضه.",
+     "صحيح: أثر المزيج يخفض المتوسط.",
+     "خطأ: يتغير بتغير التركيب.",
+     "خطأ: الإيراد قد يزيد مع ذلك."
+    ]
+   },
+   {
+    "q": "أي تكلفة تُستبعد من هامش القطاع عند تقييم أدائه؟",
+    "opts": [
+     "التكلفة المتغيرة للقطاع",
+     "التكاليف المشتركة الموزعة على مستوى المنشأة",
+     "التكاليف الثابتة المتتبعة للقطاع",
+     "تكلفة العمالة المباشرة في القطاع"
+    ],
+    "a": 1,
+    "why": "هامش القطاع يقيس ما يحققه بعد تكاليفه المتتبعة، والتكاليف المشتركة تُوزع بعد ذلك ولا تُحمَّل عليه في الحكم.",
+    "whyopt": [
+     "خطأ: المتغيرة تُحمَّل.",
+     "صحيح: المشتركة الموزعة تُستبعد.",
+     "خطأ: الثابتة المتتبعة تُحمَّل.",
+     "خطأ: العمالة المباشرة تُحمَّل."
+    ]
+   },
+   {
+    "q": "ماذا يعني رفع تشغيلي مرتفع في فترة انخفاض المبيعات؟",
+    "opts": [
+     "استقرار الربح",
+     "زيادة الربح",
+     "انخفاض أكبر في الربح التشغيلي بسبب ثقل التكاليف الثابتة",
+     "انخفاض التكاليف الثابتة"
+    ],
+    "a": 2,
+    "why": "الرفع يعمل في الاتجاهين: يضاعف الأثر إيجابًا وسلبًا، والثابت الكبير يضغط الربح عند انخفاض المبيعات.",
+    "whyopt": [
+     "خطأ: الربح يتأثر أكثر.",
+     "خطأ: الانخفاض يخفض الربح.",
+     "صحيح: تضخم الأثر سلبيًا.",
+     "خطأ: الثابتة لا تنخفض تلقائيًا."
+    ]
+   },
+   {
+    "q": "متى يُدرس إغلاق قطاع؟",
+    "opts": [
+     "عندما يكون هامشه أقل من قطاع آخر",
+     "عندما يكون هامش القطاع بعد التكاليف المتتبعة سالبًا",
+     "عندما تكون تكلفته الموزعة عالية",
+     "عندما ينخفض إيراده قليلًا"
+    ],
+    "a": 1,
+    "why": "القرار يبنى على ما يوفره الإغلاق فعلًا، أي هامش القطاع بعد التكاليف المتتبعة القابلة للتجنب.",
+    "whyopt": [
+     "خطأ: الفرق بين القطاعات طبيعي.",
+     "صحيح: سالب بعد التكاليف المتتبعة.",
+     "خطأ: التكلفة الموزعة ليست أساس القرار.",
+     "خطأ: انخفاض بسيط لا يبرر الإغلاق."
+    ]
+   },
+   {
+    "q": "ما الفرق بين الهامش الإجمالي وهامش المساهمة؟",
+    "opts": [
+     "هامش المساهمة يخصم كل التكاليف المتغيرة ومنها البيعية والإدارية المتغيرة",
+     "لا فرق بينهما",
+     "هامش المساهمة يشمل التكاليف الثابتة",
+     "الهامش الإجمالي يخصم المصروفات الثابتة"
+    ],
+    "a": 0,
+    "why": "الإجمالي يخصم تكلفة المبيعات فقط، والمساهمة تخصم كل المتغيرات ومنها البيعية والإدارية المتغيرة.",
+    "whyopt": [
+     "صحيح: المساهمة تشمل كل المتغيرات.",
+     "خطأ: الفرق جوهري.",
+     "خطأ: المساهمة قبل الثابتة.",
+     "خطأ: الإجمالي لا يخصم الثابتة."
+    ]
+   },
+   {
+    "q": "في شركة متعددة المنتجات، كيف تُحسب نقطة التعادل؟",
+    "opts": [
+     "بهامش أعلى منتج فقط",
+     "بهامش أقل منتج",
+     "بمتوسط الأرباح",
+     "بمتوسط مرجح لنسبة هامش المساهمة حسب مزيج المبيعات"
+    ],
+    "a": 3,
+    "why": "المزيج يحدد نسبة الهامش الإجمالية، فتُستخدم نسبة مرجحة تُطبق على التكاليف الثابتة.",
+    "whyopt": [
+     "خطأ: أعلى منتج يبالغ في التفاؤل.",
+     "خطأ: أقل منتج يبالغ في التشاؤم.",
+     "خطأ: متوسط الأرباح لا يعطي تعادلًا.",
+     "صحيح: نسبة مرجحة بالمزيج."
+    ]
+   },
+   {
+    "q": "إيراد فعلي ١٬٥٠٠٬٠٠٠ وإيراد التعادل ١٬٢٠٠٬٠٠٠. ما هامش الأمان بالمبلغ؟",
+    "opts": [
+     "٢٧٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "١٬٥٠٠٬٠٠٠ − ١٬٢٠٠٬٠٠٠ = ٣٠٠٬٠٠٠، أي ٢٠٪ من المبيعات.",
+    "whyopt": [
+     "خطأ: ٢٧٠٬٠٠٠ لا ينتج عن الطرح.",
+     "خطأ: ١٬٢٠٠٬٠٠٠ هو إيراد التعادل.",
+     "صحيح: الفرق بين الفعلي والتعادل.",
+     "خطأ: ٢٠٠٬٠٠٠ لا ينتج عن الطرح."
+    ]
    }
   ],
   "essay": [
@@ -1002,18 +1254,24 @@
   ],
   "mcq": [
    {
-    "q": "Quantity rose from 10,000 to 12,000 and price fell from 100 to 95. What is the price effect?",
+    "q": "Volume rose from 10,000 to 12,000 units while price fell from 100 to 95. What is the price effect?",
     "opts": [
-     "+200,000",
-     "−60,000",
-     "+140,000",
-     "−50,000"
+     "A decrease of 50,000",
+     "A decrease of 60,000",
+     "An increase of 200,000",
+     "No effect"
     ],
     "a": 1,
-    "why": "(95 − 100) × 12,000 = −60,000."
+    "why": "Price effect = (95 - 100) x 12,000 = -60,000.",
+    "whyopt": [
+     "Wrong: 50,000 uses the budgeted volume.",
+     "Correct: price difference times actual volume.",
+     "Wrong: 200,000 is the volume effect.",
+     "Wrong: price clearly has an effect."
+    ]
    },
    {
-    "q": "Fixed costs 480,000, price 100, variable cost 60. What is break-even?",
+    "q": "Fixed costs are 480,000, price 100 and variable cost 60. What is the break-even volume?",
     "opts": [
      "12,000 units",
      "8,000 units",
@@ -1021,73 +1279,319 @@
      "15,000 units"
     ],
     "a": 0,
-    "why": "Contribution is 40, and 480,000 ÷ 40 = 12,000."
+    "why": "480,000 / (100 - 60) = 480,000 / 40 = 12,000 units.",
+    "whyopt": [
+     "Correct: fixed cost over unit contribution.",
+     "Wrong: 8,000 does not come from the division.",
+     "Wrong: 4,800 misplaces the decimal point.",
+     "Wrong: 15,000 includes a target profit."
+    ]
    },
    {
-    "q": "Sales 15,000 units and break-even 12,000. What is the margin of safety?",
+    "q": "Sales are 15,000 units and break-even is 12,000. What is the margin of safety as a percentage?",
     "opts": [
      "25%",
      "80%",
-     "3,000%",
+     "3%",
      "20%"
     ],
     "a": 3,
-    "why": "(15,000 − 12,000) ÷ 15,000 = 20%."
+    "why": "(15,000 - 12,000) / 15,000 = 20%.",
+    "whyopt": [
+     "Wrong: 25% is break-even over sales.",
+     "Wrong: 80% is the inverse ratio.",
+     "Wrong: 3% is the unit difference in thousands.",
+     "Correct: the surplus over sales."
+    ]
    },
    {
-    "q": "Contribution 600,000 and operating profit 120,000. What is operating leverage?",
+    "q": "Contribution margin is 600,000 and operating profit 120,000. What is operating leverage?",
     "opts": [
-     "1.2",
+     "2",
      "0.2",
      "5",
-     "12"
+     "120"
     ],
     "a": 2,
-    "why": "600,000 ÷ 120,000 = 5, so a 10% rise in sales lifts profit 50%."
+    "why": "600,000 / 120,000 = 5, so a 10% change in sales changes profit by 50%.",
+    "whyopt": [
+     "Wrong: 2 does not come from the division.",
+     "Wrong: 0.2 is the inverse ratio.",
+     "Correct: contribution margin over operating profit.",
+     "Wrong: 120 is the profit."
+    ]
    },
    {
-    "q": "Gross margin eroding with a stable operating margin means a problem in",
+    "q": "If sales rise 10% and operating leverage is 5, what happens to operating profit?",
     "opts": [
-     "administrative expense",
-     "pricing or production cost",
-     "interest",
-     "tax"
+     "It rises 10%",
+     "It rises 50%",
+     "It rises 5%",
+     "It does not change"
     ],
     "a": 1,
-    "why": "Gross margin measures pricing and cost of sales, while operating adds expenses."
+    "why": "The leverage multiplies the change in sales: 10% x 5 = 50%.",
+    "whyopt": [
+     "Wrong: 10% ignores leverage.",
+     "Correct: sales change times leverage.",
+     "Wrong: 5% confuses the leverage with the rate.",
+     "Wrong: profit does change."
+    ]
    },
    {
-    "q": "Return on equity 26.7% and payout 30%. What is sustainable growth?",
+    "q": "Return on equity is 26.7% and the payout ratio 30%. What is the sustainable growth rate?",
     "opts": [
-     "18.7%",
      "26.7%",
      "30%",
+     "18.7%",
      "8%"
     ],
-    "a": 0,
-    "why": "26.7% × 70% = 18.7%."
+    "a": 2,
+    "why": "Sustainable growth = ROE x retention ratio = 26.7% x 70% = 18.7%.",
+    "whyopt": [
+     "Wrong: 26.7% ignores retention.",
+     "Wrong: 30% is the payout ratio.",
+     "Correct: ROE times the retention ratio.",
+     "Wrong: 8% does not come from the calculation."
+    ]
    },
    {
-    "q": "Why is traceable cost preferred first in segment profitability?",
+    "q": "Gross margin eroding while the operating margin holds steady points to a problem in:",
     "opts": [
-     "Because shared costs are never paid",
-     "Because revenue is unknown",
-     "Because tax comes later",
-     "Because allocating on revenue assumes equal consumption"
+     "Administrative expenses",
+     "Pricing or direct cost of sales",
+     "Interest",
+     "Taxes"
+    ],
+    "a": 1,
+    "why": "Gross margin covers revenue and cost of sales, and a stable operating margin means the other expenses have not deteriorated.",
+    "whyopt": [
+     "Wrong: administrative costs belong to the operating margin.",
+     "Correct: pricing or direct cost.",
+     "Wrong: interest comes after operating profit.",
+     "Wrong: tax comes after that."
+    ]
+   },
+   {
+    "q": "Why measure segment profitability on traceable costs first?",
+    "opts": [
+     "Because traceable costs cannot be measured",
+     "Because allocated common costs rest on an arbitrary basis that distorts the judgement of a segment",
+     "Because allocation is prohibited",
+     "Because a segment needs no costs"
+    ],
+    "a": 1,
+    "why": "Segment margin after traceable costs reflects real performance, and the arbitrary allocation comes later and does not drive a closure decision.",
+    "whyopt": [
+     "Wrong: traceable costs are measurable.",
+     "Correct: isolating the effect of arbitrary allocation.",
+     "Wrong: allocation is allowed but is not the basis for the decision.",
+     "Wrong: a segment does have costs."
+    ]
+   },
+   {
+    "q": "Profit rose because an asset was sold. How is that shown in profitability analysis?",
+    "opts": [
+     "As a non-recurring gain separated from operating profit",
+     "As better operating efficiency",
+     "As a higher gross margin",
+     "As better inventory turnover"
+    ],
+    "a": 0,
+    "why": "An asset sale is a one-off event that does not reflect operations, so it is separated to keep the analysis about continuing performance.",
+    "whyopt": [
+     "Correct: separate the non-recurring item.",
+     "Wrong: it is not operating improvement.",
+     "Wrong: it does not raise the gross margin.",
+     "Wrong: inventory turnover is unrelated."
+    ]
+   },
+   {
+    "q": "Price is 100 and variable cost 60. What is the contribution margin ratio?",
+    "opts": [
+     "60%",
+     "40",
+     "25%",
+     "40%"
     ],
     "a": 3,
-    "why": "Revenue-based allocation charges the larger segment more, not the one consuming more."
+    "why": "(100 - 60) / 100 = 40%.",
+    "whyopt": [
+     "Wrong: 60% is the variable cost ratio.",
+     "Wrong: 40 is an amount, not a ratio.",
+     "Wrong: 25% does not come from the calculation.",
+     "Correct: contribution over price."
+    ]
    },
    {
-    "q": "Profit rose from an asset sale. How is it shown in profitability analysis?",
+    "q": "Fixed costs are 480,000 and the contribution ratio 40%. What is break-even revenue?",
     "opts": [
-     "Inside the gross margin",
-     "Inside contribution margin",
-     "As a non-recurring item separated from operating profit",
-     "Not shown"
+     "1,200,000",
+     "480,000",
+     "800,000",
+     "1,920,000"
+    ],
+    "a": 0,
+    "why": "480,000 / 0.4 = 1,200,000.",
+    "whyopt": [
+     "Correct: fixed cost over the contribution ratio.",
+     "Wrong: 480,000 is the fixed cost itself.",
+     "Wrong: 800,000 does not come from the division.",
+     "Wrong: 1,920,000 multiplies instead of dividing."
+    ]
+   },
+   {
+    "q": "Fixed costs are 480,000, target profit 120,000 and unit contribution 40. How many units are needed?",
+    "opts": [
+     "12,000 units",
+     "3,000 units",
+     "18,000 units",
+     "15,000 units"
+    ],
+    "a": 3,
+    "why": "(480,000 + 120,000) / 40 = 600,000 / 40 = 15,000 units.",
+    "whyopt": [
+     "Wrong: 12,000 is break-even with no profit.",
+     "Wrong: 3,000 does not come from the calculation.",
+     "Wrong: 18,000 does not come from the calculation.",
+     "Correct: fixed cost plus target over contribution."
+    ]
+   },
+   {
+    "q": "The budget is 10,000 units at 100 and the actual is 12,000 at 95. What is the volume effect on revenue?",
+    "opts": [
+     "An increase of 140,000",
+     "A decrease of 60,000",
+     "An increase of 200,000",
+     "An increase of 120,000"
     ],
     "a": 2,
-    "why": "A non-recurring item cannot support a forecast and is shown separately."
+    "why": "Volume effect = (12,000 - 10,000) x 100 = 200,000.",
+    "whyopt": [
+     "Wrong: 140,000 is the total net difference.",
+     "Wrong: 60,000 is the price effect.",
+     "Correct: volume difference times budgeted price.",
+     "Wrong: 120,000 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "The mix shifts toward lower-margin products while volume grows. What is the likely result?",
+    "opts": [
+     "The average margin rises",
+     "The average margin falls even as revenue rises",
+     "The margin stays the same",
+     "Revenue necessarily falls"
+    ],
+    "a": 1,
+    "why": "The mix effect lowers the average margin when lower-margin products gain weight, even if volume grows.",
+    "whyopt": [
+     "Wrong: lower-margin products pull it down.",
+     "Correct: the mix effect lowers the average.",
+     "Wrong: it changes with the mix.",
+     "Wrong: revenue can still rise."
+    ]
+   },
+   {
+    "q": "Which cost is excluded from segment margin when judging a segment performance?",
+    "opts": [
+     "The segment variable cost",
+     "Common costs allocated at company level",
+     "Fixed costs traceable to the segment",
+     "Direct labour in the segment"
+    ],
+    "a": 1,
+    "why": "Segment margin measures what the segment earns after its traceable costs, and common costs are allocated afterwards and not charged against it in the judgement.",
+    "whyopt": [
+     "Wrong: variable costs are charged.",
+     "Correct: exclude allocated common costs.",
+     "Wrong: traceable fixed costs are charged.",
+     "Wrong: direct labour is charged."
+    ]
+   },
+   {
+    "q": "What does high operating leverage mean in a sales downturn?",
+    "opts": [
+     "Stable profit",
+     "Higher profit",
+     "A larger fall in operating profit because fixed costs weigh heavily",
+     "Lower fixed costs"
+    ],
+    "a": 2,
+    "why": "Leverage works both ways: it multiplies the effect positively and negatively, and heavy fixed costs squeeze profit when sales fall.",
+    "whyopt": [
+     "Wrong: profit is affected more.",
+     "Wrong: a fall lowers profit.",
+     "Correct: the effect is amplified downward.",
+     "Wrong: fixed costs do not fall automatically."
+    ]
+   },
+   {
+    "q": "When is closure of a segment considered?",
+    "opts": [
+     "When its margin is lower than another segment",
+     "When the segment margin after traceable costs is negative",
+     "When its allocated cost is high",
+     "When its revenue falls slightly"
+    ],
+    "a": 1,
+    "why": "The decision rests on what closure actually saves, which is the segment margin after avoidable traceable costs.",
+    "whyopt": [
+     "Wrong: differences between segments are normal.",
+     "Correct: negative after traceable costs.",
+     "Wrong: allocated cost is not the basis for the decision.",
+     "Wrong: a slight fall does not justify closure."
+    ]
+   },
+   {
+    "q": "What is the difference between gross margin and contribution margin?",
+    "opts": [
+     "Contribution margin deducts all variable costs, including variable selling and administrative costs",
+     "There is no difference",
+     "Contribution margin includes fixed costs",
+     "Gross margin deducts fixed expenses"
+    ],
+    "a": 0,
+    "why": "Gross margin deducts only cost of sales, while contribution margin deducts every variable cost, including variable selling and administrative costs.",
+    "whyopt": [
+     "Correct: contribution covers all variable costs.",
+     "Wrong: the difference is material.",
+     "Wrong: contribution is before fixed costs.",
+     "Wrong: gross margin does not deduct fixed costs."
+    ]
+   },
+   {
+    "q": "In a multi-product company, how is break-even computed?",
+    "opts": [
+     "Using the highest-margin product only",
+     "Using the lowest-margin product",
+     "Using average profits",
+     "Using a weighted average contribution ratio based on the sales mix"
+    ],
+    "a": 3,
+    "why": "The mix sets the overall contribution ratio, so a weighted ratio is applied to the fixed costs.",
+    "whyopt": [
+     "Wrong: the best product overstates the case.",
+     "Wrong: the worst product understates it.",
+     "Wrong: average profits give no break-even.",
+     "Correct: a mix-weighted ratio."
+    ]
+   },
+   {
+    "q": "Actual revenue is 1,500,000 and break-even revenue 1,200,000. What is the margin of safety in amount?",
+    "opts": [
+     "270,000",
+     "1,200,000",
+     "300,000",
+     "200,000"
+    ],
+    "a": 2,
+    "why": "1,500,000 - 1,200,000 = 300,000, or 20% of sales.",
+    "whyopt": [
+     "Wrong: 270,000 does not come from the subtraction.",
+     "Wrong: 1,200,000 is break-even revenue.",
+     "Correct: the gap between actual and break-even.",
+     "Wrong: 200,000 does not come from the subtraction."
+    ]
    }
   ],
   "essay": [
