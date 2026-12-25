@@ -1,0 +1,686 @@
+{
+ "ar": [
+  {
+   "q": "إيراد بالعملة الأجنبية ١٬٠٠٠ بسعر ٣٫٧٥ ثم ١٬١٠٠ بسعر ٣٫٦٠. ما النمو بعملة التقارير؟",
+   "opts": [
+    "٥٫٦٪",
+    "١٠٪",
+    "٤٪",
+    "١٤٫٦٪"
+   ],
+   "a": 0,
+   "why": "٣٬٧٥٠ ثم ٣٬٩٦٠، فالنمو ٢١٠ ÷ ٣٬٧٥٠ = ٥٫٦٪، أي أقل من النمو بالعملة الأجنبية بسبب ضعف سعر الصرف.",
+   "whyopt": [
+    "صحيح: النمو بعملة التقارير ٥٫٦٪.",
+    "خطأ: ١٠٪ هو النمو بالعملة الأجنبية.",
+    "خطأ: ٤٪ لا ينتج عن الحساب.",
+    "خطأ: ١٤٫٦٪ مبالغة."
+   ]
+  },
+  {
+   "q": "التزام ١٠٠٬٠٠٠ دولار سُجل عند ٣٫٧٥ وأُغلق عند ٣٫٨٥. ما الأثر؟",
+   "opts": [
+    "خسارة صرف ١٠٬٠٠٠",
+    "مكسب صرف ١٠٬٠٠٠",
+    "لا أثر",
+    "خسارة ٣٨٥٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "١٠٠٬٠٠٠ × (٣٫٨٥ − ٣٫٧٥) = ١٠٬٠٠٠ زيادة في قيمة الالتزام، أي خسارة صرف.",
+   "whyopt": [
+    "صحيح: ارتفاع سعر الصرف يرفع قيمة الالتزام.",
+    "خطأ: الالتزام ارتفع فالأثر خسارة.",
+    "خطأ: للأثر وجود.",
+    "خطأ: ٣٨٥٬٠٠٠ هو إجمالي الالتزام لا الفرق."
+   ]
+  },
+  {
+   "q": "إيراد نما ٢٠٪ والتضخم ١٥٪. ما النمو الحقيقي تقريبًا؟",
+   "opts": [
+    "٤٫٣٥٪",
+    "٥٪",
+    "٣٥٪",
+    "١٥٪"
+   ],
+   "a": 0,
+   "why": "(١٫٢٠ ÷ ١٫١٥) − ١ = ٤٫٣٥٪، وهو النمو بعد استبعاد أثر الأسعار.",
+   "whyopt": [
+    "صحيح: قسمة معامل النمو على معامل التضخم.",
+    "خطأ: ٥٪ طرح بسيط لا يعطي الحقيقي.",
+    "خطأ: ٣٥٪ جمع لا قسمة.",
+    "خطأ: ١٥٪ هو التضخم."
+   ]
+  },
+  {
+   "q": "صافي الربح ١٬٢٠٠٬٠٠٠ والتدفق التشغيلي ٨٤٠٬٠٠٠. ماذا يعني ذلك؟",
+   "opts": [
+    "الربح أعلى من النقد المتولد، وهو ما يستدعي فحص جودة الأرباح والاستحقاقات",
+    "جودة أرباح مرتفعة",
+    "تدفق نقدي قوي",
+    "لا دلالة"
+   ],
+   "a": 0,
+   "why": "نسبة التدفق إلى الربح ٠٫٧ فقط، أي أن الأرباح المحاسبية لم تتحول إلى نقد بالكامل، وهو مؤشر يستحق التحقق.",
+   "whyopt": [
+    "صحيح: تحويل ضعيف للربح إلى نقد.",
+    "خطأ: الجودة المنخفضة هي المؤشر.",
+    "خطأ: التدفق أقل من الربح.",
+    "خطأ: الدلالة واضحة."
+   ]
+  },
+  {
+   "q": "ماذا يعني «مكسب المخزون الوهمي» في التضخم؟",
+   "opts": [
+    "ربح ناتج عن ارتفاع أسعار المخزون لا عن التشغيل، ويضيع عند إعادة الشراء بأسعار أعلى",
+    "ربح نقدي محقق",
+    "خسارة تقييم",
+    "فرق عملة"
+   ],
+   "a": 0,
+   "why": "ارتفاع سعر الشراء يرفع ربح البيع بأسعار قديمة، لكن إعادة تكوين المخزون تستهلك هذا «الربح».",
+   "whyopt": [
+    "صحيح: ربح تقييمي لا تشغيلي.",
+    "خطأ: ليس نقدًا محققًا للتوزيع.",
+    "خطأ: هو ربح لا خسارة.",
+    "خطأ: لا علاقة بالعملة."
+   ]
+  },
+  {
+   "q": "أي مؤشر يستحق التحقق بخصوص جودة الربح؟",
+   "opts": [
+    "نمو المدينين أسرع من الإيراد مع ثبات أو ارتفاع أيام التحصيل",
+    "ارتفاع التدفق النقدي مع الربح",
+    "ثبات الهوامش",
+    "انخفاض المخزون مع الإيراد"
+   ],
+   "a": 0,
+   "why": "نمو المدينين أسرع من الإيراد مؤشر على إيراد مسجل بلا تحصيل، وهو من أشهر مؤشرات ضعف جودة الأرباح.",
+   "whyopt": [
+    "صحيح: مدينون أسرع من الإيراد.",
+    "خطأ: تزامن النقد والربح مؤشر جيد.",
+    "خطأ: ثبات الهوامش ليس مؤشرًا سيئًا.",
+    "خطأ: انخفاض المخزون ليس مؤشر سوء."
+   ]
+  },
+  {
+   "q": "كيف تُعرض التعديلات التحليلية في التقارير؟",
+   "opts": [
+    "بإفصاح واضح عن طبيعة التعديل وأثره على البنود المقارنة",
+    "بدون إفصاح",
+    "بدمجها في الأرقام بلا بيان",
+    "بحذف السنة السابقة"
+   ],
+   "a": 0,
+   "why": "الشفافية شرط: يُذكر التعديل وأثره كي يتمكن القارئ من إعادة الأرقام المعلنة إلى التعديل التحليلي.",
+   "whyopt": [
+    "صحيح: إفصاح عن الطبيعة والأثر.",
+    "خطأ: الإفصاح ضروري.",
+    "خطأ: الدمج بلا بيان يضلل.",
+    "خطأ: الحذف يفقد المقارنة."
+   ]
+  },
+  {
+   "q": "أين يظهر أثر ترجمة قوائم فرع أجنبي؟",
+   "opts": [
+    "في الدخل الشامل الآخر ضمن حقوق الملكية",
+    "في صافي الربح التشغيلي",
+    "في تكلفة المبيعات",
+    "في الضرائب المؤجلة فقط"
+   ],
+   "a": 0,
+   "why": "فروق الترجمة لا تمر بقائمة الدخل بل تُجمع في الدخل الشامل الآخر وتُعرض ضمن حقوق الملكية.",
+   "whyopt": [
+    "صحيح: الدخل الشامل الآخر.",
+    "خطأ: ليست ضمن الربح التشغيلي.",
+    "خطأ: لا تخص تكلفة المبيعات.",
+    "خطأ: ليست ضريبة مؤجلة."
+   ]
+  },
+  {
+   "q": "ما الفرق بين التعرض للمعاملة والتعرض للترجمة؟",
+   "opts": [
+    "المعاملة يخص معاملات بعملة أجنبية تنفذ نقدًا، والترجمة يخص ترجمة قوائم فرع أجنبي",
+    "المعاملة للبنوك فقط",
+    "الترجمة تخص النقد فقط",
+    "لا فرق بينهما"
+   ],
+   "a": 0,
+   "why": "التعرض للمعاملة يؤثر في التدفق النقدي المحقق، والترجمة أثر محاسبي عند تحويل قوائم فرع بعملة أخرى.",
+   "whyopt": [
+    "صحيح: تدفق محقق مقابل أثر ترجمة.",
+    "خطأ: لا يخص البنوك فقط.",
+    "خطأ: الترجمة تشمل كل بنود القوائم.",
+    "خطأ: الفرق جوهري."
+   ]
+  },
+  {
+   "q": "مبيعات ٥٠٠٬٠٠٠ دولار ترجمت بسعر ٣٫٧٥ ثم بسعر ٣٫٨٠. ما أثر التغير؟",
+   "opts": [
+    "زيادة ٢٥٬٠٠٠ بعملة التقارير",
+    "انخفاض ٢٥٬٠٠٠",
+    "لا أثر",
+    "زيادة ٥٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٥٠٠٬٠٠٠ × (٣٫٨٠ − ٣٫٧٥) = ٢٥٬٠٠٠ زيادة في الإيراد المترجم.",
+   "whyopt": [
+    "صحيح: فرق السعر × المبلغ الأجنبي.",
+    "خطأ: ارتفاع السعر يرفع القيمة.",
+    "خطأ: للأثر وجود.",
+    "خطأ: ٥٠٬٠٠٠ ضعف الفرق."
+   ]
+  },
+  {
+   "q": "ما الغرض من إعادة عرض الأرقام بأسعار ثابتة؟",
+   "opts": [
+    "عزل أثر تغير الأسعار لإظهار التغير الحقيقي في الحجم أو الطاقة",
+    "زيادة الأرباح",
+    "تقليل الضرائب",
+    "تغيير العملة الوظيفية"
+   ],
+   "a": 0,
+   "why": "الأسعار الثابتة تجعل المقارنة عن الحجم الفعلي لا عن مجرد ارتفاع الأسعار.",
+   "whyopt": [
+    "صحيح: عزل أثر الأسعار.",
+    "خطأ: لا تهدف لزيادة الأرباح.",
+    "خطأ: لا تخص الضرائب.",
+    "خطأ: لا تغير العملة الوظيفية."
+   ]
+  },
+  {
+   "q": "في تضخم الأسعار، أي طريقة تقييم مخزون تعطي ربحًا أعلى؟",
+   "opts": [
+    "الوارد أولًا (FIFO) لأن التكلفة المحمّلة أقدم وأقل",
+    "المتوسط المرجح",
+    "الوارد أخيرًا (LIFO) لأن تكلفته أحدث",
+    "لا فرق بين الطرق"
+   ],
+   "a": 0,
+   "why": "FIFO يحمّل تكلفة أقدم وأقل على المبيعات، فيظهر ربح أعلى يتضمن مكسب تقييم في التضخم.",
+   "whyopt": [
+    "صحيح: تكلفة أقدم وأقل فربح أعلى.",
+    "خطأ: المتوسط بين الاثنين.",
+    "خطأ: LIFO يعطي تكلفة أحدث وربحًا أقل.",
+    "خطأ: الفرق موجود."
+   ]
+  },
+  {
+   "q": "أي بند يُستبعد من الربح المستمر عند تحليل جودة الأرباح؟",
+   "opts": [
+    "مكسب بيع أصل ثابت",
+    "إيراد المبيعات",
+    "تكلفة المبيعات",
+    "مصروف الرواتب"
+   ],
+   "a": 0,
+   "why": "مكسب بيع الأصل حدث غير متكرر لا يتكرر في الأعوام القادمة، فيُعزل لبيان الربح المستمر.",
+   "whyopt": [
+    "صحيح: بند غير متكرر.",
+    "خطأ: إيراد المبيعات تشغيلي.",
+    "خطأ: تكلفة المبيعات تشغيلية.",
+    "خطأ: الرواتب تشغيلية."
+   ]
+  },
+  {
+   "q": "ما دلالة نسبة التدفق التشغيلي إلى صافي الربح أقل من ١ بشكل متكرر؟",
+   "opts": [
+    "الأرباح المحاسبية لا تتحول إلى نقد بالوتيرة نفسها، وهو ما يستدعي فحص الاستحقاقات",
+    "جودة أرباح مرتفعة",
+    "مشكلة في التدفق التمويلي فقط",
+    "لا دلالة على الإطلاق"
+   ],
+   "a": 0,
+   "why": "التكرار يعني اعتماد الربح على استحقاقات لا على تحصيل، فيجب فحص المدينين والمخزون والإيراد المؤجل.",
+   "whyopt": [
+    "صحيح: استحقاقات لا تتحول نقدًا.",
+    "خطأ: الجودة المرتفعة تعني نسبة أعلى.",
+    "خطأ: المشكلة في التشغيل لا التمويل.",
+    "خطأ: الدلالة مهمة."
+   ]
+  },
+  {
+   "q": "أي ممارسة تُعد مؤشرًا على الاعتراف المتعجل بالإيراد؟",
+   "opts": [
+    "شحن بضاعة بلا طلب حقيقي أو بيع مع حق إرجاع واسع",
+    "تحصيل نقدي مقدم",
+    "تسجيل الإيراد عند التسليم",
+    "إصدار فاتورة بعد الشحن"
+   ],
+   "a": 0,
+   "why": "الشحن بلا طلب حقيقي أو البيع بحق إرجاع واسع يعجل بالإيراد قبل استحقاقه، وهو مؤشر سلبي.",
+   "whyopt": [
+    "صحيح: تعجيل قبل الاستحقاق.",
+    "خطأ: التحصيل المقدم لا يعجل الإيراد.",
+    "خطأ: التسليم عند الاستحقاق سليم.",
+    "خطأ: الفاتورة بعد الشحن سليمة."
+   ]
+  },
+  {
+   "q": "ما العملة الوظيفية للفرع؟",
+   "opts": [
+    "عملة البيئة الاقتصادية الأساسية التي يعمل فيها الفرع",
+    "عملة الشركة الأم دائمًا",
+    "أي عملة يختارها المحاسب",
+    "عملة بلد المساهمين"
+   ],
+   "a": 0,
+   "why": "العملة الوظيفية تُحدد ببيئة العمل الأساسية (البيع والتكلفة والتمويل)، وقد تختلف عن عملة العرض.",
+   "whyopt": [
+    "صحيح: عملة بيئة العمل الأساسية.",
+    "خطأ: ليست بالضرورة عملة الأم.",
+    "خطأ: ليست اختيارًا حرًا.",
+    "خطأ: ليست عملة المساهمين."
+   ]
+  },
+  {
+   "q": "إيراد ١٬٠٠٠٬٠٠٠ نما ١٠٪ والتضخم ١٠٪. ما دلالة ذلك؟",
+   "opts": [
+    "النمو الحقيقي صفر تقريبًا، والنمو كله ارتفاع أسعار",
+    "نمو حقيقي ١٠٪",
+    "انخفاض حقيقي ١٠٪",
+    "لا يمكن الحكم"
+   ],
+   "a": 0,
+   "why": "(١٫١٠ ÷ ١٫١٠) − ١ = صفر، فالحجم لم يتغير والنمو اسمي فقط.",
+   "whyopt": [
+    "صحيح: النمو الحقيقي صفر.",
+    "خطأ: ١٠٪ نمو اسمي.",
+    "خطأ: لا انخفاض.",
+    "خطأ: يمكن الحكم بالمعادلة."
+   ]
+  },
+  {
+   "q": "أي بند يُعد إشارة إلى إدارة الأرباح؟",
+   "opts": [
+    "تغيرات متكررة في التقديرات المحاسبية لتحقيق رقم مستهدف",
+    "ثبات السياسات",
+    "زيادة الإفصاح",
+    "تدفق نقدي مطابق للربح"
+   ],
+   "a": 0,
+   "why": "تكرار تغيير التقديرات بما يخدم رقمًا مستهدفًا مؤشر على إدارة الأرباح لا على تحسن الأداء.",
+   "whyopt": [
+    "صحيح: تغييرات تخدم هدفًا رقميًا.",
+    "خطأ: الثبات مؤشر جيد.",
+    "خطأ: زيادة الإفصاح إيجابية.",
+    "خطأ: تطابق النقد مع الربح إيجابي."
+   ]
+  },
+  {
+   "q": "ما أثر التضخم على مقارنة الهامش بين سنتين إذا ارتفعت الأسعار والتكاليف بالنسب نفسها؟",
+   "opts": [
+    "تبقى نسبة الهامش مستقرة تقريبًا، لكن الربح الاسمي أعلى ويحتاج تعديلًا لقوته الشرائية",
+    "ينخفض الهامش بالضرورة",
+    "يرتفع الهامش بالضرورة",
+    "يختفي الهامش"
+   ],
+   "a": 0,
+   "why": "تساوي النسب يحافظ على نسبة الهامش، لكن قيمة الربح تشتري أقل فيلزم الحكم بالقوة الشرائية.",
+   "whyopt": [
+    "صحيح: نسبة مستقرة وقوة شرائية أقل.",
+    "خطأ: لا ينخفض بالضرورة.",
+    "خطأ: لا يرتفع بالضرورة.",
+    "خطأ: الهامش لا يختفي."
+   ]
+  },
+  {
+   "q": "ما الذي يفسر تحسن الهامش الإجمالي في سنة تضخمية مع بطء دوران المخزون؟",
+   "opts": [
+    "مكسب تقييم مخزون قديم التكلفة لا تحسن تشغيلي",
+    "تحسن في الكفاءة التشغيلية",
+    "انخفاض تكلفة الشراء",
+    "زيادة الإنتاجية"
+   ],
+   "a": 0,
+   "why": "المخزون القديم يُباع بأسعار جديدة فيظهر ربح تقييمي، ويختفي عند إعادة الشراء بأسعار أعلى.",
+   "whyopt": [
+    "صحيح: مكسب تقييمي مؤقت.",
+    "خطأ: ليس تحسن كفاءة.",
+    "خطأ: التكلفة ترتفع لا تنخفض.",
+    "خطأ: الإنتاجية لا علاقة لها."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Foreign currency revenue is 1,000 at a rate of 3.75 then 1,100 at 3.60. What is the growth in the reporting currency?",
+   "opts": [
+    "5.6%",
+    "10%",
+    "4%",
+    "14.6%"
+   ],
+   "a": 0,
+   "why": "3,750 then 3,960, so growth is 210 / 3,750 = 5.6%, below the foreign currency growth because the rate weakened.",
+   "whyopt": [
+    "Correct: reporting currency growth of 5.6%.",
+    "Wrong: 10% is the foreign currency growth.",
+    "Wrong: 4% does not come from the calculation.",
+    "Wrong: 14.6% overstates it."
+   ]
+  },
+  {
+   "q": "A 100,000 dollar liability was recorded at 3.75 and settled at 3.85. What is the effect?",
+   "opts": [
+    "A foreign exchange loss of 10,000",
+    "A foreign exchange gain of 10,000",
+    "No effect",
+    "A loss of 385,000"
+   ],
+   "a": 0,
+   "why": "100,000 x (3.85 - 3.75) = 10,000, an increase in the liability, which is a foreign exchange loss.",
+   "whyopt": [
+    "Correct: a higher rate raises the liability value.",
+    "Wrong: the liability rose, so it is a loss.",
+    "Wrong: there is an effect.",
+    "Wrong: 385,000 is the whole liability, not the difference."
+   ]
+  },
+  {
+   "q": "Revenue grew 20% and inflation was 15%. What is the real growth, approximately?",
+   "opts": [
+    "4.35%",
+    "5%",
+    "35%",
+    "15%"
+   ],
+   "a": 0,
+   "why": "(1.20 / 1.15) - 1 = 4.35%, the growth after removing the price effect.",
+   "whyopt": [
+    "Correct: dividing the growth factor by the inflation factor.",
+    "Wrong: 5% is a simple subtraction and not the real rate.",
+    "Wrong: 35% adds instead of dividing.",
+    "Wrong: 15% is the inflation rate."
+   ]
+  },
+  {
+   "q": "Net profit is 1,200,000 and operating cash flow 840,000. What does this mean?",
+   "opts": [
+    "Profit exceeds the cash generated, which calls for checking earnings quality and accruals",
+    "High earnings quality",
+    "Strong cash flow",
+    "It means nothing"
+   ],
+   "a": 0,
+   "why": "Cash flow to profit is only 0.7, so accounting profit has not fully converted to cash, a signal that needs checking.",
+   "whyopt": [
+    "Correct: weak conversion of profit to cash.",
+    "Wrong: low quality is the signal.",
+    "Wrong: cash flow is below profit.",
+    "Wrong: the signal is clear."
+   ]
+  },
+  {
+   "q": "What is an inventory holding gain illusion under inflation?",
+   "opts": [
+    "A profit from rising inventory prices rather than operations, which disappears when stock is replaced at higher prices",
+    "A realised cash profit",
+    "A valuation loss",
+    "A currency difference"
+   ],
+   "a": 0,
+   "why": "Rising purchase prices lift profit on goods sold at old cost, but replacing the stock absorbs that gain.",
+   "whyopt": [
+    "Correct: a valuation gain, not an operating one.",
+    "Wrong: it is not cash available for distribution.",
+    "Wrong: it is a gain, not a loss.",
+    "Wrong: currency is unrelated."
+   ]
+  },
+  {
+   "q": "Which indicator is worth checking for earnings quality?",
+   "opts": [
+    "Receivables growing faster than revenue with flat or rising collection days",
+    "Cash flow rising with profit",
+    "Stable margins",
+    "Inventory falling with revenue"
+   ],
+   "a": 0,
+   "why": "Receivables growing faster than revenue suggests revenue booked without collection, one of the best-known earnings quality flags.",
+   "whyopt": [
+    "Correct: receivables outpacing revenue.",
+    "Wrong: cash tracking profit is a good sign.",
+    "Wrong: stable margins are not a bad sign.",
+    "Wrong: falling inventory is not a bad sign."
+   ]
+  },
+  {
+   "q": "How are analytical adjustments presented in reports?",
+   "opts": [
+    "With clear disclosure of the nature and effect of the adjustment on comparative items",
+    "Without disclosure",
+    "Merged into the figures with no note",
+    "By deleting the prior year"
+   ],
+   "a": 0,
+   "why": "Transparency is required: the adjustment and its effect are disclosed so a reader can trace from reported figures to the analytical view.",
+   "whyopt": [
+    "Correct: disclose nature and effect.",
+    "Wrong: disclosure is required.",
+    "Wrong: merging without a note misleads.",
+    "Wrong: deletion destroys comparability."
+   ]
+  },
+  {
+   "q": "Where does the translation effect of a foreign subsidiary appear?",
+   "opts": [
+    "In other comprehensive income within equity",
+    "In operating net profit",
+    "In cost of sales",
+    "In deferred tax only"
+   ],
+   "a": 0,
+   "why": "Translation differences bypass the income statement and accumulate in other comprehensive income within equity.",
+   "whyopt": [
+    "Correct: other comprehensive income.",
+    "Wrong: not within operating profit.",
+    "Wrong: not in cost of sales.",
+    "Wrong: not only deferred tax."
+   ]
+  },
+  {
+   "q": "What is the difference between transaction exposure and translation exposure?",
+   "opts": [
+    "Transaction exposure concerns foreign currency transactions settled in cash; translation exposure concerns translating a foreign subsidiary statements",
+    "Transaction exposure applies only to banks",
+    "Translation exposure concerns cash only",
+    "There is no difference"
+   ],
+   "a": 0,
+   "why": "Transaction exposure affects realised cash flows, while translation exposure is an accounting effect of converting statements in another currency.",
+   "whyopt": [
+    "Correct: realised cash flow versus an accounting effect.",
+    "Wrong: it is not banks only.",
+    "Wrong: translation covers all statement items.",
+    "Wrong: the difference is material."
+   ]
+  },
+  {
+   "q": "Sales of 500,000 dollars are translated at 3.75 and then at 3.80. What is the effect?",
+   "opts": [
+    "An increase of 25,000 in the reporting currency",
+    "A decrease of 25,000",
+    "No effect",
+    "An increase of 50,000"
+   ],
+   "a": 0,
+   "why": "500,000 x (3.80 - 3.75) = 25,000 more translated revenue.",
+   "whyopt": [
+    "Correct: rate difference times the foreign amount.",
+    "Wrong: a higher rate raises the value.",
+    "Wrong: there is an effect.",
+    "Wrong: 50,000 is double the difference."
+   ]
+  },
+  {
+   "q": "What is the purpose of restating figures at constant prices?",
+   "opts": [
+    "To strip out the price effect and show the real change in volume or capacity",
+    "To increase profit",
+    "To reduce tax",
+    "To change the functional currency"
+   ],
+   "a": 0,
+   "why": "Constant prices make the comparison about actual volume rather than mere price increases.",
+   "whyopt": [
+    "Correct: strip out the price effect.",
+    "Wrong: it does not aim to raise profit.",
+    "Wrong: it is not about tax.",
+    "Wrong: it does not change the functional currency."
+   ]
+  },
+  {
+   "q": "Under rising prices, which inventory method reports the higher profit?",
+   "opts": [
+    "FIFO, because the cost charged is older and lower",
+    "Weighted average",
+    "LIFO, because its cost is newer",
+    "There is no difference"
+   ],
+   "a": 0,
+   "why": "FIFO charges older, lower cost to sales, so profit appears higher and includes a valuation gain under inflation.",
+   "whyopt": [
+    "Correct: an older, lower cost gives higher profit.",
+    "Wrong: the average sits between the two.",
+    "Wrong: LIFO charges newer cost and reports lower profit.",
+    "Wrong: there is a difference."
+   ]
+  },
+  {
+   "q": "Which item is removed from continuing profit when analysing earnings quality?",
+   "opts": [
+    "A gain on disposal of a fixed asset",
+    "Sales revenue",
+    "Cost of sales",
+    "Salary expense"
+   ],
+   "a": 0,
+   "why": "An asset disposal gain is a one-off that will not recur next year, so it is separated to show continuing profit.",
+   "whyopt": [
+    "Correct: a non-recurring item.",
+    "Wrong: sales revenue is operating.",
+    "Wrong: cost of sales is operating.",
+    "Wrong: salaries are operating."
+   ]
+  },
+  {
+   "q": "What does a persistently below-one operating cash flow to net profit ratio indicate?",
+   "opts": [
+    "Accounting profit is not converting to cash at the same rate, so accruals need checking",
+    "High earnings quality",
+    "A financing cash flow problem only",
+    "It indicates nothing at all"
+   ],
+   "a": 0,
+   "why": "Persistence means profit relies on accruals rather than collection, so receivables, inventory and deferred revenue need review.",
+   "whyopt": [
+    "Correct: accruals rather than cash.",
+    "Wrong: high quality means a higher ratio.",
+    "Wrong: the problem is operating, not financing.",
+    "Wrong: the signal matters."
+   ]
+  },
+  {
+   "q": "Which practice is a sign of premature revenue recognition?",
+   "opts": [
+    "Shipping goods with no genuine order, or selling with a broad right of return",
+    "Collecting cash in advance",
+    "Recognising revenue on delivery",
+    "Invoicing after shipment"
+   ],
+   "a": 0,
+   "why": "Shipping without a genuine order or selling with wide return rights recognises revenue before it is earned, a negative signal.",
+   "whyopt": [
+    "Correct: recognising before it is earned.",
+    "Wrong: an advance does not recognise revenue early.",
+    "Wrong: recognising on delivery is sound.",
+    "Wrong: invoicing after shipment is sound."
+   ]
+  },
+  {
+   "q": "What is the functional currency of a subsidiary?",
+   "opts": [
+    "The currency of the primary economic environment in which it operates",
+    "Always the parent currency",
+    "Any currency the accountant chooses",
+    "The shareholders country currency"
+   ],
+   "a": 0,
+   "why": "The functional currency is set by the primary operating environment (sales, costs, financing) and may differ from the presentation currency.",
+   "whyopt": [
+    "Correct: the currency of the primary operating environment.",
+    "Wrong: not necessarily the parent currency.",
+    "Wrong: it is not a free choice.",
+    "Wrong: not the shareholders currency."
+   ]
+  },
+  {
+   "q": "Revenue of 1,000,000 grew 10% and inflation was 10%. What does that indicate?",
+   "opts": [
+    "Real growth is roughly zero and the growth is all price",
+    "Real growth of 10%",
+    "A real decline of 10%",
+    "No conclusion possible"
+   ],
+   "a": 0,
+   "why": "(1.10 / 1.10) - 1 = zero, so volume did not change and the growth is nominal only.",
+   "whyopt": [
+    "Correct: real growth is zero.",
+    "Wrong: 10% is nominal growth.",
+    "Wrong: there is no decline.",
+    "Wrong: the formula settles it."
+   ]
+  },
+  {
+   "q": "Which item signals earnings management?",
+   "opts": [
+    "Repeated changes in accounting estimates aimed at hitting a target figure",
+    "Stable policies",
+    "More disclosure",
+    "Cash flow matching profit"
+   ],
+   "a": 0,
+   "why": "Repeatedly changing estimates to serve a target number signals earnings management rather than improved performance.",
+   "whyopt": [
+    "Correct: changes serving a numerical target.",
+    "Wrong: stability is a good sign.",
+    "Wrong: more disclosure is positive.",
+    "Wrong: cash matching profit is positive."
+   ]
+  },
+  {
+   "q": "What is the effect of inflation on comparing margins across two years when prices and costs rise by the same percentage?",
+   "opts": [
+    "The margin percentage stays broadly stable, but nominal profit is higher and needs adjusting for purchasing power",
+    "The margin necessarily falls",
+    "The margin necessarily rises",
+    "The margin disappears"
+   ],
+   "a": 0,
+   "why": "Equal rates keep the margin percentage, but the profit buys less, so it is judged in purchasing power terms.",
+   "whyopt": [
+    "Correct: a stable ratio with lower purchasing power.",
+    "Wrong: it does not necessarily fall.",
+    "Wrong: it does not necessarily rise.",
+    "Wrong: the margin does not disappear."
+   ]
+  },
+  {
+   "q": "What explains an improved gross margin in an inflationary year with slow inventory turnover?",
+   "opts": [
+    "A valuation gain on old-cost inventory, not an operating improvement",
+    "Better operating efficiency",
+    "Lower purchase cost",
+    "Higher productivity"
+   ],
+   "a": 0,
+   "why": "Old inventory is sold at new prices, producing a valuation gain that vanishes when stock is replaced at higher prices.",
+   "whyopt": [
+    "Correct: a temporary valuation gain.",
+    "Wrong: it is not an efficiency gain.",
+    "Wrong: costs rise, not fall.",
+    "Wrong: productivity is unrelated."
+   ]
+  }
+ ]
+}
