@@ -838,92 +838,344 @@
   ],
   "mcq": [
    {
-    "q": "الوحدة الأولى استغرقت ١٠٠ ساعة ونسبة التعلم ٨٠٪ (نموذج المتوسط التراكمي). ما إجمالي الوقت لأربع وحدات؟",
+    "q": "الوحدة الأولى استغرقت ١٠٠ ساعة ونسبة التعلم ٨٠٪ (نموذج متوسط تراكمي). كم تستغرق الوحدة الثانية في المتوسط التراكمي للوحدتين؟",
     "opts": [
-     "٣٢٠ ساعة",
-     "٤٠٠ ساعة",
-     "١٦٠ ساعة",
-     "٢٥٦ ساعة"
+     "١٠٠ ساعة",
+     "٨٠ ساعة",
+     "٦٤ ساعة",
+     "٩٠ ساعة"
     ],
-    "a": 3,
-    "why": "المتوسط التراكمي: ١٠٠ ثم ٨٠ ثم ٦٤ ساعة للوحدة عند ٤ وحدات، فيكون الإجمالي ٦٤ × ٤ = ٢٥٦ ساعة. الخطأ الشائع تطبيق ٨٠٪ على زمن الوحدة مباشرة."
+    "a": 1,
+    "why": "المتوسط التراكمي للوحدتين = ١٠٠ × ٨٠٪ = ٨٠ ساعة، وإجمالي الوقت ١٦٠ ساعة، فالثانية ٦٠ ساعة.",
+    "whyopt": [
+     "خطأ: ١٠٠ ساعة تعني عدم وجود تعلّم.",
+     "صحيح: نسبة التعلم تُطبَّق على المتوسط التراكمي عند مضاعفة الإنتاج.",
+     "خطأ: ٦٤ ساعة تنتج عن تطبيق النسبة على الوحدة الثانية نفسها لا على المتوسط التراكمي.",
+     "خطأ: ٩٠ ساعة تعني نسبة تعلّم ٩٠٪."
+    ]
    },
    {
     "q": "في معادلة ص = ١٬٢٠٠ + ٨٫٥ س، ماذا يعني ٨٫٥؟",
     "opts": [
-     "إجمالي التكلفة عند ٨٫٥ ساعة",
-     "التغير في التكلفة لكل ساعة تشغيل",
+     "التكلفة المتغيرة للوحدة",
+     "التكلفة الثابتة الشهرية",
      "معامل التحديد",
-     "التكلفة الثابتة"
-    ],
-    "a": 1,
-    "why": "٨٫٥ هو المعامل المتغير: كل ساعة تشغيل إضافية تزيد التكلفة المتوقعة بـ٨٫٥، أما ١٬٢٠٠ فهي الجزء الثابت."
-   },
-   {
-    "q": "نموذج انحدار R² = ٠٫٨٦ وخطؤه المعياري ١٢٠. ما التفسير الصحيح؟",
-    "opts": [
-     "٨٦٪ من تغير التكلفة يفسره المتغير المستقل مع مدى خطأ حول التوقع",
-     "R² يقيس السببية",
-     "النموذج يفسر كل التغير",
-     "الخطأ المعياري لا علاقة له بالدقة"
+     "عدد المشاهدات"
     ],
     "a": 0,
-    "why": "R² يقيس نسبة التغير المفسَّر، والخطأ المعياري يقيس دقة التوقع. الاثنان يُقرآن معًا، وR² لا يثبت السببية."
+    "why": "الميل في معادلة التكلفة يمثل التكلفة المتغيرة للوحدة، والحد الثابت ١٬٢٠٠ هو التكلفة الثابتة.",
+    "whyopt": [
+     "صحيح: الميل = التكلفة المتغيرة للوحدة.",
+     "خطأ: الثابت هو ١٬٢٠٠.",
+     "خطأ: معامل التحديد نسبة مستقلة.",
+     "خطأ: عدد المشاهدات ليس في المعادلة."
+    ]
    },
    {
-    "q": "القيمة المتوقعة للتوسيع: ٢٠٠٬٠٠٠ باحتمال ٦٠٪ و٥٠٬٠٠٠ باحتمال ٤٠٪. ما القيمة المتوقعة؟",
+    "q": "نموذج انحدار R² = ٠٫٨٦ وخطؤه المعياري ١٢٠. ما التفسير الأقرب؟",
     "opts": [
-     "١٤٠٬٠٠٠",
-     "١٥٠٬٠٠٠",
-     "٢٠٠٬٠٠٠",
-     "١٢٥٬٠٠٠"
+     "النموذج يفسر ١٤٪ فقط",
+     "الخطأ المعياري يعني أن التنبؤ دقيق تمامًا",
+     "R² يقيس العلاقة السببية",
+     "٨٦٪ من تغيّر المتغير التابع يفسره المتغير المستقل، ودقة التنبؤ معقولة"
     ],
-    "a": 0,
-    "why": "٠٫٦ × ٢٠٠٬٠٠٠ = ١٢٠٬٠٠٠، و٠٫٤ × ٥٠٬٠٠٠ = ٢٠٬٠٠٠، فالإجمالي ١٤٠٬٠٠٠."
+    "a": 3,
+    "why": "R² نسبة التباين المفسَّر، والخطأ المعياري يقيس تشتت الفعلي حول خط الانحدار.",
+    "whyopt": [
+     "خطأ: ١٤٪ هي غير المفسَّر.",
+     "خطأ: الخطأ المعياري لا يعني دقة تامة.",
+     "خطأ: الارتباط لا يثبت السببية.",
+     "صحيح: ٨٦٪ تفسير مع خطأ معياري ١٢٠."
+    ]
    },
    {
-    "q": "إذا كانت القيمة المتوقعة مع المعلومة الكاملة ١٤٤٬٠٠٠ وأفضل قيمة متوقعة دونها ١٤٠٬٠٠٠، فقيمة المعلومة الكاملة:",
+    "q": "القيمة المتوقعة للتوسيع: ٢٠٠٬٠٠٠ ربح باحتمال ٦٠٪ وخسارة ٥٠٬٠٠٠ باحتمال ٤٠٪. ما القيمة المتوقعة؟",
     "opts": [
-     "٤٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "١٥٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "(٢٠٠٬٠٠٠ × ٠٫٦) − (٥٠٬٠٠٠ × ٠٫٤) = ١٢٠٬٠٠٠ − ٢٠٬٠٠٠ = ١٠٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٢٠٬٠٠٠ يهمل الخسارة.",
+     "خطأ: ٨٠٬٠٠٠ يستخدم احتمالات مقلوبة.",
+     "صحيح: الوزن بالاحتمالات مع خصم الخسارة.",
+     "خطأ: ١٥٠٬٠٠٠ لا ينتج عن أي حساب صحيح."
+    ]
+   },
+   {
+    "q": "القيمة المتوقعة مع المعلومة الكاملة ١٤٤٬٠٠٠ وبدونها ١٢٠٬٠٠٠. قيمة المعلومة الكاملة:",
+    "opts": [
+     "١٢٠٬٠٠٠",
+     "٢٤٬٠٠٠",
      "١٤٤٬٠٠٠",
-     "٢٠٬٠٠٠",
      "صفر"
     ],
-    "a": 0,
-    "why": "قيمة المعلومة الكاملة هي الفرق ٤٬٠٠٠، وهي الحد الأقصى الذي يستحق دفعه مقابل دراسة تزيل عدم التأكد تمامًا."
+    "a": 1,
+    "why": "قيمة المعلومة الكاملة = الفرق بين القيمتين = ٢٤٬٠٠٠، وهي الحد الأعلى لما يُدفع للمعلومة.",
+    "whyopt": [
+     "خطأ: ١٢٠٬٠٠٠ قيمة بدون معلومة.",
+     "صحيح: الفرق بين الحالتين.",
+     "خطأ: ١٤٤٬٠٠٠ قيمة مع المعلومة.",
+     "خطأ: الفرق ليس صفرًا."
+    ]
    },
    {
     "q": "أي مما يلي يُعد حدًّا لتطبيق منحنى التعلم؟",
     "opts": [
-     "ارتفاع سعر المواد",
-     "العمل اليدوي المتكرر",
-     "تغير سعر الصرف",
-     "العمل الآلي بالكامل"
+     "زيادة الإنتاج دائمًا",
+     "ارتفاع سعر البيع",
+     "وصول العملية إلى حد ميكانيكي أو انتهاء أثر التعلّم",
+     "تغيّر الموسم"
+    ],
+    "a": 2,
+    "why": "التعلّم يتباطأ حتى يتوقف عند حد تقني أو تنظيمي، فلا يستمر التحسن إلى ما لا نهاية.",
+    "whyopt": [
+     "خطأ: زيادة الإنتاج شرط التطبيق لا حده.",
+     "خطأ: السعر لا يحد من التعلّم.",
+     "صحيح: الحد الميكانيكي يوقف التحسن.",
+     "خطأ: الموسم عامل تنبؤ لا حد تعلّم."
+    ]
+   },
+   {
+    "q": "معامل الموسمية لشهر ديسمبر = ١٫٢. ماذا يعني؟",
+    "opts": [
+     "مبيعات ديسمبر ١٢٠٪ من مبيعات نوفمبر",
+     "مبيعات ديسمبر ٢٠٪ أعلى من المتوسط الموسمي",
+     "ديسمبر أعلى شهر في السنة",
+     "الموسمية غير موجودة"
     ],
     "a": 1,
-    "why": "منحنى التعلم ينطبق حيث يتعلم العامل من التكرار، أي العمل اليدوي المتكرر. العمل الآلي بالكامل لا «يتعلم» بالمعنى نفسه."
+    "why": "المعامل نسبة إلى المتوسط: ١٫٢ تعني زيادة ٢٠٪ عن المتوسط لا عن شهر محدد.",
+    "whyopt": [
+     "خطأ: المقارنة بالمتوسط لا بنوفمبر.",
+     "صحيح: ١٫٢ = ١٢٠٪ من المتوسط.",
+     "خطأ: قد يكون هناك شهر أعلى.",
+     "خطأ: المعامل نفسه دليل وجود موسمية."
+    ]
    },
    {
-    "q": "معامل الموسمية لشهر ديسمبر = ١٫٢. ماذا يعني ذلك؟",
+    "q": "عند تضاعف الإنتاج التراكمي من ٢ إلى ٤ وحدات بنسبة تعلّم ٨٠٪، فإن المتوسط التراكمي للوحدة:",
     "opts": [
-     "المبيعات ثابتة",
-     "مبيعات ديسمبر أقل بنسبة ٢٠٪",
-     "الاتجاه العام صاعد ٢٠٪",
-     "مبيعات ديسمبر أعلى من المتوسط بنسبة ٢٠٪"
+     "ينخفض ٢٠٪ من قيمته الأصلية كل وحدة",
+     "يصبح ٨٠٪ من متوسط أول وحدتين",
+     "يبقى ثابتًا",
+     "يزيد ٢٠٪"
     ],
-    "a": 3,
-    "why": "معامل الموسمية = القيمة الفعلية ÷ المتوسط، فـ١٫٢ يعني زيادة ٢٠٪ عن المتوسط الشهري، ويُستخدم لتوزيع الموازنة السنوية على الشهور."
+    "a": 1,
+    "why": "نسبة التعلم تنطبق كل مضاعفة للإنتاج التراكمي، فينخفض المتوسط إلى ٨٠٪ من مستواه السابق.",
+    "whyopt": [
+     "خطأ: الانخفاض ليس لكل وحدة بل لكل مضاعفة.",
+     "صحيح: التطبيق عند كل مضاعفة تراكمية.",
+     "خطأ: المتوسط ينخفض مع التعلّم.",
+     "خطأ: الاتجاه هبوطي لا صاعد."
+    ]
    },
    {
-    "q": "عند تضاعف الإنتاج التراكمي من ٢ إلى ٤ وحدات بنسبة تعلم ٨٠٪، يصبح المتوسط التراكمي:",
+    "q": "الفرق بين الانحدار البسيط والمتعدد:",
     "opts": [
-     "٨٠٪ من متوسط الوحدتين",
-     "ثابتًا",
-     "٨٠٪ من زمن الوحدة الأولى",
-     "٦٤٪ من زمن الوحدة الأولى"
+     "المتعدد يستخدم أكثر من متغير مستقل",
+     "البسيط أدق دائمًا",
+     "المتعدد لا يحتاج بيانات",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "الانحدار المتعدد يفسر المتغير التابع بأكثر من متغير مستقل، والبسيط بمتغير واحد.",
+    "whyopt": [
+     "صحيح: تعدد المتغيرات المستقلة.",
+     "خطأ: الدقة تعتمد على النموذج لا على نوعه.",
+     "خطأ: المتعدد يحتاج بيانات أكثر.",
+     "خطأ: الفرق جوهري."
+    ]
+   },
+   {
+    "q": "أي طريقة تنعيم مناسبة لبيانات ذات اتجاه موسمي قوي؟",
+    "opts": [
+     "المتوسط المتحرك لفترتين",
+     "التنبؤ بآخر قيمة فقط",
+     "المتوسط الحسابي لكل السنوات",
+     "المتوسط المتحرك المركزي على عدد فترات يساوي طول الموسم"
     ],
     "a": 3,
-    "why": "المتوسط عند وحدتين ٨٠ ساعة، وعند ٤ وحدات يصبح ٨٠٪ من ٨٠ = ٦٤ ساعة، أي ٦٤٪ من زمن الوحدة الأولى (١٠٠ ساعة)."
+    "why": "طول النافذة يساوي دورة الموسم ليعادل أثر الموسمية ويُظهر الاتجاه.",
+    "whyopt": [
+     "خطأ: فترتان لا تعادلان موسمًا كاملًا.",
+     "خطأ: آخر قيمة تنقل الموسمية كاملة.",
+     "خطأ: متوسط كل السنوات يخفي الاتجاه.",
+     "صحيح: نافذة بطول الموسم تعادل الموسمية."
+    ]
+   },
+   {
+    "q": "إذا كان معامل الارتباط بين الإنتاج والتكلفة ٠٫٩٥، فإن:",
+    "opts": [
+     "علاقة خطية قوية موجبة بين المتغيرين",
+     "العلاقة ضعيفة",
+     "العلاقة سببية مؤكدة",
+     "المتغيران مستقلان"
+    ],
+    "a": 0,
+    "why": "الارتباط ٠٫٩٥ قوي وموجب، لكنه لا يثبت السببية.",
+    "whyopt": [
+     "صحيح: قوة العلاقة الخطية الموجبة.",
+     "خطأ: ٠٫٩٥ ليست ضعيفة.",
+     "خطأ: الارتباط لا يثبت السببية.",
+     "خطأ: الاستقلال يعني ارتباطًا قريبًا من الصفر."
+    ]
+   },
+   {
+    "q": "في طريقة النقطتين (High-Low)، التكلفة المتغيرة للوحدة تُحسب بـ:",
+    "opts": [
+     "إجمالي التكلفة ÷ إجمالي الحجم",
+     "أعلى تكلفة ÷ أعلى حجم",
+     "متوسط التكاليف",
+     "فرق التكلفة ÷ فرق الحجم بين أعلى وأدنى مستوى"
+    ],
+    "a": 3,
+    "why": "الميل يُستخرج من فرق التكلفة على فرق النشاط بين أعلى وأدنى نقطة.",
+    "whyopt": [
+     "خطأ: القسمة على إجمالي الحجم تعطي متوسطًا لا ميلًا.",
+     "خطأ: أعلى نقطة وحدها لا تعطي ميلًا.",
+     "خطأ: متوسط التكاليف لا يمثل السلوك الحدّي.",
+     "صحيح: الفرق بين أعلى وأدنى نقطة."
+    ]
+   },
+   {
+    "q": "تكلفة ثابتة ٤٠٬٠٠٠ وتكلفة متغيرة ١٢ للوحدة. عند ٥٬٠٠٠ وحدة تكون التكلفة الكلية:",
+    "opts": [
+     "٦٠٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "١١٢٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "٤٠٬٠٠٠ + (١٢ × ٥٬٠٠٠) = ١٠٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٦٠٬٠٠٠ هي المتغيرة فقط.",
+     "خطأ: ٤٠٬٠٠٠ هي الثابتة فقط.",
+     "صحيح: تطبيق معادلة التكلفة.",
+     "خطأ: ١١٢٬٠٠٠ جمع خاطئ."
+    ]
+   },
+   {
+    "q": "أي مما يلي يقلل موثوقية التنبؤ بالانحدار؟",
+    "opts": [
+     "زيادة عدد المشاهدات",
+     "تغيّر هيكلي في العملية داخل فترة البيانات",
+     "ثبات أسعار المدخلات",
+     "طول السلسلة الزمنية"
+    ],
+    "a": 1,
+    "why": "التغير الهيكلي يجعل العلاقة التاريخية غير صالحة للمستقبل.",
+    "whyopt": [
+     "خطأ: زيادة المشاهدات ترفع الموثوقية.",
+     "صحيح: التغير الهيكلي يفسد صلاحية العلاقة.",
+     "خطأ: ثبات الأسعار يساعد.",
+     "خطأ: الطول يساعد عادة."
+    ]
+   },
+   {
+    "q": "القيمة المتوقعة لمشروع ٥٠٬٠٠٠ بانحراف معياري ٤٠٬٠٠٠ ومشروع آخر ٥٠٬٠٠٠ بانحراف ٥٬٠٠٠. أي العبارتين أصح؟",
+    "opts": [
+     "الأول أقل مخاطرة",
+     "الثاني أقل مخاطرة بنفس القيمة المتوقعة",
+     "متساويان في المخاطرة",
+     "لا يمكن المقارنة"
+    ],
+    "a": 1,
+    "why": "مع تساوي القيمة المتوقعة، الانحراف الأصغر يعني تشتتًا أقل حول المتوسط.",
+    "whyopt": [
+     "خطأ: الانحراف الأكبر يعني تشتتًا أكبر.",
+     "صحيح: انحراف أصغر = مخاطرة أقل.",
+     "خطأ: الانحرافان مختلفان.",
+     "خطأ: المقارنة ممكنة."
+    ]
+   },
+   {
+    "q": "ما معنى «تحليل الحساسية» في التنبؤ؟",
+    "opts": [
+     "تغيير كل الافتراضات معًا",
+     "إلغاء الافتراضات",
+     "قياس أثر تغيّر افتراض واحد على النتيجة",
+     "استخدام أعلى قيمة فقط"
+    ],
+    "a": 2,
+    "why": "الحساسية تعزل أثر متغير واحد، والسيناريو يغيّر مجموعة افتراضات معًا.",
+    "whyopt": [
+     "خطأ: تغيير المجموعة هو السيناريو.",
+     "خطأ: لا تنبؤ بلا افتراضات.",
+     "صحيح: افتراض واحد في المرة.",
+     "خطأ: أعلى قيمة ليست تحليلًا."
+    ]
+   },
+   {
+    "q": "التنبؤ بالمبيعات باستخدام متوسط متحرك لثلاث فترات (١٠٠، ١٢٠، ١٤٠) يعطي:",
+    "opts": [
+     "١٤٠",
+     "١٢٠",
+     "١٠٠",
+     "٣٦٠"
+    ],
+    "a": 1,
+    "why": "(١٠٠ + ١٢٠ + ١٤٠) ÷ ٣ = ١٢٠.",
+    "whyopt": [
+     "خطأ: ١٤٠ هي آخر فترة فقط.",
+     "صحيح: المتوسط الحسابي للفترات الثلاث.",
+     "خطأ: ١٠٠ هي أول فترة.",
+     "خطأ: ٣٦٠ مجموع لا متوسط."
+    ]
+   },
+   {
+    "q": "أي مما يلي يميز التنبؤ بالخبراء (Delphi) عن التصويت المباشر؟",
+    "opts": [
+     "تفاعل متعدد الجولات بسرية بين الخبراء",
+     "تصويت واحد علني",
+     "استخدام بيانات تاريخية فقط",
+     "اختيار رأي المدير الأعلى"
+    ],
+    "a": 0,
+    "why": "دلفي تعتمد جولات متكررة مع سرية الردود لتقليل تأثير الشخصيات القوية.",
+    "whyopt": [
+     "صحيح: جولات وسرية.",
+     "خطأ: التصويت الواحد العلني هو ما تتجنبه.",
+     "خطأ: دلفي رأي خبير لا نموذج كمي.",
+     "خطأ: ليست قاعدة سلطة."
+    ]
+   },
+   {
+    "q": "عند بناء نموذج تنبؤ للتكاليف، إدخال متغير مستقل غير ذي صلة يؤدي إلى:",
+    "opts": [
+     "تحسين الدقة دائمًا",
+     "لا أثر على النموذج",
+     "زيادة R² بما يثبت صحته",
+     "تشويه النموذج وإضعاف قدرته التنبؤية"
+    ],
+    "a": 3,
+    "why": "المتغير غير الصلة يضيف ضوضاء ويمكن أن يرفع R² شكليًا مع إضعاف القدرة على التنبؤ ببيانات جديدة.",
+    "whyopt": [
+     "خطأ: ليس تحسينًا مضمونًا.",
+     "خطأ: الأثر موجود.",
+     "خطأ: ارتفاع R² لا يثبت الصحة.",
+     "صحيح: ضوضاء وتشويه للنموذج."
+    ]
+   },
+   {
+    "q": "تكلفة ثابتة ٦٠٬٠٠٠ ومتغيرة ٥ للوحدة، والسعر ١٥. ما عدد الوحدات اللازم لتغطية التكاليف؟",
+    "opts": [
+     "٤٬٠٠٠ وحدة",
+     "١٢٬٠٠٠ وحدة",
+     "٦٬٠٠٠ وحدة",
+     "٣٬٠٠٠ وحدة"
+    ],
+    "a": 2,
+    "why": "هامش المساهمة للوحدة = ١٥ − ٥ = ١٠، ونقطة التعادل = ٦٠٬٠٠٠ ÷ ١٠ = ٦٬٠٠٠ وحدة.",
+    "whyopt": [
+     "خطأ: ٤٬٠٠٠ تنتج عن استخدام هامش ١٥ خطأً.",
+     "خطأ: ١٢٬٠٠٠ تنتج عن قسمة الثابتة على ٥ (التكلفة المتغيرة).",
+     "صحيح: الثابتة ÷ هامش المساهمة للوحدة.",
+     "خطأ: ٣٬٠٠٠ لا تنتج عن أي حساب صحيح."
+    ]
    }
   ],
   "essay": [
@@ -1007,92 +1259,344 @@
   ],
   "mcq": [
    {
-    "q": "The first unit took 100 hours and the learning rate is 80% on the cumulative average model. What is total time for four units?",
+    "q": "The first unit takes 100 hours with an 80% learning curve (cumulative average model). What is the cumulative average for two units?",
     "opts": [
-     "320 hours",
-     "400 hours",
-     "160 hours",
-     "256 hours"
+     "100 hours",
+     "80 hours",
+     "64 hours",
+     "90 hours"
     ],
-    "a": 3,
-    "why": "Cumulative average is 100, then 80, then 64 hours at four units, so the total is 64 × 4 = 256 hours. Applying 80% to unit time is the common error."
+    "a": 1,
+    "why": "Cumulative average for two units = 100 × 80% = 80 hours, total 160 hours, so the second unit takes 60.",
+    "whyopt": [
+     "Wrong: 100 hours means no learning.",
+     "Correct: the rate applies to the cumulative average when output doubles.",
+     "Wrong: 64 hours applies the rate to the second unit itself.",
+     "Wrong: 90 hours implies a 90% rate."
+    ]
    },
    {
     "q": "In y = 1,200 + 8.5x, what does 8.5 represent?",
     "opts": [
-     "The coefficient of determination",
-     "The change in cost per machine hour",
-     "Total cost at 8.5 hours",
-     "The fixed cost"
-    ],
-    "a": 1,
-    "why": "8.5 is the variable rate: each additional machine hour raises expected cost by 8.5, while 1,200 is the fixed element."
-   },
-   {
-    "q": "A regression has R-squared of 0.86 and a standard error of 120. The correct reading is:",
-    "opts": [
-     "The model explains all variation",
-     "86% of cost variation is explained, with a range of error around the prediction",
-     "R-squared measures causation",
-     "The standard error is irrelevant to accuracy"
-    ],
-    "a": 1,
-    "why": "R-squared measures explained variation and the standard error measures prediction precision; they are read together, and R-squared does not prove causation."
-   },
-   {
-    "q": "Expansion gives 200,000 at 60% probability and 50,000 at 40%. The expected value is:",
-    "opts": [
-     "150,000",
-     "125,000",
-     "140,000",
-     "200,000"
-    ],
-    "a": 2,
-    "why": "0.6 × 200,000 = 120,000 plus 0.4 × 50,000 = 20,000, so 140,000."
-   },
-   {
-    "q": "Expected value with perfect information is 144,000 and the best expected value without it is 140,000. The value of perfect information is:",
-    "opts": [
-     "4,000",
-     "144,000",
-     "20,000",
-     "nil"
+     "Variable cost per unit",
+     "Fixed monthly cost",
+     "Coefficient of determination",
+     "Number of observations"
     ],
     "a": 0,
-    "why": "The value is the 4,000 difference, the maximum worth paying for a study that removes uncertainty entirely."
+    "why": "The slope is the variable cost per unit; the constant 1,200 is fixed cost.",
+    "whyopt": [
+     "Correct: slope = variable cost per unit.",
+     "Wrong: the constant is 1,200.",
+     "Wrong: R-squared is a separate statistic.",
+     "Wrong: observation count is not in the equation."
+    ]
+   },
+   {
+    "q": "A regression has R² of 0.86 and a standard error of 120. The closest interpretation?",
+    "opts": [
+     "The model explains only 14%",
+     "The standard error means the forecast is exact",
+     "R² proves causation",
+     "86% of the variation is explained and forecast accuracy is reasonable"
+    ],
+    "a": 3,
+    "why": "R² is the explained share of variation, and the standard error measures scatter around the line.",
+    "whyopt": [
+     "Wrong: 14% is unexplained.",
+     "Wrong: a standard error does not mean exactness.",
+     "Wrong: correlation does not prove causation.",
+     "Correct: 86% explained with a standard error of 120."
+    ]
+   },
+   {
+    "q": "Expansion offers a 200,000 profit at 60% probability and a 50,000 loss at 40%. Expected value?",
+    "opts": [
+     "120,000",
+     "80,000",
+     "100,000",
+     "150,000"
+    ],
+    "a": 2,
+    "why": "(200,000 × 0.6) − (50,000 × 0.4) = 120,000 − 20,000 = 100,000.",
+    "whyopt": [
+     "Wrong: 120,000 ignores the loss.",
+     "Wrong: 80,000 reverses the probabilities.",
+     "Correct: weighted by probability with the loss deducted.",
+     "Wrong: 150,000 follows no valid computation."
+    ]
+   },
+   {
+    "q": "Expected value with perfect information is 144,000 and without it 120,000. Value of perfect information?",
+    "opts": [
+     "120,000",
+     "24,000",
+     "144,000",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "The value of perfect information is the difference, 24,000, the most worth paying for it.",
+    "whyopt": [
+     "Wrong: 120,000 is the value without information.",
+     "Correct: the difference between the two states.",
+     "Wrong: 144,000 is the value with it.",
+     "Wrong: the difference is not zero."
+    ]
    },
    {
     "q": "Which is a limit on applying a learning curve?",
     "opts": [
-     "Repetitive manual work",
-     "Exchange rate movements",
-     "Fully automated work",
-     "Rising material prices"
+     "Rising production",
+     "A higher selling price",
+     "Reaching a mechanical or organizational floor",
+     "Seasonal change"
     ],
     "a": 2,
-    "why": "Learning curves apply where workers learn from repetition; fully automated processes do not learn in that sense."
+    "why": "Learning slows to a floor set by technology or organization and does not continue indefinitely.",
+    "whyopt": [
+     "Wrong: rising output is the condition for applying it.",
+     "Wrong: price does not limit learning.",
+     "Correct: the floor stops improvement.",
+     "Wrong: seasonality is a forecast factor."
+    ]
    },
    {
     "q": "A December seasonal index of 1.2 means:",
     "opts": [
-     "Sales are flat",
-     "December sales are 20% above the average",
-     "December sales are 20% below the average",
-     "The trend is rising 20%"
+     "December sales are 120% of November",
+     "December sales are 20% above the seasonal average",
+     "December is the highest month",
+     "There is no seasonality"
     ],
     "a": 1,
-    "why": "The seasonal index is actual divided by the average, so 1.2 is 20% above the monthly average and is used to spread the annual budget."
+    "why": "An index is relative to the average: 1.2 is 20% above the average, not above a particular month.",
+    "whyopt": [
+     "Wrong: the comparison is with the average.",
+     "Correct: 1.2 = 120% of the average.",
+     "Wrong: another month could be higher.",
+     "Wrong: the index itself proves seasonality."
+    ]
    },
    {
-    "q": "With an 80% learning rate, cumulative average time at four units compared with the first unit is:",
+    "q": "With an 80% learning curve, when cumulative output doubles from 2 to 4 units the cumulative average:",
     "opts": [
-     "64% of the first unit time",
-     "unchanged",
-     "80% of the first unit time",
-     "80% of the two-unit average"
+     "Falls 20% per unit",
+     "Falls to 80% of its previous level",
+     "Stays flat",
+     "Rises 20%"
+    ],
+    "a": 1,
+    "why": "The rate applies at each doubling of cumulative output, cutting the average to 80% of its prior level.",
+    "whyopt": [
+     "Wrong: the fall is per doubling, not per unit.",
+     "Correct: applied at each cumulative doubling.",
+     "Wrong: the average declines with learning.",
+     "Wrong: the direction is downward."
+    ]
+   },
+   {
+    "q": "The difference between simple and multiple regression is:",
+    "opts": [
+     "Multiple regression uses more than one independent variable",
+     "Simple regression is always more accurate",
+     "Multiple regression needs no data",
+     "There is no difference"
     ],
     "a": 0,
-    "why": "The two-unit average is 80 hours and the four-unit average is 64 hours, which is 64% of the 100-hour first unit."
+    "why": "Multiple regression explains the dependent variable with several independents; simple uses one.",
+    "whyopt": [
+     "Correct: several independent variables.",
+     "Wrong: accuracy depends on the model, not the type.",
+     "Wrong: multiple regression needs more data.",
+     "Wrong: the difference is fundamental."
+    ]
+   },
+   {
+    "q": "Which smoothing method suits data with strong seasonality?",
+    "opts": [
+     "A two-period moving average",
+     "Forecasting the last value only",
+     "The average of all years",
+     "A centred moving average over a window equal to the season length"
+    ],
+    "a": 3,
+    "why": "A window equal to the seasonal cycle cancels seasonality and reveals the trend.",
+    "whyopt": [
+     "Wrong: two periods do not cover a season.",
+     "Wrong: the last value carries full seasonality.",
+     "Wrong: an all-years average hides the trend.",
+     "Correct: a full-season window cancels the seasonal effect."
+    ]
+   },
+   {
+    "q": "If the correlation between output and cost is 0.95, then:",
+    "opts": [
+     "There is a strong positive linear relationship",
+     "The relationship is weak",
+     "Causation is proven",
+     "The variables are independent"
+    ],
+    "a": 0,
+    "why": "0.95 is a strong positive correlation, but it does not prove causation.",
+    "whyopt": [
+     "Correct: strong positive linear relationship.",
+     "Wrong: 0.95 is not weak.",
+     "Wrong: correlation does not prove causation.",
+     "Wrong: independence means near zero."
+    ]
+   },
+   {
+    "q": "Under the high-low method, unit variable cost is:",
+    "opts": [
+     "Total cost ÷ total volume",
+     "Highest cost ÷ highest volume",
+     "The average of the costs",
+     "Difference in cost ÷ difference in volume between highest and lowest levels"
+    ],
+    "a": 3,
+    "why": "The slope comes from the change in cost over the change in activity between the two extreme points.",
+    "whyopt": [
+     "Wrong: total over total gives an average, not a slope.",
+     "Wrong: one point cannot give a slope.",
+     "Wrong: an average does not reflect marginal behaviour.",
+     "Correct: change between the highest and lowest points."
+    ]
+   },
+   {
+    "q": "Fixed cost 40,000 and variable cost 12 per unit. Total cost at 5,000 units?",
+    "opts": [
+     "60,000",
+     "40,000",
+     "100,000",
+     "112,000"
+    ],
+    "a": 2,
+    "why": "40,000 + (12 × 5,000) = 100,000.",
+    "whyopt": [
+     "Wrong: 60,000 is variable cost only.",
+     "Wrong: 40,000 is fixed cost only.",
+     "Correct: applying the cost equation.",
+     "Wrong: 112,000 is an arithmetic slip."
+    ]
+   },
+   {
+    "q": "Which reduces the reliability of a regression forecast?",
+    "opts": [
+     "More observations",
+     "A structural change in the process within the data period",
+     "Stable input prices",
+     "A longer time series"
+    ],
+    "a": 1,
+    "why": "A structural break makes the historical relationship invalid for the future.",
+    "whyopt": [
+     "Wrong: more observations raise reliability.",
+     "Correct: a break destroys the validity of the relationship.",
+     "Wrong: stable prices help.",
+     "Wrong: length usually helps."
+    ]
+   },
+   {
+    "q": "Project A has an expected value of 50,000 with a standard deviation of 40,000; B has 50,000 with 5,000. Which is correct?",
+    "opts": [
+     "A is less risky",
+     "B is less risky at the same expected value",
+     "They are equally risky",
+     "They cannot be compared"
+    ],
+    "a": 1,
+    "why": "With equal expected values, the smaller standard deviation means less dispersion around the mean.",
+    "whyopt": [
+     "Wrong: a larger deviation means more dispersion.",
+     "Correct: smaller deviation, lower risk.",
+     "Wrong: the deviations differ.",
+     "Wrong: comparison is possible."
+    ]
+   },
+   {
+    "q": "What does sensitivity analysis mean in forecasting?",
+    "opts": [
+     "Changing all assumptions together",
+     "Removing assumptions",
+     "Measuring the effect of changing one assumption",
+     "Using only the highest value"
+    ],
+    "a": 2,
+    "why": "Sensitivity isolates one variable; scenario analysis changes a set of assumptions together.",
+    "whyopt": [
+     "Wrong: changing a set is scenario analysis.",
+     "Wrong: no forecast without assumptions.",
+     "Correct: one assumption at a time.",
+     "Wrong: the highest value is not analysis."
+    ]
+   },
+   {
+    "q": "A three-period moving average of 100, 120 and 140 gives:",
+    "opts": [
+     "140",
+     "120",
+     "100",
+     "360"
+    ],
+    "a": 1,
+    "why": "(100 + 120 + 140) ÷ 3 = 120.",
+    "whyopt": [
+     "Wrong: 140 is only the latest period.",
+     "Correct: the arithmetic mean of the three periods.",
+     "Wrong: 100 is the earliest.",
+     "Wrong: 360 is the sum, not the average."
+    ]
+   },
+   {
+    "q": "What distinguishes Delphi forecasting from a simple expert vote?",
+    "opts": [
+     "Several rounds of anonymous interaction among experts",
+     "A single open vote",
+     "Historical data only",
+     "Adopting the senior manager view"
+    ],
+    "a": 0,
+    "why": "Delphi uses repeated rounds with anonymous responses to reduce the influence of dominant personalities.",
+    "whyopt": [
+     "Correct: rounds with anonymity.",
+     "Wrong: a single open vote is what Delphi avoids.",
+     "Wrong: Delphi is expert judgement, not a quantitative model.",
+     "Wrong: it is not a rule of authority."
+    ]
+   },
+   {
+    "q": "Including an irrelevant independent variable in a cost forecast model tends to:",
+    "opts": [
+     "Always improve accuracy",
+     "Have no effect",
+     "Raise R² and so prove the model",
+     "Distort the model and weaken its predictive power"
+    ],
+    "a": 3,
+    "why": "An irrelevant variable adds noise and can inflate R² while weakening out-of-sample prediction.",
+    "whyopt": [
+     "Wrong: no guaranteed improvement.",
+     "Wrong: there is an effect.",
+     "Wrong: a higher R² does not prove validity.",
+     "Correct: noise and distortion."
+    ]
+   },
+   {
+    "q": "Fixed cost 60,000, variable cost 5 per unit and a price of 15. How many units cover total cost?",
+    "opts": [
+     "4,000 units",
+     "12,000 units",
+     "6,000 units",
+     "3,000 units"
+    ],
+    "a": 2,
+    "why": "Unit contribution = 15 − 5 = 10, so break-even = 60,000 ÷ 10 = 6,000 units.",
+    "whyopt": [
+     "Wrong: 4,000 comes from using 15 as the contribution.",
+     "Wrong: 12,000 divides by the 5 variable cost.",
+     "Correct: fixed cost ÷ unit contribution.",
+     "Wrong: 3,000 follows no valid computation."
+    ]
    }
   ],
   "essay": [

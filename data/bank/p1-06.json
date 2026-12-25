@@ -1,0 +1,686 @@
+{
+ "ar": [
+  {
+   "q": "أي منهجية تبدأ من الصفر وتُموّل حزم القرار بالأولوية؟",
+   "opts": [
+    "الموازنة الصفرية",
+    "الموازنة التزايدية",
+    "الموازنة المرنة",
+    "الموازنة المستمرة"
+   ],
+   "a": 0,
+   "why": "الموازنة الصفرية تبرّر كل بند من الصفر وترتب حزم القرار بحسب الأولوية.",
+   "whyopt": [
+    "صحيح: تبرير من الصفر وحزم قرار.",
+    "خطأ: التزايدية تبني على السنة السابقة.",
+    "خطأ: المرنة تعيد التقدير بالحجم.",
+    "خطأ: المستمرة تتجدد دوريًا لا من الصفر."
+   ]
+  },
+  {
+   "q": "تكلفة نشاط الشراء ١٢٠٬٠٠٠ على ٤٠٠ أمر شراء، والمتوقع ٤٥٠ أمرًا. ما التكلفة المخططة بالموازنة على أساس الأنشطة؟",
+   "opts": [
+    "١٣٥٬٠٠٠",
+    "١٢٠٬٠٠٠",
+    "١٠٦٬٦٦٧",
+    "١٤٥٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "معدل الوحدة = ١٢٠٬٠٠٠ ÷ ٤٠٠ = ٣٠٠، والتكلفة المخططة = ٣٠٠ × ٤٥٠ = ١٣٥٬٠٠٠.",
+   "whyopt": [
+    "صحيح: معدل النشاط مضروبًا في الحجم المتوقع.",
+    "خطأ: ١٢٠٬٠٠٠ يتجاهل الزيادة.",
+    "خطأ: ١٠٦٬٦٦٧ نتيجة قسمة مقلوبة.",
+    "خطأ: ١٤٥٬٠٠٠ لا ينتج عن المعدل الصحيح."
+   ]
+  },
+  {
+   "q": "الموازنة المرنة عند ١١٬٠٠٠ وحدة مع تكلفة ثابتة ٤٠٬٠٠٠ ومتغيرة ٦ للوحدة تساوي:",
+   "opts": [
+    "١٠٦٬٠٠٠",
+    "٦٦٬٠٠٠",
+    "٤٠٬٠٠٠",
+    "١٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٤٠٬٠٠٠ + (٦ × ١١٬٠٠٠) = ١٠٦٬٠٠٠.",
+   "whyopt": [
+    "صحيح: تطبيق معادلة التكلفة.",
+    "خطأ: ٦٦٬٠٠٠ المتغيرة فقط.",
+    "خطأ: ٤٠٬٠٠٠ الثابتة فقط.",
+    "خطأ: ١٠٠٬٠٠٠ يستخدم ١٠٬٠٠٠ وحدة."
+   ]
+  },
+  {
+   "q": "ما الفرق بين انحراف الحجم وانحراف الكفاءة؟",
+   "opts": [
+    "الحجم يقيس أثر اختلاف الإنتاج عن المخطط والكفاءة تقيس الاستهلاك لكل وحدة",
+    "لا فرق بينهما",
+    "الحجم يخص التكاليف الثابتة فقط",
+    "الكفاءة تخص الإيراد"
+   ],
+   "a": 0,
+   "why": "الحجم ينتج من اختلاف مستوى النشاط، والكفاءة من اختلاف الاستهلاك الفعلي للمدخلات عن المعيار.",
+   "whyopt": [
+    "صحيح: نشاط مقابل استهلاك للمدخل.",
+    "خطأ: الفرق جوهري.",
+    "خطأ: الحجم يخص المتغيرة أيضًا.",
+    "خطأ: الكفاءة تخص المدخلات لا الإيراد."
+   ]
+  },
+  {
+   "q": "الموازنة المستمرة (Rolling) تعني:",
+   "opts": [
+    "تحديث دوري بإضافة فترة جديدة مع انقضاء فترة",
+    "إعدادها مرة كل خمس سنوات",
+    "إلغاء الفترات السابقة",
+    "موازنة بلا فترات"
+   ],
+   "a": 0,
+   "why": "الموازنة المتجددة تنزلق للأمام فيبقى الأفق الزمني ثابتًا دائمًا.",
+   "whyopt": [
+    "صحيح: إضافة فترة مع انقضاء أخرى.",
+    "خطأ: ليست كل خمس سنوات.",
+    "خطأ: لا تلغي الفترات.",
+    "خطأ: الفترات أساسها."
+   ]
+  },
+  {
+   "q": "أي التكاليف تناسبها الموازنة الصفرية أكثر؟",
+   "opts": [
+    "التكاليف الاختيارية مثل التدريب والتسويق",
+    "التكاليف الإلزامية التعاقدية",
+    "الإهلاك",
+    "تكلفة المواد المباشرة"
+   ],
+   "a": 0,
+   "why": "التكاليف الاختيارية هي التي يمكن تبريرها أو خفضها، وهي ما تحتاج مراجعة من الصفر.",
+   "whyopt": [
+    "صحيح: البنود الاختيارية أولى بالمراجعة من الصفر.",
+    "خطأ: الالتزامات التعاقدية لا تُلغى بقرار موازنة.",
+    "خطأ: الإهلاك غير نقدي وغير اختياري.",
+    "خطأ: المواد المباشرة تُحسب بالمعايير."
+   ]
+  },
+  {
+   "q": "في ZBB، الحزمة الأساسية (Decision package) تمثل:",
+   "opts": [
+    "أدنى مستوى خدمة مقبول مع تكلفته",
+    "أعلى مستوى تمويل ممكن",
+    "بندًا إلزاميًا لا يُناقش",
+    "مبلغًا احتياطيًا"
+   ],
+   "a": 0,
+   "why": "الحزمة الأساسية تصف الحد الأدنى من الخدمة ومستويات إضافية تُرتَّب بالأولوية.",
+   "whyopt": [
+    "صحيح: أدنى مستوى مقبول وتكلفته.",
+    "خطأ: المستويات الأعلى تُطرح كخيارات إضافية.",
+    "خطأ: لا يوجد بند محصّن من التبرير.",
+    "خطأ: ليست احتياطيًا."
+   ]
+  },
+  {
+   "q": "ما العيب الرئيسي للموازنة التزايدية؟",
+   "opts": [
+    "تكرّر أوجه القصور السابقة لأنها تبني على السنة الماضية",
+    "أنها دقيقة جدًا",
+    "أنها تحتاج بيانات كثيرة",
+    "أنها تُلغي الحاجة للمراجعة"
+   ],
+   "a": 0,
+   "why": "التزايدية سريعة لكنها تحمل أوجه القصور التاريخية بلا مراجعة جوهرية.",
+   "whyopt": [
+    "صحيح: نقل القصور من سنة لأخرى.",
+    "خطأ: الدقة ليست عيبها.",
+    "خطأ: احتياج البيانات قليل لا كثير.",
+    "خطأ: المراجعة تبقى ضرورية."
+   ]
+  },
+  {
+   "q": "أي منهجية تُعدّ الأنسب لبيئة تتغير بسرعة وتحتاج تحديثًا مستمرًا للخطط؟",
+   "opts": [
+    "الموازنة المستمرة",
+    "الموازنة الساكنة السنوية",
+    "الموازنة الصفرية كل خمس سنوات",
+    "الموازنة التاريخية"
+   ],
+   "a": 0,
+   "why": "التجديد الدوري يحفظ صلة الخطة بالواقع في البيئات المتغيرة.",
+   "whyopt": [
+    "صحيح: التحديث الدوري يواكب التغير.",
+    "خطأ: الساكنة تتقادم بسرعة.",
+    "خطأ: الدورية الخمسية بطيئة.",
+    "خطأ: التاريخية ليست منهجية حديثة."
+   ]
+  },
+  {
+   "q": "الموازنة على أساس الأنشطة تفيد خصوصًا في:",
+   "opts": [
+    "المنشآت ذات التكاليف غير المباشرة الكبيرة والمتنوعة",
+    "المنشآت ذات منتج واحد بسيط",
+    "المنشآت الخدمية الصغيرة فقط",
+    "المنشآت بلا تكاليف غير مباشرة"
+   ],
+   "a": 0,
+   "why": "حين تكون التكاليف غير المباشرة كبيرة ومتنوعة، يصبح تتبعها بالأنشطة أدق من معدل واحد.",
+   "whyopt": [
+    "صحيح: تنوع وكبر التكاليف غير المباشرة.",
+    "خطأ: المنتج الواحد البسيط لا يحتاج تعقيدًا.",
+    "خطأ: ليست مقصورة على الصغيرة.",
+    "خطأ: بلا تكاليف غير مباشرة لا حاجة لها."
+   ]
+  },
+  {
+   "q": "موازنة المشروعات (Project budgeting) تُستخدم عندما:",
+   "opts": [
+    "يكون النشاط مكوّنًا من مشروعات منفصلة لكل منها تكلفة وجدول",
+    "يكون الإنتاج متكررًا ومستمرًا",
+    "تكون التكاليف ثابتة تمامًا",
+    "لا يوجد جدول زمني"
+   ],
+   "a": 0,
+   "why": "المشروعات تُدار كوحدات مستقلة بتكلفة وزمن محددين، فتُموّل كل واحدة على حدة.",
+   "whyopt": [
+    "صحيح: مشروعات مستقلة بتكلفة وجدول.",
+    "خطأ: الإنتاج المتكرر يناسب موازنة تشغيلية.",
+    "خطأ: الثبات التام لا يحدد المنهجية.",
+    "خطأ: الجدول الزمني أساس في المشروعات."
+   ]
+  },
+  {
+   "q": "الموازنة المرنة تختلف عن الساكنة في أنها:",
+   "opts": [
+    "تُعدّ على عدة مستويات نشاط",
+    "تُعدّ على مستوى واحد",
+    "لا تُراجع",
+    "تُلغى عند تغيّر الحجم"
+   ],
+   "a": 0,
+   "why": "المرنة تعيد التقدير عند مستويات مختلفة، والساكنة على مستوى واحد.",
+   "whyopt": [
+    "صحيح: عدة مستويات.",
+    "خطأ: المستوى الواحد هو الساكنة.",
+    "خطأ: المراجعة مطلوبة في الاثنين.",
+    "خطأ: لا تُلغى بل تُستخدم للمقارنة."
+   ]
+  },
+  {
+   "q": "إذا زاد حجم النشاط ١٠٪ في موازنة مرنة، فإن التكلفة الثابتة الكلية:",
+   "opts": [
+    "تبقى كما هي داخل المدى الملائم",
+    "تزيد ١٠٪",
+    "تنخفض ١٠٪",
+    "تتضاعف"
+   ],
+   "a": 0,
+   "why": "الثابتة لا تتغير بالحجم داخل المدى الملائم، وإنما تنخفض للوحدة.",
+   "whyopt": [
+    "صحيح: الثابتة ثابتة إجمالًا داخل المدى.",
+    "خطأ: الزيادة تخص المتغيرة.",
+    "خطأ: الانخفاض يخص الثابتة للوحدة.",
+    "خطأ: لا تتضاعف."
+   ]
+  },
+  {
+   "q": "ما المقصود بـ«المدى الملائم» في الموازنة؟",
+   "opts": [
+    "نطاق النشاط الذي تبقى فيه علاقة التكلفة بالحجم صحيحة",
+    "أقصى طاقة ممكنة",
+    "أدنى إنتاج ممكن",
+    "فترة إعداد الموازنة"
+   ],
+   "a": 0,
+   "why": "خارج المدى الملائم تتغير البنية الثابتة، فتصبح العلاقة التاريخية غير صالحة.",
+   "whyopt": [
+    "صحيح: نطاق صلاحية العلاقة.",
+    "خطأ: الطاقة القصوى قد تكون خارج المدى.",
+    "خطأ: الأدنى ليس تعريف المدى.",
+    "خطأ: فترة الإعداد أمر إجرائي."
+   ]
+  },
+  {
+   "q": "أي مما يلي يعد ميزة للموازنة الصفرية؟",
+   "opts": [
+    "كشف الإنفاق غير المبرر وإعادة توجيه الموارد",
+    "سرعة الإعداد",
+    "انخفاض الجهد الإداري",
+    "استقرار الأرقام سنة بعد سنة"
+   ],
+   "a": 0,
+   "why": "قيمتها في المراجعة الجوهرية للإنفاق، وتكلفتها في الجهد والوقت.",
+   "whyopt": [
+    "صحيح: كشف الإنفاق غير المبرر.",
+    "خطأ: الإعداد بطيء نسبيًا.",
+    "خطأ: الجهد مرتفع.",
+    "خطأ: الاستقرار ليس هدفها."
+   ]
+  },
+  {
+   "q": "الموازنة التزايدية تُعدّ عادة بـ:",
+   "opts": [
+    "تعديل موازنة السنة السابقة بنسبة أو بمبلغ",
+    "بناء كل بند من الصفر",
+    "تحديث شهري كامل",
+    "إلغاء البنود الثابتة"
+   ],
+   "a": 0,
+   "why": "التزايدية تبدأ من أرقام السنة السابقة وتُعدّلها بنسبة أو مبلغ.",
+   "whyopt": [
+    "صحيح: تعديل السنة السابقة.",
+    "خطأ: البناء من الصفر هو ZBB.",
+    "خطأ: التحديث الشهري الكامل ليس تعريفها.",
+    "خطأ: لا تلغي البنود الثابتة."
+   ]
+  },
+  {
+   "q": "الموازنة على أساس الأنشطة تعتمد أولًا على:",
+   "opts": [
+    "تحديد الأنشطة ومحركات التكلفة ومعدلاتها",
+    "توزيع التكاليف بالتساوي",
+    "استخدام معدل واحد لكل المصنع",
+    "حذف التكاليف غير المباشرة"
+   ],
+   "a": 0,
+   "why": "المنهجية تقوم على الأنشطة ومحركاتها ومعدلاتها ثم تخطيط الطلب على الأنشطة.",
+   "whyopt": [
+    "صحيح: أنشطة ومحركات ومعدلات.",
+    "خطأ: التوزيع بالتساوي يخالف المنهجية.",
+    "خطأ: معدل واحد هو الأسلوب التقليدي.",
+    "خطأ: لا تُحذف بل تُتبع."
+   ]
+  },
+  {
+   "q": "أي مما يلي يضعف فاعلية أي منهجية موازنة؟",
+   "opts": [
+    "غياب بيانات النشاط الدقيقة",
+    "مراجعة دورية للافتراضات",
+    "مشاركة الإدارات",
+    "ربط الموازنة بالاستراتيجية"
+   ],
+   "a": 0,
+   "why": "أي منهجية تعتمد على جودة بيانات النشاط؛ فغيابها يُفسد المعدلات والخطط.",
+   "whyopt": [
+    "صحيح: البيانات غير الدقيقة تُفسد المنهجية.",
+    "خطأ: المراجعة تقوّي الفاعلية.",
+    "خطأ: المشاركة مفيدة.",
+    "خطأ: الربط بالاستراتيجية مطلوب."
+   ]
+  },
+  {
+   "q": "Kaizen budgeting يقوم على:",
+   "opts": [
+    "إدخال تحسينات مستمرة صغيرة مخططة في التكاليف كل فترة",
+    "خفض التكاليف مرة واحدة كبيرة",
+    "رفع الأسعار سنويًا",
+    "إلغاء المعايير"
+   ],
+   "a": 0,
+   "why": "كايزن يخطط لتحسينات تدريجية مستمرة، فتصبح التكلفة المستهدفة أقل كل فترة.",
+   "whyopt": [
+    "صحيح: تحسين مستمر مplanned للأسفل.",
+    "خطأ: الخفض لمرة واحدة ليس كايزن.",
+    "خطأ: الأسعار ليست محور كايزن.",
+    "خطأ: المعايير تُشدَّد لا تُلغى."
+   ]
+  },
+  {
+   "q": "أي عبارة تصف العلاقة بين الموازنة الصفرية والتزايدية؟",
+   "opts": [
+    "الأولى أعمق في التحليل وأعلى في التكلفة والثانية أسرع وأقل دقة",
+    "الاثنتان متطابقتان",
+    "الأولى أسرع دائمًا",
+    "الثانية أدق دائمًا"
+   ],
+   "a": 0,
+   "why": "الموازنة الصفرية تفحص كل بند فتستهلك جهدًا أكبر، والتزايدية سريعة لكنها تحمل قصورًا تاريخيًا.",
+   "whyopt": [
+    "صحيح: عمق مقابل سرعة.",
+    "خطأ: مختلفتان في المنهج.",
+    "خطأ: الصفرية أبطأ.",
+    "خطأ: التزايدية أقل دقة."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Which methodology starts from zero and funds decision packages by priority?",
+   "opts": [
+    "Zero-based budgeting",
+    "Incremental budgeting",
+    "Flexible budgeting",
+    "Rolling budgeting"
+   ],
+   "a": 0,
+   "why": "ZBB justifies every line from zero and ranks decision packages by priority.",
+   "whyopt": [
+    "Correct: justification from zero with decision packages.",
+    "Wrong: incremental builds on last year.",
+    "Wrong: flexible restates by volume.",
+    "Wrong: rolling renews periodically, not from zero."
+   ]
+  },
+  {
+   "q": "Purchasing activity costs 120,000 for 400 purchase orders; 450 orders are expected. Planned activity-based cost?",
+   "opts": [
+    "135,000",
+    "120,000",
+    "106,667",
+    "145,000"
+   ],
+   "a": 0,
+   "why": "Rate = 120,000 ÷ 400 = 300, so planned cost = 300 × 450 = 135,000.",
+   "whyopt": [
+    "Correct: activity rate times expected volume.",
+    "Wrong: 120,000 ignores the increase.",
+    "Wrong: 106,667 is an inverted division.",
+    "Wrong: 145,000 does not follow from the rate."
+   ]
+  },
+  {
+   "q": "A flexible budget at 11,000 units with fixed cost 40,000 and variable cost 6 per unit is:",
+   "opts": [
+    "106,000",
+    "66,000",
+    "40,000",
+    "100,000"
+   ],
+   "a": 0,
+   "why": "40,000 + (6 × 11,000) = 106,000.",
+   "whyopt": [
+    "Correct: applying the cost equation.",
+    "Wrong: 66,000 is variable cost only.",
+    "Wrong: 40,000 is fixed cost only.",
+    "Wrong: 100,000 uses 10,000 units."
+   ]
+  },
+  {
+   "q": "What distinguishes a volume variance from an efficiency variance?",
+   "opts": [
+    "Volume measures the effect of output differing from plan; efficiency measures input per unit",
+    "They are the same",
+    "Volume applies only to fixed cost",
+    "Efficiency applies to revenue"
+   ],
+   "a": 0,
+   "why": "Volume arises from activity level, efficiency from actual input use against the standard.",
+   "whyopt": [
+    "Correct: activity versus input consumption.",
+    "Wrong: the distinction is real.",
+    "Wrong: volume also affects variable cost.",
+    "Wrong: efficiency concerns inputs."
+   ]
+  },
+  {
+   "q": "A rolling budget means:",
+   "opts": [
+    "Periodically adding a new period as one expires",
+    "Preparing one every five years",
+    "Cancelling past periods",
+    "A budget without periods"
+   ],
+   "a": 0,
+   "why": "A rolling budget slides forward, keeping a constant horizon.",
+   "whyopt": [
+    "Correct: add a period as another expires.",
+    "Wrong: not a five-year cycle.",
+    "Wrong: it does not cancel periods.",
+    "Wrong: periods are its basis."
+   ]
+  },
+  {
+   "q": "Which costs best suit zero-based budgeting?",
+   "opts": [
+    "Discretionary costs such as training and marketing",
+    "Contractual mandatory costs",
+    "Depreciation",
+    "Direct material cost"
+   ],
+   "a": 0,
+   "why": "Discretionary lines can be justified or cut, so they benefit most from a from-zero review.",
+   "whyopt": [
+    "Correct: discretionary items are the prime candidate.",
+    "Wrong: contractual commitments cannot be removed by a budget decision.",
+    "Wrong: depreciation is non-cash and non-discretionary.",
+    "Wrong: direct materials are set by standards."
+   ]
+  },
+  {
+   "q": "In ZBB, a decision package represents:",
+   "opts": [
+    "The minimum acceptable service level and its cost",
+    "The maximum funding level",
+    "A mandatory line not discussed",
+    "A contingency amount"
+   ],
+   "a": 0,
+   "why": "The base package describes the minimum service and cost, with incremental levels ranked above it.",
+   "whyopt": [
+    "Correct: minimum service and its cost.",
+    "Wrong: higher levels are offered as add-ons.",
+    "Wrong: no line is exempt from justification.",
+    "Wrong: it is not a contingency."
+   ]
+  },
+  {
+   "q": "What is the main weakness of incremental budgeting?",
+   "opts": [
+    "It perpetuates past inefficiencies by building on last year",
+    "It is too accurate",
+    "It needs too much data",
+    "It removes the need for review"
+   ],
+   "a": 0,
+   "why": "Incremental is fast but carries historical inefficiency forward without a fundamental review.",
+   "whyopt": [
+    "Correct: past inefficiency carries forward.",
+    "Wrong: accuracy is not its weakness.",
+    "Wrong: it needs little data.",
+    "Wrong: review remains necessary."
+   ]
+  },
+  {
+   "q": "Which methodology best suits a fast-changing environment needing constant plan updates?",
+   "opts": [
+    "Rolling budgeting",
+    "A static annual budget",
+    "ZBB every five years",
+    "Historical budgeting"
+   ],
+   "a": 0,
+   "why": "Periodic renewal keeps the plan relevant in a changing environment.",
+   "whyopt": [
+    "Correct: periodic renewal tracks change.",
+    "Wrong: a static budget ages quickly.",
+    "Wrong: a five-year cycle is too slow.",
+    "Wrong: historical budgeting is not a current method."
+   ]
+  },
+  {
+   "q": "Activity-based budgeting is most useful where:",
+   "opts": [
+    "Overhead is large and varied",
+    "There is one simple product",
+    "The entity is a small service firm only",
+    "There is no overhead"
+   ],
+   "a": 0,
+   "why": "When overhead is large and varied, tracing it through activities beats a single rate.",
+   "whyopt": [
+    "Correct: large and varied overhead.",
+    "Wrong: a simple single product does not need the complexity.",
+    "Wrong: it is not limited to small firms.",
+    "Wrong: with no overhead there is nothing to trace."
+   ]
+  },
+  {
+   "q": "Project budgeting is used when:",
+   "opts": [
+    "The activity consists of separate projects each with a cost and schedule",
+    "Production is repetitive and continuous",
+    "Costs are entirely fixed",
+    "There is no schedule"
+   ],
+   "a": 0,
+   "why": "Projects are managed as separate units with defined cost and timing, so each is funded separately.",
+   "whyopt": [
+    "Correct: separate projects with cost and schedule.",
+    "Wrong: repetitive production suits an operating budget.",
+    "Wrong: fixed costs do not determine the method.",
+    "Wrong: a schedule is fundamental to projects."
+   ]
+  },
+  {
+   "q": "A flexible budget differs from a static one because it:",
+   "opts": [
+    "Is prepared at several activity levels",
+    "Is prepared at one level",
+    "Is never reviewed",
+    "Is cancelled when volume changes"
+   ],
+   "a": 0,
+   "why": "Flexible restates at different levels; static sits at one level.",
+   "whyopt": [
+    "Correct: several levels.",
+    "Wrong: one level is the static budget.",
+    "Wrong: review applies to both.",
+    "Wrong: it is used for comparison, not cancelled."
+   ]
+  },
+  {
+   "q": "If activity rises 10% under a flexible budget, total fixed cost:",
+   "opts": [
+    "Stays the same within the relevant range",
+    "Rises 10%",
+    "Falls 10%",
+    "Doubles"
+   ],
+   "a": 0,
+   "why": "Fixed cost in total is unchanged within the relevant range; fixed cost per unit falls.",
+   "whyopt": [
+    "Correct: fixed in total within the range.",
+    "Wrong: the rise applies to variable cost.",
+    "Wrong: the fall applies per unit.",
+    "Wrong: it does not double."
+   ]
+  },
+  {
+   "q": "What is the relevant range in budgeting?",
+   "opts": [
+    "The activity band over which the cost-volume relationship holds",
+    "Maximum possible capacity",
+    "Minimum possible output",
+    "The budget preparation period"
+   ],
+   "a": 0,
+   "why": "Beyond the relevant range the fixed cost structure changes, so the historical relationship fails.",
+   "whyopt": [
+    "Correct: the band where the relationship is valid.",
+    "Wrong: maximum capacity may lie outside it.",
+    "Wrong: the minimum is not the definition.",
+    "Wrong: the preparation period is procedural."
+   ]
+  },
+  {
+   "q": "Which is an advantage of zero-based budgeting?",
+   "opts": [
+    "Exposing unjustified spending and reallocating resources",
+    "Speed of preparation",
+    "Low administrative effort",
+    "Stable numbers year after year"
+   ],
+   "a": 0,
+   "why": "Its value is the fundamental review of spending; its cost is effort and time.",
+   "whyopt": [
+    "Correct: exposing unjustified spending.",
+    "Wrong: preparation is relatively slow.",
+    "Wrong: effort is high.",
+    "Wrong: stability is not its aim."
+   ]
+  },
+  {
+   "q": "Incremental budgeting is normally prepared by:",
+   "opts": [
+    "Adjusting last year budget by a percentage or amount",
+    "Building every line from zero",
+    "A full monthly update",
+    "Removing fixed lines"
+   ],
+   "a": 0,
+   "why": "Incremental starts from last year and adjusts it by a percentage or amount.",
+   "whyopt": [
+    "Correct: adjusting last year.",
+    "Wrong: building from zero is ZBB.",
+    "Wrong: a full monthly update is not its definition.",
+    "Wrong: it does not remove fixed lines."
+   ]
+  },
+  {
+   "q": "Activity-based budgeting begins by:",
+   "opts": [
+    "Defining activities, cost drivers and their rates",
+    "Allocating cost equally",
+    "Using one plant-wide rate",
+    "Deleting overhead"
+   ],
+   "a": 0,
+   "why": "The method builds on activities, their drivers and rates, then plans the demand for activities.",
+   "whyopt": [
+    "Correct: activities, drivers and rates.",
+    "Wrong: equal allocation contradicts the method.",
+    "Wrong: one rate is the traditional approach.",
+    "Wrong: overhead is traced, not deleted."
+   ]
+  },
+  {
+   "q": "Which weakens any budgeting methodology?",
+   "opts": [
+    "Missing accurate activity data",
+    "Periodic review of assumptions",
+    "Departmental participation",
+    "Linking the budget to strategy"
+   ],
+   "a": 0,
+   "why": "Every methodology depends on the quality of activity data; without it rates and plans are wrong.",
+   "whyopt": [
+    "Correct: inaccurate data corrupts the method.",
+    "Wrong: review strengthens it.",
+    "Wrong: participation helps.",
+    "Wrong: strategic linkage is required."
+   ]
+  },
+  {
+   "q": "Kaizen budgeting is based on:",
+   "opts": [
+    "Planned continuous small cost improvements each period",
+    "One large one-off cost cut",
+    "Annual price increases",
+    "Removing standards"
+   ],
+   "a": 0,
+   "why": "Kaizen plans continuous incremental improvement, lowering the target cost each period.",
+   "whyopt": [
+    "Correct: continuous planned improvement.",
+    "Wrong: a one-off cut is not kaizen.",
+    "Wrong: pricing is not its focus.",
+    "Wrong: standards are tightened, not removed."
+   ]
+  },
+  {
+   "q": "Which statement describes the relationship between ZBB and incremental budgeting?",
+   "opts": [
+    "ZBB is deeper in analysis and costlier; incremental is faster and less precise",
+    "They are identical",
+    "ZBB is always faster",
+    "Incremental is always more precise"
+   ],
+   "a": 0,
+   "why": "ZBB examines every line at greater effort, while incremental is fast but carries historical slack.",
+   "whyopt": [
+    "Correct: depth against speed.",
+    "Wrong: the methods differ.",
+    "Wrong: ZBB is slower.",
+    "Wrong: incremental is less precise."
+   ]
+  }
+ ]
+}
