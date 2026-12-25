@@ -1,0 +1,354 @@
+{
+ "ar": [
+  {
+   "q": "عرض ٨٬٠٠٠ وحدة بسعر ٦٥ وتكلفة متغيرة ٥٥ وتجهيز ٢٠٬٠٠٠. ما صافي المساهمة الإضافية؟",
+   "opts": [
+    "٦٠٬٠٠٠",
+    "٨٠٬٠٠٠",
+    "٤٠٬٠٠٠",
+    "١٠٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "(٨٬٠٠٠ × ١٠) − ٢٠٬٠٠٠ = ٨٠٬٠٠٠ − ٢٠٬٠٠٠ = ٦٠٬٠٠٠، فيُقبل العرض.",
+   "whyopt": [
+    "صحيح: المساهمة ناقص التجهيز.",
+    "خطأ: ٨٠٬٠٠٠ أهمل التجهيز.",
+    "خطأ: ٤٠٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: ١٠٠٬٠٠٠ جمع بدل طرح."
+   ],
+   "exam": true
+  },
+  {
+   "q": "منتج مساهمته ١٢٠٬٠٠٠ وحصته من التكاليف الثابتة المشتركة ١٥٠٬٠٠٠. ما أثر سحبه على ربح الشركة؟",
+   "opts": [
+    "انخفاض ١٢٠٬٠٠٠ لأن الثابتة المشتركة تبقى وتُعاد توزيعها",
+    "زيادة ٣٠٬٠٠٠",
+    "لا أثر",
+    "انخفاض ١٥٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "الثابتة المشتركة لا تختفي بسحب المنتج، فيخسر الربح مساهمته كاملة ١٢٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: المساهمة المفقودة.",
+    "خطأ: الزيادة وهم ناتج عن التخصيص.",
+    "خطأ: الأثر قائم.",
+    "خطأ: ١٥٠٬٠٠٠ هي الحصة لا الخسارة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "إيراد إضافي ٧٠٬٠٠٠ وتكلفة إضافية للمعالجة ٨٥٬٠٠٠. القرار:",
+   "opts": [
+    "رفض المعالجة الإضافية لخسارة ١٥٬٠٠٠",
+    "قبولها لزيادة الإيراد",
+    "قبولها لأن التكلفة الثابتة لا تتغير",
+    "لا يمكن الحكم"
+   ],
+   "a": 0,
+   "why": "المقارنة حدّية: الإيراد الإضافي أقل من التكلفة الإضافية بخسارة ١٥٬٠٠٠.",
+   "whyopt": [
+    "صحيح: تكلفة إضافية أعلى.",
+    "خطأ: زيادة الإيراد لا تكفي.",
+    "خطأ: الحكم بالتكلفة الإضافية لا الثابتة.",
+    "خطأ: الحكم ممكن."
+   ]
+  },
+  {
+   "q": "أي تكلفة لا تدخل قرار استبدال أصل؟",
+   "opts": [
+    "القيمة الدفترية للأصل القديم",
+    "قيمة بيعه الآن",
+    "تكلفة الأصل الجديد",
+    "الوفر في التشغيل"
+   ],
+   "a": 0,
+   "why": "القيمة الدفترية غارقة، والصحيح استخدام قيمة البيع الحالية (تكلفة الفرصة) والتكلفة الجديدة والوفر.",
+   "whyopt": [
+    "صحيح: قيمة دفترية غارقة.",
+    "خطأ: قيمة البيع تكلفة فرصة.",
+    "خطأ: التكلفة الجديدة ملائمة.",
+    "خطأ: الوفر ملائم."
+   ]
+  },
+  {
+   "q": "أصل قديم قيمته الدفترية ١٢٠٬٠٠٠ وقيمة بيعه الآن ٧٠٬٠٠٠، وجديد بـ٤٥٠٬٠٠٠ يوفر ٩٥٬٠٠٠ سنويًا لعمر ٦ سنوات. ما الاستثمار الصافي الملائم؟",
+   "opts": [
+    "٣٨٠٬٠٠٠",
+    "٤٥٠٬٠٠٠",
+    "٥٧٠٬٠٠٠",
+    "٧٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "التكلفة الجديدة ٤٥٠٬٠٠٠ ناقص قيمة بيع القديم ٧٠٬٠٠٠ = ٣٨٠٬٠٠٠ استثمارًا صافيًا.",
+   "whyopt": [
+    "صحيح: الجديدة − حصيلة البيع.",
+    "خطأ: ٤٥٠٬٠٠٠ أهمل حصيلة البيع.",
+    "خطأ: ٥٧٠٬٠٠٠ جمع بدل طرح.",
+    "خطأ: ٧٠٬٠٠٠ حصيلة البيع فقط."
+   ],
+   "exam": true
+  },
+  {
+   "q": "منتج A مساهمته ٤٥ ويستهلك ٣ ساعات من مورد نادر، ومنتج B مساهمته ٢٥ ويستهلك ساعة. أي يُنتج أولًا؟",
+   "opts": [
+    "B لأن مساهمته للساعة ٢٥ مقابل ١٥ لـA",
+    "A لأن مساهمته أكبر",
+    "لا فرق",
+    "A لأن زمنه أطول"
+   ],
+   "a": 0,
+   "why": "الترتيب بالمساهمة لكل ساعة من المورد النادر: B ٢٥ وA ١٥.",
+   "whyopt": [
+    "صحيح: المساهمة لكل وحدة مورد.",
+    "خطأ: المساهمة المطلقة لا تحدد الترتيب.",
+    "خطأ: الفرق قائم.",
+    "خطأ: الزمن الأطول ليس ميزة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "ما أقل سعر مقبول لطلب خاص مع طاقة فائضة مؤكدة؟",
+   "opts": [
+    "التكلفة المتغيرة للوحدة زائد أي تكلفة إضافية قابلة للتجنب",
+    "التكلفة الكاملة للوحدة",
+    "التكلفة الكاملة زائد هامش",
+    "سعر السوق"
+   ],
+   "a": 0,
+   "why": "مع الطاقة الفائضة لا تُضاف تكلفة ثابتة جديدة، فالحد الأدنى هو المتغيرة والتكاليف الإضافية.",
+   "whyopt": [
+    "صحيح: المتغيرة والإضافية.",
+    "خطأ: الكاملة تشمل ثابتة غير إضافية.",
+    "خطأ: الهامش مطلوب لكن ليس حدًا أدنى.",
+    "خطأ: سعر السوق ليس حدًا أدنى."
+   ]
+  },
+  {
+   "q": "أي بند غير مالي يجب مراعاته في قرار الطلب الخاص؟",
+   "opts": [
+    "أثر القبول على أسعار العملاء الحاليين وسمعة العلامة",
+    "تكلفة المواد المباشرة",
+    "ساعات العمل المباشر",
+    "التكاليف الصناعية المتغيرة"
+   ],
+   "a": 0,
+   "why": "الطلب الخاص قد يفتح بابًا لمطالبات سعرية من العملاء الحاليين، وهو أثر نوعي جوهري.",
+   "whyopt": [
+    "صحيح: أثر على الأسعار والسمعة.",
+    "خطأ: المواد تكلفة مالية.",
+    "خطأ: العمل المباشر تكلفة.",
+    "خطأ: الصناعية المتغيرة تكلفة."
+   ]
+  },
+  {
+   "q": "ما معنى أن التكلفة «قابلة للتجنب»؟",
+   "opts": [
+    "أنها تختفي إذا لم يُتخذ القرار أو أُلغي النشاط",
+    "أنها ثابتة دائمًا",
+    "أنها غارقة",
+    "أنها تخص فترة سابقة"
+   ],
+   "a": 0,
+   "why": "قابلية التجنب تعني ارتباط التكلفة بالقرار، وهي بذلك ملائمة للتحليل الحدّي.",
+   "whyopt": [
+    "صحيح: تختفي مع القرار.",
+    "خطأ: الثابتة قد تكون غير قابلة للتجنب.",
+    "خطأ: الغارقة عكسها.",
+    "خطأ: ليست تكلفة فترة سابقة."
+   ]
+  },
+  {
+   "q": "قطاع بهامش قطاع سالب بعد التكاليف المتتبعة. ما القرار المبدئي؟",
+   "opts": [
+    "دراسة السحب أو الإصلاح لأن هامشه لا يغطي حتى تكاليفه المتتبعة",
+    "إبقاؤه لأن التكاليف العامة ستُعاد توزيعها",
+    "رفع سعره فقط دون تحليل",
+    "تجاهل الخسارة"
+   ],
+   "a": 0,
+   "why": "سالب بعد المتتبعة يعني أن القطاع لا يغطي تكاليفه الخاصة، فيستدعي قرارًا لا مجرد إعادة توزيع.",
+   "whyopt": [
+    "صحيح: لا يغطي تكاليفه الخاصة.",
+    "خطأ: العامة ليست سببًا للإبقاء.",
+    "خطأ: رفع السعر دون تحليل غير كافٍ.",
+    "خطأ: التجاهل غير مقبول."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "An order for 8,000 units at 65 with variable cost 55 and setup cost 20,000. What is the incremental net contribution?",
+   "opts": [
+    "60,000",
+    "80,000",
+    "40,000",
+    "100,000"
+   ],
+   "a": 0,
+   "why": "(8,000 x 10) - 20,000 = 80,000 - 20,000 = 60,000, so the order should be accepted.",
+   "whyopt": [
+    "Correct: contribution less setup.",
+    "Wrong: 80,000 ignores setup.",
+    "Wrong: 40,000 does not come from the calculation.",
+    "Wrong: 100,000 adds instead of subtracting."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A product contributes 120,000 and carries 150,000 of allocated common fixed cost. What is the effect of dropping it?",
+   "opts": [
+    "Profit falls by 120,000 because the common fixed cost remains and is reallocated",
+    "Profit rises by 30,000",
+    "No effect",
+    "Profit falls by 150,000"
+   ],
+   "a": 0,
+   "why": "Common fixed cost does not disappear with the product, so the full contribution of 120,000 is lost.",
+   "whyopt": [
+    "Correct: the lost contribution.",
+    "Wrong: the apparent gain is only the allocation.",
+    "Wrong: there is an effect.",
+    "Wrong: 150,000 is the allocation, not the loss."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Extra revenue of 70,000 against extra processing cost of 85,000. The decision is:",
+   "opts": [
+    "Reject the extra processing, which loses 15,000",
+    "Accept it because revenue rises",
+    "Accept it because fixed costs do not change",
+    "It cannot be judged"
+   ],
+   "a": 0,
+   "why": "The marginal comparison shows extra revenue is 15,000 below the extra cost.",
+   "whyopt": [
+    "Correct: the extra cost exceeds the extra revenue.",
+    "Wrong: more revenue is not enough.",
+    "Wrong: the test is incremental cost, not fixed cost.",
+    "Wrong: it can be judged."
+   ]
+  },
+  {
+   "q": "Which cost is irrelevant to an asset replacement decision?",
+   "opts": [
+    "The book value of the old asset",
+    "Its current sale value",
+    "The cost of the new asset",
+    "The operating savings"
+   ],
+   "a": 0,
+   "why": "Book value is sunk; the relevant figures are the current sale value as an opportunity cost, the new cost and the savings.",
+   "whyopt": [
+    "Correct: a sunk book value.",
+    "Wrong: the sale value is an opportunity cost.",
+    "Wrong: the new cost is relevant.",
+    "Wrong: savings are relevant."
+   ]
+  },
+  {
+   "q": "An old asset has a book value of 120,000 and a current sale value of 70,000; a new one costs 450,000 and saves 95,000 a year for six years. What is the relevant net investment?",
+   "opts": [
+    "380,000",
+    "450,000",
+    "570,000",
+    "70,000"
+   ],
+   "a": 0,
+   "why": "The 450,000 new cost less the 70,000 sale proceeds gives a net investment of 380,000.",
+   "whyopt": [
+    "Correct: new cost less sale proceeds.",
+    "Wrong: 450,000 ignores the sale proceeds.",
+    "Wrong: 570,000 adds instead of subtracting.",
+    "Wrong: 70,000 is only the proceeds."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Product A contributes 45 and uses 3 hours of a scarce resource; B contributes 25 and uses one hour. Which is produced first?",
+   "opts": [
+    "B, at 25 per hour against 15 for A",
+    "A, because its contribution is larger",
+    "No difference",
+    "A, because it takes longer"
+   ],
+   "a": 0,
+   "why": "Ranking is by contribution per hour of the scarce resource: B at 25 and A at 15.",
+   "whyopt": [
+    "Correct: contribution per unit of the resource.",
+    "Wrong: absolute contribution does not set the ranking.",
+    "Wrong: a difference exists.",
+    "Wrong: a longer time is not an advantage."
+   ],
+   "exam": true
+  },
+  {
+   "q": "What is the minimum acceptable price for a special order with confirmed idle capacity?",
+   "opts": [
+    "The unit variable cost plus any additional avoidable cost",
+    "The full unit cost",
+    "Full cost plus a margin",
+    "The market price"
+   ],
+   "a": 0,
+   "why": "With idle capacity no new fixed cost is added, so the floor is variable plus incremental cost.",
+   "whyopt": [
+    "Correct: variable plus incremental.",
+    "Wrong: full cost includes fixed cost that is not incremental.",
+    "Wrong: a margin is desirable but not the floor.",
+    "Wrong: the market price is not a floor."
+   ]
+  },
+  {
+   "q": "Which non-financial factor matters in a special order decision?",
+   "opts": [
+    "The effect on existing customers prices and brand reputation",
+    "Direct material cost",
+    "Direct labour hours",
+    "Variable overhead"
+   ],
+   "a": 0,
+   "why": "A special order can invite price claims from existing customers, a material qualitative effect.",
+   "whyopt": [
+    "Correct: the effect on prices and reputation.",
+    "Wrong: materials are a financial cost.",
+    "Wrong: labour is a cost.",
+    "Wrong: variable overhead is a cost."
+   ]
+  },
+  {
+   "q": "What does it mean for a cost to be avoidable?",
+   "opts": [
+    "It disappears if the decision is not taken or the activity is dropped",
+    "It is always fixed",
+    "It is sunk",
+    "It relates to a past period"
+   ],
+   "a": 0,
+   "why": "Avoidability ties the cost to the decision, which makes it relevant to marginal analysis.",
+   "whyopt": [
+    "Correct: it disappears with the decision.",
+    "Wrong: fixed costs can be unavoidable.",
+    "Wrong: sunk is the opposite.",
+    "Wrong: it is not a past-period cost."
+   ]
+  },
+  {
+   "q": "A segment has a negative margin after traceable costs. The initial decision is:",
+   "opts": [
+    "Study dropping or fixing it, because it does not even cover its own traceable costs",
+    "Keep it because common costs will be reallocated",
+    "Just raise prices with no analysis",
+    "Ignore the loss"
+   ],
+   "a": 0,
+   "why": "A negative margin after traceable costs means it fails to cover its own costs, requiring a decision rather than reallocation.",
+   "whyopt": [
+    "Correct: it does not cover its own costs.",
+    "Wrong: common costs are not a reason to keep it.",
+    "Wrong: raising price without analysis is insufficient.",
+    "Wrong: ignoring it is unacceptable."
+   ]
+  }
+ ]
+}

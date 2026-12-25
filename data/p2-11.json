@@ -1143,6 +1143,181 @@
      "صحيح: عزل المتغير عن غير المتغير.",
      "خطأ: لا يعطي ربحًا أعلى."
     ]
+   },
+   {
+    "q": "سعر ١٥٠ وتكلفة متغيرة ٩٠ وتكاليف ثابتة ٧٥٠٬٠٠٠. ما التعادل بالوحدات؟",
+    "opts": [
+     "١٢٬٥٠٠",
+     "٨٬٣٣٣",
+     "٥٬٠٠٠",
+     "١٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "المساهمة ٦٠ للوحدة، فالتعادل ٧٥٠٬٠٠٠ ÷ ٦٠ = ١٢٬٥٠٠ وحدة.",
+    "whyopt": [
+     "صحيح: الثابتة ÷ المساهمة.",
+     "خطأ: ٨٬٣٣٣ قسمة على السعر.",
+     "خطأ: ٥٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ١٥٬٠٠٠ لا تنتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "لتحقيق صافي ربح ١٨٠٬٠٠٠ وضريبة ٢٥٪، ما الربح المطلوب قبل الضريبة؟",
+    "opts": [
+     "٢٢٥٬٠٠٠",
+     "١٣٥٬٠٠٠",
+     "٧٢٠٬٠٠٠",
+     "٢٤٠٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "١٨٠٬٠٠٠ ÷ (١ − ٠٫٢٥) = ٢٤٠٬٠٠٠ قبل الضريبة.",
+    "whyopt": [
+     "خطأ: ٢٢٥٬٠٠٠ جمع الضريبة على الصافي.",
+     "خطأ: ١٣٥٬٠٠٠ طرح خاطئ.",
+     "خطأ: ٧٢٠٬٠٠٠ ضرب بدل قسمة.",
+     "صحيح: الصافي ÷ (١ − الضريبة)."
+    ],
+    "exam": true
+   },
+   {
+    "q": "منتجان مساهمتهما ٥٠ و٢٠ ومزيج ٧٠/٣٠ وتكاليف ثابتة ٦٦٠٬٠٠٠. ما التعادل بالوحدات الإجمالية؟",
+    "opts": [
+     "١٢٬٠٠٠",
+     "٢٢٬٠٠٠",
+     "١٥٬٧١٤",
+     "٩٬٤٢٩"
+    ],
+    "a": 2,
+    "why": "المساهمة المرجحة (٠٫٧ × ٥٠) + (٠٫٣ × ٢٠) = ٤١، فالتعادل ٦٦٠٬٠٠٠ ÷ ٤١ ≈ ١٥٬٧١٤ وحدة.",
+    "whyopt": [
+     "خطأ: ١٢٬٠٠٠ لا ينتج عن الحساب.",
+     "خطأ: ٢٢٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: المساهمة المرجحة بالمزيج.",
+     "خطأ: ٩٬٤٢٩ قسمة على ٧٠."
+    ],
+    "exam": true
+   },
+   {
+    "q": "ثابت ٦٠٠٬٠٠٠ وربح مستهدف ١٨٠٬٠٠٠ ومساهمة ٦٠. كم وحدة مطلوبة؟",
+    "opts": [
+     "١٠٬٠٠٠",
+     "١٣٬٠٠٠",
+     "١٥٬٠٠٠",
+     "٣٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "(٦٠٠٬٠٠٠ + ١٨٠٬٠٠٠) ÷ ٦٠ = ١٣٬٠٠٠ وحدة.",
+    "whyopt": [
+     "خطأ: ١٠٬٠٠٠ نقطة التعادل.",
+     "صحيح: الثابتة والهدف ÷ المساهمة.",
+     "خطأ: ١٥٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ٣٬٠٠٠ وحدات الربح فقط."
+    ],
+    "exam": true
+   },
+   {
+    "q": "ماذا يحدث لنقطة التعادل عند تحول المزيج إلى منتجات أقل مساهمة؟",
+    "opts": [
+     "تنخفض",
+     "لا تتغير",
+     "ترتفع لأن متوسط المساهمة للوحدة ينخفض",
+     "تصبح صفرًا"
+    ],
+    "a": 2,
+    "why": "المقام في معادلة التعادل هو المساهمة المرجحة، وانخفاضها يرفع عدد الوحدات المطلوبة.",
+    "whyopt": [
+     "خطأ: العكس.",
+     "خطأ: تتغير.",
+     "صحيح: مساهمة أقل تعادل أعلى.",
+     "خطأ: لا تصبح صفرًا."
+    ]
+   },
+   {
+    "q": "قفزت تكلفة ثابتة ١٦٠٬٠٠٠ عند تجاوز الطاقة والمساهمة ٤٠. كم وحدة إضافية لتغطية القفزة؟",
+    "opts": [
+     "٢٬٠٠٠",
+     "٤٬٠٠٠",
+     "٦٬٤٠٠",
+     "١٦٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "١٦٠٬٠٠٠ ÷ ٤٠ = ٤٬٠٠٠ وحدة إضافية.",
+    "whyopt": [
+     "خطأ: ٢٬٠٠٠ نصف القيمة.",
+     "صحيح: القفزة ÷ المساهمة.",
+     "خطأ: ٦٬٤٠٠ لا ينتج عن الحساب.",
+     "خطأ: ١٦٠٬٠٠٠ هي القفزة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "ما نسبة هامش المساهمة عند سعر ١٥٠ وتكلفة متغيرة ٩٠؟",
+    "opts": [
+     "٦٠٪",
+     "٤٠٪",
+     "٩٠٪",
+     "٤٥٪"
+    ],
+    "a": 1,
+    "why": "(١٥٠ − ٩٠) ÷ ١٥٠ = ٤٠٪.",
+    "whyopt": [
+     "خطأ: ٦٠٪ نسبة التكلفة المتغيرة.",
+     "صحيح: المساهمة ÷ السعر.",
+     "خطأ: ٩٠٪ لا تنتج عن الحساب.",
+     "خطأ: ٤٥٪ لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "أي افتراض من افتراضات تحليل التكلفة والحجم والربح؟",
+    "opts": [
+     "ثبات السعر والتكلفة المتغيرة للوحدة داخل المدى الملائم",
+     "تغير التكلفة الثابتة مع كل وحدة",
+     "اختلاف المزيج باستمرار",
+     "تغير المخزون بصورة جوهرية"
+    ],
+    "a": 0,
+    "why": "النموذج يفترض خطية التكاليف والإيراد وثبات السعر والمزيج داخل المدى الملائم.",
+    "whyopt": [
+     "صحيح: ثبات داخل المدى.",
+     "خطأ: الثابتة ثابتة.",
+     "خطأ: المزيج يفترض ثابتًا.",
+     "خطأ: المخزون يفترض ثابتًا."
+    ]
+   },
+   {
+    "q": "مبيعات ١٨٬٠٠٠ وحدة والتعادل ١٣٬٥٠٠. ما هامش الأمان بالوحدات؟",
+    "opts": [
+     "٣٬٠٠٠",
+     "٤٬٥٠٠",
+     "١٣٬٥٠٠",
+     "٢٥٪"
+    ],
+    "a": 1,
+    "why": "١٨٬٠٠٠ − ١٣٬٥٠٠ = ٤٬٥٠٠ وحدة.",
+    "whyopt": [
+     "خطأ: ٣٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: الفرق بين الفعلي والتعادل.",
+     "خطأ: ١٣٬٥٠٠ هو التعادل.",
+     "خطأ: ٢٥٪ نسبة لا وحدات."
+    ]
+   },
+   {
+    "q": "لماذا يُفضل هامش المساهمة في القرارات قصيرة الأجل؟",
+    "opts": [
+     "لأنه يفصل التكاليف المتغيرة عن الثابتة فيُظهر الأثر الحدّي للقرار",
+     "لأنه يتجاهل كل التكاليف",
+     "لأنه يعطي الربح النهائي فقط",
+     "لأنه يستخدم في القوائم الخارجية"
+    ],
+    "a": 0,
+    "why": "القرار قصير الأجل يتأثر بالمتغيرة والثابتة القابلة للتجنب، وهامش المساهمة يعزل هذا الأثر.",
+    "whyopt": [
+     "صحيح: عزل الأثر الحدّي.",
+     "خطأ: لا يتجاهل التكاليف.",
+     "خطأ: لا يعطي الربح النهائي وحده.",
+     "خطأ: ليس للقوائم الخارجية."
+    ]
    }
   ],
   "essay": [
@@ -1559,6 +1734,181 @@
      "Wrong: it does not include all costs.",
      "Correct: isolating variable from unavoidable cost.",
      "Wrong: it does not show a higher profit."
+    ]
+   },
+   {
+    "q": "Price is 150, variable cost 90 and fixed costs 750,000. What is the break-even volume?",
+    "opts": [
+     "12,500",
+     "8,333",
+     "5,000",
+     "15,000"
+    ],
+    "a": 0,
+    "why": "Unit contribution is 60, so break-even is 750,000 / 60 = 12,500 units.",
+    "whyopt": [
+     "Correct: fixed cost over contribution.",
+     "Wrong: 8,333 divides by the price.",
+     "Wrong: 5,000 does not come from the calculation.",
+     "Wrong: 15,000 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "To earn net profit of 180,000 with a 25% tax rate, what pre-tax profit is needed?",
+    "opts": [
+     "225,000",
+     "135,000",
+     "720,000",
+     "240,000"
+    ],
+    "a": 3,
+    "why": "180,000 / (1 - 0.25) = 240,000 before tax.",
+    "whyopt": [
+     "Wrong: 225,000 adds tax to the net.",
+     "Wrong: 135,000 comes from a wrong subtraction.",
+     "Wrong: 720,000 multiplies instead of dividing.",
+     "Correct: net over (1 - tax rate)."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Two products contribute 50 and 20 with a 70/30 mix and fixed costs are 660,000. What is total break-even volume?",
+    "opts": [
+     "12,000",
+     "22,000",
+     "15,714",
+     "9,429"
+    ],
+    "a": 2,
+    "why": "Weighted contribution is (0.7 x 50) + (0.3 x 20) = 41, so 660,000 / 41 is about 15,714 units.",
+    "whyopt": [
+     "Wrong: 12,000 does not come from the calculation.",
+     "Wrong: 22,000 does not come from the calculation.",
+     "Correct: the mix-weighted contribution.",
+     "Wrong: 9,429 divides by 70."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Fixed costs are 600,000, target profit 180,000 and unit contribution 60. How many units are needed?",
+    "opts": [
+     "10,000",
+     "13,000",
+     "15,000",
+     "3,000"
+    ],
+    "a": 1,
+    "why": "(600,000 + 180,000) / 60 = 13,000 units.",
+    "whyopt": [
+     "Wrong: 10,000 is break-even.",
+     "Correct: fixed plus target over contribution.",
+     "Wrong: 15,000 does not come from the calculation.",
+     "Wrong: 3,000 is the units for profit alone."
+    ],
+    "exam": true
+   },
+   {
+    "q": "What happens to break-even when the mix shifts toward lower-contribution products?",
+    "opts": [
+     "It falls",
+     "It is unchanged",
+     "It rises because the average contribution per unit falls",
+     "It becomes zero"
+    ],
+    "a": 2,
+    "why": "The denominator is the weighted contribution, and a lower figure raises the units required.",
+    "whyopt": [
+     "Wrong: the opposite.",
+     "Wrong: it changes.",
+     "Correct: lower contribution means a higher break-even.",
+     "Wrong: it does not become zero."
+    ]
+   },
+   {
+    "q": "A fixed cost of 160,000 steps up beyond capacity and unit contribution is 40. How many extra units cover the step?",
+    "opts": [
+     "2,000",
+     "4,000",
+     "6,400",
+     "160,000"
+    ],
+    "a": 1,
+    "why": "160,000 / 40 = 4,000 extra units.",
+    "whyopt": [
+     "Wrong: 2,000 is half the value.",
+     "Correct: the step over contribution.",
+     "Wrong: 6,400 does not come from the calculation.",
+     "Wrong: 160,000 is the step itself."
+    ],
+    "exam": true
+   },
+   {
+    "q": "What is the contribution margin ratio at a price of 150 and variable cost of 90?",
+    "opts": [
+     "60%",
+     "40%",
+     "90%",
+     "45%"
+    ],
+    "a": 1,
+    "why": "(150 - 90) / 150 = 40%.",
+    "whyopt": [
+     "Wrong: 60% is the variable cost ratio.",
+     "Correct: contribution over price.",
+     "Wrong: 90% does not come from the calculation.",
+     "Wrong: 45% does not come from the calculation."
+    ]
+   },
+   {
+    "q": "Which is an assumption of cost-volume-profit analysis?",
+    "opts": [
+     "Price and unit variable cost stay constant within the relevant range",
+     "Fixed cost changes with every unit",
+     "The mix changes continuously",
+     "Inventory changes materially"
+    ],
+    "a": 0,
+    "why": "The model assumes linear revenue and cost and a constant price and mix within the relevant range.",
+    "whyopt": [
+     "Correct: constancy within the range.",
+     "Wrong: fixed costs are fixed.",
+     "Wrong: the mix is assumed constant.",
+     "Wrong: inventory is assumed constant."
+    ]
+   },
+   {
+    "q": "Sales are 18,000 units and break-even 13,500. What is the margin of safety in units?",
+    "opts": [
+     "3,000",
+     "4,500",
+     "13,500",
+     "25%"
+    ],
+    "a": 1,
+    "why": "18,000 - 13,500 = 4,500 units.",
+    "whyopt": [
+     "Wrong: 3,000 does not come from the calculation.",
+     "Correct: actual less break-even.",
+     "Wrong: 13,500 is break-even.",
+     "Wrong: 25% is a percentage, not units."
+    ]
+   },
+   {
+    "q": "Why is contribution margin preferred for short-term decisions?",
+    "opts": [
+     "Because it separates variable from fixed costs and shows the marginal effect of the decision",
+     "Because it ignores all costs",
+     "Because it gives only the final profit",
+     "Because it is used in external statements"
+    ],
+    "a": 0,
+    "why": "Short-term decisions turn on variable and avoidable fixed costs, and contribution margin isolates that effect.",
+    "whyopt": [
+     "Correct: isolating the marginal effect.",
+     "Wrong: it does not ignore costs.",
+     "Wrong: it is not just final profit.",
+     "Wrong: it is not for external statements."
     ]
    }
   ],
