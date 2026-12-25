@@ -323,7 +323,7 @@ def gen_registration():
         ('أكاديمي', 'Academic', 'العضوية الأكاديمية السنوية', 'Academic membership', '١٦٠ دولار', '160 USD'),
     ]
     for r in rows:
-        body.append('<tr>%s%s%s%s</tr>' % (cell(r[0], r[1]), cell(r[2], r[3]), cell(r[4], r[5]), ''))
+        body.append('<tr>%s%s%s</tr>' % (cell(r[0], r[1]), cell(r[2], r[3]), cell(r[4], r[5])))
     body.append('</tbody></table></div>'
                 '<p class="fine"><span class="ar">المصدر: صفحة متطلبات IMA الشرق الأوسط (رسوم ٢٠٢٦): <a href="https://imamiddleeast.org/en/cma-certification/requirements-getting-started/">IMA Middle East — requirements and fees</a>. الرسوم تُدفع بالدولار وقد تختلف في مناطق أخرى، فراجع صفحة التسجيل قبل الدفع.</span>'
                 '<span class="en">Source: IMA Middle East requirements page (2026 fees). Fees are in US dollars and may differ in other regions; check the enrolment page before paying.</span></p>'
@@ -414,8 +414,9 @@ def gen_formulas():
     for n, k, sec_ar, sec_en, slug, t_ar, t_en, far, fen in parts:
         if (n, k) != cur:
             cur = (n, k)
-            body.append('<section class="sec"><h2><span class="ar">الجزء %d — القسم %s: %s</span><span class="en">Part %d — Section %s: %s</span></h2>' % (
-                n, k, esc(sec_ar.split(': ', 1)[-1]), n, k, esc(sec_en.split(': ', 1)[-1])))
+            ar_n = str(n).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))
+            body.append('<section class="sec"><h2><span class="ar">الجزء %s — القسم %s: %s</span><span class="en">Part %d — Section %s: %s</span></h2>' % (
+                ar_n, k, esc(sec_ar.split(': ', 1)[-1]), n, k, esc(sec_en.split(': ', 1)[-1])))
         body.append('<h3><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></h3>' % (slug, esc(t_ar), esc(t_en)))
         body.append('<div class="tw"><table><thead><tr><th><span class="ar">القانون</span><span class="en">Formula</span></th>'
                     '<th><span class="ar">الصيغة</span><span class="en">Expression</span></th>'
