@@ -1118,6 +1118,23 @@
      "خطأ: غير القابل للعكس يحتاج تدقيقًا أكبر.",
      "خطأ: التحليل الحدّي لا يعتمد على الكاملة."
     ]
+   },
+   {
+    "q": "ما معنى أن التكلفة «قابلة للتجنب»؟",
+    "opts": [
+     "أنها ثابتة في كل الحالات",
+     "أنها تُوزع على المنتجات",
+     "أنها حدثت في الماضي",
+     "أنها تختفي إذا اتخذ القرار البديل، فهي ذات صلة به"
+    ],
+    "a": 3,
+    "why": "القابلية للتجنب تعني أن القرار يلغي التكلفة، وهي معيار أساسي لكونها ذات صلة.",
+    "whyopt": [
+     "خطأ: الثبات ينفي التجنب.",
+     "خطأ: التوزيع لا يجعلها قابلة للتجنب.",
+     "خطأ: التكلفة الماضية لا تُتجنب.",
+     "صحيح: تختفي مع القرار البديل."
+    ]
    }
   ],
   "essay": [
@@ -1517,6 +1534,23 @@
      "Wrong: the difference is material.",
      "Wrong: the irreversible one needs more scrutiny.",
      "Wrong: marginal analysis does not rely on full cost."
+    ]
+   },
+   {
+    "q": "What does it mean for a cost to be avoidable?",
+    "opts": [
+     "It is fixed in every case",
+     "It is allocated across products",
+     "It was incurred in the past",
+     "It disappears if the alternative decision is taken, which makes it relevant"
+    ],
+    "a": 3,
+    "why": "Avoidability means the decision eliminates the cost, a core test of relevance.",
+    "whyopt": [
+     "Wrong: being fixed rules out avoidance.",
+     "Wrong: allocation does not make a cost avoidable.",
+     "Wrong: a past cost cannot be avoided.",
+     "Correct: it disappears with the alternative."
     ]
    }
   ],
