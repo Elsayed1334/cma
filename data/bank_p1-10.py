@@ -158,6 +158,14 @@ ar = [
              'خطأ: كل التكاليف غير عادلة.',
              'خطأ: الربح الكلي يشمل ما لا يتحكم فيه.',
              'خطأ: التدفق الكلي خارج نطاقه.']},
+ {'q': 'قسم تكلفته المتغيرة للوحدة ٢٠ وتكلفته الثابتة المخصصة ٦ للوحدة، ويطلبه قسم آخر بسعر ٢٢ مع طاقة فائضة. هل القبول مناسب للمنشأة؟',
+  'opts': ['نعم، لأن السعر يغطي التكلفة المتغيرة ويساهم بـ٢ للوحدة', 'لا، لأن السعر أقل من التكلفة الكاملة ٢٦', 'لا، لأنه أقل من سعر السوق', 'نعم فقط إذا كان السعر ٢٦'],
+  'a': 0,
+  'why': 'مع الطاقة الفائضة تُقاس الزيادة بالتكلفة المتغيرة، فالسعر ٢٢ يساهم بـ٢ للوحدة ويحسّن النتيجة.',
+  'whyopt': ['صحيح: مساهمة موجبة على التكلفة المتغيرة.',
+             'خطأ: التكلفة الكاملة تشمل ثابتة لا تتغير بالطلب الداخلي.',
+             'خطأ: لا يوجد سعر سوق في المعطيات.',
+             'خطأ: اشتراط ٢٦ يتجاهل أن الثابتة مدفوعة أصلًا.']},
 ]
 
 en = [
@@ -313,6 +321,14 @@ en = [
              'Wrong: all costs would be unfair.',
              'Wrong: total profit includes uncontrollable items.',
              'Wrong: total cash flow is outside the scope.']},
+ {'q': 'A division has a unit variable cost of 20 and allocated fixed cost of 6 per unit, and another division offers 22 with idle capacity. Is acceptance good for the company?',
+  'opts': ['Yes, because the price covers variable cost and contributes 2 per unit', 'No, because it is below the full cost of 26', 'No, because it is below market price', 'Yes only at a price of 26'],
+  'a': 0,
+  'why': 'With idle capacity the test is variable cost, and a price of 22 contributes 2 per unit and improves the result.',
+  'whyopt': ['Correct: positive contribution over variable cost.',
+             'Wrong: full cost includes fixed cost that does not change with internal demand.',
+             'Wrong: no market price is given.',
+             'Wrong: requiring 26 ignores that fixed cost is already incurred.']},
 ]
 
 out = os.path.join(HERE, 'bank', 'p1-10.json')
