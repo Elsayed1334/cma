@@ -807,90 +807,342 @@
    {
     "q": "سعر ١٢٠ وتكلفة متغيرة ٧٢ وثابت ٦٠٠٬٠٠٠. ما التعادل بالوحدات؟",
     "opts": [
-     "١٠٬٠٠٠",
-     "١٢٬٥٠٠",
-     "١٥٬٠٠٠",
-     "٨٬٣٣٣"
+     "٨٬٣٣٣ وحدة",
+     "١٢٬٥٠٠ وحدة",
+     "٥٬٠٠٠ وحدة",
+     "١٥٬٠٠٠ وحدة"
     ],
     "a": 1,
-    "why": "المساهمة ٤٨، و٦٠٠٬٠٠٠ ÷ ٤٨ = ١٢٬٥٠٠."
+    "why": "هامش المساهمة ٤٨، والتعادل ٦٠٠٬٠٠٠ ÷ ٤٨ = ١٢٬٥٠٠.",
+    "whyopt": [
+     "خطأ: ٨٬٣٣٣ لا تنتج عن القسمة.",
+     "صحيح: الثابت ÷ هامش المساهمة.",
+     "خطأ: ٥٬٠٠٠ لا تنتج عن القسمة.",
+     "خطأ: ١٥٬٠٠٠ تشمل ربحًا مستهدفًا."
+    ]
    },
    {
     "q": "لتحقيق صافي ربح ١٨٠٬٠٠٠ بضريبة ٢٥٪، ما الربح المطلوب قبل الضريبة؟",
     "opts": [
      "٢٤٠٬٠٠٠",
      "١٨٠٬٠٠٠",
-     "١٣٥٬٠٠٠",
-     "٢٢٥٬٠٠٠"
+     "٢٢٥٬٠٠٠",
+     "١٣٥٬٠٠٠"
     ],
     "a": 0,
-    "why": "١٨٠٬٠٠٠ ÷ ٠٫٧٥ = ٢٤٠٬٠٠٠."
+    "why": "١٨٠٬٠٠٠ ÷ (١ − ٠٫٢٥) = ٢٤٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: صافي الربح ÷ (١ − الضريبة).",
+     "خطأ: ١٨٠٬٠٠٠ هو الصافي.",
+     "خطأ: ٢٢٥٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ١٣٥٬٠٠٠ خطأ في الحساب."
+    ]
    },
    {
-    "q": "منتجان بمساهمة ٤٠ و١٥ ومزيج ٦٠/٤٠ وثابت ٥٤٠٬٠٠٠. ما التعادل؟",
+    "q": "منتجان بمساهمة ٤٠ و١٥ ومزيج ٦٠/٤٠ وثابت ٥٤٠٬٠٠٠. ما التعادل بالوحدات الإجمالية؟",
     "opts": [
      "١٣٬٥٠٠ وحدة",
-     "٢١٬٦٠٠ وحدة",
-     "١٥٬٠٠٠ وحدة",
+     "٩٬٠٠٠ وحدة",
+     "٢٤٬٠٠٠ وحدة",
      "١٨٬٠٠٠ وحدة"
     ],
     "a": 3,
-    "why": "المتوسط ٣٠، و٥٤٠٬٠٠٠ ÷ ٣٠ = ١٨٬٠٠٠."
+    "why": "المساهمة المرجحة ٠٫٦ × ٤٠ + ٠٫٤ × ١٥ = ٣٠، والتعادل ٥٤٠٬٠٠٠ ÷ ٣٠ = ١٨٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٣٬٥٠٠ لا تنتج عن الحساب.",
+     "خطأ: ٩٬٠٠٠ لا تنتج عن الحساب.",
+     "خطأ: ٢٤٬٠٠٠ لا تنتج عن الحساب.",
+     "صحيح: المساهمة المرجحة بالمزيج."
+    ]
    },
    {
-    "q": "ماذا يحدث للتعادل عند تحول المزيج إلى منتجات أقل مساهمة؟",
+    "q": "ماذا يحدث لنقطة التعادل عند تحول المزيج إلى منتجات أقل مساهمة؟",
     "opts": [
-     "ينخفض",
-     "لا يتغير",
-     "يرتفع بلا تغير في السعر أو التكلفة",
-     "يصبح صفرًا"
+     "تنخفض",
+     "لا تتغير",
+     "ترتفع لأن متوسط المساهمة ينخفض",
+     "تصبح صفرًا"
     ],
     "a": 2,
-    "why": "المتوسط المرجح للمساهمة ينخفض، فيحتاج حجمًا أكبر لتغطية الثابت."
+    "why": "انخفاض متوسط المساهمة يعني حاجة إلى وحدات أكثر لتغطية الثابت نفسه.",
+    "whyopt": [
+     "خطأ: لا تنخفض.",
+     "خطأ: تتغير بتغير المزيج.",
+     "صحيح: متوسط مساهمة أقل فتعادل أعلى.",
+     "خطأ: لا تصبح صفرًا."
+    ]
    },
    {
     "q": "قفزت التكلفة الثابتة ١٢٠٬٠٠٠ عند تجاوز الطاقة والمساهمة ٤٠. كم وحدة إضافية للتعادل؟",
     "opts": [
-     "١٬٢٠٠",
-     "٣٬٠٠٠",
-     "٤٨٠",
-     "٥٬٠٠٠"
+     "١٢٠٬٠٠٠ وحدة",
+     "٣٬٠٠٠ وحدة",
+     "٤٬٨٠٠ وحدة",
+     "١٬٥٠٠ وحدة"
     ],
     "a": 1,
-    "why": "١٢٠٬٠٠٠ ÷ ٤٠ = ٣٬٠٠٠ وحدة."
+    "why": "١٢٠٬٠٠٠ ÷ ٤٠ = ٣٬٠٠٠ وحدة إضافية لتغطية الزيادة في الثابت.",
+    "whyopt": [
+     "خطأ: ١٢٠٬٠٠٠ هو المبلغ لا الوحدات.",
+     "صحيح: الزيادة ÷ المساهمة.",
+     "خطأ: ٤٬٨٠٠ لا تنتج عن القسمة.",
+     "خطأ: ١٬٥٠٠ نصف المطلوب."
+    ]
    },
    {
-    "q": "خفض السعر ٥٪ من ١٢٠ إلى ١١٤ رفع التعادل إلى ١٤٬٢٨٦ من ١٢٬٥٠٠. كم زيادة الحجم المطلوبة؟",
+    "q": "خفض السعر ٥٪ من ١٢٠ إلى ١١٤ رفع التعادل إلى ١٤٬٢٨٦ من ١٢٬٥٠٠. كم زيادة الحجم المطلوبة تقريبًا؟",
     "opts": [
-     "١٤٫٣٪",
      "٥٪",
      "١٠٪",
-     "٢٥٪"
+     "١٤٫٣٪",
+     "٢٠٪"
     ],
-    "a": 0,
-    "why": "(١٤٬٢٨٦ ÷ ١٢٬٥٠٠) − ١ ≈ ١٤٫٣٪."
+    "a": 2,
+    "why": "(١٤٬٢٨٦ − ١٢٬٥٠٠) ÷ ١٢٬٥٠٠ = ١٤٫٣٪، وهي زيادة أكبر من نسبة الخفض لأن المساهمة انخفضت ١٢٫٥٪.",
+    "whyopt": [
+     "خطأ: ٥٪ نسبة خفض السعر لا الحجم.",
+     "خطأ: ١٠٪ لا تنتج عن الحساب.",
+     "صحيح: نسبة الزيادة في الوحدات.",
+     "خطأ: ٢٠٪ مبالغة."
+    ]
    },
    {
-    "q": "أي مدخل يكون أثره على الربح أقوى عادة؟",
+    "q": "أي مدخل يكون أثره على الربح أقوى عادةً؟",
     "opts": [
-     "عدد الموظفين",
-     "الإيجار",
-     "اسم المنتج",
-     "السعر"
+     "التكلفة الثابتة لأنها كبيرة",
+     "سعر البيع لأنه يمر بالكامل إلى هامش المساهمة",
+     "عدد ساعات العمل",
+     "مساحة المصنع"
     ],
-    "a": 3,
-    "why": "كل انخفاض في السعر يخفض المساهمة بنسبة أكبر، ولذلك يُختبر أولًا."
+    "a": 1,
+    "why": "كل ريال في السعر يذهب كاملًا إلى المساهمة، بخلاف بنود كثيرة لا تؤثر إلا جزئيًا أو لا تؤثر.",
+    "whyopt": [
+     "خطأ: الثابتة لا تتغير مع الحجم.",
+     "صحيح: السعر يمر كاملًا للمساهمة.",
+     "خطأ: الساعات مدخل تشغيلي غير مباشر.",
+     "خطأ: المساحة لا تؤثر مباشرة."
+    ]
    },
    {
     "q": "متى تُستخدم التكلفة الكاملة بدل هامش المساهمة؟",
     "opts": [
-     "في قبول طلب إضافي داخل الطاقة",
-     "في التسعير المؤقت",
-     "في القرارات طويلة الأجل التي تغيّر الطاقة أو تضيف أصولًا",
-     "في تحليل المزيج"
+     "في قرارات الطلبات الخاصة دائمًا",
+     "في التسعير طويل الأجل وقرارات الطاقة والقوائم الخارجية",
+     "في قرارات التوقف قصيرة الأجل",
+     "في تحليل التعادل دائمًا"
+    ],
+    "a": 1,
+    "why": "القرارات قصيرة الأجل تُبنى على المتغير، أما التسعير طويل الأجل والتقارير الخارجية فتحتاج تحميل التكاليف الثابتة.",
+    "whyopt": [
+     "خطأ: الطلبات الخاصة تُبنى على المتغير.",
+     "صحيح: قرارات طويلة الأجل وتقارير خارجية.",
+     "خطأ: قرار التوقف قصير الأجل يستخدم المساهمة.",
+     "خطأ: التعادل يستخدم المساهمة."
+    ]
+   },
+   {
+    "q": "سعر ١٢٠ وتكلفة متغيرة ٧٢. ما نسبة هامش المساهمة؟",
+    "opts": [
+     "٤٠٪",
+     "٦٠٪",
+     "٤٨٪",
+     "٢٥٪"
+    ],
+    "a": 0,
+    "why": "٤٨ ÷ ١٢٠ = ٤٠٪.",
+    "whyopt": [
+     "صحيح: المساهمة ÷ السعر.",
+     "خطأ: ٦٠٪ نسبة التكلفة المتغيرة.",
+     "خطأ: ٤٨٪ لا تنتج عن الحساب.",
+     "خطأ: ٢٥٪ لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "ثابت ٦٠٠٬٠٠٠ ونسبة مساهمة ٤٠٪. ما إيراد التعادل؟",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٢٬٤٠٠٬٠٠٠",
+     "٧٥٠٬٠٠٠",
+     "١٬٥٠٠٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "٦٠٠٬٠٠٠ ÷ ٠٫٤ = ١٬٥٠٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٦٠٠٬٠٠٠ هو الثابت.",
+     "خطأ: ٢٬٤٠٠٬٠٠٠ لا تنتج عن القسمة.",
+     "خطأ: ٧٥٠٬٠٠٠ لا تنتج عن القسمة.",
+     "صحيح: الثابت ÷ نسبة المساهمة."
+    ]
+   },
+   {
+    "q": "مبيعات ١٥٬٠٠٠ وحدة والتعادل ١٢٬٥٠٠. ما هامش الأمان بالوحدات؟",
+    "opts": [
+     "٢٬٥٠٠ وحدة",
+     "١٢٬٥٠٠ وحدة",
+     "١٥٬٠٠٠ وحدة",
+     "٥٬٠٠٠ وحدة"
+    ],
+    "a": 0,
+    "why": "١٥٬٠٠٠ − ١٢٬٥٠٠ = ٢٬٥٠٠ وحدة، أي ١٦٫٧٪ من المبيعات.",
+    "whyopt": [
+     "صحيح: الفرق بين المبيعات والتعادل.",
+     "خطأ: ١٢٬٥٠٠ هو التعادل.",
+     "خطأ: ١٥٬٠٠٠ هو المبيعات.",
+     "خطأ: ٥٬٠٠٠ لا ينتج عن الطرح."
+    ]
+   },
+   {
+    "q": "مبيعات ١٥٬٠٠٠ وحدة بمساهمة ٤٨ وثابت ٦٠٠٬٠٠٠. ما الرفع التشغيلي؟",
+    "opts": [
+     "٥",
+     "١٫٢",
+     "٣",
+     "٦"
+    ],
+    "a": 3,
+    "why": "المساهمة ٧٢٠٬٠٠٠ والربح ١٢٠٬٠٠٠، فالرفع = ٧٢٠٬٠٠٠ ÷ ١٢٠٬٠٠٠ = ٦.",
+    "whyopt": [
+     "خطأ: ٥ لا ينتج عن الحساب.",
+     "خطأ: ١٫٢ مقلوب النسبة.",
+     "خطأ: ٣ لا ينتج عن الحساب.",
+     "صحيح: المساهمة ÷ الربح التشغيلي."
+    ]
+   },
+   {
+    "q": "أي افتراض من افتراضات تحليل التكلفة والحجم والربح؟",
+    "opts": [
+     "تغير التكلفة المتغيرة مع كل وحدة",
+     "تغير المزيج كل شهر",
+     "ثبات السعر والتكلفة المتغيرة للوحدة وثبات المزيج",
+     "ثبات التكاليف المتغيرة الكلية"
     ],
     "a": 2,
-    "why": "قرارات الطاقة تحتاج تغطية كاملة، والقصيرة داخل الطاقة تكفيها المساهمة."
+    "why": "النموذج الخطي يفترض ثبات السعر والتكلفة المتغيرة للوحدة والمزيج، وإلا لم يبقَ خطيًا.",
+    "whyopt": [
+     "خطأ: تغير المتغيرة ينقض الافتراض.",
+     "خطأ: تغير المزيج ينقض الافتراض.",
+     "صحيح: ثبات السعر والمتغيرة والمزيج.",
+     "خطأ: المتغيرة الكلية تتغير مع الحجم."
+    ]
+   },
+   {
+    "q": "أي مما يلي يخالف افتراضات النموذج؟",
+    "opts": [
+     "ثبات سعر البيع",
+     "الحصول على خصم على المواد عند تجاوز كمية معينة",
+     "ثبات المزيج",
+     "ثبات التكلفة المتغيرة للوحدة"
+    ],
+    "a": 1,
+    "why": "خصم الكمية يخفض التكلفة المتغيرة للوحدة عند حجم معين، فيصبح الخط مكسورًا لا مستقيمًا.",
+    "whyopt": [
+     "خطأ: ثبات السعر متوافق مع النموذج.",
+     "صحيح: تغير المتغيرة للوحدة.",
+     "خطأ: ثبات المزيج متوافق.",
+     "خطأ: ثبات المتغيرة متوافق."
+    ]
+   },
+   {
+    "q": "ثابت ٦٠٠٬٠٠٠ وربح مستهدف ١٢٠٬٠٠٠ ومساهمة ٤٨. كم وحدة مطلوبة؟",
+    "opts": [
+     "١٢٬٥٠٠ وحدة",
+     "١٥٬٠٠٠ وحدة",
+     "٢٬٥٠٠ وحدة",
+     "١٨٬٠٠٠ وحدة"
+    ],
+    "a": 1,
+    "why": "(٦٠٠٬٠٠٠ + ١٢٠٬٠٠٠) ÷ ٤٨ = ١٥٬٠٠٠ وحدة.",
+    "whyopt": [
+     "خطأ: ١٢٬٥٠٠ هي التعادل بلا ربح.",
+     "صحيح: الثابت والربح ÷ المساهمة.",
+     "خطأ: ٢٬٥٠٠ هي الزيادة فقط.",
+     "خطأ: ١٨٬٠٠٠ لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "لتغطية ربح ١٢٠٬٠٠٠ بعد خفض السعر إلى ١١٤ (مساهمة ٣٦)، كم وحدة مطلوبة؟",
+    "opts": [
+     "١٥٬٠٠٠ وحدة",
+     "١٦٬٦٦٧ وحدة",
+     "٢٠٬٠٠٠ وحدة",
+     "٢٢٬٠٠٠ وحدة"
+    ],
+    "a": 2,
+    "why": "(٦٠٠٬٠٠٠ + ١٢٠٬٠٠٠) ÷ ٣٦ = ٢٠٬٠٠٠ وحدة، أي زيادة ٣٣٪ عن ١٥٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ١٥٬٠٠٠ لا تغطي الربح بالمساهمة الجديدة.",
+     "خطأ: ١٦٬٦٦٧ لا تنتج عن الحساب.",
+     "صحيح: ٧٢٠٬٠٠٠ ÷ ٣٦.",
+     "خطأ: ٢٢٬٠٠٠ لا تنتج عن الحساب."
+    ]
+   },
+   {
+    "q": "في شركة متعددة المنتجات، كيف يُحسب التعادل بالإيراد؟",
+    "opts": [
+     "الثابت ÷ نسبة مساهمة أعلى منتج",
+     "الثابت ÷ نسبة المساهمة المرجحة بالمزيج",
+     "الثابت ÷ متوسط الأسعار",
+     "الثابت ÷ إجمالي الوحدات"
+    ],
+    "a": 1,
+    "why": "نسبة المساهمة المرجحة تعكس تركيب المزيج، وهي التي تُقسم عليها التكاليف الثابتة.",
+    "whyopt": [
+     "خطأ: أعلى منتج يبالغ في التفاؤل.",
+     "صحيح: نسبة مرجحة بالمزيج.",
+     "خطأ: متوسط الأسعار لا يعطي نسبة مساهمة.",
+     "خطأ: إجمالي الوحدات لا يعطي تعادلًا."
+    ]
+   },
+   {
+    "q": "ما التكلفة المتدرجة (Step cost)؟",
+    "opts": [
+     "تكلفة ثابتة داخل نطاق معين ثم تقفز عند تجاوز النطاق",
+     "تكلفة متغيرة بالوحدة",
+     "تكلفة غارقة",
+     "تكلفة فرصة"
+    ],
+    "a": 0,
+    "why": "التدرجية تبقى ثابتة حتى حد الطاقة ثم تزيد بمبلغ مقطوع عند الحاجة لموارد إضافية.",
+    "whyopt": [
+     "صحيح: ثبات داخل النطاق وقفزة بعده.",
+     "خطأ: المتغيرة تتغير مع كل وحدة.",
+     "خطأ: الغارقة ماضية لا متدرجة.",
+     "خطأ: تكلفة الفرصة مفهوم آخر."
+    ]
+   },
+   {
+    "q": "كيف يُطبق تحليل المساهمة في منشأة خدمية؟",
+    "opts": [
+     "بمساهمة السرير فقط",
+     "بإجمالي الرواتب",
+     "بعدد العملاء",
+     "بمساهمة الساعة القابلة للفوترة بعد التكاليف المتغيرة المباشرة"
+    ],
+    "a": 3,
+    "why": "الخدمة تُقاس بساعات قابلة للفوترة، فتُحسب مساهمة الساعة بعد المتغيرات المباشرة ثم تُغطى الثابتة.",
+    "whyopt": [
+     "خطأ: السرير يخص نشاطًا آخر.",
+     "خطأ: الرواتب غالبًا ثابتة.",
+     "خطأ: عدد العملاء لا يعطي مساهمة.",
+     "صحيح: مساهمة الساعة القابلة للفوترة."
+    ]
+   },
+   {
+    "q": "لماذا يُفضل هامش المساهمة في القرارات قصيرة الأجل؟",
+    "opts": [
+     "لأنه أدق محاسبيًا دائمًا",
+     "لأنه يشمل كل التكاليف",
+     "لأنه يعزل التكاليف المتغيرة التي تتغير فعليًا بالقرار ويستبعد الثابتة غير المتغيرة",
+     "لأنه يعطي ربحًا أعلى"
+    ],
+    "a": 2,
+    "why": "القرار قصير الأجل يتأثر بالمتغير فقط، والثابت غير القابل للتجنب لا يتغير بالقرار فيُستبعد.",
+    "whyopt": [
+     "خطأ: ليس أدق مطلقًا.",
+     "خطأ: لا يشمل كل التكاليف.",
+     "صحيح: عزل المتغير عن غير المتغير.",
+     "خطأ: لا يعطي ربحًا أعلى."
+    ]
    }
   ],
   "essay": [
@@ -970,92 +1222,344 @@
   ],
   "mcq": [
    {
-    "q": "Price 120, variable cost 72, fixed 600,000. What is break-even in units?",
+    "q": "Price 120, variable cost 72 and fixed cost 600,000. What is the break-even volume?",
     "opts": [
-     "10,000",
-     "12,500",
-     "15,000",
-     "8,333"
+     "8,333 units",
+     "12,500 units",
+     "5,000 units",
+     "15,000 units"
     ],
     "a": 1,
-    "why": "Contribution is 48, and 600,000 ÷ 48 = 12,500."
+    "why": "Contribution is 48, so break-even is 600,000 / 48 = 12,500.",
+    "whyopt": [
+     "Wrong: 8,333 does not come from the division.",
+     "Correct: fixed cost over unit contribution.",
+     "Wrong: 5,000 does not come from the division.",
+     "Wrong: 15,000 includes a target profit."
+    ]
    },
    {
-    "q": "To achieve a net profit of 180,000 with a 25% tax rate, what before-tax profit is required?",
+    "q": "To earn a net profit of 180,000 with a 25% tax rate, what pre-tax profit is needed?",
     "opts": [
      "240,000",
      "180,000",
-     "135,000",
-     "225,000"
+     "225,000",
+     "135,000"
     ],
     "a": 0,
-    "why": "180,000 ÷ 0.75 = 240,000."
+    "why": "180,000 / (1 - 0.25) = 240,000.",
+    "whyopt": [
+     "Correct: net profit over (1 - tax).",
+     "Wrong: 180,000 is the net figure.",
+     "Wrong: 225,000 does not come from the calculation.",
+     "Wrong: 135,000 is a calculation error."
+    ]
    },
    {
-    "q": "Two products with contributions of 40 and 15 at a 60/40 mix, fixed 540,000. What is break-even?",
+    "q": "Two products with contributions of 40 and 15, a 60/40 mix and fixed cost of 540,000. What is break-even in total units?",
     "opts": [
      "13,500 units",
-     "21,600 units",
-     "15,000 units",
+     "9,000 units",
+     "24,000 units",
      "18,000 units"
     ],
     "a": 3,
-    "why": "Weighted average is 30, and 540,000 ÷ 30 = 18,000."
+    "why": "Weighted contribution is 0.6 x 40 + 0.4 x 15 = 30, so break-even is 540,000 / 30 = 18,000.",
+    "whyopt": [
+     "Wrong: 13,500 does not come from the calculation.",
+     "Wrong: 9,000 does not come from the calculation.",
+     "Wrong: 24,000 does not come from the calculation.",
+     "Correct: the mix-weighted contribution."
+    ]
    },
    {
     "q": "What happens to break-even when the mix shifts to lower-contribution products?",
     "opts": [
      "It falls",
      "It does not change",
-     "It rises with no change in price or cost",
+     "It rises because the average contribution falls",
      "It becomes zero"
     ],
     "a": 2,
-    "why": "The weighted contribution falls, so more volume is needed to cover fixed cost."
+    "why": "A lower average contribution means more units are needed to cover the same fixed cost.",
+    "whyopt": [
+     "Wrong: it does not fall.",
+     "Wrong: it changes with the mix.",
+     "Correct: lower average contribution means a higher break-even.",
+     "Wrong: it does not become zero."
+    ]
    },
    {
-    "q": "Fixed cost jumps by 120,000 beyond capacity and contribution is 40. How many extra units to break even?",
+    "q": "Fixed cost jumps 120,000 beyond capacity and contribution is 40. How many extra units are needed?",
     "opts": [
-     "1,200",
-     "3,000",
-     "480",
-     "5,000"
+     "120,000 units",
+     "3,000 units",
+     "4,800 units",
+     "1,500 units"
     ],
     "a": 1,
-    "why": "120,000 ÷ 40 = 3,000 units."
+    "why": "120,000 / 40 = 3,000 extra units to cover the increase in fixed cost.",
+    "whyopt": [
+     "Wrong: 120,000 is the amount, not units.",
+     "Correct: the increase over contribution.",
+     "Wrong: 4,800 does not come from the division.",
+     "Wrong: 1,500 is half of the requirement."
+    ]
    },
    {
-    "q": "A 5% price cut from 120 to 114 raised break-even to 14,286 from 12,500. What volume increase is needed?",
+    "q": "A 5% price cut from 120 to 114 raised break-even to 14,286 from 12,500. How much more volume is needed, approximately?",
     "opts": [
-     "14.3%",
      "5%",
      "10%",
-     "25%"
+     "14.3%",
+     "20%"
     ],
-    "a": 0,
-    "why": "(14,286 ÷ 12,500) − 1 ≈ 14.3%."
+    "a": 2,
+    "why": "(14,286 - 12,500) / 12,500 = 14.3%, larger than the price cut because contribution fell 12.5%.",
+    "whyopt": [
+     "Wrong: 5% is the price cut, not the volume.",
+     "Wrong: 10% does not come from the calculation.",
+     "Correct: the percentage rise in units.",
+     "Wrong: 20% overstates it."
+    ]
    },
    {
     "q": "Which input usually has the strongest effect on profit?",
     "opts": [
-     "Headcount",
-     "Rent",
-     "Product name",
-     "Price"
+     "Fixed cost, because it is large",
+     "Selling price, because it flows entirely into contribution",
+     "Labour hours",
+     "Factory floor space"
     ],
-    "a": 3,
-    "why": "Any price fall cuts contribution by a larger proportion, so it is tested first."
+    "a": 1,
+    "why": "Every unit of price goes fully into contribution, unlike many other items that affect profit only partly or not at all.",
+    "whyopt": [
+     "Wrong: fixed cost does not move with volume.",
+     "Correct: price flows fully into contribution.",
+     "Wrong: hours are an indirect operating input.",
+     "Wrong: floor space has no direct effect."
+    ]
    },
    {
-    "q": "When is full cost used instead of contribution?",
+    "q": "When is full cost used rather than contribution margin?",
     "opts": [
-     "For an incremental order within capacity",
-     "For temporary pricing",
-     "For long-term decisions that change capacity or add assets",
-     "For mix analysis"
+     "Always for special order decisions",
+     "For long-term pricing, capacity decisions and external reporting",
+     "For short-term shutdown decisions",
+     "Always in break-even analysis"
+    ],
+    "a": 1,
+    "why": "Short-term decisions rest on variable cost, while long-term pricing and external reports need fixed costs loaded in.",
+    "whyopt": [
+     "Wrong: special orders rest on variable cost.",
+     "Correct: long-term decisions and external reporting.",
+     "Wrong: a shutdown decision uses contribution.",
+     "Wrong: break-even uses contribution."
+    ]
+   },
+   {
+    "q": "Price is 120 and variable cost 72. What is the contribution ratio?",
+    "opts": [
+     "40%",
+     "60%",
+     "48%",
+     "25%"
+    ],
+    "a": 0,
+    "why": "48 / 120 = 40%.",
+    "whyopt": [
+     "Correct: contribution over price.",
+     "Wrong: 60% is the variable cost ratio.",
+     "Wrong: 48% does not come from the calculation.",
+     "Wrong: 25% does not come from the calculation."
+    ]
+   },
+   {
+    "q": "Fixed cost is 600,000 and the contribution ratio 40%. What is break-even revenue?",
+    "opts": [
+     "600,000",
+     "2,400,000",
+     "750,000",
+     "1,500,000"
+    ],
+    "a": 3,
+    "why": "600,000 / 0.4 = 1,500,000.",
+    "whyopt": [
+     "Wrong: 600,000 is the fixed cost.",
+     "Wrong: 2,400,000 does not come from the division.",
+     "Wrong: 750,000 does not come from the division.",
+     "Correct: fixed cost over the contribution ratio."
+    ]
+   },
+   {
+    "q": "Sales are 15,000 units and break-even 12,500. What is the margin of safety in units?",
+    "opts": [
+     "2,500 units",
+     "12,500 units",
+     "15,000 units",
+     "5,000 units"
+    ],
+    "a": 0,
+    "why": "15,000 - 12,500 = 2,500 units, or 16.7% of sales.",
+    "whyopt": [
+     "Correct: the gap between sales and break-even.",
+     "Wrong: 12,500 is break-even.",
+     "Wrong: 15,000 is sales.",
+     "Wrong: 5,000 does not come from the subtraction."
+    ]
+   },
+   {
+    "q": "Sales of 15,000 units at a contribution of 48 with fixed cost 600,000. What is operating leverage?",
+    "opts": [
+     "5",
+     "1.2",
+     "3",
+     "6"
+    ],
+    "a": 3,
+    "why": "Contribution is 720,000 and profit 120,000, so leverage is 720,000 / 120,000 = 6.",
+    "whyopt": [
+     "Wrong: 5 does not come from the calculation.",
+     "Wrong: 1.2 is the inverse ratio.",
+     "Wrong: 3 does not come from the calculation.",
+     "Correct: contribution over operating profit."
+    ]
+   },
+   {
+    "q": "Which of these is an assumption of cost-volume-profit analysis?",
+    "opts": [
+     "Variable cost per unit changing with every unit",
+     "The mix changing every month",
+     "Constant price, constant variable cost per unit and a constant mix",
+     "Constant total variable cost"
     ],
     "a": 2,
-    "why": "Capacity decisions need full recovery, while short-term ones within capacity need contribution only."
+    "why": "The linear model assumes a constant price, a constant variable cost per unit and a constant mix, otherwise it is not linear.",
+    "whyopt": [
+     "Wrong: a changing variable cost breaks the assumption.",
+     "Wrong: a changing mix breaks the assumption.",
+     "Correct: constant price, variable cost and mix.",
+     "Wrong: total variable cost does change with volume."
+    ]
+   },
+   {
+    "q": "Which of these violates the model assumptions?",
+    "opts": [
+     "A constant selling price",
+     "A material discount received beyond a certain quantity",
+     "A constant mix",
+     "A constant variable cost per unit"
+    ],
+    "a": 1,
+    "why": "A quantity discount lowers the variable cost per unit at a threshold, making the line kinked rather than straight.",
+    "whyopt": [
+     "Wrong: a constant price fits the model.",
+     "Correct: the variable cost per unit changes.",
+     "Wrong: a constant mix fits the model.",
+     "Wrong: a constant variable cost fits the model."
+    ]
+   },
+   {
+    "q": "Fixed cost 600,000, target profit 120,000 and contribution 48. How many units are needed?",
+    "opts": [
+     "12,500 units",
+     "15,000 units",
+     "2,500 units",
+     "18,000 units"
+    ],
+    "a": 1,
+    "why": "(600,000 + 120,000) / 48 = 15,000 units.",
+    "whyopt": [
+     "Wrong: 12,500 is break-even with no profit.",
+     "Correct: fixed cost plus profit over contribution.",
+     "Wrong: 2,500 is only the increment.",
+     "Wrong: 18,000 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "To cover a profit of 120,000 after a price cut to 114 (contribution 36), how many units are needed?",
+    "opts": [
+     "15,000 units",
+     "16,667 units",
+     "20,000 units",
+     "22,000 units"
+    ],
+    "a": 2,
+    "why": "(600,000 + 120,000) / 36 = 20,000 units, a 33% increase over 15,000.",
+    "whyopt": [
+     "Wrong: 15,000 does not cover the profit at the new contribution.",
+     "Wrong: 16,667 does not come from the calculation.",
+     "Correct: 720,000 / 36.",
+     "Wrong: 22,000 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "In a multi-product company, how is break-even revenue computed?",
+    "opts": [
+     "Fixed cost divided by the best product contribution ratio",
+     "Fixed cost divided by the mix-weighted contribution ratio",
+     "Fixed cost divided by the average price",
+     "Fixed cost divided by total units"
+    ],
+    "a": 1,
+    "why": "The weighted contribution ratio reflects the mix and is the figure the fixed cost is divided by.",
+    "whyopt": [
+     "Wrong: the best product overstates the case.",
+     "Correct: a mix-weighted ratio.",
+     "Wrong: average prices give no contribution ratio.",
+     "Wrong: total units give no break-even."
+    ]
+   },
+   {
+    "q": "What is a step cost?",
+    "opts": [
+     "A cost fixed within a range that jumps once the range is exceeded",
+     "A variable cost per unit",
+     "A sunk cost",
+     "An opportunity cost"
+    ],
+    "a": 0,
+    "why": "A step cost stays fixed up to a capacity limit and then increases by a lump sum when more resources are needed.",
+    "whyopt": [
+     "Correct: fixed within a range, then a jump.",
+     "Wrong: variable cost changes with every unit.",
+     "Wrong: sunk cost is past spending.",
+     "Wrong: opportunity cost is a different concept."
+    ]
+   },
+   {
+    "q": "How is contribution analysis applied in a service business?",
+    "opts": [
+     "As contribution per bed only",
+     "As total salaries",
+     "As the number of customers",
+     "As contribution per billable hour after direct variable costs"
+    ],
+    "a": 3,
+    "why": "A service is measured in billable hours, so contribution per hour after direct variable costs is used to cover the fixed base.",
+    "whyopt": [
+     "Wrong: beds belong to another activity.",
+     "Wrong: salaries are usually fixed.",
+     "Wrong: customer count gives no contribution.",
+     "Correct: contribution per billable hour."
+    ]
+   },
+   {
+    "q": "Why is contribution margin preferred for short-term decisions?",
+    "opts": [
+     "Because it is always more accurate accounting",
+     "Because it includes all costs",
+     "Because it isolates the variable costs that actually change with the decision and excludes fixed costs that do not",
+     "Because it shows a higher profit"
+    ],
+    "a": 2,
+    "why": "A short-term decision is affected by variable cost only, and unavoidable fixed cost does not change with it, so it is excluded.",
+    "whyopt": [
+     "Wrong: it is not more accurate in every sense.",
+     "Wrong: it does not include all costs.",
+     "Correct: isolating variable from unavoidable cost.",
+     "Wrong: it does not show a higher profit."
+    ]
    }
   ],
   "essay": [
