@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import os, sys, html, json
+import os, sys, html, json, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build as B
 from topics import PARTS
@@ -27,7 +27,9 @@ def gen_index():
     body.append('<div class="chips"><a class="chip" href="part1.html"><span class="ar">ابدأ الجزء الأول</span><span class="en">Start Part 1</span></a>'
                 '<a class="chip" href="part2.html"><span class="ar">ابدأ الجزء الثاني</span><span class="en">Start Part 2</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٢ أسبوعًا</span><span class="en">12-week study plan</span></a>'
-                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a></div>')
+                '<a class="chip" href="exams.html"><span class="ar">الامتحانات الكاملة</span><span class="en">Full exams</span></a>'
+                '<a class="chip" href="registration.html"><span class="ar">التسجيل والرسوم</span><span class="en">Registration and fees</span></a>'
+                '<a class="chip" href="formulas.html"><span class="ar">كل المعادلات</span><span class="en">All formulas</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الجزئان</span><span class="en">The two parts</span></h2><div class="grid">')
     for p in PARTS:
         nt = len([t for s in p['sections'] for t in s['topics']])
@@ -254,7 +256,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cma.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/plan.html', '/exams.html']
+    urls = ['/', '/part1.html', '/part2.html', '/plan.html', '/exams.html', '/registration.html', '/formulas.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
@@ -270,7 +272,170 @@ def gen_misc():
         B.page('404 — إتقان CMA', 'Page not found', SITE + '/', ''.join(b404)))
     print('misc ok')
 
+
+# ---------- registration ----------
+def gen_registration():
+    S = '<span class="ar">%s</span><span class="en">%s</span>'
+    def tr(a, e):
+        return '<tr><td>%s</td><td>%s</td></tr>' % (S % (a, e) if False else '<span class="ar">%s</span><span class="en">%s</span>' % (a, e),
+                                                     '<span class="ar">%s</span><span class="en">%s</span>' % (e, e))
+    def cell(ar, en):
+        return '<td><span class="ar">%s</span><span class="en">%s</span></td>' % (ar, en)
+    body = []
+    body.append('<h1><span class="ar">التسجيل والرسوم والمواعيد</span><span class="en">Registration, fees and exam windows</span></h1>')
+    body.append('<p class="sub"><span class="ar">كل خطوة من التسجيل حتى الاعتماد، بالرسوم والمواعيد الرسمية، ومصدر كل رقم من صفحات IMA.</span>'
+                '<span class="en">Every step from registration to certification, with the official fees and windows, and the IMA source for each figure.</span></p>')
+
+    body.append('<section class="sec"><h2><span class="ar">المسار الكامل في ست خطوات</span><span class="en">The full path in six steps</span></h2>')
+    steps_ar = [
+        ('١) عضوية IMA', 'لازم تكون عضوًا نشطًا في IMA قبل أي خطوة؛ العضوية المهنية ٢٩٥ دولار سنويًا، والطالب ٤٩، والأكاديمي ١٦٠، وفيه عضوية مجتمع مجانية بلا حق دخول الامتحان.'),
+        ('٢) رسم دخول CMA', 'رسم غير مسترد ٣٠٠ دولار للمهنيين و٢٢٥ للطلاب والأكاديميين. بدونه ما ينفعش تشتري امتحان ولا تحجز.'),
+        ('٣) شراء الجزء', '٥٤٥ دولار لكل جزء للمهنيين و٤٠٧ للطلاب والأكاديميين. تقدر تشتري الجزئين معًا أو واحدًا واحدًا، وتقدر تدخل بأي ترتيب.'),
+        ('٤) الحجز في Prometric', 'بعد الشراء تحجز موعدًا داخل نافذة الاختبار في مركز Prometric، والمواعيد تُحجز مباشرة من حسابك في IMA.'),
+        ('٥) الجلوس للامتحان', '١٠٠ سؤال اختيار من متعدد في ٣ ساعات، ثم مجموعتا CBQ في ساعة، بشرط تحقيق ٥٠٪ في الاختيار من متعدد لفتح قسم CBQ.'),
+        ('٦) استكمال الشروط', 'شهادة جامعية معتمدة أو شهادة مهنية مرتبطة، وسنتان متصلتان من الخبرة في المحاسبة الإدارية أو الإدارة المالية، والالتزام ببيان IMA الأخلاقي.'),
+    ]
+    steps_en = [
+        ('1) IMA membership', 'You must be an active IMA member first: professional membership is 295 dollars a year, student 49, academic 160, and there is a free community membership without exam access.'),
+        ('2) CMA entrance fee', 'A non-refundable fee of 300 dollars for professionals and 225 for students and academics. Without it you cannot buy an exam or book a seat.'),
+        ('3) Buy the exam part', '545 dollars per part for professionals and 407 for students and academics. You may buy both parts together or one at a time, and sit them in either order.'),
+        ('4) Book at Prometric', 'After purchase you book a date inside a testing window at a Prometric centre, directly from your IMA account.'),
+        ('5) Sit the exam', '100 multiple-choice questions in three hours, then two CBQ sets in one hour, with at least 50% on the multiple choice to unlock the CBQ section.'),
+        ('6) Complete the requirements', 'An accredited bachelor degree or a related professional certification, two continuous years of experience in management accounting or financial management, and adherence to the IMA Statement of Ethical Professional Practice.'),
+    ]
+    body.append('<div class="grid">')
+    for (ta, da), (te, de) in zip(steps_ar, steps_en):
+        body.append('<div class="card"><b>%s</b><span>%s</span></div>' % (cell(ta, te), cell(da, de)))
+    body.append('</div></section>')
+
+    body.append('<section class="sec"><h2><span class="ar">الرسوم الرسمية</span><span class="en">The official fees</span></h2><div class="tw"><table><thead><tr>'
+                '<th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>' % (
+                    cell('الفئة', 'Category'), cell('البند', 'Item'), cell('المبلغ', 'Amount')))
+    rows = [
+        ('مهني', 'Professional', 'رسم دخول CMA (غير مسترد)', 'CMA entrance fee (non-refundable)', '٣٠٠ دولار', '300 USD'),
+        ('مهني', 'Professional', 'رسم الامتحان لكل جزء', 'Exam fee per part', '٥٤٥ دولار', '545 USD'),
+        ('مهني', 'Professional', 'العضوية السنوية', 'Annual membership', '٢٩٥ دولار', '295 USD'),
+        ('طالب', 'Student', 'رسم دخول CMA', 'CMA entrance fee', '٢٢٥ دولار', '225 USD'),
+        ('طالب', 'Student', 'رسم الامتحان لكل جزء', 'Exam fee per part', '٤٠٧ دولار', '407 USD'),
+        ('طالب', 'Student', 'عضوية الطالب السنوية', 'Student membership', '٤٩ دولار', '49 USD'),
+        ('أكاديمي', 'Academic', 'رسم دخول CMA', 'CMA entrance fee', '٢٢٥ دولار', '225 USD'),
+        ('أكاديمي', 'Academic', 'رسم الامتحان لكل جزء', 'Exam fee per part', '٤٠٧ دولار', '407 USD'),
+        ('أكاديمي', 'Academic', 'العضوية الأكاديمية السنوية', 'Academic membership', '١٦٠ دولار', '160 USD'),
+    ]
+    for r in rows:
+        body.append('<tr>%s%s%s%s</tr>' % (cell(r[0], r[1]), cell(r[2], r[3]), cell(r[4], r[5]), ''))
+    body.append('</tbody></table></div>'
+                '<p class="fine"><span class="ar">المصدر: صفحة متطلبات IMA الشرق الأوسط (رسوم ٢٠٢٦): <a href="https://imamiddleeast.org/en/cma-certification/requirements-getting-started/">IMA Middle East — requirements and fees</a>. الرسوم تُدفع بالدولار وقد تختلف في مناطق أخرى، فراجع صفحة التسجيل قبل الدفع.</span>'
+                '<span class="en">Source: IMA Middle East requirements page (2026 fees). Fees are in US dollars and may differ in other regions; check the enrolment page before paying.</span></p>'
+                '<div class="note"><span class="ar">حساب تقريبي للجزئين معًا للمهني: ٢٩٥ + ٣٠٠ + (٥٤٥ × ٢) = ١٬٦٨٥ دولارًا، غير شاملة إعادة الجدولة أو إعادة الامتحان. وللطالب: ٤٩ + ٢٢٥ + (٤٠٧ × ٢) = ١٬٠٨٨ دولارًا.</span>'
+                '<span class="en">Rough total for both parts as a professional: 295 + 300 + (545 × 2) = 1,685 dollars, excluding rescheduling or a retake. As a student: 49 + 225 + (407 × 2) = 1,088 dollars.</span></div></section>')
+
+    body.append('<section class="sec"><h2><span class="ar">نوافذ الاختبار</span><span class="en">Testing windows</span></h2>'
+                '<p><span class="ar">ثلاث نوافذ في السنة: يناير/فبراير، مايو/يونيو، سبتمبر/أكتوبر. والنافذة قد تمتد إلى الشهر التالي، وآخر يوم للتسجيل عادة ١٥ من الشهر الثاني في النافذة.</span>'
+                '<span class="en">Three windows a year: January/February, May/June and September/October. A window can extend into the following month, and the last registration day is normally the 15th of the second month.</span></p>'
+                '<div class="tw"><table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>' % (
+                    cell('النافذة', 'Window'), cell('أول يوم', 'First exam date'), cell('آخر يوم', 'Last exam date'), cell('آخر يوم للتسجيل', 'Last day to register')))
+    for w in [('سبتمبر/أكتوبر ٢٠٢٦', 'September/October 2026', '١ سبتمبر ٢٠٢٦', '1 September 2026', '١٥ نوفمبر ٢٠٢٦', '15 November 2026', '١٥ أكتوبر ٢٠٢٦', '15 October 2026'),
+              ('يناير/فبراير ٢٠٢٧', 'January/February 2027', '١ يناير ٢٠٢٧', '1 January 2027', '٢٨ فبراير ٢٠٢٧', '28 February 2027', '١٥ فبراير ٢٠٢٧', '15 February 2027')]:
+        body.append('<tr>%s%s%s%s</tr>' % (cell(w[0], w[1]), cell(w[2], w[3]), cell(w[4], w[5]), cell(w[6], w[7])))
+    body.append('</tbody></table></div>'
+                '<p class="fine"><span class="ar">المصدر: <a href="https://imamiddleeast.org/en/cma-certification/requirements-getting-started/">IMA Middle East</a> و<a href="https://prodcm.imanet.org/en/IMA-Certifications/CMA-Certification/Enroll-in-the-CMA">صفحة التسجيل في IMA</a>. المواعيد تتغير كل سنة، فراجع الصفحة الرسمية قبل الحجز.</span>'
+                '<span class="en">Source: IMA Middle East and the IMA enrolment page. Dates change each year; check the official page before booking.</span></p></section>')
+
+    body.append('<section class="sec"><h2><span class="ar">الدرجات والنتائج</span><span class="en">Scores and results</span></h2><div class="ar"><ul>'
+                '<li>الدرجة على مقياس من ٠ إلى ٥٠٠، والنجاح ٣٦٠ أو أكثر في كل جزء.</li>'
+                '<li>لازم تجيب ٥٠٪ على الأقل في الاختيار من متعدد لفتح قسم CBQ، وما ترجعش للقسم الأول بعد الخروج منه.</li>'
+                '<li>الدرجة النهائية هي مجموع القسمين موزونًا؛ ما يُشترطش النجاح في كل قسم منفردًا، بل المجموع هو الذي يحدد النجاح.</li>'
+                '<li>النتائج تُصحَّح خارجيًا: امتحان CBQ تظهر نتائجه بعد حوالي أسبوعين من نهاية الشهر الذي اختبرت فيه، والمقالي بعد حوالي ستة أسابيع.</li>'
+                '<li>الدرجات لا تُجمع بين الجزئين؛ كل جزء له ٥٠٠ درجة مستقلة.</li></ul></div>'
+                '<div class="en"><ul><li>Scores run on a 0–500 scale and 360 or more passes each part.</li>'
+                '<li>You need at least 50% on the multiple choice to unlock the CBQ section, and you cannot return to section one after leaving it.</li>'
+                '<li>The final score combines both sections on a weighted basis; you do not have to pass each section separately, the total decides.</li>'
+                '<li>Grading is done off-line: CBQ results appear about two weeks after the end of the month you tested in, essays about six weeks after.</li>'
+                '<li>Scores do not carry between parts; each part has its own 500 points.</li></ul></div>'
+                '<p class="fine"><span class="ar">المصادر: <a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">CMA Handbook — CMA Examinations</a>، و<a href="https://help.imanet.org/s/article/CMA-exam-results-and-scoring-FAQ">IMA exam results and scoring FAQ</a>.</span>'
+                '<span class="en">Sources: the CMA Handbook (CMA Examinations) and the IMA exam results and scoring FAQ.</span></p></section>')
+
+    body.append('<section class="sec"><h2><span class="ar">إعادة الجدولة والإلغاء ويوم الامتحان</span><span class="en">Rescheduling, cancellation and exam day</span></h2><div class="ar"><ul>'
+                '<li>الحجز والتأجيل والإلغاء تُدار من حسابك في IMA ومن Prometric، ولكل منها رسوم وسياسة موعد أدنى؛ راجع سياسة IMA الرسمية قبل أي تغيير لأن الرسوم تتغير.</li>'
+                '<li>تأجيل موعد قريب قد يكلفك أكثر من إعادة الشراء، فاحسبها قبل التأكيد.</li>'
+                '<li>احضر قبل الموعد بوقت كافٍ، والهوية يجب أن تطابق الاسم المسجل في الطلب حرفًا بحرف.</li>'
+                '<li>الآلة الحاسبة المسموحة محددة من IMA (طرازات مالية معتمدة أو آلة بسيطة)؛ راجع قائمة IMA قبل الامتحان ولا تعتمد على آلة غير مسموحة.</li>'
+                '<li>احجز موعدك مبكرًا في النافذة: المواعيد في المراكز الكبيرة تمتلئ قبل نهاية النافذة.</li></ul></div>'
+                '<div class="en"><ul><li>Booking, rescheduling and cancellation are managed from your IMA account and Prometric, each with fees and a minimum notice period; check the official IMA policy before any change because the fees change.</li>'
+                '<li>Moving a date close to the exam can cost more than rebuying, so compute it before confirming.</li>'
+                '<li>Arrive with time to spare, and your ID must match the name on the registration exactly.</li>'
+                '<li>The permitted calculator is set by IMA (approved financial models or a basic calculator); check the IMA list before exam day and do not rely on an unapproved model.</li>'
+                '<li>Book early in the window: seats at large centres fill before the window ends.</li></ul></div></section>')
+
+    body.append('<section class="sec"><h2><span class="ar">روابط رسمية</span><span class="en">Official links</span></h2><div class="ar"><ul>'
+                '<li><a href="https://www.imaglobal.org/pages/cma-enroll">التسجيل في برنامج CMA — IMA</a></li>'
+                '<li><a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">دليل CMA — صيغة الامتحان والدرجات</a></li>'
+                '<li><a href="https://imamiddleeast.org/en/cma-certification/requirements-getting-started/">IMA الشرق الأوسط — المتطلبات والرسوم والمواعيد</a></li>'
+                '<li><a href="https://help.imanet.org/s/article/CMA-exam-results-and-scoring-FAQ">أسئلة الدرجات والنتائج</a></li></ul></div>'
+                '<div class="en"><ul><li><a href="https://www.imaglobal.org/pages/cma-enroll">Enrol in the CMA program — IMA</a></li>'
+                '<li><a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">CMA Handbook — exam format and scoring</a></li>'
+                '<li><a href="https://imamiddleeast.org/en/cma-certification/requirements-getting-started/">IMA Middle East — requirements, fees and windows</a></li>'
+                '<li><a href="https://help.imanet.org/s/article/CMA-exam-results-and-scoring-FAQ">Results and scoring FAQ</a></li></ul></div></section>')
+
+    open(os.path.join(ROOT, 'registration.html'), 'w', encoding='utf-8').write(
+        B.page('التسجيل والرسوم والمواعيد — إتقان CMA', 'CMA registration steps, official 2026 fees, testing windows, scoring and exam-day rules, with IMA sources.', SITE + '/registration.html', ''.join(body)))
+    print('registration.html')
+
+
+# ---------- formulas ----------
+def gen_formulas():
+    parts = []
+    for p in PARTS:
+        for sec in p['sections']:
+            for t in sec['topics']:
+                slug = t[0]
+                f = os.path.join(ROOT, 'data', slug + '.json')
+                if not os.path.exists(f):
+                    continue
+                d = json.load(open(f, encoding='utf-8'))
+                far = fen = []
+                for ssec in d['sections']:
+                    if 'المعادلات' in ssec['h_ar'] or 'Formulas' in ssec['h_en']:
+                        for blk in ssec['ar']:
+                            if blk.get('type') == 'table':
+                                far = [{'n': r[0], 'f': r[1], 'note': r[2] if len(r) > 2 else ''} for r in blk['rows']]
+                        for blk in ssec['en']:
+                            if blk.get('type') == 'table':
+                                fen = [{'n': r[0], 'f': r[1], 'note': r[2] if len(r) > 2 else ''} for r in blk['rows']]
+                parts.append((p['n'], sec['k'], sec['ar'], sec['en'], slug, t[1], t[2], far, fen))
+    body = ['<h1><span class="ar">كل معادلات CMA في صفحة واحدة</span><span class="en">Every CMA formula on one page</span></h1>',
+            '<p class="sub"><span class="ar">كل القوانين من ٤١ موضوعًا في الجزئين، مجمّعة بالأقسام الرسمية، مع ملف PDF للطباعة.</span>'
+            '<span class="en">Every formula from the 41 topics in both parts, grouped by official section, with a printable PDF.</span></p>',
+            '<div class="chips"><a class="chip" href="pdfs/formulas.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a>'
+            '<a class="chip" href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a>'
+            '<a class="chip" href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a></div>']
+    cur = None
+    for n, k, sec_ar, sec_en, slug, t_ar, t_en, far, fen in parts:
+        if (n, k) != cur:
+            cur = (n, k)
+            body.append('<section class="sec"><h2><span class="ar">الجزء %d — القسم %s: %s</span><span class="en">Part %d — Section %s: %s</span></h2>' % (
+                n, k, esc(sec_ar.split(': ', 1)[-1]), n, k, esc(sec_en.split(': ', 1)[-1])))
+        body.append('<h3><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></h3>' % (slug, esc(t_ar), esc(t_en)))
+        body.append('<div class="tw"><table><thead><tr><th><span class="ar">القانون</span><span class="en">Formula</span></th>'
+                    '<th><span class="ar">الصيغة</span><span class="en">Expression</span></th>'
+                    '<th><span class="ar">ملاحظة</span><span class="en">Note</span></th></tr></thead><tbody>')
+        for a, e in zip(far, fen):
+            body.append('<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td><span class="ar">%s</span><span class="en">%s</span></td><td><span class="ar">%s</span><span class="en">%s</span></td></tr>' % (
+                esc(a['n']), esc(e['n']), esc(a['f']), esc(e['f']), esc(a['note']), esc(e['note'])))
+        body.append('</tbody></table></div>')
+    body.append('<p class="fine"><span class="ar">القوانين مكتوبة بصيغة موحّدة، وبعض المواضيع فيها صيغ بديلة مذكورة في صفحة الموضوع نفسها.</span>'
+                '<span class="en">Formulas are given in a standard form; some topics include alternative versions on their own page.</span></p></section>')
+    html_out = B.page('كل معادلات CMA — إتقان CMA', 'Every CMA formula from all 41 topics in both parts, grouped by official section, with a PDF.', SITE + '/formulas.html', ''.join(body))
+    open(os.path.join(ROOT, 'formulas.html'), 'w', encoding='utf-8').write(html_out)
+    pdf = os.path.join(ROOT, 'pdfs', 'formulas.pdf')
+    os.makedirs(os.path.dirname(pdf), exist_ok=True)
+    subprocess.run(['google-chrome', '--headless', '--disable-gpu', '--no-sandbox', '--no-pdf-header-footer',
+                    '--virtual-time-budget=8000', '--print-to-pdf=' + pdf, 'file://' + os.path.join(ROOT, 'formulas.html')],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    print('formulas.html + pdf', os.path.getsize(pdf) if os.path.exists(pdf) else 0)
+
 if __name__ == '__main__':
     gen_index()
     for p in PARTS: gen_part(p)
-    gen_plan(); gen_exams(); gen_misc()
+    gen_plan(); gen_exams(); gen_registration(); gen_formulas(); gen_misc()
