@@ -1,0 +1,356 @@
+{
+ "ar": [
+  {
+   "q": "أمر تشغيل: مواد ٤٠٬٠٠٠ وعمل مباشر ٢٥٬٠٠٠ والتحميل ١٥٠٪ من العمل المباشر. ما تكلفة الأمر؟",
+   "opts": [
+    "١٠٢٬٥٠٠",
+    "٦٥٬٠٠٠",
+    "٩٠٬٠٠٠",
+    "٧٧٬٥٠٠"
+   ],
+   "a": 0,
+   "why": "التحميل ٢٥٬٠٠٠ × ١٫٥ = ٣٧٬٥٠٠، والتكلفة ٤٠٬٠٠٠ + ٢٥٬٠٠٠ + ٣٧٬٥٠٠ = ١٠٢٬٥٠٠.",
+   "whyopt": [
+    "صحيح: مواد + عمل + تحميل.",
+    "خطأ: ٦٥٬٠٠٠ أهمل التحميل.",
+    "خطأ: ٩٠٬٠٠٠ تحميل خاطئ.",
+    "خطأ: ٧٧٬٥٠٠ طرح خاطئ."
+   ],
+   "exam": true
+  },
+  {
+   "q": "محمّلة ٣٧٬٥٠٠ وفعلية ٣٥٬٠٠٠. ما مقدار التحميل الزائد أو الناقص؟",
+   "opts": [
+    "زائد ٢٬٥٠٠",
+    "ناقص ٢٬٥٠٠",
+    "زائد ٣٥٬٠٠٠",
+    "صفر"
+   ],
+   "a": 0,
+   "why": "المحمّل أكبر من الفعلي بـ٢٬٥٠٠، فالحساب زائد ويُغلق بالتكلفة المبيعة أو الدخل.",
+   "whyopt": [
+    "صحيح: محمّل > فعلي.",
+    "خطأ: الإشارة معكوسة.",
+    "خطأ: ٣٥٬٠٠٠ هي الفعلية.",
+    "خطأ: فرق قائم."
+   ],
+   "exam": true
+  },
+  {
+   "q": "تكلفة إعداد الآلات ١٢٠٬٠٠٠ وعدد الإعدادات ٦٠٠، والمنتج أ يحتاج ١٠٠ إعداد. ما نصيبه؟",
+   "opts": [
+    "٢٠٬٠٠٠",
+    "١٢٬٠٠٠",
+    "٦٠٬٠٠٠",
+    "٢٤٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "المعدل ١٢٠٬٠٠٠ ÷ ٦٠٠ = ٢٠٠ للإعداد، فيكون النصيب ٢٠٠ × ١٠٠ = ٢٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: معدل المحرك × الاستخدام.",
+    "خطأ: ١٢٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: ٦٠٬٠٠٠ نصف التكلفة.",
+    "خطأ: ٢٤٬٠٠٠ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "أُنجزت ١٬٠٠٠ وحدة وهناك ٥٠٠ وحدة تحت التشغيل مكتملة ٤٠٪. ما الوحدات المكافئة (بلا مخزون أول)؟",
+   "opts": [
+    "١٬٢٠٠",
+    "١٬٥٠٠",
+    "١٬٤٠٠",
+    "١٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "١٬٠٠٠ + (٥٠٠ × ٤٠٪) = ١٬٢٠٠ وحدة مكافئة.",
+   "whyopt": [
+    "صحيح: المكتملة + نسبة الإتمام.",
+    "خطأ: ١٬٥٠٠ تعامل الوحدات كاملة.",
+    "خطأ: ١٬٤٠٠ نسبة ٨٠٪.",
+    "خطأ: ١٬٠٠٠ تتجاهل تحت التشغيل."
+   ],
+   "exam": true
+  },
+  {
+   "q": "موازنة الصناعية ٢٤٠٬٠٠٠ وساعات عمل مباشر مخططة ٨٬٠٠٠، والساعات الفعلية ٧٬٥٠٠. ما التكاليف المحمّلة؟",
+   "opts": [
+    "٢٢٥٬٠٠٠",
+    "٢٤٠٬٠٠٠",
+    "١٩٥٬٠٠٠",
+    "٢٥٦٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "المعدل المسبق ٢٤٠٬٠٠٠ ÷ ٨٬٠٠٠ = ٣٠ للساعة، والمحمّل ٣٠ × ٧٬٥٠٠ = ٢٢٥٬٠٠٠.",
+   "whyopt": [
+    "صحيح: المعدل × الساعات الفعلية.",
+    "خطأ: ٢٤٠٬٠٠٠ هي الموازنة.",
+    "خطأ: ١٩٥٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: ٢٥٦٬٠٠٠ معدل خاطئ."
+   ],
+   "exam": true
+  },
+  {
+   "q": "تكاليف قسم إنتاج ٣٠٠٬٠٠٠ والوحدات المكافئة ١٢٬٠٠٠. ما تكلفة الوحدة في نظام المراحل؟",
+   "opts": [
+    "٢٥",
+    "٣٠",
+    "٢٠",
+    "١٢"
+   ],
+   "a": 0,
+   "why": "٣٠٠٬٠٠٠ ÷ ١٢٬٠٠٠ = ٢٥ للوحدة المكافئة.",
+   "whyopt": [
+    "صحيح: التكاليف ÷ الوحدات المكافئة.",
+    "خطأ: ٣٠ لا ينتج عن الحساب.",
+    "خطأ: ٢٠ لا ينتج عن الحساب.",
+    "خطأ: ١٢ هو عدد الوحدات بالمئات."
+   ]
+  },
+  {
+   "q": "متى يكون نظام تكلفة المراحل أنسب من أوامر التشغيل؟",
+   "opts": [
+    "عند الإنتاج المتجانس المستمر بكميات كبيرة",
+    "عند إنتاج حسب طلب العميل",
+    "عند تصنيع وحدات فريدة",
+    "عند المشاريع الإنشائية"
+   ],
+   "a": 0,
+   "why": "المراحل تناسب الإنتاج المتجانس المتكرر حيث تُجمع التكاليف على الفترة لا على أمر.",
+   "whyopt": [
+    "صحيح: إنتاج متجانس مستمر.",
+    "خطأ: طلب العميل يحتاج أوامر تشغيل.",
+    "خطأ: الوحدات الفريدة أوامر تشغيل.",
+    "خطأ: المشاريع تحتاج تكلفة مشروعات."
+   ]
+  },
+  {
+   "q": "أي محرك تكلفة أنسب لنشاط الشراء في ABC؟",
+   "opts": [
+    "عدد أوامر الشراء",
+    "ساعات الآلة",
+    "عدد ساعات العمل المباشر",
+    "قيمة المبيعات"
+   ],
+   "a": 0,
+   "why": "جهد الشراء يتحرك بعدد الأوامر والموردين، لا بساعات الآلة أو العمل.",
+   "whyopt": [
+    "صحيح: محرك يخص نشاط الشراء.",
+    "خطأ: ساعات الآلة للإنتاج.",
+    "خطأ: العمل المباشر للإنتاج.",
+    "خطأ: المبيعات لا تحرك الشراء."
+   ]
+  },
+  {
+   "q": "لماذا تقلل ABC من دعم المنتجات المتبادل (Cross-subsidisation)؟",
+   "opts": [
+    "لأنها تحمّل كل منتج بالتكاليف التي يسببها عبر محركاتها الفعلية",
+    "لأنها توزع التكاليف بالتساوي",
+    "لأنها تعتمد معدلًا واحدًا للمصنع",
+    "لأنها تتجاهل الأنشطة المساندة"
+   ],
+   "a": 0,
+   "why": "التحميل القائم على المحركات يمنع أن يحمل منتج بسيط تكلفة منتج معقد أو العكس.",
+   "whyopt": [
+    "صحيح: سبب التكلفة هو أساس التحميل.",
+    "خطأ: التساوي يزيد التشويه.",
+    "خطأ: المعدل الواحد سبب التشويه.",
+    "خطأ: ABC تشمل المساندة."
+   ]
+  },
+  {
+   "q": "ما ميزة المعدل المسبق للتحميل في التكلفة العادية؟",
+   "opts": [
+    "يتيح تسعير وتقييم الأوامر فورًا دون انتظار التكاليف الفعلية نهاية الفترة",
+    "يلغي الحاجة إلى التسويات",
+    "يعطي التكلفة الفعلية بدقة تامة",
+    "يمنع أي تحميل زائد أو ناقص"
+   ],
+   "a": 0,
+   "why": "المعدل المسبق يوفّر تقديرًا فوريًا للتكلفة، ويُسوّى الفرق بعد معرفة الفعلي.",
+   "whyopt": [
+    "صحيح: توقيت أسرع للتكلفة.",
+    "خطأ: التسوية تبقى مطلوبة.",
+    "خطأ: هو تقدير لا فعلي.",
+    "خطأ: الفروق تظهر طبيعيًا."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "A job uses 40,000 of materials and 25,000 of direct labour, with overhead applied at 150% of direct labour. What is the job cost?",
+   "opts": [
+    "102,500",
+    "65,000",
+    "90,000",
+    "77,500"
+   ],
+   "a": 0,
+   "why": "Overhead is 25,000 x 1.5 = 37,500, so the job costs 40,000 + 25,000 + 37,500 = 102,500.",
+   "whyopt": [
+    "Correct: materials plus labour plus overhead.",
+    "Wrong: 65,000 omits overhead.",
+    "Wrong: 90,000 uses the wrong overhead.",
+    "Wrong: 77,500 comes from a wrong subtraction."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Applied overhead is 37,500 and actual overhead 35,000. What is the over or under application?",
+   "opts": [
+    "2,500 overapplied",
+    "2,500 underapplied",
+    "35,000 overapplied",
+    "Zero"
+   ],
+   "a": 0,
+   "why": "Applied exceeds actual by 2,500, so overhead is overapplied and is closed to cost of goods sold or income.",
+   "whyopt": [
+    "Correct: applied above actual.",
+    "Wrong: the direction is reversed.",
+    "Wrong: 35,000 is the actual amount.",
+    "Wrong: a difference exists."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Setup cost is 120,000 for 600 setups and product A needs 100 setups. What is its share?",
+   "opts": [
+    "20,000",
+    "12,000",
+    "60,000",
+    "24,000"
+   ],
+   "a": 0,
+   "why": "The rate is 120,000 / 600 = 200 per setup, so the share is 200 x 100 = 20,000.",
+   "whyopt": [
+    "Correct: driver rate times usage.",
+    "Wrong: 12,000 does not come from the calculation.",
+    "Wrong: 60,000 is half the cost.",
+    "Wrong: 24,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "1,000 units are completed and 500 units are 40% complete in process, with no opening inventory. What are the equivalent units?",
+   "opts": [
+    "1,200",
+    "1,500",
+    "1,400",
+    "1,000"
+   ],
+   "a": 0,
+   "why": "1,000 + (500 x 40%) = 1,200 equivalent units.",
+   "whyopt": [
+    "Correct: completed units plus the completion share.",
+    "Wrong: 1,500 counts them as fully complete.",
+    "Wrong: 1,400 assumes 80% completion.",
+    "Wrong: 1,000 ignores work in process."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Budgeted overhead is 240,000 with 8,000 planned direct labour hours, and actual hours are 7,500. What is applied overhead?",
+   "opts": [
+    "225,000",
+    "240,000",
+    "195,000",
+    "256,000"
+   ],
+   "a": 0,
+   "why": "The predetermined rate is 240,000 / 8,000 = 30 per hour, so applied is 30 x 7,500 = 225,000.",
+   "whyopt": [
+    "Correct: rate times actual hours.",
+    "Wrong: 240,000 is the budget.",
+    "Wrong: 195,000 does not come from the calculation.",
+    "Wrong: 256,000 uses a wrong rate."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A production department has costs of 300,000 and 12,000 equivalent units. What is the unit cost under process costing?",
+   "opts": [
+    "25",
+    "30",
+    "20",
+    "12"
+   ],
+   "a": 0,
+   "why": "300,000 / 12,000 = 25 per equivalent unit.",
+   "whyopt": [
+    "Correct: cost over equivalent units.",
+    "Wrong: 30 does not come from the calculation.",
+    "Wrong: 20 does not come from the calculation.",
+    "Wrong: 12 is the unit count in thousands."
+   ]
+  },
+  {
+   "q": "When is process costing more suitable than job order costing?",
+   "opts": [
+    "For homogeneous, continuous, large-volume production",
+    "When producing to a customer order",
+    "When making unique units",
+    "For construction projects"
+   ],
+   "a": 0,
+   "why": "Process costing suits homogeneous repetitive production where costs are accumulated by period rather than by job.",
+   "whyopt": [
+    "Correct: homogeneous continuous production.",
+    "Wrong: customer orders need job costing.",
+    "Wrong: unique units need job costing.",
+    "Wrong: projects need project costing."
+   ]
+  },
+  {
+   "q": "Which cost driver is best for a purchasing activity in ABC?",
+   "opts": [
+    "Number of purchase orders",
+    "Machine hours",
+    "Direct labour hours",
+    "Sales value"
+   ],
+   "a": 0,
+   "why": "Purchasing effort moves with the number of orders and suppliers, not with machine or labour hours.",
+   "whyopt": [
+    "Correct: a driver specific to purchasing.",
+    "Wrong: machine hours belong to production.",
+    "Wrong: labour hours belong to production.",
+    "Wrong: sales do not drive purchasing."
+   ]
+  },
+  {
+   "q": "Why does ABC reduce cross-subsidisation between products?",
+   "opts": [
+    "Because it charges each product the cost it actually causes through its own drivers",
+    "Because it allocates costs equally",
+    "Because it uses one plant-wide rate",
+    "Because it ignores support activities"
+   ],
+   "a": 0,
+   "why": "Driver-based charging stops a simple product from carrying the cost of a complex one, or the reverse.",
+   "whyopt": [
+    "Correct: cost causality drives the charge.",
+    "Wrong: equal allocation increases distortion.",
+    "Wrong: a single rate causes the distortion.",
+    "Wrong: ABC includes support activities."
+   ]
+  },
+  {
+   "q": "What is the benefit of a predetermined overhead rate in normal costing?",
+   "opts": [
+    "It lets jobs be priced and valued immediately instead of waiting for period-end actuals",
+    "It removes the need for any adjustment",
+    "It gives exact actual cost",
+    "It prevents any over or under application"
+   ],
+   "a": 0,
+   "why": "The predetermined rate gives a timely cost estimate, and the difference is settled once actuals are known.",
+   "whyopt": [
+    "Correct: faster cost availability.",
+    "Wrong: an adjustment is still needed.",
+    "Wrong: it is an estimate, not actual.",
+    "Wrong: differences arise naturally."
+   ]
+  }
+ ]
+}

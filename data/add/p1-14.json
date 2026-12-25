@@ -1,0 +1,356 @@
+{
+ "ar": [
+  {
+   "q": "تكاليف غير مباشرة ٣٠٠٬٠٠٠ وساعات عمل مباشر ١٠٬٠٠٠. ما معدل التحميل على مستوى المصنع؟",
+   "opts": [
+    "٣٠ للساعة",
+    "٣٬٠٠٠ للساعة",
+    "١٠ للساعة",
+    "٣٣٫٣ للساعة"
+   ],
+   "a": 0,
+   "why": "٣٠٠٬٠٠٠ ÷ ١٠٬٠٠٠ = ٣٠ للساعة.",
+   "whyopt": [
+    "صحيح: التكاليف ÷ الساعات.",
+    "خطأ: ٣٬٠٠٠ ناتج ضرب خاطئ.",
+    "خطأ: ١٠ لا ينتج عن الحساب.",
+    "خطأ: ٣٣٫٣ لا ينتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "قسم أ: تكاليف ٢٠٠٬٠٠٠ و٥٬٠٠٠ ساعة آلة. قسم ب: ١٠٠٬٠٠٠ و١٠٬٠٠٠ ساعة عمل. أمر استهلك ٢٠٠ ساعة آلة في أ و٣٠٠ ساعة عمل في ب. ما التحميل بمعدلات الأقسام؟",
+   "opts": [
+    "١١٬٠٠٠",
+    "٩٬٠٠٠",
+    "١٥٬٠٠٠",
+    "٦٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "معدل أ = ٤٠ للساعة (٨٬٠٠٠)، ومعدل ب = ١٠ للساعة (٣٬٠٠٠)، والإجمالي ١١٬٠٠٠.",
+   "whyopt": [
+    "صحيح: كل قسم بمحركه.",
+    "خطأ: ٩٬٠٠٠ بمعدل واحد للمصنع.",
+    "خطأ: ١٥٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: ٦٬٠٠٠ ناقص."
+   ],
+   "exam": true
+  },
+  {
+   "q": "قسم خدمي تكاليفه ٨٠٬٠٠٠ ويخدم قسمين إنتاجيين بنسبة ٦٠٪ و٤٠٪. ما نصيب كل قسم؟",
+   "opts": [
+    "٤٨٬٠٠٠ و٣٢٬٠٠٠",
+    "٤٠٬٠٠٠ و٤٠٬٠٠٠",
+    "٥٠٬٠٠٠ و٣٠٬٠٠٠",
+    "٦٠٬٠٠٠ و٢٠٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٨٠٬٠٠٠ × ٦٠٪ = ٤٨٬٠٠٠، و٨٠٬٠٠٠ × ٤٠٪ = ٣٢٬٠٠٠.",
+   "whyopt": [
+    "صحيح: التوزيع بالنسب المعطاة.",
+    "خطأ: توزيع بالتساوي.",
+    "خطأ: نسب غير معطاة.",
+    "خطأ: نسب غير معطاة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "فعلية ٢٦٠٬٠٠٠ ومحمّلة ٢٤٠٬٠٠٠. ما مقدار التحميل الناقص؟",
+   "opts": [
+    "٢٠٬٠٠٠",
+    "٢٤٠٬٠٠٠",
+    "٤٠٬٠٠٠",
+    "لا يوجد"
+   ],
+   "a": 0,
+   "why": "الفعلي تجاوز المحمّل بـ٢٠٬٠٠٠، فيُعالج بزيادة التكلفة المبيعة أو الدخل.",
+   "whyopt": [
+    "صحيح: فعلي > محمّل.",
+    "خطأ: ٢٤٠٬٠٠٠ هي المحمّلة.",
+    "خطأ: ٤٠٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: الفرق قائم."
+   ],
+   "exam": true
+  },
+  {
+   "q": "معدل ١٥ للساعة والساعات المعيارية ٣٬٨٠٠. ما التكاليف المحمّلة على أساس الساعات المعيارية؟",
+   "opts": [
+    "٥٧٬٠٠٠",
+    "٦٠٬٠٠٠",
+    "٥٥٬٠٠٠",
+    "٤٥٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "١٥ × ٣٬٨٠٠ = ٥٧٬٠٠٠، بينما التحميل على الساعات الفعلية ٤٬٠٠٠ يعطي ٦٠٬٠٠٠.",
+   "whyopt": [
+    "صحيح: المعدل × الساعات المعيارية.",
+    "خطأ: ٦٠٬٠٠٠ يستخدم الساعات الفعلية.",
+    "خطأ: ٥٥٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: ٤٥٬٠٠٠ يستخدم ٣٬٠٠٠ ساعة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "طريقة التوزيع التنازلي (Step-down) تختلف عن المباشر في أنها:",
+   "opts": [
+    "توزع تكاليف كل قسم خدمي مرة واحدة على الأقسام التي تخدمها بما فيها خدمية أخرى بترتيب معين",
+    "توزع بالتساوي على كل الأقسام",
+    "تعترف بالخدمات المتبادلة بالكامل عبر معادلات",
+    "تتجاهل الأقسام الإنتاجية"
+   ],
+   "a": 0,
+   "why": "التنازلي يقر ببعض الخدمات المتبادلة بالترتيب مع عدم إعادة توزيع ما وُزّع.",
+   "whyopt": [
+    "صحيح: ترتيب مع خدمة جزئية للمتبادل.",
+    "خطأ: التساوي ليس تنازليًا.",
+    "خطأ: هذا وصف الطريقة التبادلية.",
+    "خطأ: الإنتاجية هي هدف التوزيع."
+   ]
+  },
+  {
+   "q": "المعدل المزدوج (Dual rate) في تحميل التكاليف غير المباشرة يفصل بين:",
+   "opts": [
+    "عنصر ثابت يُحمّل على أساس الطاقة المتاحة وعنصر متغير على أساس الاستخدام الفعلي",
+    "التكاليف المباشرة وغير المباشرة",
+    "تكاليف الإنتاج والبيع",
+    "الأقسام الخدمية والإنتاجية"
+   ],
+   "a": 0,
+   "why": "الفصل يمنع معاقبة القسم على طاقة لم يستخدمها ويربط المتغير بالاستخدام الفعلي.",
+   "whyopt": [
+    "صحيح: ثابت بالطاقة ومتغير بالاستخدام.",
+    "خطأ: المباشرة خارج التحميل.",
+    "خطأ: التوزيع يخص الصناعية.",
+    "خطأ: هذا تصنيف أقسام."
+   ]
+  },
+  {
+   "q": "لماذا تُستخدم الطاقة العادية في حساب المعدل الثابت بدل الطاقة الفعلية؟",
+   "opts": [
+    "لتجنب تقلب المعدل من فترة لأخرى بسبب تغير حجم النشاط",
+    "لزيادة التكاليف المحمّلة دائمًا",
+    "لتقليل التكاليف الفعلية",
+    "لإلغاء الحاجة إلى الموازنة"
+   ],
+   "a": 0,
+   "why": "الطاقة العادية تعطي معدلًا مستقرًا يمثل المدى الطويل، فلا يتضخم المعدل في فترات الانخفاض.",
+   "whyopt": [
+    "صحيح: استقرار المعدل.",
+    "خطأ: ليس هدفه زيادة التحميل.",
+    "خطأ: لا يقلل الفعلي.",
+    "خطأ: الموازنة تبقى."
+   ]
+  },
+  {
+   "q": "أي أساس توزيع أنسب لتكاليف قسم الصيانة؟",
+   "opts": [
+    "ساعات الصيانة المطلوبة أو ساعات الآلة",
+    "قيمة المبيعات",
+    "عدد الموظفين فقط",
+    "التوزيع بالتساوي"
+   ],
+   "a": 0,
+   "why": "أساس التوزيع يجب أن يعكس سبب التكلفة، وجهد الصيانة يتحرك بساعات الصيانة أو تشغيل الآلات.",
+   "whyopt": [
+    "صحيح: علاقة سببية.",
+    "خطأ: المبيعات لا تسبب الصيانة.",
+    "خطأ: عدد الموظفين تقريب ضعيف.",
+    "خطأ: التساوي يشوه."
+   ]
+  },
+  {
+   "q": "ما الذي يجعل توزيع التكاليف غير المباشرة أكثر دقة؟",
+   "opts": [
+    "استخدام معدلات متعددة بأساس توزيع يعكس سبب التكلفة",
+    "استخدام معدل واحد لكل المصنع",
+    "التوزيع بالتساوي على الأقسام",
+    "استخدام الطاقة القصوى في المعدل"
+   ],
+   "a": 0,
+   "why": "المعدلات المتعددة بأساس سببي تقلل التشويه الناتج عن المعدل الواحد.",
+   "whyopt": [
+    "صحيح: معدلات متعددة وأساس سببي.",
+    "خطأ: المعدل الواحد يزيد التشويه.",
+    "خطأ: التساوي يشوه.",
+    "خطأ: الطاقة القصوى تضخم المعدل."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Overhead is 300,000 with 10,000 direct labour hours. What is the plant-wide rate?",
+   "opts": [
+    "30 per hour",
+    "3,000 per hour",
+    "10 per hour",
+    "33.3 per hour"
+   ],
+   "a": 0,
+   "why": "300,000 / 10,000 = 30 per hour.",
+   "whyopt": [
+    "Correct: cost over hours.",
+    "Wrong: 3,000 comes from a wrong multiplication.",
+    "Wrong: 10 does not come from the calculation.",
+    "Wrong: 33.3 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Department A has 200,000 of cost and 5,000 machine hours; department B has 100,000 and 10,000 labour hours. A job uses 200 machine hours in A and 300 labour hours in B. What is the departmental overhead applied?",
+   "opts": [
+    "11,000",
+    "9,000",
+    "15,000",
+    "6,000"
+   ],
+   "a": 0,
+   "why": "A applies 40 per hour for 8,000 and B applies 10 per hour for 3,000, giving 11,000 in total.",
+   "whyopt": [
+    "Correct: each department on its own driver.",
+    "Wrong: 9,000 comes from a single plant-wide rate.",
+    "Wrong: 15,000 does not come from the calculation.",
+    "Wrong: 6,000 is too low."
+   ],
+   "exam": true
+  },
+  {
+   "q": "A service department has 80,000 of cost and serves two production departments 60% and 40%. What does each receive?",
+   "opts": [
+    "48,000 and 32,000",
+    "40,000 and 40,000",
+    "50,000 and 30,000",
+    "60,000 and 20,000"
+   ],
+   "a": 0,
+   "why": "80,000 x 60% = 48,000 and 80,000 x 40% = 32,000.",
+   "whyopt": [
+    "Correct: allocation on the given percentages.",
+    "Wrong: this is an equal split.",
+    "Wrong: these percentages are not given.",
+    "Wrong: these percentages are not given."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Actual overhead is 260,000 and applied 240,000. How much is underapplied?",
+   "opts": [
+    "20,000",
+    "240,000",
+    "40,000",
+    "None"
+   ],
+   "a": 0,
+   "why": "Actual exceeds applied by 20,000, so it is charged to cost of goods sold or income.",
+   "whyopt": [
+    "Correct: actual above applied.",
+    "Wrong: 240,000 is the applied amount.",
+    "Wrong: 40,000 does not come from the calculation.",
+    "Wrong: a difference exists."
+   ],
+   "exam": true
+  },
+  {
+   "q": "The rate is 15 per hour with 3,800 standard hours. What is applied overhead using standard hours?",
+   "opts": [
+    "57,000",
+    "60,000",
+    "55,000",
+    "45,000"
+   ],
+   "a": 0,
+   "why": "15 x 3,800 = 57,000, whereas applying to the 4,000 actual hours gives 60,000.",
+   "whyopt": [
+    "Correct: rate times standard hours.",
+    "Wrong: 60,000 uses actual hours.",
+    "Wrong: 55,000 does not come from the calculation.",
+    "Wrong: 45,000 uses 3,000 hours."
+   ],
+   "exam": true
+  },
+  {
+   "q": "How does the step-down method differ from the direct method?",
+   "opts": [
+    "It allocates each service department cost once to the departments it serves, including other service departments, in a set order",
+    "It allocates equally across all departments",
+    "It fully recognises reciprocal services through equations",
+    "It ignores production departments"
+   ],
+   "a": 0,
+   "why": "Step-down recognises some reciprocal service by ordering allocations, without reallocating what was already closed.",
+   "whyopt": [
+    "Correct: ordered with partial reciprocal recognition.",
+    "Wrong: an equal split is not step-down.",
+    "Wrong: that describes the reciprocal method.",
+    "Wrong: production departments are the target."
+   ]
+  },
+  {
+   "q": "A dual overhead rate separates:",
+   "opts": [
+    "A fixed element charged on available capacity and a variable element charged on actual usage",
+    "Direct and indirect costs",
+    "Production and selling costs",
+    "Service and production departments"
+   ],
+   "a": 0,
+   "why": "The split avoids penalising a department for capacity it did not use while linking the variable part to actual usage.",
+   "whyopt": [
+    "Correct: fixed on capacity, variable on usage.",
+    "Wrong: direct costs are outside overhead.",
+    "Wrong: allocation is about overhead.",
+    "Wrong: that is a department classification."
+   ]
+  },
+  {
+   "q": "Why use normal capacity rather than actual capacity for the fixed rate?",
+   "opts": [
+    "To avoid a rate that swings period to period as activity changes",
+    "To always increase applied overhead",
+    "To reduce actual costs",
+    "To remove the need for a budget"
+   ],
+   "a": 0,
+   "why": "Normal capacity produces a stable long-run rate, so the rate does not balloon in low-activity periods.",
+   "whyopt": [
+    "Correct: rate stability.",
+    "Wrong: the aim is not to raise application.",
+    "Wrong: actual costs are unaffected.",
+    "Wrong: a budget is still needed."
+   ]
+  },
+  {
+   "q": "Which allocation base suits maintenance department costs best?",
+   "opts": [
+    "Maintenance hours requested or machine hours",
+    "Sales value",
+    "Headcount alone",
+    "Equal allocation"
+   ],
+   "a": 0,
+   "why": "The base should reflect cost causality, and maintenance effort moves with maintenance hours or machine running time.",
+   "whyopt": [
+    "Correct: a causal relationship.",
+    "Wrong: sales do not cause maintenance.",
+    "Wrong: headcount is a weak proxy.",
+    "Wrong: equal allocation distorts."
+   ]
+  },
+  {
+   "q": "What makes overhead allocation more accurate?",
+   "opts": [
+    "Using multiple rates with an allocation base that reflects cost causality",
+    "Using one plant-wide rate",
+    "Allocating equally across departments",
+    "Using maximum capacity in the rate"
+   ],
+   "a": 0,
+   "why": "Multiple causal rates reduce the distortion a single rate creates.",
+   "whyopt": [
+    "Correct: multiple rates and a causal base.",
+    "Wrong: a single rate increases distortion.",
+    "Wrong: equal allocation distorts.",
+    "Wrong: maximum capacity inflates the rate."
+   ]
+  }
+ ]
+}

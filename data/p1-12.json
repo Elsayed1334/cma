@@ -1154,6 +1154,181 @@
      "صحيح: المتغيرة الإجمالية على الحجم.",
      "خطأ: ٥٤٬٠٠٠ هي المتغيرة الإجمالية."
     ]
+   },
+   {
+    "q": "تكلفة ٥٠٬٠٠٠ عند ١٠٬٠٠٠ وحدة و٧٠٬٠٠٠ عند ١٥٬٠٠٠ وحدة. ما التكلفة المتغيرة للوحدة والثابتة؟",
+    "opts": [
+     "٤ و٣٠٬٠٠٠",
+     "٤ و١٠٬٠٠٠",
+     "٢ و٣٠٬٠٠٠",
+     "٥ و١٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "المتغيرة = ٢٠٬٠٠٠ ÷ ٥٬٠٠٠ = ٤، والثابتة = ٥٠٬٠٠٠ − ٤٠٬٠٠٠ = ١٠٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٣٠٬٠٠٠ لا ينتج عن الطرح.",
+     "صحيح: فرق التكلفة ÷ فرق الحجم ثم الطرح.",
+     "خطأ: ٢ للوحدة غير صحيحة.",
+     "خطأ: ٥ للوحدة غير صحيحة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "تكلفة ثابتة ٦٠٬٠٠٠ ومتغيرة ٥ للوحدة عند إنتاج ١٠٬٠٠٠ وحدة. ما التكلفة الكلية للوحدة؟",
+    "opts": [
+     "١١",
+     "٥",
+     "٦",
+     "١٥"
+    ],
+    "a": 0,
+    "why": "الإجمالي ٦٠٬٠٠٠ + ٥٠٬٠٠٠ = ١١٠٬٠٠٠، وتكلفة الوحدة ١١٠٬٠٠٠ ÷ ١٠٬٠٠٠ = ١١.",
+    "whyopt": [
+     "صحيح: الإجمالي ÷ الوحدات.",
+     "خطأ: ٥ هي المتغيرة فقط.",
+     "خطأ: ٦ هي الثابتة للوحدة فقط.",
+     "خطأ: ١٥ لا تنتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "سعر البيع ٣٠ والتكلفة المتغيرة ١٨. ما هامش المساهمة للوحدة ونسبته؟",
+    "opts": [
+     "١٢ و٦٠٪",
+     "١٨ و٦٠٪",
+     "٤٨ و٤٠٪",
+     "١٢ و٤٠٪"
+    ],
+    "a": 3,
+    "why": "الهامش ٣٠ − ١٨ = ١٢، ونسبته ١٢ ÷ ٣٠ = ٤٠٪.",
+    "whyopt": [
+     "خطأ: ٦٠٪ هي نسبة التكلفة المتغيرة.",
+     "خطأ: ١٨ تكلفة لا هامشًا.",
+     "خطأ: ٤٨ ناتج جمع خاطئ.",
+     "صحيح: فرق السعر والمتغيرة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "تكلفة ٣٢٬٠٠٠ عند ٥٬٠٠٠ ساعة و٤٤٬٠٠٠ عند ٨٬٠٠٠ ساعة. ما الجزء الثابت؟",
+    "opts": [
+     "٤",
+     "٢٠٬٠٠٠",
+     "١٢٬٠٠٠",
+     "١٦٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "المتغيرة = ١٢٬٠٠٠ ÷ ٣٬٠٠٠ = ٤ للساعة، والثابتة = ٣٢٬٠٠٠ − (٥٬٠٠٠ × ٤) = ١٢٬٠٠٠.",
+    "whyopt": [
+     "خطأ: ٤ هو المتغيرة للساعة.",
+     "خطأ: ٢٠٬٠٠٠ لا ينتج عن الحساب.",
+     "صحيح: الطرح بعد استخراج المتغيرة.",
+     "خطأ: ١٦٬٠٠٠ لا ينتج عن الحساب."
+    ],
+    "exam": true
+   },
+   {
+    "q": "تكلفة ثابتة ٩٠٬٠٠٠ وهامش مساهمة ١٥ للوحدة. ما عدد وحدات التعادل؟",
+    "opts": [
+     "٩٠٬٠٠٠",
+     "٤٬٥٠٠",
+     "٧٬٥٠٠",
+     "٦٬٠٠٠"
+    ],
+    "a": 3,
+    "why": "٩٠٬٠٠٠ ÷ ١٥ = ٦٬٠٠٠ وحدة.",
+    "whyopt": [
+     "خطأ: ٩٠٬٠٠٠ هي التكلفة الثابتة.",
+     "خطأ: ٤٬٥٠٠ لا ينتج عن الحساب.",
+     "خطأ: ٧٬٥٠٠ لا ينتج عن الحساب.",
+     "صحيح: الثابتة ÷ هامش الوحدة."
+    ],
+    "exam": true
+   },
+   {
+    "q": "أي تكلفة لا تؤثر في قرار مستقبلي؟",
+    "opts": [
+     "تكلفة الفرصة",
+     "التكلفة التفاضلية",
+     "التكلفة الغارقة",
+     "التكلفة الحدية"
+    ],
+    "a": 2,
+    "why": "الغارقة حدثت ولا يمكن استردادها، فهي غير ملائمة لأي قرار مستقبلي.",
+    "whyopt": [
+     "خطأ: الفرصة ملائمة جدًا.",
+     "خطأ: التفاضلية أساس القرار.",
+     "صحيح: غير قابلة للاسترداد.",
+     "خطأ: الحدية ملائمة."
+    ]
+   },
+   {
+    "q": "ما الفرق بين التكلفة الثابتة الملتزمة (Committed) والاختيارية (Discretionary)؟",
+    "opts": [
+     "الملتزمة متغيرة والاختيارية ثابتة",
+     "الاختيارية لا تُدرج في الموازنة",
+     "الملتزمة تنتج عن التزامات طويلة لا تُلغى بسهولة، والاختيارية تحددها الإدارة سنويًا",
+     "لا فرق بينهما"
+    ],
+    "a": 2,
+    "why": "الإهلاك وإيجار المصنع التزامات طويلة، بينما الإعلان والبحث قابلة للتخفيض بقرار إداري.",
+    "whyopt": [
+     "خطأ: كلتاهما ثابتة.",
+     "خطأ: الاختيارية تُدرج وتُراجع.",
+     "صحيح: التزام طويل مقابل قرار سنوي.",
+     "خطأ: الفرق جوهري."
+    ]
+   },
+   {
+    "q": "«المدى الملائم» (Relevant range) يعني:",
+    "opts": [
+     "أي مستوى نشاط ممكن",
+     "نطاق النشاط الذي تبقى فيه التكلفة الثابتة ثابتة فعليًا",
+     "المدى الذي تتغير فيه التكلفة المتغيرة",
+     "نطاق الأسعار السوقية"
+    ],
+    "a": 1,
+    "why": "خارج المدى الملائم تتغير التكلفة الثابتة بقفزات، فلا تصح معادلة التكلفة.",
+    "whyopt": [
+     "خطأ: ليس أي مستوى.",
+     "صحيح: ثبات الثابتة داخل النطاق.",
+     "خطأ: المتغيرة تُفترض ثابتة للوحدة.",
+     "خطأ: ليس نطاق أسعار."
+    ]
+   },
+   {
+    "q": "لمنشأة تجارية، أي بند يُعد تكلفة منتج (مخزون) لا تكلفة فترة؟",
+    "opts": [
+     "رواتب الإدارة",
+     "مصروف الإعلان",
+     "مصاريف الشحن على المشتريات (Freight-in)",
+     "عمولة مندوب البيع"
+    ],
+    "a": 2,
+    "why": "الشحن على المشتريات يُضاف لتكلفة المخزون، بينما الإدارة والإعلان والعمولة تكاليف فترة.",
+    "whyopt": [
+     "خطأ: رواتب الإدارة تكلفة فترة.",
+     "خطأ: الإعلان تكلفة فترة.",
+     "صحيح: يُضاف لتكلفة المخزون.",
+     "خطأ: العمولة تكلفة فترة."
+    ]
+   },
+   {
+    "q": "أي مما يلي يوضح تكلفة متدرجة (Step cost)؟",
+    "opts": [
+     "إهلاك بالقسط الثابت",
+     "مشرف إنتاج يُضاف كل ٥٠ عاملاً",
+     "مواد تُستهلك مع كل وحدة",
+     "إيجار ثابت شهري"
+    ],
+    "a": 1,
+    "why": "التدرج يزيد بقفزات عند حدود نشاط معينة، كإضافة مشرف لكل ٥٠ عاملاً.",
+    "whyopt": [
+     "خطأ: الإهلاك ثابت تمامًا.",
+     "صحيح: قفزات عند حدود النشاط.",
+     "خطأ: المواد متغيرة.",
+     "خطأ: الإيجار ثابت."
+    ]
    }
   ],
   "essay": [
@@ -1578,6 +1753,180 @@
      "Wrong: 3 is fixed cost per unit.",
      "Correct: total variable cost over volume.",
      "Wrong: 54,000 is total variable cost."
+    ]
+   },
+   {
+    "q": "Cost is 50,000 at 10,000 units and 70,000 at 15,000 units. What are the variable cost per unit and the fixed cost?",
+    "opts": [
+     "4 and 30,000",
+     "4 and 10,000",
+     "2 and 30,000",
+     "5 and 10,000"
+    ],
+    "a": 1,
+    "why": "Variable cost is 20,000 / 5,000 = 4, and fixed cost is 50,000 - 40,000 = 10,000.",
+    "whyopt": [
+     "Wrong: 30,000 does not come from the subtraction.",
+     "Correct: cost difference over volume difference, then subtract.",
+     "Wrong: 2 per unit is incorrect.",
+     "Wrong: 5 per unit is incorrect."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Fixed cost is 60,000 and variable cost 5 per unit at 10,000 units. What is the total unit cost?",
+    "opts": [
+     "11",
+     "5",
+     "6",
+     "15"
+    ],
+    "a": 0,
+    "why": "The total is 60,000 + 50,000 = 110,000, so the unit cost is 110,000 / 10,000 = 11.",
+    "whyopt": [
+     "Correct: total over units.",
+     "Wrong: 5 is variable cost only.",
+     "Wrong: 6 is fixed cost per unit only.",
+     "Wrong: 15 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "The selling price is 30 and variable cost 18. What is the unit contribution margin and its ratio?",
+    "opts": [
+     "12 and 60%",
+     "18 and 60%",
+     "48 and 40%",
+     "12 and 40%"
+    ],
+    "a": 3,
+    "why": "The margin is 30 - 18 = 12, and the ratio is 12 / 30 = 40%.",
+    "whyopt": [
+     "Wrong: 60% is the variable cost ratio.",
+     "Wrong: 18 is a cost, not a margin.",
+     "Wrong: 48 comes from a wrong addition.",
+     "Correct: the difference between price and variable cost."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Cost is 32,000 at 5,000 hours and 44,000 at 8,000 hours. What is the fixed component?",
+    "opts": [
+     "4",
+     "20,000",
+     "12,000",
+     "16,000"
+    ],
+    "a": 2,
+    "why": "Variable cost is 12,000 / 3,000 = 4 per hour, so fixed cost is 32,000 - (5,000 x 4) = 12,000.",
+    "whyopt": [
+     "Wrong: 4 is the variable rate per hour.",
+     "Wrong: 20,000 does not come from the calculation.",
+     "Correct: subtract after deriving the variable rate.",
+     "Wrong: 16,000 does not come from the calculation."
+    ],
+    "exam": true
+   },
+   {
+    "q": "Fixed cost is 90,000 and unit contribution is 15. What is the break-even volume?",
+    "opts": [
+     "90,000",
+     "4,500",
+     "7,500",
+     "6,000"
+    ],
+    "a": 3,
+    "why": "90,000 / 15 = 6,000 units.",
+    "whyopt": [
+     "Wrong: 90,000 is the fixed cost.",
+     "Wrong: 4,500 does not come from the calculation.",
+     "Wrong: 7,500 does not come from the calculation.",
+     "Correct: fixed cost over unit contribution."
+    ]
+   },
+   {
+    "q": "Which cost cannot affect a future decision?",
+    "opts": [
+     "An opportunity cost",
+     "A differential cost",
+     "A sunk cost",
+     "A marginal cost"
+    ],
+    "a": 2,
+    "why": "A sunk cost has already been incurred and cannot be recovered, so it is irrelevant to any future decision.",
+    "whyopt": [
+     "Wrong: opportunity cost is highly relevant.",
+     "Wrong: differential cost is the basis of the decision.",
+     "Correct: not recoverable.",
+     "Wrong: marginal cost is relevant."
+    ]
+   },
+   {
+    "q": "What is the difference between a committed and a discretionary fixed cost?",
+    "opts": [
+     "A committed cost is variable and a discretionary cost fixed",
+     "A discretionary cost is excluded from the budget",
+     "A committed cost arises from long-term obligations that cannot easily be cancelled, while a discretionary cost is set by management annually",
+     "There is no difference"
+    ],
+    "a": 2,
+    "why": "Depreciation and factory rent are long-term obligations, while advertising and research can be cut by management decision.",
+    "whyopt": [
+     "Wrong: both are fixed.",
+     "Wrong: discretionary costs are budgeted and reviewed.",
+     "Correct: long-term obligation versus annual decision.",
+     "Wrong: the difference is material."
+    ]
+   },
+   {
+    "q": "The relevant range means:",
+    "opts": [
+     "Any possible activity level",
+     "The activity range over which the fixed cost stays effectively constant",
+     "The range over which variable cost changes",
+     "A range of market prices"
+    ],
+    "a": 1,
+    "why": "Outside the relevant range fixed costs jump, so the cost equation no longer holds.",
+    "whyopt": [
+     "Wrong: not any level.",
+     "Correct: fixed cost constant within it.",
+     "Wrong: variable cost per unit is assumed constant.",
+     "Wrong: it is not about prices."
+    ]
+   },
+   {
+    "q": "For a merchandising firm, which item is a product cost rather than a period cost?",
+    "opts": [
+     "Administrative salaries",
+     "Advertising expense",
+     "Freight-in on purchases",
+     "Sales commission"
+    ],
+    "a": 2,
+    "why": "Freight-in is added to inventory cost, while administration, advertising and commissions are period costs.",
+    "whyopt": [
+     "Wrong: administrative salaries are a period cost.",
+     "Wrong: advertising is a period cost.",
+     "Correct: it is added to inventory cost.",
+     "Wrong: commissions are a period cost."
+    ]
+   },
+   {
+    "q": "Which illustrates a step cost?",
+    "opts": [
+     "Straight-line depreciation",
+     "A supervisor added for every 50 workers",
+     "Materials consumed per unit",
+     "A fixed monthly rent"
+    ],
+    "a": 1,
+    "why": "A step cost rises in jumps at certain activity thresholds, such as one supervisor per 50 workers.",
+    "whyopt": [
+     "Wrong: depreciation is strictly fixed.",
+     "Correct: jumps at activity thresholds.",
+     "Wrong: materials are variable.",
+     "Wrong: rent is fixed."
     ]
    }
   ],
