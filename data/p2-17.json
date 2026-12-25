@@ -725,90 +725,342 @@
    {
     "q": "ما عناصر مثلث الاحتيال؟",
     "opts": [
-     "نية وخطأ وإهمال",
-     "ضغط وفرصة وتبرير",
-     "رقم وصلاحية وتقرير",
-     "مدقق ومحاسب ومورد"
+     "ضغط ثم رقابة ثم عقاب",
+     "ضغط ثم فرصة ثم تبرير",
+     "فرصة ثم تدقيق ثم إفصاح",
+     "دافع ثم قانون ثم جزاء"
     ],
     "a": 1,
-    "why": "اجتماع الثلاثة ينتج الحادثة، والضوابط تُغلق الفرصة."
+    "why": "الاحتيال يتحقق بوجود ضغط على الفاعل وفرصة تسمح به وتبرير يجعله مقبولًا في نظره.",
+    "whyopt": [
+     "خطأ: الرقابة والعقاب ليسا عناصر المثلث.",
+     "صحيح: ضغط وفرصة وتبرير.",
+     "خطأ: التدقيق والإفصاح ليسا عناصر.",
+     "خطأ: القانون والجزاء ليسا عناصر."
+    ]
    },
    {
-    "q": "أي نوع احتيال يعد الأخطر على مستخدمي القوائم؟",
+    "q": "أي نوع احتيال يعد الأخطر على مستخدمي القوائم المالية؟",
     "opts": [
-     "التقارير المالية المزيفة",
-     "اختلاس نقد بسيط",
-     "سرقة معدات",
-     "مصاريف سفر مبالغ فيها"
+     "الاحتيال في التقارير المالية لأنه يضلل قرارات المستثمرين",
+     "اختلاس النقد",
+     "سرقة المخزون",
+     "التلاعب في المصروفات النثرية"
     ],
     "a": 0,
-    "why": "لأنها تخدع كل مستخدمي القوائم وتتكرر سنويًا."
+    "why": "التقارير المالية المضللة توجه قرارات رأس المال، فأثرها أوسع وأكبر رغم أنها أقل تكرارًا.",
+    "whyopt": [
+     "صحيح: تضليل قرارات المستثمرين.",
+     "خطأ: اختلاس النقد محدود الأثر نسبيًا.",
+     "خطأ: سرقة المخزون محدودة.",
+     "خطأ: المصروفات النثرية صغيرة."
+    ]
    },
    {
     "q": "موظف يُدخل القيد ويعتمده ويطابق الحساب. أي ضابط مفقود؟",
     "opts": [
-     "التأمين على الأصول",
-     "تدوير المدقق الخارجي",
-     "الاعتماد المزدوج للدفع فقط",
+     "النسخ الاحتياطي",
+     "الجرد السنوي",
+     "الرقابة على الأصول الثابتة",
      "فصل المهام"
     ],
     "a": 3,
-    "why": "جمع التسجيل والاعتماد والمطابقة يسمح بتغطية الأثر."
+    "why": "جمع الإدخال والاعتماد والمطابقة في شخص واحد يلغي الرقابة المتبادلة ويفتح باب الاحتيال.",
+    "whyopt": [
+     "خطأ: النسخ الاحتياطي لا يمنع الاحتيال.",
+     "خطأ: الجرد السنوي متأخر.",
+     "خطأ: الأصول الثابتة موضوع آخر.",
+     "صحيح: فصل المهام مفقود."
+    ]
    },
    {
     "q": "ما الترتيب الصحيح عند الاشتباه في احتيال؟",
     "opts": [
-     "المقابلة ثم جمع الأدلة",
-     "إبلاغ المشتبه به أولًا",
-     "تأمين الأدلة ثم التحليل ثم المقابلة",
-     "إبلاغ كل الفريق"
+     "مواجهة المشتبه به أولًا",
+     "إبلاغ كل الفريق",
+     "توثيق وتحقيق سري ثم تقرير للجهة المختصة ثم معالجة الضوابط",
+     "تجاهل الاشتباه حتى تتأكد الخسارة"
     ],
     "a": 2,
-    "why": "الاستجواب أولًا يسمح بحذف الأدلة أو تعديل القيود."
+    "why": "التحقيق السري يحفظ الأدلة ويمنع إخفاءها، ثم يُرفع التقرير للجهة المختصة وتُعالج الضوابط.",
+    "whyopt": [
+     "خطأ: المواجهة قد تمحو الأدلة.",
+     "خطأ: الإبلاغ الواسع يضر التحقيق.",
+     "صحيح: تحقيق سري ثم تقرير ثم معالجة.",
+     "خطأ: التجاهل يوسع الخسارة."
+    ]
    },
    {
-    "q": "علامة حمراء منفردة مثل رفض الموظف الإجازة تعني؟",
+    "q": "علامة حمراء منفردة مثل رفض الموظف الإجازة تعني:",
     "opts": [
-     "إدانة مؤكدة",
-     "نمطًا يستدعي السؤال لا دليل إدانة",
-     "لا معنى لها إطلاقًا",
-     "خطأً محاسبيًا"
+     "إثباتًا للاحتيال",
+     "مؤشرًا يحتاج تحققًا وقرائن أخرى ولا يثبت شيئًا بمفرده",
+     "لا معنى لها",
+     "سببًا للفصل الفوري"
     ],
     "a": 1,
-    "why": "لها تفسير بريء غالبًا، لكن تجمّع المؤشرات يستحق فحصًا."
+    "why": "العلامات الحمراء إشارات احتمالية تتجمع لتكوّن صورة، ولا تكفي واحدة منها للحكم.",
+    "whyopt": [
+     "خطأ: لا تثبت الاحتيال.",
+     "صحيح: إشارة تحتاج تحققًا.",
+     "خطأ: لها معنى احتمالي.",
+     "خطأ: الفصل بلا تحقيق خطأ."
+    ]
    },
    {
     "q": "نما الإيراد ٣٠٪ ونمت التحصيلات النقدية ٥٪. ما القراءة؟",
     "opts": [
-     "علامة حمراء تستدعي فحص سياسة الإيراد والمدينين",
-     "نمو صحي",
-     "أثر تضخم فقط",
-     "خطأ في التصنيف"
+     "تحسن في التحصيل",
+     "زيادة في النقد",
+     "احتمال إيراد غير محصل أو مسجل قبل استحقاقه، فيلزم فحص المدينين",
+     "لا دلالة"
     ],
-    "a": 0,
-    "why": "الإيراد ينمو والنقد لا يلحقه، وهو أول ما يُفحص."
+    "a": 2,
+    "why": "الفجوة بين نمو الإيراد ونمو التحصيل مؤشر على إيراد لا يتحول إلى نقد، وهو من أعلام الاحتيال الشائعة.",
+    "whyopt": [
+     "خطأ: التحسن يعني تحصيلًا أسرع.",
+     "خطأ: النقد لم يزد بنفس النسبة.",
+     "صحيح: فجوة بين الإيراد والتحصيل.",
+     "خطأ: الدلالة واضحة."
+    ]
    },
    {
-    "q": "أثر متوقع للاحتيال ١٢٠٬٠٠٠ خُفّض إلى ١٣٬٧٠٠ بضوابط تكلفتها ٣٠٬٠٠٠. صافي المنفعة؟",
+    "q": "أثر احتيال متوقع ١٢٠٬٠٠٠ خُفّض إلى ١٣٬٧٠٠ بضوابط تكلفتها ٣٠٬٠٠٠. ما صافي المنفعة؟",
     "opts": [
      "١٠٦٬٣٠٠",
-     "١٣٬٧٠٠",
-     "١٢٠٬٠٠٠",
-     "٧٦٬٣٠٠"
+     "٧٦٬٣٠٠",
+     "٩٠٬٠٠٠",
+     "١٣٬٧٠٠"
     ],
-    "a": 3,
-    "why": "الوفورات ١٠٦٬٣٠٠ ناقص التكلفة ٣٠٬٠٠٠ = ٧٦٬٣٠٠."
+    "a": 1,
+    "why": "(١٢٠٬٠٠٠ − ١٣٬٧٠٠) − ٣٠٬٠٠٠ = ٧٦٬٣٠٠.",
+    "whyopt": [
+     "خطأ: ١٠٦٬٣٠٠ أهمل تكلفة الضوابط.",
+     "صحيح: الوفر ناقص تكلفة الضوابط.",
+     "خطأ: ٩٠٬٠٠٠ لا ينتج عن الحساب.",
+     "خطأ: ١٣٬٧٠٠ هو الأثر المتبقي."
+    ]
    },
    {
     "q": "ما أهم خطوة بعد ثبوت حادثة احتيال؟",
     "opts": [
-     "معاقبة الفاعل فقط",
-     "إخفاء الحادثة لحماية السمعة",
-     "إغلاق الثغرة التي سمحت بها",
-     "تغيير المدقق"
+     "إخفاء الحادثة",
+     "معالجة سبب الضعف في الضوابط ومنع التكرار مع الإبلاغ للجهة المختصة",
+     "الاكتفاء بمعاقبة الفاعل",
+     "تغيير النظام المحاسبي"
+    ],
+    "a": 1,
+    "why": "معالجة الضعف تمنع التكرار، والمعاقبة وحدها لا تغلق الثغرة التي سمحت بالحادثة.",
+    "whyopt": [
+     "خطأ: الإخفاء يوسع الخطر.",
+     "صحيح: معالجة الضعف ومنع التكرار.",
+     "خطأ: المعاقبة وحدها لا تكفي.",
+     "خطأ: تغيير النظام ليس الحل الجوهري."
+    ]
+   },
+   {
+    "q": "ما أنواع الاحتيال الثلاثة في تصنيف المهنة؟",
+    "opts": [
+     "اختلاس الأصول والفساد والاحتيال في التقارير المالية",
+     "السرقة والإهمال والخطأ",
+     "التزوير والتقصير والنسيان",
+     "الرشوة والتهرب والغش"
+    ],
+    "a": 0,
+    "why": "التصنيف المعتمد يقوم على اختلاس الأصول والفساد (كالعملات والرشاوى) والاحتيال في التقارير المالية.",
+    "whyopt": [
+     "صحيح: الأنواع الثلاثة المعتمدة.",
+     "خطأ: الإهمال والخطأ ليسا احتيالًا.",
+     "خطأ: النسيان ليس احتيالًا.",
+     "خطأ: الغش ليس تصنيفًا مستقلًا."
+    ]
+   },
+   {
+    "q": "أي نوع احتيال أكثر تكرارًا وأقل تكلفة عادةً؟",
+    "opts": [
+     "الاحتيال في التقارير المالية",
+     "الفساد",
+     "التلاعب في الضرائب",
+     "اختلاس الأصول"
+    ],
+    "a": 3,
+    "why": "اختلاس الأصول هو الأكثر شيوعًا بمبالغ أصغر، بينما التقارير المالية أقل تكرارًا وأعلى أثرًا.",
+    "whyopt": [
+     "خطأ: التقارير المالية أقل تكرارًا وأغلى.",
+     "خطأ: الفساد بين الاثنين.",
+     "خطأ: التلاعب الضريبي ليس التصنيف الأشيع.",
+     "صحيح: الأكثر تكرارًا والأقل قيمة."
+    ]
+   },
+   {
+    "q": "أي مما يلي علامة حمراء في القوائم المالية؟",
+    "opts": [
+     "معاملات أطراف ذات علاقة غير معتادة أو نمو سريع مع ضعف التدفق النقدي",
+     "ثبات الهوامش",
+     "زيادة التدفق النقدي مع الربح",
+     "انتظام التحصيل"
+    ],
+    "a": 0,
+    "why": "معاملات الأطراف ذات العلاقة غير المفسرة والنمو بلا نقد مؤشران كلاسيكيان على مخاطر تقارير مالية.",
+    "whyopt": [
+     "صحيح: معاملات أطراف ونمو بلا نقد.",
+     "خطأ: ثبات الهوامش مؤشر مستقر.",
+     "خطأ: تزامن النقد والربح إيجابي.",
+     "خطأ: انتظام التحصيل إيجابي."
+    ]
+   },
+   {
+    "q": "أي ضابط يقلل «الفرصة» في مثلث الاحتيال أكثر من غيره؟",
+    "opts": [
+     "زيادة الرواتب",
+     "التدريب الأخلاقي",
+     "الإفصاح في القوائم",
+     "فصل المهام والرقابة المتبادلة"
+    ],
+    "a": 3,
+    "why": "الفرصة تنشأ من ضعف الرقابة، وفصل المهام يقطع الطريق على إتمام الاحتيال وإخفائه.",
+    "whyopt": [
+     "خطأ: الرواتب تخص الضغط.",
+     "خطأ: التدريب يخص التبرير.",
+     "خطأ: الإفصاح لا يمنع الفرصة.",
+     "صحيح: فصل المهام يقلل الفرصة."
+    ]
+   },
+   {
+    "q": "أي مما يلي يمثل «ضغطًا» في مثلث الاحتيال؟",
+    "opts": [
+     "ضعف فصل المهام",
+     "غياب المتابعة",
+     "مديونية شخصية كبيرة أو نمط حياة يفوق الدخل",
+     "تساهل الإدارة"
     ],
     "a": 2,
-    "why": "معاقبة بلا إصلاح تُنتج الحالة نفسها من شخص آخر."
+    "why": "الضغط دافع شخصي أو مالي، أما ضعف الرقابة فيخص الفرصة.",
+    "whyopt": [
+     "خطأ: ضعف الفصل فرصة.",
+     "خطأ: غياب المتابعة فرصة.",
+     "صحيح: دافع مالي شخصي.",
+     "خطأ: التساهل ثقافة وفرصة."
+    ]
+   },
+   {
+    "q": "أي مما يلي يمثل «تبريرًا»؟",
+    "opts": [
+     "ضعف الرقابة الداخلية",
+     "«الشركة مدينة لي وأنا سأعيد المبلغ لاحقًا»",
+     "خسارة شخصية كبيرة",
+     "غياب المراجعة"
+    ],
+    "a": 1,
+    "why": "التبرير هو الحجة التي يقنع بها الفاعل نفسه بأن فعله مقبول، كاستحقاق أو نية إعادة.",
+    "whyopt": [
+     "خطأ: ضعف الرقابة فرصة.",
+     "صحيح: تبرير داخلي للفعل.",
+     "خطأ: الخسارة ضغط.",
+     "خطأ: غياب المراجعة فرصة."
+    ]
+   },
+   {
+    "q": "كيف يُستخدم تحليل البيانات في كشف الاحتيال؟",
+    "opts": [
+     "بحساب الاهتلاك",
+     "باختبار التكرار والمدفوعات المزدوجة والأنماط غير المعتادة",
+     "بتقدير المخزون",
+     "بإعداد الموازنة"
+    ],
+    "a": 1,
+    "why": "تحليل البيانات يكشف الشذوذ كالمدفوعات المكررة والموردين الوهميين والأنماط الخارجة عن المعتاد.",
+    "whyopt": [
+     "خطأ: الاهتلاك حساب روتيني.",
+     "صحيح: كشف الشذوذ والتكرار.",
+     "خطأ: تقدير المخزون ليس كشفًا.",
+     "خطأ: الموازنة أداة تخطيط."
+    ]
+   },
+   {
+    "q": "ما الغرض من قناة بلاغات آمنة (Whistleblower hotline)؟",
+    "opts": [
+     "زيادة عدد الشكاوى",
+     "استبدال المراجعة الداخلية",
+     "تمكين الإبلاغ عن المخالفات بسرية وحماية المُبلِّغ فيُكتشف ما لا تكشفه الضوابط",
+     "تسجيل الحضور"
+    ],
+    "a": 2,
+    "why": "القناة الآمنة تفتح مصدرًا للمعلومات من داخل العمل مع حماية المُبلِّغ، وهي ضابط كشفي مهم.",
+    "whyopt": [
+     "خطأ: الهدف ليس زيادة الشكاوى.",
+     "خطأ: لا تستبدل المراجعة.",
+     "صحيح: إبلاغ سري مع حماية.",
+     "خطأ: ليست أداة حضور."
+    ]
+   },
+   {
+    "q": "أي مما يلي يُصنَّف فسادًا؟",
+    "opts": [
+     "تسجيل فاتورة بلا مستند",
+     "عمولات سرية من مورد لمسؤول المشتريات مقابل ترسية العقد",
+     "سرقة نقد من الصندوق",
+     "تضخيم المخزون"
+    ],
+    "a": 1,
+    "why": "الفساد يشمل استغلال السلطة للحصول على منفعة، كالرشوة والعمولات السرية في الترسية.",
+    "whyopt": [
+     "خطأ: الفاتورة بلا مستند اختلاس أصول.",
+     "صحيح: استغلال السلطة لمنفعة.",
+     "خطأ: سرقة النقد اختلاس.",
+     "خطأ: تضخيم المخزون احتيال تقارير."
+    ]
+   },
+   {
+    "q": "مشتريات ٢٬٠٠٠٬٠٠٠ وعمولة سرية ٥٪. ما قيمة العمولة؟",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٬٠٠٠٬٠٠٠ × ٥٪ = ١٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: نسبة العمولة من المشتريات.",
+     "خطأ: ٥٠٬٠٠٠ نسبة ٢٫٥٪.",
+     "خطأ: ٢٠٠٬٠٠٠ نسبة ١٠٪.",
+     "خطأ: ١٠٬٠٠٠ نسبة ٠٫٥٪."
+    ]
+   },
+   {
+    "q": "لماذا تنمو حالات الاحتيال الصغيرة إذا لم تُكتشف؟",
+    "opts": [
+     "لأن المبالغ الصغيرة لا تُسجل",
+     "لأن الضوابط تضعف تلقائيًا",
+     "لأن المراجعين يتجاهلونها",
+     "لأن الفاعل يختبر الضوابط ويكبر المبلغ تدريجيًا كلما نجح"
+    ],
+    "a": 3,
+    "why": "نجاح المحاولة الصغيرة يشجع على التوسع، فالكشف المبكر يقطع المسار قبل أن يكبر الأثر.",
+    "whyopt": [
+     "خطأ: تُسجل لكنها لا تُلاحظ.",
+     "خطأ: الضوابط لا تضعف تلقائيًا.",
+     "خطأ: التجاهل ليس السبب.",
+     "صحيح: اختبار الضوابط ثم التوسع."
+    ]
+   },
+   {
+    "q": "ما الفرق بين غير القانوني وغير الأخلاقي؟",
+    "opts": [
+     "كل غير أخلاقي غير قانوني",
+     "كل غير قانوني أخلاقي",
+     "قد يكون الفعل قانونيًا لكنه غير أخلاقي إذا خالف القيم والثقة",
+     "لا فرق بينهما"
+    ],
+    "a": 2,
+    "why": "القانون حد أدنى، وقد يكون الفعل مسموحًا قانونًا لكنه يخالف الإنصاف أو الثقة أو المصلحة العامة.",
+    "whyopt": [
+     "خطأ: ليس كل غير أخلاقي مخالفًا للقانون.",
+     "خطأ: غير القانوني لا يُعد أخلاقيًا.",
+     "صحيح: القانون ليس سقف الأخلاق.",
+     "خطأ: الفرق جوهري."
+    ]
    }
   ],
   "essay": [
@@ -892,90 +1144,342 @@
    {
     "q": "What are the elements of the fraud triangle?",
     "opts": [
-     "Intent, error and negligence",
-     "Pressure, opportunity and rationalization",
-     "Number, authority and report",
-     "Auditor, accountant and supplier"
+     "Pressure, control and punishment",
+     "Pressure, opportunity and rationalisation",
+     "Opportunity, audit and disclosure",
+     "Motive, law and penalty"
     ],
     "a": 1,
-    "why": "All three together produce the act, and controls close opportunity."
+    "why": "Fraud occurs when the actor faces pressure, has an opportunity that allows it and rationalises it as acceptable.",
+    "whyopt": [
+     "Wrong: control and punishment are not elements.",
+     "Correct: pressure, opportunity and rationalisation.",
+     "Wrong: audit and disclosure are not elements.",
+     "Wrong: law and penalty are not elements."
+    ]
    },
    {
-    "q": "Which fraud type is most dangerous to users of the statements?",
+    "q": "Which type of fraud is most damaging to users of financial statements?",
     "opts": [
-     "Fraudulent financial reporting",
-     "Simple cash theft",
-     "Equipment theft",
-     "Inflated travel expenses"
+     "Fraudulent financial reporting, because it misleads investor decisions",
+     "Cash misappropriation",
+     "Inventory theft",
+     "Petty cash manipulation"
     ],
     "a": 0,
-    "why": "It deceives every user and tends to repeat each year."
+    "why": "Misleading financial statements drive capital allocation decisions, so their effect is wider and larger even though they are less frequent.",
+    "whyopt": [
+     "Correct: misleading investor decisions.",
+     "Wrong: cash misappropriation has a narrower effect.",
+     "Wrong: inventory theft is limited.",
+     "Wrong: petty cash is small."
+    ]
    },
    {
-    "q": "An employee records, approves and reconciles the same account. Which control is missing?",
+    "q": "One employee enters the entry, approves it and reconciles the account. Which control is missing?",
     "opts": [
-     "Asset insurance",
-     "External auditor rotation",
-     "Dual approval of payments only",
+     "Backup",
+     "The annual count",
+     "Fixed asset control",
      "Segregation of duties"
     ],
     "a": 3,
-    "why": "Recording, approving and reconciling in one hand allows covering the effect."
+    "why": "Combining entry, approval and reconciliation in one person removes the mutual check and opens the door to fraud.",
+    "whyopt": [
+     "Wrong: a backup does not prevent fraud.",
+     "Wrong: the annual count is too late.",
+     "Wrong: fixed assets are a different topic.",
+     "Correct: segregation of duties is missing."
+    ]
    },
    {
-    "q": "What is the right order on a suspected fraud?",
+    "q": "What is the right order when fraud is suspected?",
     "opts": [
-     "Interview, then gather evidence",
-     "Tell the suspect first",
-     "Secure evidence, analyse, then interview",
-     "Tell the whole team"
+     "Confront the suspect first",
+     "Tell the whole team",
+     "Document and investigate discreetly, report to the appropriate authority, then fix the controls",
+     "Ignore it until a loss is confirmed"
     ],
     "a": 2,
-    "why": "Interviewing first lets evidence be deleted or entries changed."
+    "why": "A discreet investigation preserves evidence and prevents concealment, after which the matter is reported and controls are fixed.",
+    "whyopt": [
+     "Wrong: confrontation can destroy evidence.",
+     "Wrong: broad disclosure harms the investigation.",
+     "Correct: discreet investigation, report, then remediation.",
+     "Wrong: ignoring it grows the loss."
+    ]
    },
    {
-    "q": "A single red flag such as refusing leave means what?",
+    "q": "A single red flag such as an employee refusing to take leave means:",
     "opts": [
-     "Certain guilt",
-     "A pattern inviting a question, not proof",
+     "Proof of fraud",
+     "An indicator needing verification and corroboration, which proves nothing alone",
      "Nothing at all",
-     "An accounting error"
+     "Grounds for immediate dismissal"
     ],
     "a": 1,
-    "why": "It usually has an innocent explanation, but clustered flags deserve review."
+    "why": "Red flags are probabilistic signals that build a picture together, and one alone is not a conclusion.",
+    "whyopt": [
+     "Wrong: it does not prove fraud.",
+     "Correct: a signal that needs verification.",
+     "Wrong: it carries probabilistic meaning.",
+     "Wrong: dismissing without investigation is wrong."
+    ]
    },
    {
-    "q": "Revenue grew 30% while cash collected grew 5%. How is that read?",
+    "q": "Revenue grew 30% while cash collections grew 5%. What is the reading?",
     "opts": [
-     "A red flag to examine revenue policy and receivables",
-     "Healthy growth",
-     "Only inflation",
-     "A classification error"
-    ],
-    "a": 0,
-    "why": "Revenue grows and cash does not follow, the first thing to examine."
-   },
-   {
-    "q": "Expected fraud effect of 120,000 cut to 13,700 by controls costing 30,000. Net benefit?",
-    "opts": [
-     "106,300",
-     "13,700",
-     "120,000",
-     "76,300"
-    ],
-    "a": 3,
-    "why": "Saving of 106,300 less 30,000 cost = 76,300."
-   },
-   {
-    "q": "What matters most after a proven fraud?",
-    "opts": [
-     "Punishing the person only",
-     "Hiding it to protect reputation",
-     "Closing the gap that allowed it",
-     "Changing the auditor"
+     "Improved collection",
+     "Higher cash",
+     "Possible uncollected or prematurely recognised revenue, so receivables need review",
+     "No signal"
     ],
     "a": 2,
-    "why": "Punishment without repair brings the same case from someone else."
+    "why": "The gap between revenue and collection growth points to revenue that does not convert to cash, a common fraud flag.",
+    "whyopt": [
+     "Wrong: improvement means faster collection.",
+     "Wrong: cash did not rise proportionally.",
+     "Correct: a gap between revenue and collection.",
+     "Wrong: the signal is clear."
+    ]
+   },
+   {
+    "q": "An expected fraud impact of 120,000 is reduced to 13,700 by controls costing 30,000. What is the net benefit?",
+    "opts": [
+     "106,300",
+     "76,300",
+     "90,000",
+     "13,700"
+    ],
+    "a": 1,
+    "why": "(120,000 - 13,700) - 30,000 = 76,300.",
+    "whyopt": [
+     "Wrong: 106,300 ignores the control cost.",
+     "Correct: the saving less the control cost.",
+     "Wrong: 90,000 does not come from the calculation.",
+     "Wrong: 13,700 is the residual impact."
+    ]
+   },
+   {
+    "q": "What is the most important step after a fraud is confirmed?",
+    "opts": [
+     "Conceal the incident",
+     "Fix the control weakness and prevent recurrence, with reporting to the appropriate authority",
+     "Only punish the perpetrator",
+     "Replace the accounting system"
+    ],
+    "a": 1,
+    "why": "Remediating the weakness prevents recurrence, while punishment alone does not close the gap that allowed it.",
+    "whyopt": [
+     "Wrong: concealment increases the risk.",
+     "Correct: fix the weakness and prevent recurrence.",
+     "Wrong: punishment alone is not enough.",
+     "Wrong: changing the system is not the core fix."
+    ]
+   },
+   {
+    "q": "What are the three occupational fraud categories?",
+    "opts": [
+     "Asset misappropriation, corruption and financial statement fraud",
+     "Theft, negligence and error",
+     "Forgery, delay and forgetting",
+     "Bribery, evasion and cheating"
+    ],
+    "a": 0,
+    "why": "The accepted classification is asset misappropriation, corruption such as bribes and kickbacks, and financial statement fraud.",
+    "whyopt": [
+     "Correct: the three accepted categories.",
+     "Wrong: negligence and error are not fraud.",
+     "Wrong: forgetting is not fraud.",
+     "Wrong: cheating is not a separate category."
+    ]
+   },
+   {
+    "q": "Which fraud type is usually most frequent and least costly?",
+    "opts": [
+     "Financial statement fraud",
+     "Corruption",
+     "Tax manipulation",
+     "Asset misappropriation"
+    ],
+    "a": 3,
+    "why": "Asset misappropriation is the most common at smaller amounts, while financial statement fraud is rarer and far costlier.",
+    "whyopt": [
+     "Wrong: financial statement fraud is rarer and costlier.",
+     "Wrong: corruption sits between the two.",
+     "Wrong: tax manipulation is not the most frequent.",
+     "Correct: most frequent and lowest value."
+    ]
+   },
+   {
+    "q": "Which of these is a financial statement red flag?",
+    "opts": [
+     "Unusual related party transactions or rapid growth with weak cash flow",
+     "Stable margins",
+     "Cash flow rising with profit",
+     "Steady collection"
+    ],
+    "a": 0,
+    "why": "Unexplained related party dealings and growth without cash are classic indicators of reporting risk.",
+    "whyopt": [
+     "Correct: related party dealings and growth without cash.",
+     "Wrong: stable margins suggest stability.",
+     "Wrong: cash tracking profit is positive.",
+     "Wrong: steady collection is positive."
+    ]
+   },
+   {
+    "q": "Which control reduces the opportunity element most?",
+    "opts": [
+     "Higher salaries",
+     "Ethics training",
+     "Disclosure in the statements",
+     "Segregation of duties and mutual checks"
+    ],
+    "a": 3,
+    "why": "Opportunity comes from weak control, and segregation of duties blocks both committing and concealing fraud.",
+    "whyopt": [
+     "Wrong: salaries relate to pressure.",
+     "Wrong: training relates to rationalisation.",
+     "Wrong: disclosure does not remove opportunity.",
+     "Correct: segregation reduces opportunity."
+    ]
+   },
+   {
+    "q": "Which of these represents pressure in the fraud triangle?",
+    "opts": [
+     "Weak segregation of duties",
+     "Absence of monitoring",
+     "Large personal debt or a lifestyle beyond income",
+     "Management tolerance"
+    ],
+    "a": 2,
+    "why": "Pressure is a personal or financial motive, while weak control concerns opportunity.",
+    "whyopt": [
+     "Wrong: weak segregation is opportunity.",
+     "Wrong: absent monitoring is opportunity.",
+     "Correct: a personal financial motive.",
+     "Wrong: tolerance is culture and opportunity."
+    ]
+   },
+   {
+    "q": "Which of these is rationalisation?",
+    "opts": [
+     "Weak internal control",
+     "\"The company owes me and I will pay it back later\"",
+     "A large personal loss",
+     "Absence of audit"
+    ],
+    "a": 1,
+    "why": "Rationalisation is the reasoning an actor uses to justify the act, such as entitlement or an intention to repay.",
+    "whyopt": [
+     "Wrong: weak control is opportunity.",
+     "Correct: an internal justification.",
+     "Wrong: a loss is pressure.",
+     "Wrong: absent audit is opportunity."
+    ]
+   },
+   {
+    "q": "How is data analytics used in fraud detection?",
+    "opts": [
+     "By computing depreciation",
+     "By testing for duplicates, double payments and unusual patterns",
+     "By estimating inventory",
+     "By preparing the budget"
+    ],
+    "a": 1,
+    "why": "Analytics surfaces anomalies such as duplicate payments, fictitious vendors and patterns outside the norm.",
+    "whyopt": [
+     "Wrong: depreciation is routine.",
+     "Correct: detecting anomalies and duplicates.",
+     "Wrong: inventory estimation is not detection.",
+     "Wrong: the budget is a planning tool."
+    ]
+   },
+   {
+    "q": "What is a secure whistleblower hotline for?",
+    "opts": [
+     "Increasing the number of complaints",
+     "Replacing internal audit",
+     "Enabling confidential reporting with protection for the reporter, so what controls miss is discovered",
+     "Recording attendance"
+    ],
+    "a": 2,
+    "why": "A secure channel opens an information source from inside the business with protection for the reporter, a key detective control.",
+    "whyopt": [
+     "Wrong: the aim is not more complaints.",
+     "Wrong: it does not replace internal audit.",
+     "Correct: confidential reporting with protection.",
+     "Wrong: it is not an attendance tool."
+    ]
+   },
+   {
+    "q": "Which of these is classified as corruption?",
+    "opts": [
+     "Recording an invoice with no support",
+     "Secret commissions from a supplier to a purchasing officer for awarding the contract",
+     "Stealing cash from the till",
+     "Overstating inventory"
+    ],
+    "a": 1,
+    "why": "Corruption is the abuse of authority for personal benefit, such as bribes and secret commissions in awarding work.",
+    "whyopt": [
+     "Wrong: an unsupported invoice is asset misappropriation.",
+     "Correct: abusing authority for benefit.",
+     "Wrong: stealing cash is misappropriation.",
+     "Wrong: overstating inventory is statement fraud."
+    ]
+   },
+   {
+    "q": "Purchases are 2,000,000 and a secret commission is 5%. What is the commission?",
+    "opts": [
+     "100,000",
+     "50,000",
+     "200,000",
+     "10,000"
+    ],
+    "a": 0,
+    "why": "2,000,000 x 5% = 100,000.",
+    "whyopt": [
+     "Correct: the rate applied to purchases.",
+     "Wrong: 50,000 is 2.5%.",
+     "Wrong: 200,000 is 10%.",
+     "Wrong: 10,000 is 0.5%."
+    ]
+   },
+   {
+    "q": "Why do small frauds grow when undetected?",
+    "opts": [
+     "Because small amounts are not recorded",
+     "Because controls weaken automatically",
+     "Because auditors ignore them",
+     "Because the actor tests the controls and increases the amount as each attempt succeeds"
+    ],
+    "a": 3,
+    "why": "A successful small attempt encourages expansion, so early detection cuts the path before the impact grows.",
+    "whyopt": [
+     "Wrong: they are recorded but unnoticed.",
+     "Wrong: controls do not weaken on their own.",
+     "Wrong: auditor neglect is not the cause.",
+     "Correct: testing controls then escalating."
+    ]
+   },
+   {
+    "q": "What is the difference between illegal and unethical?",
+    "opts": [
+     "Every unethical act is illegal",
+     "Every illegal act is ethical",
+     "An act may be legal yet unethical if it breaches values and trust",
+     "There is no difference"
+    ],
+    "a": 2,
+    "why": "Law is a minimum, and an act can be legally permitted while breaching fairness, trust or the public interest.",
+    "whyopt": [
+     "Wrong: not every unethical act breaks the law.",
+     "Wrong: an illegal act is not ethical.",
+     "Correct: law is not the ceiling of ethics.",
+     "Wrong: the difference is material."
+    ]
    }
   ],
   "essay": [
