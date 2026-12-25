@@ -322,6 +322,23 @@
     "خطأ: الخطر أوسع من المخزون.",
     "خطأ: قد ترفع الربحية لا تخفضها."
    ]
+  },
+  {
+   "q": "شروط ٣/١٠ صافي ٣٠. ما تكلفة التنازل عن الخصم سنويًا تقريبًا؟",
+   "opts": [
+    "٥٦٫٤٪",
+    "٣٦٪",
+    "٣٪",
+    "١٨٫٣٪"
+   ],
+   "a": 0,
+   "why": "(٣ ÷ ٩٧) × (٣٦٥ ÷ ٢٠) = ٣٫٠٩٪ × ١٨٫٢٥ = ٥٦٫٤٪، وهي مرتفعة لأن فترة السماح قصيرة.",
+   "whyopt": [
+    "صحيح: نسبة الخصم مقاسة سنويًا.",
+    "خطأ: ٣٦٪ لا تنتج عن الحساب.",
+    "خطأ: ٣٪ نسبة الخصم لا تكلفته السنوية.",
+    "خطأ: ١٨٫٣٪ هو عدد الفترات لا التكلفة."
+   ]
   }
  ],
  "en": [
@@ -646,6 +663,23 @@
     "Wrong: it may be cheaper initially.",
     "Wrong: the risk is broader than inventory.",
     "Wrong: it may raise profitability, not lower it."
+   ]
+  },
+  {
+   "q": "Terms are 3/10 net 30. What is the annual cost of forgoing the discount, approximately?",
+   "opts": [
+    "56.4%",
+    "36%",
+    "3%",
+    "18.3%"
+   ],
+   "a": 0,
+   "why": "(3 / 97) x (365 / 20) = 3.09% x 18.25 = 56.4%, high because the credit period is short.",
+   "whyopt": [
+    "Correct: the discount expressed annually.",
+    "Wrong: 36% does not come from the calculation.",
+    "Wrong: 3% is the discount, not its annual cost.",
+    "Wrong: 18.3% is the number of periods, not the cost."
    ]
   }
  ]
