@@ -897,90 +897,325 @@
    {
     "q": "أي طريقة تحكم عند التعارض بين صافي القيمة الحالية ومعدل العائد الداخلي؟",
     "opts": [
-     "معدل العائد الداخلي",
+     "معدل العائد الداخلي لأنه نسبة مفهومة",
      "فترة الاسترداد",
-     "معدل العائد المحاسبي",
-     "صافي القيمة الحالية"
+     "مؤشر الربحية دائمًا",
+     "صافي القيمة الحالية لأنه يقيس القيمة المضافة بالريال"
     ],
     "a": 3,
-    "why": "الصافي يقيس القيمة المضافة بالريال، وهي ما يهم المالك."
+    "why": "NPV يقيس زيادة ثروة المالكين بالمبلغ، وعند التعارض يُعتمد لأنه لا يتأثر بحجم المشروع ولا بافتراض إعادة الاستثمار.",
+    "whyopt": [
+     "خطأ: IRR نسبة وقد تضلل في المشاريع المتنافسة.",
+     "خطأ: الاسترداد يتجاهل القيمة.",
+     "خطأ: مؤشر الربحية يفيد في التقنين لكنه ليس الحكم المطلق.",
+     "صحيح: NPV يعكس القيمة المضافة."
+    ]
    },
    {
-    "q": "مشروع استثماره ٥٠٠٬٠٠٠ والقيمة الحالية لتدفقاته ٦٢٠٬٠٠٠. مؤشر الربحية؟",
+    "q": "مشروع استثماره ٥٠٠٬٠٠٠ والقيمة الحالية لتدفقاته ٦٢٠٬٠٠٠. ما مؤشر الربحية؟",
     "opts": [
      "٠٫٢٤",
-     "٠٫٨١",
+     "١٫٥",
      "١٫٢٤",
-     "٢٤٪ فقط"
+     "٢٫٢٤"
     ],
     "a": 2,
-    "why": "٦٢٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠ = ١٫٢٤."
+    "why": "٦٢٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠ = ١٫٢٤، فأي قيمة أكبر من ١ مقبولة.",
+    "whyopt": [
+     "خطأ: ٠٫٢٤ هو الصافي منسوبًا للاستثمار.",
+     "خطأ: ١٫٥ لا تنتج عن الحساب.",
+     "صحيح: القيمة الحالية ÷ الاستثمار.",
+     "خطأ: ٢٫٢٤ لا تنتج عن الحساب."
+    ]
    },
    {
     "q": "متى يتعدد معدل العائد الداخلي؟",
     "opts": [
-     "عندما يكون الصافي موجبًا",
+     "عندما يكون الاستثمار كبيرًا",
      "عندما تتغير إشارة التدفقات أكثر من مرة",
      "عندما يكون العمر طويلًا",
-     "عندما تكون الضريبة صفرًا"
+     "عندما تكون الضريبة مرتفعة"
     ],
     "a": 1,
-    "why": "تغير الإشارة يُنتج أكثر من جذر للمعادلة."
+    "why": "تعدد الإشارات ينتج عنه أكثر من جذر للمعادلة، فيصبح للمشروع أكثر من IRR ويصعب الاعتماد عليه.",
+    "whyopt": [
+     "خطأ: حجم الاستثمار لا يسبب التعدد.",
+     "صحيح: تغير الإشارة أكثر من مرة.",
+     "خطأ: طول العمر لا يسببه.",
+     "خطأ: الضريبة ليست السبب."
+    ]
    },
    {
     "q": "ما أهم عيب في فترة الاسترداد؟",
     "opts": [
-     "تتجاهل التدفقات بعد نقطة الاسترداد",
-     "لا تُحسب بسهولة",
-     "تخصم بمعدل مرتفع",
+     "تتجاهل القيمة الزمنية للنقد والتدفقات بعد فترة الاسترداد",
+     "تصعب حسابها",
+     "تحتاج معدل خصم",
      "تعتمد على الأرباح المحاسبية"
     ],
     "a": 0,
-    "why": "لذلك تُقرأ كمقياس سيولة لا ربحية."
+    "why": "الاسترداد يقيس سرعة استرجاع رأس المال فقط، فلا يفرّق بين مشروعين بعد الفترة ولا يعطي وزنًا للزمن.",
+    "whyopt": [
+     "صحيح: تجاهل الزمن وما بعد الفترة.",
+     "خطأ: حسابها سهل.",
+     "خطأ: لا تحتاج خصمًا في صورتها البسيطة.",
+     "خطأ: تعتمد على التدفقات."
+    ]
    },
    {
-    "q": "مشروعان متنافيان: أحدهما صافيه ١٤١٬٠٠٠ ومعدله ١٦٪ والآخر صافيه ٦٩٬٤٠٠ ومعدله ٢٥٪ والمال متوفر. أي تختار؟",
+    "q": "مشروعان متنافسان والمال يكفي لواحد: أحدهما صافيه ١٤١٬٠٠٠ ومعدله ١٦٪ والآخر صافيه ٦٩٬٤٠٠ ومعدله ٢٥٪. أي تُختار؟",
     "opts": [
-     "الثاني لأن نسبته أعلى",
-     "لا فرق",
-     "الثاني لأنه أصغر",
-     "الأول لأن قيمته المضافة أكبر"
+     "الثاني لأن معدله أعلى",
+     "لا فرق بينهما",
+     "لا يمكن الاختيار",
+     "الأول لأن صافي قيمته الحالية أعلى"
     ],
     "a": 3,
-    "why": "الحكم للصافي عند توفر التمويل."
+    "why": "المشاريع المتنافسة تُحكم بصافي القيمة الحالية لأنه يعكس القيمة المضافة، وارتفاع IRR لا يعوض انخفاض القيمة.",
+    "whyopt": [
+     "خطأ: IRR الأعلى ليس معيار الاختيار هنا.",
+     "خطأ: الفرق كبير.",
+     "خطأ: الاختيار ممكن.",
+     "صحيح: NPV الأعلى هو الحكم."
+    ]
    },
    {
     "q": "ماذا يفعل معدل العائد المعدّل (MIRR)؟",
     "opts": [
-     "يخصم التدفقات مرتين",
-     "يحذف التدفقات السالبة",
-     "يعيد استثمار التدفقات الوسيطة بتكلفة رأس المال",
-     "يستخدم الأرباح المحاسبية"
+     "يفترض إعادة استثمار التدفقات بتكلفة رأس المال بدل معدل العائد الداخلي",
+     "يتجاهل التدفقات",
+     "يعتمد على الأرباح المحاسبية",
+     "يعطي أكثر من معدل"
     ],
-    "a": 2,
-    "why": "يعالج افتراض إعادة الاستثمار غير الواقعي في المعدل الداخلي."
+    "a": 0,
+    "why": "MIRR يعالج افتراض إعادة الاستثمار غير الواقعي في IRR بإعادة الاستثمار بتكلفة رأس المال، ويعطي معدلًا واحدًا.",
+    "whyopt": [
+     "صحيح: إعادة استثمار بتكلفة رأس المال.",
+     "خطأ: لا يتجاهل التدفقات.",
+     "خطأ: لا يعتمد على الأرباح المحاسبية.",
+     "خطأ: يعطي معدلًا واحدًا."
+    ]
    },
    {
     "q": "لماذا يُعد معدل العائد المحاسبي أضعف الطرق؟",
     "opts": [
-     "لأنه يحتاج حاسوبًا",
-     "لأنه يستخدم الأرباح ولا يعمل بقيمة الزمن",
-     "لأنه يشمل الضريبة",
-     "لأنه يعتمد على النقد"
+     "لأنه يحتاج حاسبًا",
+     "لأنه لا يستخدم أرقامًا",
+     "لأنه يعتمد على الخصم",
+     "لأنه يستخدم الربح المحاسبي لا التدفق النقدي ويتجاهل القيمة الزمنية"
     ],
-    "a": 1,
-    "why": "لا يعمل بقيمة الزمن ولا بالنقد، فيصلح للأداء لا للقرار."
+    "a": 3,
+    "why": "الربح المحاسبي يتأثر بالاستحقاقات والاستهلاك ولا يعكس التوقيت النقدي، فيضلل مقارنة المشاريع.",
+    "whyopt": [
+     "خطأ: السهولة ليست العيب.",
+     "خطأ: يستخدم أرقامًا.",
+     "خطأ: لا يعتمد على الخصم.",
+     "صحيح: ربح محاسبي وتجاهل للزمن."
+    ]
    },
    {
-    "q": "حجم التعادل ٢٢٬١٢٥ والحجم المتوقع ٢٦٬٠٠٠. هامش الأمان تقريبًا؟",
+    "q": "حجم التعادل ٢٢٬١٢٥ والحجم المتوقع ٢٦٬٠٠٠. ما هامش الأمان تقريبًا؟",
     "opts": [
-     "١٥٪",
-     "٤٨٪",
+     "٢٥٪",
      "٨٥٪",
-     "٦٪"
+     "٣٬٨٧٥٪",
+     "١٤٫٩٪"
+    ],
+    "a": 3,
+    "why": "(٢٦٬٠٠٠ − ٢٢٬١٢٥) ÷ ٢٦٬٠٠٠ = ١٤٫٩٪، أي أن المبيعات يمكن أن تنخفض بهذه النسبة قبل الخسارة.",
+    "whyopt": [
+     "خطأ: ٢٥٪ لا تنتج عن الحساب.",
+     "خطأ: ٨٥٪ نسبة التعادل.",
+     "خطأ: ٣٬٨٧٥ مقدار لا نسبة.",
+     "صحيح: الفائض منسوبًا للمبيعات."
+    ]
+   },
+   {
+    "q": "كيف يُحسب صافي القيمة الحالية؟",
+    "opts": [
+     "التدفقات الداخلة ناقص الاستثمار بلا خصم",
+     "الأرباح المحاسبية ناقص الاستهلاك",
+     "القيمة الحالية للتدفقات الداخلة ناقص القيمة الحالية للتدفقات الخارجة",
+     "القيمة المستقبلية ناقص الاستثمار"
+    ],
+    "a": 2,
+    "why": "NPV يخصم كل التدفقات إلى تاريخ القرار ثم يطرح الخارج من الداخل، فيعكس القيمة الحالية المضافة.",
+    "whyopt": [
+     "خطأ: بدون خصم لا تعكس القيمة الزمنية.",
+     "خطأ: الأرباح المحاسبية ليست الأساس.",
+     "صحيح: القيمة الحالية للداخل ناقص الخارج.",
+     "خطأ: القيمة المستقبلية ليست الأساس."
+    ]
+   },
+   {
+    "q": "استثمار ١٠٠٬٠٠٠ وتدفق سنوي ٣٠٬٠٠٠ لخمس سنوات ومعدل الخصم ١٠٪ (معامل القسط ٣٫٧٩١). ما صافي القيمة الحالية؟",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "١٣٬٧٣٠",
+     "١١٣٬٧٣٠",
+     "٤٩٬٧٣٠"
+    ],
+    "a": 1,
+    "why": "القيمة الحالية ٣٠٬٠٠٠ × ٣٫٧٩١ = ١١٣٬٧٣٠، ناقص ١٠٠٬٠٠٠ = ١٣٬٧٣٠.",
+    "whyopt": [
+     "خطأ: ٥٠٬٠٠٠ إجمالي التدفقات بلا خصم.",
+     "صحيح: القيمة الحالية ناقص الاستثمار.",
+     "خطأ: ١١٣٬٧٣٠ هي القيمة الحالية قبل الطرح.",
+     "خطأ: ٤٩٬٧٣٠ لا ينتج عن الحساب."
+    ]
+   },
+   {
+    "q": "ما معدل العائد الداخلي؟",
+    "opts": [
+     "معدل الخصم الذي يجعل الاستثمار صفرًا",
+     "العائد المحاسبي على الاستثمار",
+     "معدل الخصم الذي يجعل صافي القيمة الحالية صفرًا",
+     "معدل إعادة الاستثمار الفعلي"
+    ],
+    "a": 2,
+    "why": "IRR هو جذر معادلة NPV، أي المعدل الذي تتساوى عنده القيمة الحالية للتدفقات مع الاستثمار.",
+    "whyopt": [
+     "خطأ: الاستثمار لا يصبح صفرًا.",
+     "خطأ: العائد المحاسبي مقياس آخر.",
+     "صحيح: معدل يجعل NPV صفرًا.",
+     "خطأ: لا يفترض معدل إعادة استثمار واقعي."
+    ]
+   },
+   {
+    "q": "ما قاعدة القرار بمعدل العائد الداخلي؟",
+    "opts": [
+     "يُقبل إذا كان المعدل موجبًا",
+     "يُقبل المشروع إذا تجاوز معدله تكلفة رأس المال",
+     "يُقبل إذا تجاوز صفرًا",
+     "يُقبل إذا كان أقل من تكلفة رأس المال"
+    ],
+    "a": 1,
+    "why": "المشروع يقبل عندما يعطي عائدًا أكبر من العائد المطلوب لتكلفة الأموال المستثمرة.",
+    "whyopt": [
+     "خطأ: الموجب وحده لا يكفي.",
+     "صحيح: IRR > تكلفة رأس المال.",
+     "خطأ: الصفر ليس حدًا مناسبًا.",
+     "خطأ: الأقل من التكلفة يعني الرفض."
+    ]
+   },
+   {
+    "q": "ما ميزة فترة الاسترداد المخصومة على البسيطة؟",
+    "opts": [
+     "تراعي القيمة الزمنية للنقد بخصم التدفقات قبل تراكمها",
+     "تعطي فترة أقصر دائمًا",
+     "تتجاهل التدفقات اللاحقة",
+     "لا تحتاج معدل خصم"
     ],
     "a": 0,
-    "why": "(٢٦٬٠٠٠ − ٢٢٬١٢٥) ÷ ٢٦٬٠٠٠ ≈ ١٥٪."
+    "why": "الخصم يجعل التدفقات البعيدة أقل وزنًا، فتصبح الفترة أكثر تعبيرًا عن استرجاع القيمة الحقيقية.",
+    "whyopt": [
+     "صحيح: تراعي القيمة الزمنية.",
+     "خطأ: الفترة تكون أطول لا أقصر.",
+     "خطأ: العيب المشترك يبقى.",
+     "خطأ: تحتاج معدل خصم."
+    ]
+   },
+   {
+    "q": "أي طريقة أنسب للمفاضلة بين مشروعين مختلفي الحجم؟",
+    "opts": [
+     "معدل العائد الداخلي لأنه نسبة",
+     "فترة الاسترداد",
+     "معدل العائد المحاسبي",
+     "صافي القيمة الحالية لأنه يعطي القيمة المضافة بالمبلغ"
+    ],
+    "a": 3,
+    "why": "اختلاف الحجم يجعل النسب مضللة، وNPV يعكس مقدار القيمة المضافة بالريال في الحالتين.",
+    "whyopt": [
+     "خطأ: النسبة تفضل المشاريع الصغيرة.",
+     "خطأ: الاسترداد لا يقيس القيمة.",
+     "خطأ: المحاسبي أضعف الطرق.",
+     "صحيح: NPV يقارن القيمة المضافة."
+    ]
+   },
+   {
+    "q": "ماذا يحدث لصافي القيمة الحالية عند رفع معدل الخصم مع ثبات التدفقات؟",
+    "opts": [
+     "يرتفع",
+     "لا يتغير",
+     "يصبح صفرًا دائمًا",
+     "ينخفض لأن القيمة الحالية للتدفقات المستقبلية تقل"
+    ],
+    "a": 3,
+    "why": "الخصم الأعلى يقلل وزن التدفقات البعيدة، فتنخفض القيمة الحالية وصافي القيمة الحالية.",
+    "whyopt": [
+     "خطأ: لا يرتفع.",
+     "خطأ: يتغير بانخفاض.",
+     "خطأ: لا يصبح صفرًا إلا عند IRR.",
+     "صحيح: خصم أعلى فقيمة حالية أقل."
+    ]
+   },
+   {
+    "q": "ما الافتراض غير الواقعي في معدل العائد الداخلي؟",
+    "opts": [
+     "أن التدفقات تُعاد استثمارها بمعدل العائد الداخلي نفسه",
+     "أن التدفقات تُخصم",
+     "أن العمر محدد",
+     "أن الاستثمار يُدفع في البداية"
+    ],
+    "a": 0,
+    "why": "IRR يفترض ضمنيًا إعادة الاستثمار بنفس المعدل المرتفع، وهو ما لا يتحقق عادة، ويُعالج بـMIRR.",
+    "whyopt": [
+     "صحيح: إعادة استثمار بمعدل IRR.",
+     "خطأ: الخصم ليس افتراضًا غير واقعي.",
+     "خطأ: العمر المحدد افتراض معتاد.",
+     "خطأ: الدفع في البداية افتراض معتاد."
+    ]
+   },
+   {
+    "q": "أي طريقة ليست من طرق التدفق النقدي المخصوم؟",
+    "opts": [
+     "صافي القيمة الحالية",
+     "معدل العائد الداخلي",
+     "مؤشر الربحية",
+     "معدل العائد المحاسبي"
+    ],
+    "a": 3,
+    "why": "معدل العائد المحاسبي يستخدم الربح المحاسبي بلا خصم، فلا يندرج تحت طرق التدفق المخصوم.",
+    "whyopt": [
+     "خطأ: NPV طريقة مخصومة.",
+     "خطأ: IRR طريقة مخصومة.",
+     "خطأ: مؤشر الربحية مبني على القيمة الحالية.",
+     "صحيح: لا يعتمد على الخصم."
+    ]
+   },
+   {
+    "q": "ما قاعدة القرار بمؤشر الربحية؟",
+    "opts": [
+     "إذا كان أكبر من صفر",
+     "إذا كان أقل من ١",
+     "يُقبل المشروع إذا كان المؤشر أكبر من ١",
+     "إذا كان يساوي ١ بالضبط"
+    ],
+    "a": 2,
+    "why": "المؤشر أكبر من ١ يعني أن القيمة الحالية تتجاوز الاستثمار، أي صافي قيمة حالية موجب.",
+    "whyopt": [
+     "خطأ: المقارنة تكون مع ١ لا صفر.",
+     "خطأ: أقل من ١ يعني الرفض.",
+     "صحيح: أكبر من ١ يعني قيمة مضافة.",
+     "خطأ: يساوي ١ يعني تعادلًا لا قبولًا."
+    ]
+   },
+   {
+    "q": "استثمار ١٠٠٬٠٠٠ وتدفق سنوي ٢٥٬٠٠٠ لخمس سنوات. ما معدل العائد الداخلي تقريبًا؟",
+    "opts": [
+     "١٢٪",
+     "٨٪",
+     "٢٥٪",
+     "٤٪"
+    ],
+    "a": 1,
+    "why": "معامل القسط = ١٠٠٬٠٠٠ ÷ ٢٥٬٠٠٠ = ٤٫٠، وهو يقابل نحو ٨٪ لخمس سنوات.",
+    "whyopt": [
+     "خطأ: ١٢٪ يعطي معاملًا أقل من ٤.",
+     "صحيح: معامل ٤٫٠ لخمس سنوات يعطي ٨٪ تقريبًا.",
+     "خطأ: ٢٥٪ هو التدفق السنوي نسبة للاستثمار بلا خصم.",
+     "خطأ: ٤٪ يعطي معاملًا أعلى."
+    ]
    }
   ],
   "essay": [
@@ -1064,90 +1299,325 @@
    {
     "q": "Which method governs when NPV and IRR conflict?",
     "opts": [
-     "Internal rate of return",
-     "Payback",
-     "Accounting rate of return",
-     "Net present value"
+     "IRR, because a percentage is easier to grasp",
+     "Payback period",
+     "Always the profitability index",
+     "NPV, because it measures the value added in currency"
     ],
     "a": 3,
-    "why": "NPV measures value added in riyals, which is what the owner cares about."
+    "why": "NPV measures the increase in owner wealth in money terms and is unaffected by project size or the reinvestment assumption.",
+    "whyopt": [
+     "Wrong: a percentage can mislead between competing projects.",
+     "Wrong: payback ignores value.",
+     "Wrong: the index helps under rationing but is not the absolute rule.",
+     "Correct: NPV reflects value added."
+    ]
    },
    {
-    "q": "A project invests 500,000 and the present value of its flows is 620,000. Profitability index?",
+    "q": "A project costs 500,000 and the present value of its flows is 620,000. What is the profitability index?",
     "opts": [
      "0.24",
-     "0.81",
+     "1.5",
      "1.24",
-     "24% only"
+     "2.24"
     ],
     "a": 2,
-    "why": "620,000 ÷ 500,000 = 1.24."
+    "why": "620,000 / 500,000 = 1.24, and any value above 1 is acceptable.",
+    "whyopt": [
+     "Wrong: 0.24 is the NPV relative to the investment.",
+     "Wrong: 1.5 does not come from the calculation.",
+     "Correct: present value over the investment.",
+     "Wrong: 2.24 does not come from the calculation."
+    ]
    },
    {
-    "q": "When does IRR multiply?",
+    "q": "When does the internal rate of return become multiple?",
     "opts": [
-     "When NPV is positive",
-     "When cash flows change sign more than once",
+     "When the investment is large",
+     "When the cash flow signs change more than once",
      "When the life is long",
-     "When tax is zero"
+     "When the tax rate is high"
     ],
     "a": 1,
-    "why": "Sign changes produce more than one root."
+    "why": "Multiple sign changes produce more than one root, so the project has several IRRs and the measure becomes unreliable.",
+    "whyopt": [
+     "Wrong: investment size does not cause it.",
+     "Correct: more than one sign change.",
+     "Wrong: a long life does not cause it.",
+     "Wrong: tax is not the cause."
+    ]
    },
    {
-    "q": "What is the main flaw of payback?",
+    "q": "What is the main weakness of the payback period?",
     "opts": [
-     "It ignores flows after the payback point",
+     "It ignores the time value of money and the flows after payback",
      "It is hard to compute",
-     "It discounts at a high rate",
-     "It uses accounting profit"
+     "It needs a discount rate",
+     "It relies on accounting profit"
     ],
     "a": 0,
-    "why": "That is why it is read as liquidity, not profitability."
+    "why": "Payback only measures how fast capital returns, so it cannot separate projects after that point and gives no weight to timing.",
+    "whyopt": [
+     "Correct: ignoring timing and later flows.",
+     "Wrong: it is easy to compute.",
+     "Wrong: the simple form needs no discount rate.",
+     "Wrong: it uses cash flows."
+    ]
    },
    {
-    "q": "Two mutually exclusive projects: one NPV 141,000 at 16%, the other NPV 69,400 at 25%, and money is available. Which?",
+    "q": "Two mutually exclusive projects and funds for one: one has an NPV of 141,000 and an IRR of 16%, the other an NPV of 69,400 and an IRR of 25%. Which is chosen?",
     "opts": [
-     "The second, because its percentage is higher",
-     "Either one",
-     "The second, because it is smaller",
-     "The first, because its value added is larger"
+     "The second, because its rate is higher",
+     "They are equivalent",
+     "No choice can be made",
+     "The first, because its NPV is higher"
     ],
     "a": 3,
-    "why": "NPV governs when financing is available."
+    "why": "Mutually exclusive projects are judged on NPV because it reflects value added, and a higher IRR does not offset lower value.",
+    "whyopt": [
+     "Wrong: the higher IRR is not the criterion here.",
+     "Wrong: the difference is large.",
+     "Wrong: the choice is possible.",
+     "Correct: the higher NPV governs."
+    ]
    },
    {
-    "q": "What does modified IRR do?",
+    "q": "What does the modified internal rate of return (MIRR) do?",
     "opts": [
-     "Discounts twice",
-     "Removes negative flows",
-     "Reinvests interim flows at the cost of capital",
-     "Uses accounting profit"
-    ],
-    "a": 2,
-    "why": "It fixes the unrealistic reinvestment assumption of IRR."
-   },
-   {
-    "q": "Why is the accounting rate of return the weakest?",
-    "opts": [
-     "It needs a computer",
-     "It uses profit and ignores the time value of money",
-     "It includes tax",
-     "It is based on cash"
-    ],
-    "a": 1,
-    "why": "No time value and no cash, so it fits appraisal not decisions."
-   },
-   {
-    "q": "Break-even volume is 22,125 and expected volume 26,000. Margin of safety?",
-    "opts": [
-     "About 15%",
-     "About 48%",
-     "About 85%",
-     "About 6%"
+     "It assumes cash flows are reinvested at the cost of capital instead of the IRR",
+     "It ignores cash flows",
+     "It relies on accounting profit",
+     "It gives several rates"
     ],
     "a": 0,
-    "why": "(26,000 − 22,125) ÷ 26,000 ≈ 15%."
+    "why": "MIRR fixes the unrealistic reinvestment assumption in IRR by reinvesting at the cost of capital and yields one rate.",
+    "whyopt": [
+     "Correct: reinvestment at the cost of capital.",
+     "Wrong: it does not ignore cash flows.",
+     "Wrong: it does not rely on accounting profit.",
+     "Wrong: it gives a single rate."
+    ]
+   },
+   {
+    "q": "Why is the accounting rate of return the weakest method?",
+    "opts": [
+     "Because it needs an accountant",
+     "Because it uses no figures",
+     "Because it depends on discounting",
+     "Because it uses accounting profit rather than cash flow and ignores the time value of money"
+    ],
+    "a": 3,
+    "why": "Accounting profit is affected by accruals and depreciation and does not reflect cash timing, which misleads project comparison.",
+    "whyopt": [
+     "Wrong: ease is not the weakness.",
+     "Wrong: it uses figures.",
+     "Wrong: it does not discount.",
+     "Correct: accounting profit and no timing."
+    ]
+   },
+   {
+    "q": "Break-even volume is 22,125 and expected volume 26,000. What is the margin of safety, approximately?",
+    "opts": [
+     "25%",
+     "85%",
+     "3,875%",
+     "14.9%"
+    ],
+    "a": 3,
+    "why": "(26,000 - 22,125) / 26,000 = 14.9%, the share sales can fall before a loss.",
+    "whyopt": [
+     "Wrong: 25% does not come from the calculation.",
+     "Wrong: 85% is the break-even ratio.",
+     "Wrong: 3,875 is an amount, not a ratio.",
+     "Correct: the surplus over sales."
+    ]
+   },
+   {
+    "q": "How is net present value computed?",
+    "opts": [
+     "Inflows less the investment with no discounting",
+     "Accounting profit less depreciation",
+     "The present value of inflows less the present value of outflows",
+     "Future value less the investment"
+    ],
+    "a": 2,
+    "why": "NPV discounts all flows to the decision date and then deducts outflows from inflows, giving the value added today.",
+    "whyopt": [
+     "Wrong: without discounting it ignores timing.",
+     "Wrong: accounting profit is not the basis.",
+     "Correct: present value of inflows less outflows.",
+     "Wrong: future value is not the basis."
+    ]
+   },
+   {
+    "q": "Investment 100,000, annual flow 30,000 for five years and a 10% discount rate (annuity factor 3.791). What is the NPV?",
+    "opts": [
+     "50,000",
+     "13,730",
+     "113,730",
+     "49,730"
+    ],
+    "a": 1,
+    "why": "Present value 30,000 x 3.791 = 113,730, less 100,000 = 13,730.",
+    "whyopt": [
+     "Wrong: 50,000 is total undiscounted flows.",
+     "Correct: present value less the investment.",
+     "Wrong: 113,730 is the present value before deducting.",
+     "Wrong: 49,730 does not come from the calculation."
+    ]
+   },
+   {
+    "q": "What is the internal rate of return?",
+    "opts": [
+     "The rate at which the investment is zero",
+     "The accounting return on investment",
+     "The discount rate at which NPV is zero",
+     "The actual reinvestment rate"
+    ],
+    "a": 2,
+    "why": "IRR is the root of the NPV equation, the rate at which the present value of flows equals the investment.",
+    "whyopt": [
+     "Wrong: the investment does not become zero.",
+     "Wrong: the accounting return is a different measure.",
+     "Correct: the rate that makes NPV zero.",
+     "Wrong: it assumes no realistic reinvestment rate."
+    ]
+   },
+   {
+    "q": "What is the IRR decision rule?",
+    "opts": [
+     "Accept if the rate is positive",
+     "Accept the project if its rate exceeds the cost of capital",
+     "Accept if it exceeds zero",
+     "Accept if it is below the cost of capital"
+    ],
+    "a": 1,
+    "why": "A project is accepted when it earns more than the required return on the funds invested.",
+    "whyopt": [
+     "Wrong: being positive is not enough.",
+     "Correct: IRR above the cost of capital.",
+     "Wrong: zero is not the right threshold.",
+     "Wrong: below the cost of capital means rejection."
+    ]
+   },
+   {
+    "q": "What is the advantage of discounted payback over simple payback?",
+    "opts": [
+     "It reflects the time value of money by discounting flows before accumulating them",
+     "It always gives a shorter period",
+     "It ignores later flows",
+     "It needs no discount rate"
+    ],
+    "a": 0,
+    "why": "Discounting gives distant flows less weight, so the period better reflects recovering real value.",
+    "whyopt": [
+     "Correct: it accounts for the time value.",
+     "Wrong: the period is longer, not shorter.",
+     "Wrong: the shared weakness remains.",
+     "Wrong: it does need a discount rate."
+    ]
+   },
+   {
+    "q": "Which method best compares two projects of different size?",
+    "opts": [
+     "IRR, because it is a percentage",
+     "Payback",
+     "The accounting rate of return",
+     "NPV, because it gives the value added in currency"
+    ],
+    "a": 3,
+    "why": "Differences in size make ratios misleading, while NPV shows the amount of value added in each case.",
+    "whyopt": [
+     "Wrong: a ratio favours small projects.",
+     "Wrong: payback does not measure value.",
+     "Wrong: the accounting measure is the weakest.",
+     "Correct: NPV compares the value added."
+    ]
+   },
+   {
+    "q": "What happens to NPV when the discount rate rises with unchanged flows?",
+    "opts": [
+     "It rises",
+     "It does not change",
+     "It always becomes zero",
+     "It falls, because the present value of future flows is lower"
+    ],
+    "a": 3,
+    "why": "A higher discount rate reduces the weight of distant flows, so present value and NPV fall.",
+    "whyopt": [
+     "Wrong: it does not rise.",
+     "Wrong: it changes, downward.",
+     "Wrong: it reaches zero only at the IRR.",
+     "Correct: a higher rate means lower present value."
+    ]
+   },
+   {
+    "q": "What is the unrealistic assumption in IRR?",
+    "opts": [
+     "That cash flows are reinvested at the IRR itself",
+     "That flows are discounted",
+     "That the life is finite",
+     "That the investment is paid at the start"
+    ],
+    "a": 0,
+    "why": "IRR implicitly assumes reinvestment at the same high rate, which rarely holds, and MIRR corrects it.",
+    "whyopt": [
+     "Correct: reinvestment at the IRR.",
+     "Wrong: discounting is not unrealistic.",
+     "Wrong: a finite life is a normal assumption.",
+     "Wrong: paying at the start is a normal assumption."
+    ]
+   },
+   {
+    "q": "Which is not a discounted cash flow method?",
+    "opts": [
+     "NPV",
+     "IRR",
+     "The profitability index",
+     "The accounting rate of return"
+    ],
+    "a": 3,
+    "why": "The accounting rate of return uses accounting profit without discounting, so it is not a discounted cash flow method.",
+    "whyopt": [
+     "Wrong: NPV is a discounted method.",
+     "Wrong: IRR is a discounted method.",
+     "Wrong: the index is built on present value.",
+     "Correct: it does not discount."
+    ]
+   },
+   {
+    "q": "What is the profitability index decision rule?",
+    "opts": [
+     "Accept if it is above zero",
+     "Accept if it is below 1",
+     "Accept if the index is above 1",
+     "Accept only if it equals 1 exactly"
+    ],
+    "a": 2,
+    "why": "An index above 1 means the present value exceeds the investment, which is a positive NPV.",
+    "whyopt": [
+     "Wrong: the comparison is with 1, not zero.",
+     "Wrong: below 1 means rejection.",
+     "Correct: above 1 means value added.",
+     "Wrong: exactly 1 is break-even, not acceptance."
+    ]
+   },
+   {
+    "q": "Investment 100,000 and an annual flow of 25,000 for five years. What is the IRR, approximately?",
+    "opts": [
+     "12%",
+     "8%",
+     "25%",
+     "4%"
+    ],
+    "a": 1,
+    "why": "The annuity factor is 100,000 / 25,000 = 4.0, which corresponds to about 8% over five years.",
+    "whyopt": [
+     "Wrong: 12% gives a factor below 4.",
+     "Correct: a factor of 4.0 over five years gives about 8%.",
+     "Wrong: 25% is the annual flow over the investment with no discounting.",
+     "Wrong: 4% gives a higher factor."
+    ]
    }
   ],
   "essay": [
