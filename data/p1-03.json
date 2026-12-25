@@ -875,67 +875,67 @@
    {
     "q": "منتج نمو سوقه ١٢٪ وحصته النسبية ١٫٨. كيف يُصنّف في BCG؟",
     "opts": [
-     "بقرة نقدية",
-     "نجمة",
      "علامة استفهام",
-     "كلب"
+     "كلب",
+     "نجمة",
+     "بقرة نقدية"
     ],
-    "a": 1,
+    "a": 2,
     "why": "نمو مرتفع (أعلى من ١٠٪) وحصة نسبية عالية (أعلى من ١٫٠) = نجمة. النجمة تولّد نقدًا كثيرًا وتستهلك نقدًا كثيرًا في الوقت نفسه."
    },
    {
     "q": "منتج نمو سوقه ٢٪ وحصته النسبية ٢٫٥. ما دوره في المحفظة؟",
     "opts": [
-     "مصدر التمويل الأساسي",
-     "يُرشَّح للتخارج",
      "يحتاج استثمارًا كبيرًا",
+     "يُرشَّح للتخارج",
+     "مصدر التمويل الأساسي",
      "أعلى خطرًا في المحفظة"
     ],
-    "a": 0,
+    "a": 2,
     "why": "نمو منخفض وحصة عالية = بقرة نقدية، تولّد نقدًا أكثر مما تستهلك وتُستخدم لتمويل النجمة وعلامة الاستفهام."
    },
    {
     "q": "أي أداة تُحلل جاذبية الصناعة نفسها لا أداء الشركة داخلها؟",
     "opts": [
-     "SWOT",
      "سلسلة القيمة",
-     "قوى بورتر الخمس",
-     "مصفوفة Ansoff"
+     "مصفوفة Ansoff",
+     "SWOT",
+     "قوى بورتر الخمس"
     ],
-    "a": 2,
+    "a": 3,
     "why": "قوى بورتر الخمس تحدد ربحية الصناعة: المشترون، الموردون، الداخلون الجدد، البدائل، والمنافسة القائمة."
    },
    {
     "q": "شركة تبيع منتجًا حاليًا في سوق جديد. أي خيار في Ansoff؟",
     "opts": [
-     "اختراق السوق",
-     "تطوير المنتج",
      "تطوير السوق",
+     "تطوير المنتج",
+     "اختراق السوق",
      "التنويع"
     ],
-    "a": 2,
+    "a": 0,
     "why": "منتج حالي + سوق جديد = تطوير السوق. تطوير المنتج منتج جديد في سوق حالي، والتنويع منتج جديد في سوق جديد."
    },
    {
     "q": "أي مما يلي يميّز استراتيجية قيادة التكلفة؟",
     "opts": [
      "سعر أعلى مقابل قيمة فريدة",
-     "أقل تكلفة مع قيمة مقبولة للعميل",
      "خدمة شريحة ضيقة بعمق",
+     "أقل تكلفة مع قيمة مقبولة للعميل",
      "تجاهل المنافسين"
     ],
-    "a": 1,
+    "a": 2,
     "why": "قيادة التكلفة تعني تقديم قيمة مقبولة بأقل تكلفة في السوق كله، وتحتاج حجمًا وكفاءة تشغيلية، لا مجرد خفض سعر."
    },
    {
     "q": "ما الخطأ في تحليل SWOT الذي يُعد قائمة طويلة دون قرار؟",
     "opts": [
-     "لا خطأ فيه",
      "يُفقد التحليل قيمته لأن الهدف ربط العوامل بمبادرات وميزانيات",
-     "يجب أن يكون داخليًا فقط",
-     "يجب أن يُجرى مرة واحدة للأبد"
+     "يجب أن يُجرى مرة واحدة للأبد",
+     "لا خطأ فيه",
+     "يجب أن يكون داخليًا فقط"
     ],
-    "a": 1,
+    "a": 0,
     "why": "قيمة SWOT في ربط كل قوة بفرصة وكل ضعف بتهديد ثم ترجمتها إلى مبادرة لها مسؤول وميزانية؛ القائمة وحدها وصف لا تحليل."
    },
    {
@@ -952,10 +952,10 @@
    {
     "q": "أي مؤشر يُعد متقدمًا (leading) لا متأخرًا؟",
     "opts": [
-     "صافي الربح السنوي",
+     "التدفق النقدي",
      "رضا العملاء ودوران العاملين",
-     "هامش الربح الإجمالي",
-     "التدفق النقدي"
+     "صافي الربح السنوي",
+     "هامش الربح الإجمالي"
     ],
     "a": 1,
     "why": "المؤشرات المتأخرة تخبرك بما حدث (ربح، هامش، نقد)، والمتقدمة مثل رضا العميل ودوران العاملين تتنبأ بالنتيجة قبل ظهورها."
@@ -1048,10 +1048,10 @@
    {
     "q": "A product has 12% market growth and a relative share of 1.8. How is it classified in BCG?",
     "opts": [
-     "Cash cow",
+     "Dog",
      "Star",
      "Question mark",
-     "Dog"
+     "Cash cow"
     ],
     "a": 1,
     "why": "High growth above 10% with relative share above 1.0 is a star, which both generates and consumes large amounts of cash."
@@ -1059,78 +1059,78 @@
    {
     "q": "A product has 2% growth and a relative share of 2.5. Its role in the portfolio is:",
     "opts": [
-     "Main funding source",
      "Candidate for disposal",
-     "Needs heavy investment",
-     "Highest risk in the portfolio"
+     "Main funding source",
+     "Highest risk in the portfolio",
+     "Needs heavy investment"
     ],
-    "a": 0,
+    "a": 1,
     "why": "Low growth with high share is a cash cow, generating more cash than it consumes and funding the star and question mark."
    },
    {
     "q": "Which tool analyses industry attractiveness rather than a company’s own performance?",
     "opts": [
      "SWOT",
-     "Value chain",
      "Porter’s five forces",
+     "Value chain",
      "Ansoff matrix"
     ],
-    "a": 2,
+    "a": 1,
     "why": "The five forces set industry profitability through buyers, suppliers, entrants, substitutes and rivalry."
    },
    {
     "q": "A company sells an existing product in a new market. Which Ansoff option is that?",
     "opts": [
-     "Market penetration",
      "Product development",
      "Market development",
+     "Market penetration",
      "Diversification"
     ],
-    "a": 2,
+    "a": 1,
     "why": "Existing product in a new market is market development; product development is a new product in an existing market."
    },
    {
     "q": "What distinguishes cost leadership?",
     "opts": [
-     "A higher price for unique value",
      "The lowest cost with acceptable value",
-     "Serving a narrow segment deeply",
-     "Ignoring competitors"
+     "A higher price for unique value",
+     "Ignoring competitors",
+     "Serving a narrow segment deeply"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Cost leadership delivers acceptable value at the lowest cost across the market, which requires volume and operating efficiency."
    },
    {
     "q": "What is wrong with a SWOT that is only a long list?",
     "opts": [
+     "It should be internal only",
      "Nothing",
      "It loses value because the point is to match factors to initiatives and budgets",
-     "It should be internal only",
      "It should be done once and never revisited"
     ],
-    "a": 1,
+    "a": 2,
     "why": "SWOT creates value when each strength is matched to an opportunity and each weakness to a threat, then turned into an owned, funded initiative."
    },
    {
     "q": "A product has −3% growth and a relative share of 0.6. The usual decision is:",
     "opts": [
-     "Heavy investment",
+     "Raise price to make it a star",
      "Keep as a cash cow",
-     "Phase out or divest",
-     "Raise price to make it a star"
+     "Heavy investment",
+     "Phase out or divest"
     ],
-    "a": 2,
+    "a": 3,
     "why": "Low growth with low share is a dog, consuming resources with no future, so it is a candidate for disposal."
    },
    {
     "q": "Which is a leading rather than lagging indicator?",
     "opts": [
-     "Annual net income",
      "Customer satisfaction and staff turnover",
+     "Annual net income",
      "Gross margin",
      "Cash flow"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Lagging indicators report what happened; leading indicators such as satisfaction and turnover anticipate the result."
    }
   ],

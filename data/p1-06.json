@@ -833,10 +833,10 @@
    {
     "q": "أي منهجية تبدأ من الصفر وتُموّل حزم القرار بالأولوية؟",
     "opts": [
-     "التزايدية",
+     "المستمرة",
      "الصفرية",
      "على أساس الأنشطة",
-     "المستمرة"
+     "التزايدية"
     ],
     "a": 1,
     "why": "الموازنة الصفرية تقسم النشاط إلى حزم قرار أساسية وتحسينية، تُرتّب بالأهمية وتُموّل بالترتيب حتى حد الموارد المتاحة."
@@ -845,66 +845,66 @@
     "q": "تكلفة نشاط الشراء ١٢٠٬٠٠٠ على ٤٠٠ أمر، والمتوقع ٤٥٠ أمرًا. ما موازنة النشاط؟",
     "opts": [
      "١٢٠٬٠٠٠",
-     "١٣٥٬٠٠٠",
+     "١٠٨٬٠٠٠",
      "١٥٠٬٠٠٠",
-     "١٠٨٬٠٠٠"
+     "١٣٥٬٠٠٠"
     ],
-    "a": 1,
+    "a": 3,
     "why": "المعدل ١٢٠٬٠٠٠ ÷ ٤٠٠ = ٣٠٠ لكل أمر، والموازنة ٣٠٠ × ٤٥٠ = ١٣٥٬٠٠٠."
    },
    {
     "q": "الموازنة المرنة عند ١١٬٠٠٠ وحدة مع تكلفة ثابتة ٤٠٬٠٠٠ ومتغيرة ٦ للوحدة تساوي:",
     "opts": [
-     "١٠٠٬٠٠٠",
      "١٠٦٬٠٠٠",
      "١١٢٬٠٠٠",
+     "١٠٠٬٠٠٠",
      "٩٤٬٠٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "٤٠٬٠٠٠ + (٦ × ١١٬٠٠٠) = ١٠٦٬٠٠٠. المقارنة بالموازنة الثابتة (١٠٠٬٠٠٠) تُظهر انحرافًا مضللًا قدره ٦٬٠٠٠ سببه زيادة الحجم."
    },
    {
     "q": "ما الفرق بين انحراف الحجم وانحراف الكفاءة؟",
     "opts": [
-     "لا فرق",
-     "الحجم ناتج عن اختلاف النشاط الفعلي عن المخطط، والكفاءة عن استهلاك الوحدة مقارنة بالمعدل",
+     "الحجم يخص الإيراد فقط",
      "الكفاءة تخص الثابتة فقط",
-     "الحجم يخص الإيراد فقط"
+     "لا فرق",
+     "الحجم ناتج عن اختلاف النشاط الفعلي عن المخطط، والكفاءة عن استهلاك الوحدة مقارنة بالمعدل"
     ],
-    "a": 1,
+    "a": 3,
     "why": "الموازنة المرنة تعزل أثر تغير الحجم؛ ما يتبقى بعدها هو فرق الاستهلاك الفعلي لكل وحدة عن المعدل المخطط، أي الكفاءة."
    },
    {
     "q": "الموازنة المستمرة تعني:",
     "opts": [
      "موازنة تُعدّ مرة كل خمس سنوات",
-     "الاحتفاظ بأفق ١٢ شهرًا وتحديثه دوريًا",
      "إلغاء الموازنة السنوية",
-     "موازنة المشروعات فقط"
+     "موازنة المشروعات فقط",
+     "الاحتفاظ بأفق ١٢ شهرًا وتحديثه دوريًا"
     ],
-    "a": 1,
+    "a": 3,
     "why": "تُحدّث الموازنة المستمرة بإضافة فترة جديدة في نهاية الأفق وحذف المنتهية، فيبقى الأفق ١٢ شهرًا دائمًا."
    },
    {
     "q": "أي التكاليف تناسبها الموازنة الصفرية أكثر؟",
     "opts": [
      "المواد المباشرة",
-     "التكاليف الاختيارية كالتدريب والتسويق",
+     "تكلفة المبيعات",
      "الإهلاك",
-     "تكلفة المبيعات"
+     "التكاليف الاختيارية كالتدريب والتسويق"
     ],
-    "a": 1,
+    "a": 3,
     "why": "التكاليف الاختيارية تتكرر تلقائيًا بلا سؤال، فتستفيد أكثر من إعادة التبرير من الصفر. المواد والإهلاك مرتبطة بحجم نشاط أو بسياسة واضحة."
    },
    {
     "q": "في ZBB، الحزمة الأساسية تمثل:",
     "opts": [
+     "الحزمة المرفوضة",
      "أعلى مستوى خدمة",
      "الحد الأدنى لتنفيذ النشاط",
-     "الحزمة المرفوضة",
      "تكلفة السنة السابقة"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الحزمة الأساسية هي الحد الأدنى اللازم لتنفيذ النشاط، والحزمة التحسينية تمثل مستوى خدمة أعلى يُموّل إن توفرت الموارد."
    },
    {
@@ -912,8 +912,8 @@
     "opts": [
      "بطيئة جدًا في الإعداد",
      "تُكرّس الهدر والبند غير الضروري سنة بعد سنة",
-     "لا تُظهر انحرافات",
-     "تحتاج بيانات أنشطة"
+     "تحتاج بيانات أنشطة",
+     "لا تُظهر انحرافات"
     ],
     "a": 1,
     "why": "لأنها تبدأ من السنة السابقة بإضافة نسبة، فتبقى البنود غير الضرورية وتتحول الزيادة إلى حق مكتسب. ميزتها أنها سريعة ورخيصة."
@@ -1005,65 +1005,65 @@
    {
     "q": "Which method starts from zero and funds ranked decision packages?",
     "opts": [
-     "Incremental",
-     "Zero-based",
      "Activity-based",
-     "Rolling"
+     "Rolling",
+     "Zero-based",
+     "Incremental"
     ],
-    "a": 1,
+    "a": 2,
     "why": "ZBB splits activity into base and enhancement packages, ranks them and funds in order until resources are exhausted."
    },
    {
     "q": "Purchasing costs 120,000 for 400 orders and 450 are expected. The activity budget is:",
     "opts": [
+     "150,000",
      "120,000",
      "135,000",
-     "150,000",
      "108,000"
     ],
-    "a": 1,
+    "a": 2,
     "why": "The rate is 120,000 ÷ 400 = 300 per order, so 300 × 450 = 135,000."
    },
    {
     "q": "A flexible budget at 11,000 units with fixed cost 40,000 and variable 6 per unit is:",
     "opts": [
-     "100,000",
      "106,000",
+     "100,000",
      "112,000",
      "94,000"
     ],
-    "a": 1,
+    "a": 0,
     "why": "40,000 + (6 × 11,000) = 106,000. Comparing with the fixed budget of 100,000 would show a misleading 6,000 variance caused by volume."
    },
    {
     "q": "The difference between a volume and an efficiency variance is:",
     "opts": [
-     "None",
-     "Volume comes from activity differing from plan, efficiency from unit consumption versus the planned rate",
      "Efficiency applies to fixed cost only",
-     "Volume relates to revenue only"
+     "None",
+     "Volume relates to revenue only",
+     "Volume comes from activity differing from plan, efficiency from unit consumption versus the planned rate"
     ],
-    "a": 1,
+    "a": 3,
     "why": "The flexible budget removes the volume effect; what remains is the difference between actual consumption per unit and the planned rate, which is efficiency."
    },
    {
     "q": "A rolling budget means:",
     "opts": [
-     "A budget prepared every five years",
      "Keeping a twelve-month horizon and updating it periodically",
      "Abolishing the annual budget",
+     "A budget prepared every five years",
      "Project budgeting only"
     ],
-    "a": 1,
+    "a": 0,
     "why": "A new period is added at the end as the expired one is dropped, so the horizon is always twelve months."
    },
    {
     "q": "Which costs suit zero-based budgeting most?",
     "opts": [
-     "Direct materials",
+     "Cost of sales",
      "Discretionary costs such as training and marketing",
      "Depreciation",
-     "Cost of sales"
+     "Direct materials"
     ],
     "a": 1,
     "why": "Discretionary costs renew automatically without question, so re-justifying them from zero adds most value."
@@ -1082,12 +1082,12 @@
    {
     "q": "The main weakness of incremental budgeting is:",
     "opts": [
-     "It is very slow to prepare",
      "It perpetuates waste and unnecessary lines year after year",
+     "It needs activity data",
      "It shows no variances",
-     "It needs activity data"
+     "It is very slow to prepare"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Starting from last year with a percentage keeps unnecessary lines and turns increments into entitlements; its strength is speed and low cost."
    }
   ],

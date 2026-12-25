@@ -853,9 +853,9 @@
     "q": "مبيعات ١٬٠٠٠٬٠٠٠ وأصول متغيرة ٦٠٠٬٠٠٠ والتزامات تلقائية ١٥٠٬٠٠٠ وهامش صافي ٨٪ وتوزيعات ٤٠٪، والنمو المخطط ٢٠٪. ما الاحتياج الإضافي للتمويل؟",
     "opts": [
      "٣٢٬٤٠٠",
-     "٥٧٬٦٠٠",
+     "٩٠٬٠٠٠",
      "١٢٠٬٠٠٠",
-     "٩٠٬٠٠٠"
+     "٥٧٬٦٠٠"
     ],
     "a": 0,
     "why": "(٠٫٦ × ٢٠٠٬٠٠٠ = ١٢٠٬٠٠٠) − (٠٫١٥ × ٢٠٠٬٠٠٠ = ٣٠٬٠٠٠) − (٠٫٠٨ × ١٬٢٠٠٬٠٠٠ × ٠٫٦ = ٥٧٬٦٠٠) = ٣٢٬٤٠٠."
@@ -863,10 +863,10 @@
    {
     "q": "أي بند لا يتغير تلقائيًا مع زيادة المبيعات في طريقة نسبة المبيعات؟",
     "opts": [
-     "المدينون",
+     "الدائنون",
      "المخزون",
      "القرض طويل الأجل",
-     "الدائنون"
+     "المدينون"
     ],
     "a": 2,
     "why": "القرض ورأس المال يتغيران بقرار تمويلي لا تلقائيًا مع النشاط، بخلاف المدينين والمخزون والدائنين."
@@ -874,10 +874,10 @@
    {
     "q": "إذا كان ROE ٢٢٫٩٪ ونسبة الاحتجاز ٦٠٪، فمعدل النمو المستدام:",
     "opts": [
-     "٢٢٫٩٪",
+     "٣٦٫٦٪",
      "١٣٫٧٪",
      "٦٠٪",
-     "٣٦٫٦٪"
+     "٢٢٫٩٪"
     ],
     "a": 1,
     "why": "معدل النمو المستدام = ROE × نسبة الاحتجاز = ٢٢٫٩٪ × ٠٫٦ ≈ ١٣٫٧٪، وهو النمو الممكن دون تمويل خارجي جديد."
@@ -887,8 +887,8 @@
     "opts": [
      "يزيد",
      "ينخفض بمقدار ١٩٬٢٠٠ ليصبح ١٣٬٢٠٠",
-     "لا يتغير",
-     "يصبح صفرًا"
+     "يصبح صفرًا",
+     "لا يتغير"
     ],
     "a": 1,
     "why": "الأرباح المحتجزة تصبح ٠٫٠٨ × ١٬٢٠٠٬٠٠٠ × ٠٫٨ = ٧٦٬٨٠٠ بدل ٥٧٬٦٠٠، فينخفض الاحتياج إلى ١٣٬٢٠٠."
@@ -897,44 +897,44 @@
     "q": "في السيناريو المتشائم بانخفاض المبيعات ١٠٪، تكون النتيجة عادةً:",
     "opts": [
      "احتياج تمويل أكبر",
-     "فائض نقدي",
      "لا تغيير",
-     "زيادة الأصول"
+     "زيادة الأصول",
+     "فائض نقدي"
     ],
-    "a": 1,
+    "a": 3,
     "why": "انخفاض المبيعات يقلل احتياج الأصول والالتزامات التلقائية ويبقى جزء من الأرباح المحتجزة، فينتج فائض نقدي في المثال ٩٩٬٠٠٠."
    },
    {
     "q": "الأصول الثابتة المستغلة بالكامل تُعامل في AFN بـ:",
     "opts": [
      "نسبة ثابتة من المبيعات",
-     "قفزة استثمارية محددة لا نسبة",
      "لا تتغير أبدًا",
+     "قفزة استثمارية محددة لا نسبة",
      "تُستبعد من الحساب"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الأصل المستغل بالكامل لا يمكنه استيعاب نمو إلا باستثمار جديد محدد المبلغ، فتُضاف قفزة استثمارية بدل نسبة من المبيعات."
    },
    {
     "q": "ما الفرق بين تحليل الحساسية وتحليل السيناريو؟",
     "opts": [
-     "لا فرق",
      "الحساسية تغيّر متغيرًا واحدًا والسيناريو عدة متغيرات متسقة",
+     "لا فرق",
      "السيناريو للربح فقط",
      "الحساسية للنقد فقط"
     ],
-    "a": 1,
+    "a": 0,
     "why": "الحساسية تعزل أثر متغير واحد، والسيناريو يختبر بيئة متسقة بتغيير عدة متغيرات معًا، ويُستخدم لاختبار متانة الخطة."
    },
    {
     "q": "ميزانية مخططة مجموع أصولها ١٬٠٠٠٬٠٠٠ ومجموع التزاماتها وحقوق ملكيتها ٩٦٧٬٦٠٠. ماذا يعني الفرق؟",
     "opts": [
-     "خطأ حسابي دائمًا",
-     "احتياج تمويل إضافي لم يُدرج بعد",
      "فائض نقدي",
-     "إهلاك غير محسوب"
+     "إهلاك غير محسوب",
+     "خطأ حسابي دائمًا",
+     "احتياج تمويل إضافي لم يُدرج بعد"
     ],
-    "a": 1,
+    "a": 3,
     "why": "الفرق ٣٢٬٤٠٠ هو التمويل المطلوب. الميزانية المخططة يجب أن تتوازن بعد إدراج مصدر التمويل، وإن لم يتوازَ بعد ذلك فهو خطأ حسابي."
    }
   ],
@@ -1007,65 +1007,65 @@
    {
     "q": "Sales 1,000,000, variable assets 600,000, spontaneous liabilities 150,000, net margin 8%, payout 40%, planned growth 20%. AFN is:",
     "opts": [
-     "32,400",
+     "90,000",
      "57,600",
      "120,000",
-     "90,000"
+     "32,400"
     ],
-    "a": 0,
+    "a": 3,
     "why": "(0.6 × 200,000 = 120,000) − (0.15 × 200,000 = 30,000) − (0.08 × 1,200,000 × 0.6 = 57,600) = 32,400."
    },
    {
     "q": "Which item does not vary automatically with sales under the percentage-of-sales method?",
     "opts": [
-     "Receivables",
-     "Inventory",
      "Long-term debt",
-     "Payables"
+     "Payables",
+     "Receivables",
+     "Inventory"
     ],
-    "a": 2,
+    "a": 0,
     "why": "Debt and share capital change by financing decision, unlike receivables, inventory and payables."
    },
    {
     "q": "With ROE of 22.9% and a retention ratio of 60%, sustainable growth is:",
     "opts": [
-     "22.9%",
-     "13.7%",
      "60%",
-     "36.6%"
+     "36.6%",
+     "22.9%",
+     "13.7%"
     ],
-    "a": 1,
+    "a": 3,
     "why": "Sustainable growth = 22.9% × 0.6 ≈ 13.7%, the growth possible with no new external funding."
    },
    {
     "q": "What happens to AFN if retention rises from 60% to 80% in the example?",
     "opts": [
-     "It rises",
      "It falls by 19,200 to 13,200",
+     "It becomes zero",
      "It does not change",
-     "It becomes zero"
+     "It rises"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Retained earnings become 0.08 × 1,200,000 × 0.8 = 76,800 instead of 57,600, so AFN falls to 13,200."
    },
    {
     "q": "In a pessimistic scenario with sales 10% lower, the usual result is:",
     "opts": [
-     "A larger funding need",
-     "A cash surplus",
      "No change",
-     "Higher assets"
+     "Higher assets",
+     "A larger funding need",
+     "A cash surplus"
     ],
-    "a": 1,
+    "a": 3,
     "why": "Lower sales reduce the asset and payable increase while retained earnings remain positive, producing a surplus of 99,000 in the example."
    },
    {
     "q": "Fully used fixed assets are treated in AFN as:",
     "opts": [
-     "A constant percentage of sales",
-     "A discrete investment step",
      "Never changing",
-     "Excluded from the calculation"
+     "A discrete investment step",
+     "Excluded from the calculation",
+     "A constant percentage of sales"
     ],
     "a": 1,
     "why": "A fully used asset cannot absorb growth without a specific new investment, so a discrete step is added rather than a percentage of sales."
@@ -1073,10 +1073,10 @@
    {
     "q": "The difference between sensitivity analysis and scenario analysis is:",
     "opts": [
-     "None",
+     "Sensitivity applies only to cash",
      "Sensitivity changes one variable while a scenario changes several consistently",
-     "Scenarios apply only to profit",
-     "Sensitivity applies only to cash"
+     "None",
+     "Scenarios apply only to profit"
     ],
     "a": 1,
     "why": "Sensitivity isolates one variable; a scenario tests a consistent environment by moving several variables together."
@@ -1085,11 +1085,11 @@
     "q": "A budgeted balance sheet shows assets of 1,000,000 and liabilities plus equity of 967,600. The difference means:",
     "opts": [
      "Always an arithmetic error",
-     "Additional funding not yet included",
      "A cash surplus",
-     "Unrecorded depreciation"
+     "Unrecorded depreciation",
+     "Additional funding not yet included"
     ],
-    "a": 1,
+    "a": 3,
     "why": "The 32,400 gap is the funding required; the sheet balances only after the funding source is included. A gap remaining after that is an arithmetic error."
    }
   ],

@@ -974,89 +974,89 @@
    {
     "q": "مبيعات الربع الأول ٥٬٠٠٠ ومبيعات الربع الثاني ٦٬٠٠٠، ومخزون آخر المدة ٢٠٪ من مبيعات الربع التالي، ومخزون البداية ١٬٠٠٠. ما إنتاج الربع الأول؟",
     "opts": [
-     "٥٬٠٠٠",
      "٥٬٢٠٠",
      "٦٬٢٠٠",
+     "٥٬٠٠٠",
      "٤٬٨٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "الإنتاج = ٥٬٠٠٠ + (٢٠٪ × ٦٬٠٠٠ = ١٬٢٠٠) − ١٬٠٠٠ = ٥٬٢٠٠. مساواة الإنتاج بالمبيعات أهم خطأ في هذا الموضوع."
    },
    {
     "q": "احتياج الإنتاج ١٥٬٦٠٠ كجم، ومخزون المواد النهائي ١٬٨٦٠، والابتدائي ١٬٥٠٠. ما المشتريات؟",
     "opts": [
+     "١٤٬٢٤٠ كجم",
      "١٥٬٦٠٠ كجم",
      "١٥٬٩٦٠ كجم",
-     "١٦٬٩٠٠ كجم",
-     "١٤٬٢٤٠ كجم"
+     "١٦٬٩٠٠ كجم"
     ],
-    "a": 1,
+    "a": 2,
     "why": "١٥٬٦٠٠ + ١٬٨٦٠ − ١٬٥٠٠ = ١٥٬٩٦٠ كجم، وتكلفتها ٧٩٬٨٠٠ بسعر ٥."
    },
    {
     "q": "أي بند يُستبعد من المدفوعات في الموازنة النقدية؟",
     "opts": [
      "العمالة المباشرة",
-     "الإهلاك",
      "مدفوعات المواد",
+     "الإهلاك",
      "مصاريف البيع النقدية"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الإهلاك مصروف غير نقدي، فيظهر في قائمة الدخل المخططة ولا يدخل المدفوعات النقدية."
    },
    {
     "q": "مبيعات ٢٠٠٬٠٠٠ تُحصّل ٧٠٪ في الربع، ولدى الشركة مدينون سابقون ٤٠٬٠٠٠. ما التحصيلات؟",
     "opts": [
+     "٢٢٠٬٠٠٠",
      "١٤٠٬٠٠٠",
      "١٨٠٬٠٠٠",
-     "٢٠٠٬٠٠٠",
-     "٢٢٠٬٠٠٠"
+     "٢٠٠٬٠٠٠"
     ],
-    "a": 1,
+    "a": 2,
     "why": "٧٠٪ × ٢٠٠٬٠٠٠ = ١٤٠٬٠٠٠، مضافًا إليها تحصيل المدينين السابقين ٤٠٬٠٠٠، فالإجمالي ١٨٠٬٠٠٠."
    },
    {
     "q": "التكلفة المتغيرة للوحدة ٤٣ والسعر ٤٠. ما دلالة ذلك؟",
     "opts": [
-     "هامش مساهمة موجب ٣",
-     "هامش مساهمة سالب ٣ لكل وحدة",
      "تعادل",
-     "ربح مؤكد"
+     "ربح مؤكد",
+     "هامش مساهمة سالب ٣ لكل وحدة",
+     "هامش مساهمة موجب ٣"
     ],
-    "a": 1,
+    "a": 2,
     "why": "هامش المساهمة = ٤٠ − ٤٣ = −٣، أي أن كل وحدة تبيعها تخسر ٣ قبل تحميل التكاليف الثابتة، وهي مشكلة تسعير تكشفها الموازنة."
    },
    {
     "q": "ما أول موازنة تُعدّ في الموازنة الشاملة؟",
     "opts": [
      "موازنة الإنتاج",
-     "موازنة المبيعات",
      "الموازنة النقدية",
+     "موازنة المبيعات",
      "موازنة المشتريات"
     ],
-    "a": 1,
+    "a": 2,
     "why": "المبيعات هي المتغير الحاكم الذي تُشتق منه بقية الموازنات، لذلك تُعدّ أولًا ثم يُبنى عليها الإنتاج فالمواد."
    },
    {
     "q": "تكاليف صناعية ٨٠٬٨٠٠ منها إهلاك ١٠٬٠٠٠. ما المبلغ النقدي في الموازنة النقدية؟",
     "opts": [
-     "٨٠٬٨٠٠",
      "٧٠٬٨٠٠",
+     "٨٠٬٨٠٠",
      "٩٠٬٨٠٠",
      "٦٠٬٠٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "يُستبعد الإهلاك غير النقدي فيكون المدفوع نقدًا ٧٠٬٨٠٠. إدراج الإهلاك يضخم المدفوعات ويُظهر عجزًا غير حقيقي."
    },
    {
     "q": "الميزانية المخططة تُبنى من:",
     "opts": [
-     "قائمة الدخل المخططة فقط",
-     "أرصدة البداية مضافًا إليها حركة الفترة",
      "الموازنة النقدية فقط",
-     "مبيعات السنة السابقة"
+     "مبيعات السنة السابقة",
+     "أرصدة البداية مضافًا إليها حركة الفترة",
+     "قائمة الدخل المخططة فقط"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الميزانية المخططة تجمع أرصدة البداية مع حركة الفترة (نقد، مدينون، مخزون، أصول، دائنون، قروض، حقوق ملكية)، ويجب أن يتطابق النقد فيها مع رصيد الموازنة النقدية."
    }
   ],
@@ -1133,21 +1133,21 @@
    {
     "q": "Q1 sales are 5,000, Q2 sales 6,000, closing inventory is 20% of next quarter’s sales and opening is 1,000. Q1 production is:",
     "opts": [
+     "4,800",
      "5,000",
      "5,200",
-     "6,200",
-     "4,800"
+     "6,200"
     ],
-    "a": 1,
+    "a": 2,
     "why": "5,000 + 1,200 − 1,000 = 5,200. Setting production equal to sales is the most common error in this topic."
    },
    {
     "q": "Production usage is 15,600 kg, closing materials 1,860 and opening 1,500. Purchases are:",
     "opts": [
-     "15,600 kg",
+     "14,240 kg",
      "15,960 kg",
      "16,900 kg",
-     "14,240 kg"
+     "15,600 kg"
     ],
     "a": 1,
     "why": "15,600 + 1,860 − 1,500 = 15,960 kg, costing 79,800 at 5 per kg."
@@ -1155,20 +1155,20 @@
    {
     "q": "Which item is excluded from cash payments in the cash budget?",
     "opts": [
-     "Direct labour",
-     "Depreciation",
      "Materials payments",
-     "Cash selling costs"
+     "Cash selling costs",
+     "Direct labour",
+     "Depreciation"
     ],
-    "a": 1,
+    "a": 3,
     "why": "Depreciation is non-cash, so it appears in the budgeted income statement and not in cash payments."
    },
    {
     "q": "Sales of 200,000 are collected 70% in the quarter and opening receivables are 40,000. Collections are:",
     "opts": [
-     "140,000",
-     "180,000",
      "200,000",
+     "180,000",
+     "140,000",
      "220,000"
     ],
     "a": 1,
@@ -1177,10 +1177,10 @@
    {
     "q": "Variable cost per unit is 43 and the price is 40. This means:",
     "opts": [
-     "A positive contribution of 3",
+     "A certain profit",
      "A negative contribution of 3 per unit",
      "Break-even",
-     "A certain profit"
+     "A positive contribution of 3"
     ],
     "a": 1,
     "why": "Contribution is 40 − 43 = −3, so each unit loses 3 before fixed costs, which points to a pricing problem."
@@ -1188,9 +1188,9 @@
    {
     "q": "Which budget is prepared first in the master budget?",
     "opts": [
-     "Production",
-     "Sales",
      "Cash",
+     "Sales",
+     "Production",
      "Purchases"
     ],
     "a": 1,
@@ -1199,10 +1199,10 @@
    {
     "q": "Overhead is 80,800 including 10,000 depreciation. The cash amount in the cash budget is:",
     "opts": [
-     "80,800",
+     "60,000",
      "70,800",
      "90,800",
-     "60,000"
+     "80,800"
     ],
     "a": 1,
     "why": "Removing the 10,000 non-cash depreciation leaves 70,800 of cash overhead."
@@ -1211,11 +1211,11 @@
     "q": "The budgeted balance sheet is built from:",
     "opts": [
      "The budgeted income statement only",
-     "Opening balances plus the period’s movements",
      "The cash budget only",
+     "Opening balances plus the period’s movements",
      "Last year’s sales"
     ],
-    "a": 1,
+    "a": 2,
     "why": "It rolls opening balances forward with the period’s movements, and its cash must equal the closing cash in the cash budget."
    }
   ],

@@ -863,12 +863,12 @@
    {
     "q": "ربح تشغيلي ٢٠٠٬٠٠٠ وأصول ١٬٠٠٠٬٠٠٠ ومبيعات ٢٬٠٠٠٬٠٠٠. ما ROI؟",
     "opts": [
-     "١٠٪",
      "٢٠٪",
-     "٢٫٠",
-     "٥٪"
+     "٥٪",
+     "١٠٪",
+     "٢٫٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "٢٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ٢٠٪، وهو أيضًا هامش ١٠٪ × دوران ٢٫٠."
    },
    {
@@ -876,8 +876,8 @@
     "opts": [
      "يقبل لأن العائد أعلى من تكلفة رأس المال",
      "يرفض لأن نسبته تنخفض",
-     "يقبل لأن RI يزيد",
-     "لا يستطيع التحديد"
+     "لا يستطيع التحديد",
+     "يقبل لأن RI يزيد"
     ],
     "a": 1,
     "why": "المدير المقاس بالـROI يرفض المشروع لأن النسبة تنخفض من ٢٠٪ إلى ١٩٫٤٪، مع أن القرار يضر بالشركة لأن العائد أعلى من تكلفة رأس المال."
@@ -885,32 +885,32 @@
    {
     "q": "ما RI الحالي إذا كان الربح ٢٠٠٬٠٠٠ والأصول ١٬٠٠٠٬٠٠٠ وتكلفة رأس المال ١٢٪؟",
     "opts": [
+     "٤٠٬٠٠٠",
      "٨٠٬٠٠٠",
      "١٢٠٬٠٠٠",
-     "٢٠٠٬٠٠٠",
-     "٤٠٬٠٠٠"
+     "٢٠٠٬٠٠٠"
     ],
-    "a": 0,
+    "a": 1,
     "why": "٢٠٠٬٠٠٠ − (١٢٪ × ١٬٠٠٠٬٠٠٠ = ١٢٠٬٠٠٠) = ٨٠٬٠٠٠، وبعد المشروع يصبح ١٠٤٬٠٠٠ فيقبله المدير."
    },
    {
     "q": "ما أكبر عيب في الدخل المتبقي كمقياس أداء؟",
     "opts": [
-     "لا يأخذ تكلفة رأس المال",
-     "مبلغ مطلق يصعّب المقارنة بين أقسام مختلفة الحجم",
      "يشجع رفض المشروعات الجيدة",
-     "لا يمكن حسابه"
+     "لا يأخذ تكلفة رأس المال",
+     "لا يمكن حسابه",
+     "مبلغ مطلق يصعّب المقارنة بين أقسام مختلفة الحجم"
     ],
-    "a": 1,
+    "a": 3,
     "why": "RI مبلغ لا نسبة، فقسم كبير قد يظهر RI أعلى مع كفاءة أقل. لذلك تُستخدم ROI للمقارنة وRI للقرار الاستثماري."
    },
    {
     "q": "EVA = NOPAT − (WACC × رأس المال). إذا كان NOPAT ١٦٠٬٠٠٠ وWACC ١٢٪ ورأس المال ١٬٠٠٠٬٠٠٠، فما EVA؟",
     "opts": [
      "٤٠٬٠٠٠",
-     "١٦٠٬٠٠٠",
+     "٢٨٠٬٠٠٠",
      "١٢٠٬٠٠٠",
-     "٢٨٠٬٠٠٠"
+     "١٦٠٬٠٠٠"
     ],
     "a": 0,
     "why": "١٦٠٬٠٠٠ − ١٢٠٬٠٠٠ = ٤٠٬٠٠٠، أي أن القسم يخلق قيمة بعد تغطية تكلفة رأس المال."
@@ -920,8 +920,8 @@
     "opts": [
      "الربح التشغيلي",
      "نسبة العيوب وزمن الدورة",
-     "العائد على الأصول",
-     "التدفق النقدي"
+     "التدفق النقدي",
+     "العائد على الأصول"
     ],
     "a": 1,
     "why": "نسبة العيوب وزمن الدورة مؤشرات تشغيلية تتنبأ بالنتيجة المالية، بينما الربح والعائد والتدفق النقدي نتائج متأخرة."
@@ -929,23 +929,23 @@
    {
     "q": "في بطاقة الأداء المتوازن، ما العلاقة بين المنظورات؟",
     "opts": [
+     "كل منظور يُقاس شهريًا فقط",
      "مؤشرات مستقلة تُجمع معًا",
      "علاقة سببية من التعلم والنمو إلى العمليات فالعميل فالمالي",
-     "ترتيب أبجدي",
-     "كل منظور يُقاس شهريًا فقط"
+     "ترتيب أبجدي"
     ],
-    "a": 1,
+    "a": 2,
     "why": "البطاقة فرضية سببية: تحسين التعلم يقود لتحسين العمليات، وهو يقود لرضا العميل، وهو يقود للنتيجة المالية."
    },
    {
     "q": "لماذا ترتفع ROI أحيانًا مع تقادم الأصول؟",
     "opts": [
      "لأن الربح يزيد",
+     "لأن تكلفة رأس المال تنخفض",
      "لأن القيمة الدفترية تتناقص بالإهلاك",
-     "لأن المبيعات تزيد",
-     "لأن تكلفة رأس المال تنخفض"
+     "لأن المبيعات تزيد"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الأصول المستثمرة بالقيمة الدفترية تتناقص مع الإهلاك، فيرتفع العائد حسابيًا دون تحسن حقيقي، وهو أثر يجب مراعاته عند المقارنة."
    }
   ],
@@ -1025,54 +1025,54 @@
    {
     "q": "Operating profit 200,000, assets 1,000,000 and sales 2,000,000. ROI is:",
     "opts": [
-     "10%",
      "20%",
+     "5%",
      "2.0",
-     "5%"
+     "10%"
     ],
-    "a": 1,
+    "a": 0,
     "why": "200,000 ÷ 1,000,000 = 20%, which is also a 10% margin times 2.0 asset turnover."
    },
    {
     "q": "A project returns 18%, the cost of capital is 12% and the division’s current ROI is 20%. A manager measured on ROI will:",
     "opts": [
-     "Accept because the return beats the cost of capital",
      "Reject because the ratio falls",
-     "Accept because RI rises",
-     "Be unable to decide"
+     "Accept because the return beats the cost of capital",
+     "Be unable to decide",
+     "Accept because RI rises"
     ],
-    "a": 1,
+    "a": 0,
     "why": "The ROI manager rejects because the ratio falls from 20% to 19.4%, although the decision harms the company since the return beats the cost of capital."
    },
    {
     "q": "With profit of 200,000, assets of 1,000,000 and a 12% cost of capital, RI is:",
     "opts": [
-     "80,000",
-     "120,000",
      "200,000",
+     "120,000",
+     "80,000",
      "40,000"
     ],
-    "a": 0,
+    "a": 2,
     "why": "200,000 − (12% × 1,000,000 = 120,000) = 80,000, rising to 104,000 after the project, which is why the manager accepts."
    },
    {
     "q": "The main weakness of residual income is that it:",
     "opts": [
      "Ignores the cost of capital",
-     "Is an absolute amount, making comparison across sizes hard",
      "Encourages rejecting good projects",
-     "Cannot be computed"
+     "Cannot be computed",
+     "Is an absolute amount, making comparison across sizes hard"
     ],
-    "a": 1,
+    "a": 3,
     "why": "RI is an amount rather than a ratio, so a large division can show a higher RI with lower efficiency; ROI is used for comparison."
    },
    {
     "q": "NOPAT is 160,000, WACC 12% and capital 1,000,000. EVA is:",
     "opts": [
      "40,000",
+     "280,000",
      "160,000",
-     "120,000",
-     "280,000"
+     "120,000"
     ],
     "a": 0,
     "why": "160,000 − 120,000 = 40,000, meaning the division creates value after covering its capital charge."
@@ -1080,34 +1080,34 @@
    {
     "q": "Which is a leading indicator?",
     "opts": [
-     "Operating profit",
      "Defect rate and cycle time",
+     "Cash flow",
      "Return on assets",
-     "Cash flow"
+     "Operating profit"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Defect rate and cycle time are operational measures that anticipate the financial result, while profit, return and cash flow are lagging."
    },
    {
     "q": "In the balanced scorecard the perspectives are related by:",
     "opts": [
-     "Independent measures added together",
-     "A causal chain from learning and growth to processes, customers and financials",
+     "Monthly reporting only",
      "Alphabetical order",
-     "Monthly reporting only"
+     "Independent measures added together",
+     "A causal chain from learning and growth to processes, customers and financials"
     ],
-    "a": 1,
+    "a": 3,
     "why": "The scorecard is a causal hypothesis: better learning improves processes, which improves customer outcomes, which improves financial results."
    },
    {
     "q": "Why can ROI rise as assets age?",
     "opts": [
-     "Because profit rises",
-     "Because book value falls with depreciation",
+     "Because the cost of capital falls",
      "Because sales rise",
-     "Because the cost of capital falls"
+     "Because book value falls with depreciation",
+     "Because profit rises"
     ],
-    "a": 1,
+    "a": 2,
     "why": "Assets measured at book value fall with depreciation, so the ratio rises without any real improvement, an effect to consider when comparing divisions."
    }
   ],

@@ -953,8 +953,8 @@
     "opts": [
      "٥٧٬٥٠٠",
      "٣٥٬٠٠٠",
-     "٤٢٬٥٠٠",
-     "٥٠٬٠٠٠"
+     "٥٠٬٠٠٠",
+     "٤٢٬٥٠٠"
     ],
     "a": 0,
     "why": "٢٠٬٠٠٠ + ١٥٬٠٠٠ + (١٥٬٠٠٠ × ١٫٥ = ٢٢٬٥٠٠) = ٥٧٬٥٠٠."
@@ -962,43 +962,43 @@
    {
     "q": "المحمّل ٣٧٬٥٠٠ والفعلي ٣٠٬٠٠٠. ما المعالجة؟",
     "opts": [
-     "تحميل ناقص ٧٬٥٠٠ يُضاف لتكلفة المبيعات",
-     "تحميل زائد ٧٬٥٠٠ يُخصم من تكلفة المبيعات",
      "يُرحّل للأصول",
-     "يُغلق في حقوق الملكية"
+     "تحميل ناقص ٧٬٥٠٠ يُضاف لتكلفة المبيعات",
+     "يُغلق في حقوق الملكية",
+     "تحميل زائد ٧٬٥٠٠ يُخصم من تكلفة المبيعات"
     ],
-    "a": 1,
+    "a": 3,
     "why": "المحمّل أكبر من الفعلي = تحميل زائد، فيُخصم من تكلفة المبيعات ويخفضها. الناقص هو العكس."
    },
    {
     "q": "في ABC، ما معدل نشاط الإعداد إذا كانت تكلفته ١٥٠٬٠٠٠ وعدد الإعدادات ٢٥٠؟",
     "opts": [
-     "٦٠٠ لكل إعداد",
      "٧٥٠ لكل إعداد",
-     "٥٠٠ لكل إعداد",
-     "١٥٠ لكل إعداد"
+     "١٥٠ لكل إعداد",
+     "٦٠٠ لكل إعداد",
+     "٥٠٠ لكل إعداد"
     ],
-    "a": 0,
+    "a": 2,
     "why": "١٥٠٬٠٠٠ ÷ ٢٥٠ = ٦٠٠، ويُحمّل المنتج بعدد إعداداته الفعلي."
    },
    {
     "q": "متى يعطي التحميل التقليدي نفس نتيجة ABC؟",
     "opts": [
-     "عندما تختلف كثافة الأنشطة بين المنتجات",
      "عندما تستهلك المنتجات الأنشطة بالنسب نفسها",
-     "عندما يكون هناك منتج واحد فقط",
-     "دائمًا"
+     "عندما تختلف كثافة الأنشطة بين المنتجات",
+     "دائمًا",
+     "عندما يكون هناك منتج واحد فقط"
     ],
-    "a": 1,
+    "a": 0,
     "why": "الاختلاف ينشأ من اختلاف كثافة استهلاك الأنشطة. مع التماثل يتساوى التحميلان، ولهذا لا يفيد ABC في البيئات البسيطة."
    },
    {
     "q": "أي مما يلي يُعد محرك تكلفة مناسبًا لتكاليف إعداد الآلات؟",
     "opts": [
-     "عدد العاملين",
-     "عدد الإعدادات",
      "قيمة المواد",
-     "عدد العملاء"
+     "عدد الإعدادات",
+     "عدد العملاء",
+     "عدد العاملين"
     ],
     "a": 1,
     "why": "المحرك يجب أن يعكس سبب التكلفة، وعدد الإعدادات هو السبب المباشر لتكاليف الإعداد."
@@ -1006,34 +1006,34 @@
    {
     "q": "ما أثر ABC عادةً على المنتجات منخفضة الحجم عالية التعقيد؟",
     "opts": [
-     "تخفيض تكلفتها",
-     "زيادة تكلفتها",
+     "إلغاء تكلفتها",
      "لا أثر",
-     "إلغاء تكلفتها"
+     "تخفيض تكلفتها",
+     "زيادة تكلفتها"
     ],
-    "a": 1,
+    "a": 3,
     "why": "هذه المنتجات تستهلك أنشطة كثيرة (إعدادات، أوامر شراء، فحوص) فتحملها ABC بتكلفة أعلى من التحميل التقليدي."
    },
    {
     "q": "تكلفة دورة الحياة تشمل:",
     "opts": [
-     "تكلفة الإنتاج فقط",
-     "التصميم والتطوير والإنتاج والتسويق والخدمة والتخلص",
      "المواد والعمالة فقط",
-     "التكاليف غير المباشرة فقط"
+     "التكاليف غير المباشرة فقط",
+     "تكلفة الإنتاج فقط",
+     "التصميم والتطوير والإنتاج والتسويق والخدمة والتخلص"
     ],
-    "a": 1,
+    "a": 3,
     "why": "دورة الحياة تجمع تكاليف المنتج كاملة من التصميم حتى التخلص، وكثير منها يُتخذ قراره في التصميم."
    },
    {
     "q": "الوحدات المكافئة تُستخدم في:",
     "opts": [
+     "ABC",
      "تكلفة أوامر التشغيل",
      "التكلفة المرحلية مع إنتاج غير مكتمل",
-     "تكلفة المشروع",
-     "ABC"
+     "تكلفة المشروع"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الوحدات المكافئة = المكتملة + (تحت التشغيل × نسبة الإتمام)، وتُستخدم في التكلفة المرحلية لقياس الإنتاج غير المكتمل."
    }
   ],
@@ -1115,21 +1115,21 @@
    {
     "q": "A job uses materials of 20,000 and labour of 15,000 with overhead at 150% of labour. The job cost is:",
     "opts": [
-     "57,500",
      "35,000",
-     "42,500",
-     "50,000"
+     "57,500",
+     "50,000",
+     "42,500"
     ],
-    "a": 0,
+    "a": 1,
     "why": "20,000 + 15,000 + (15,000 × 1.5 = 22,500) = 57,500."
    },
    {
     "q": "Applied overhead is 37,500 against actual of 30,000. The treatment is:",
     "opts": [
-     "Under-absorbed 7,500 added to cost of sales",
-     "Over-absorbed 7,500 deducted from cost of sales",
      "Capitalised",
-     "Closed to equity"
+     "Over-absorbed 7,500 deducted from cost of sales",
+     "Closed to equity",
+     "Under-absorbed 7,500 added to cost of sales"
     ],
     "a": 1,
     "why": "Applied above actual is over-absorption, deducted from cost of sales; under-absorption is the reverse."
@@ -1138,9 +1138,9 @@
     "q": "In ABC, the set-up rate with a pool cost of 150,000 and 250 set-ups is:",
     "opts": [
      "600 per set-up",
+     "150 per set-up",
      "750 per set-up",
-     "500 per set-up",
-     "150 per set-up"
+     "500 per set-up"
     ],
     "a": 0,
     "why": "150,000 ÷ 250 = 600, and each product is charged for its own number of set-ups."
@@ -1148,43 +1148,43 @@
    {
     "q": "Traditional costing matches ABC when:",
     "opts": [
-     "Products differ in activity intensity",
-     "Products consume activities in the same proportions",
+     "Always",
      "There is only one product",
-     "Always"
+     "Products differ in activity intensity",
+     "Products consume activities in the same proportions"
     ],
-    "a": 1,
+    "a": 3,
     "why": "The difference comes from differing activity intensity; with uniform consumption the two methods agree, which is why ABC adds little in simple settings."
    },
    {
     "q": "Which is a suitable driver for machine set-up costs?",
     "opts": [
-     "Number of employees",
      "Number of set-ups",
-     "Material value",
-     "Number of customers"
+     "Number of employees",
+     "Number of customers",
+     "Material value"
     ],
-    "a": 1,
+    "a": 0,
     "why": "The driver must reflect the cause, and set-up counts are the direct cause of set-up cost."
    },
    {
     "q": "ABC usually has which effect on low-volume complex products?",
     "opts": [
-     "Lowers their cost",
-     "Raises their cost",
      "No effect",
-     "Removes their cost"
+     "Removes their cost",
+     "Raises their cost",
+     "Lowers their cost"
     ],
-    "a": 1,
+    "a": 2,
     "why": "They consume many activities such as set-ups, purchase orders and inspections, so ABC charges them more than a single rate does."
    },
    {
     "q": "Life-cycle costing includes:",
     "opts": [
-     "Production cost only",
+     "Overhead only",
      "Design, development, production, marketing, service and disposal",
-     "Materials and labour only",
-     "Overhead only"
+     "Production cost only",
+     "Materials and labour only"
     ],
     "a": 1,
     "why": "It collects the full product cost from design to disposal, much of which is committed at the design stage."
@@ -1192,12 +1192,12 @@
    {
     "q": "Equivalent units are used in:",
     "opts": [
-     "Job order costing",
-     "Process costing with work in progress",
      "Project costing",
-     "ABC"
+     "ABC",
+     "Job order costing",
+     "Process costing with work in progress"
     ],
-    "a": 1,
+    "a": 3,
     "why": "Equivalent units = completed units + (closing WIP × percentage complete), used in process costing to measure partial output."
    }
   ],

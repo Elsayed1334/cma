@@ -1023,32 +1023,32 @@
    {
     "q": "بيع بسعر ١٢٠,٠٠٠ مع آلة وتركيب وضمان أسعارها المستقلة ١١٠,٠٠٠ و١٥,٠٠٠ و٢٥,٠٠٠. ما المبلغ المخصص للآلة؟",
     "opts": [
+     "١١٠,٠٠٠",
      "٨٨,٠٠٠",
      "٩٦,٠٠٠",
-     "١١٠,٠٠٠",
      "٨٠,٠٠٠"
     ],
-    "a": 0,
+    "a": 1,
     "why": "إجمالي الأسعار المستقلة ١٥٠,٠٠٠، ونسبة الآلة ١١٠ ÷ ١٥٠، فيكون ١٢٠,٠٠٠ × (١١٠ ÷ ١٥٠) = ٨٨,٠٠٠. التخصيص بنسبة التكلفة أو بالسعر الإجمالي خطأ."
    },
    {
     "q": "من بيع الضمان الممتد ٢٠,٠٠٠ لسنتين، كم يُعترف به إيرادًا في السنة الأولى؟",
     "opts": [
-     "٢٠,٠٠٠",
      "١٠,٠٠٠",
      "صفر",
+     "٢٠,٠٠٠",
      "١٢,٠٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "الضمان الممتد التزام أداء يُنفذ على مدى سنتين، فيُعترف بـ١٠,٠٠٠ كل سنة. الاعتراف الكامل عند البيع يخالف الوفاء بالالتزام على مدى الفترة."
    },
    {
     "q": "مخزون تكلفته ٦٠,٠٠٠ وصافي قيمته القابلة للتحقق ٥٢,٠٠٠. ما المعالجة الصحيحة؟",
     "opts": [
-     "يُعرض بالتكلفة ويُفصح عن الفرق",
-     "يُعرض بـ٥٢,٠٠٠ وتُعترف خسارة ٨,٠٠٠",
      "يُعرض بـ٦٠,٠٠٠ ويُعترف إيراد مؤجل",
-     "يُعاد تقييمه بالقيمة العادلة"
+     "يُعرض بـ٥٢,٠٠٠ وتُعترف خسارة ٨,٠٠٠",
+     "يُعاد تقييمه بالقيمة العادلة",
+     "يُعرض بالتكلفة ويُفصح عن الفرق"
     ],
     "a": 1,
     "why": "المخزون يُقاس بالأقل بين التكلفة وصافي القيمة القابلة للتحقق، فالفرق ٨,٠٠٠ خسارة في قائمة الدخل ويُعرض المخزون بـ٥٢,٠٠٠."
@@ -1056,56 +1056,56 @@
    {
     "q": "سندات اسمية ١,٠٠٠,٠٠٠ صدرت بـ٩٦٠,٠٠٠ لعمر ٥ سنوات وقسيمة ٥٪. ما مصروف الفائدة للسنة الأولى بإطفاء القسط الثابت؟",
     "opts": [
-     "٥٠,٠٠٠",
      "٥٨,٠٠٠",
+     "٤٠,٠٠٠",
      "٤٢,٠٠٠",
-     "٤٠,٠٠٠"
+     "٥٠,٠٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "القسيمة ٥٠,٠٠٠ + إطفاء الخصم ٨,٠٠٠ = ٥٨,٠٠٠. إغفال الإطفاء يعطي ٥٠,٠٠٠ وهو الخطأ الشائع."
    },
    {
     "q": "آلة تكلفتها ٣٠٠,٠٠٠ وقيمتها المتبقية ٢٠,٠٠٠ وعمرها ١٠ سنوات. الإهلاك السنوي بالقسط الثابت:",
     "opts": [
-     "٣٠,٠٠٠",
      "٢٨,٠٠٠",
      "٣٢,٠٠٠",
-     "٢٠,٠٠٠"
+     "٢٠,٠٠٠",
+     "٣٠,٠٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "(٣٠٠,٠٠٠ − ٢٠,٠٠٠) ÷ ١٠ = ٢٨,٠٠٠. إهمال القيمة المتبقية يعطي ٣٠,٠٠٠ وهو خطأ."
    },
    {
     "q": "أي مما يلي يُعالج داخل حقوق الملكية ولا يمر بقائمة الدخل؟",
     "opts": [
-     "ربح بيع آلة",
-     "بيع أسهم خزينة بفرق عن تكلفتها",
+     "مصروف فائدة",
      "خسارة انخفاض قيمة شهرة",
-     "مصروف فائدة"
+     "بيع أسهم خزينة بفرق عن تكلفتها",
+     "ربح بيع آلة"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الأسهم الخزينة معاملة مع المالكين، والفرق عند بيعها يُسجل في حقوق الملكية ولا يُعترف بربح أو خسارة. الباقي يمر بقائمة الدخل."
    },
    {
     "q": "عكس انخفاض قيمة المخزون بعد ارتفاع صافي القيمة القابلة للتحقق:",
     "opts": [
-     "مسموح في IFRS وU.S. GAAP",
      "مسموح في IFRS وممنوع في U.S. GAAP",
+     "مسموح في IFRS وU.S. GAAP",
      "ممنوع في الاثنين",
      "مسموح في U.S. GAAP فقط"
     ],
-    "a": 1,
+    "a": 0,
     "why": "IFRS يسمح بالعكس بحدود التكلفة الأصلية، بينما U.S. GAAP يمنع عكس انخفاض قيمة المخزون بعد تخفيضه."
    },
    {
     "q": "عقد بيع يتضمن تركيبًا غير روتيني. متى يُعترف بإيراد الآلة؟",
     "opts": [
-     "عند الشحن",
-     "عند التحصيل",
      "بعد إتمام التركيب",
-     "عند توقيع العقد"
+     "عند توقيع العقد",
+     "عند الشحن",
+     "عند التحصيل"
     ],
-    "a": 2,
+    "a": 0,
     "why": "التركيب غير الروتيني التزام أداء منفصل ولا تنتقل السيطرة على الآلة قبل إتمامه، فيُؤجل الإيراد إلى ما بعد التركيب."
    }
   ],
@@ -1202,9 +1202,9 @@
     "q": "A sale for 120,000 includes a machine, installation and warranty with standalone prices of 110,000, 15,000 and 25,000. How much is allocated to the machine?",
     "opts": [
      "88,000",
-     "96,000",
      "110,000",
-     "80,000"
+     "80,000",
+     "96,000"
     ],
     "a": 0,
     "why": "Total standalone price is 150,000, so the machine takes 110 ÷ 150 of 120,000 = 88,000. Allocating by cost or by the total price is wrong."
@@ -1212,10 +1212,10 @@
    {
     "q": "Of a 20,000 extended warranty covering two years, how much is revenue in year one?",
     "opts": [
-     "20,000",
+     "12,000",
      "10,000",
      "nil",
-     "12,000"
+     "20,000"
     ],
     "a": 1,
     "why": "The warranty is satisfied over two years, so 10,000 a year. Recognising it all at sale ignores the unfulfilled obligation."
@@ -1223,21 +1223,21 @@
    {
     "q": "Inventory costs 60,000 with an NRV of 52,000. The correct treatment is:",
     "opts": [
-     "Carry at cost and disclose the difference",
-     "Carry at 52,000 and recognise an 8,000 loss",
+     "Revalue to fair value",
      "Carry at 60,000 with deferred revenue",
-     "Revalue to fair value"
+     "Carry at cost and disclose the difference",
+     "Carry at 52,000 and recognise an 8,000 loss"
     ],
-    "a": 1,
+    "a": 3,
     "why": "Inventory is the lower of cost and NRV, so the 8,000 difference is a loss in profit or loss and inventory is shown at 52,000."
    },
    {
     "q": "Bonds of 1,000,000 were issued for 960,000 over five years at a 5% coupon. First-year interest expense on a straight-line basis is:",
     "opts": [
-     "50,000",
-     "58,000",
      "42,000",
-     "40,000"
+     "58,000",
+     "40,000",
+     "50,000"
     ],
     "a": 1,
     "why": "The 50,000 coupon plus 8,000 of discount amortisation gives 58,000. Ignoring amortisation gives 50,000, a common error."
@@ -1245,21 +1245,21 @@
    {
     "q": "A machine costs 300,000 with a 20,000 residual value and a ten-year life. Straight-line depreciation is:",
     "opts": [
-     "30,000",
      "28,000",
      "32,000",
-     "20,000"
+     "20,000",
+     "30,000"
     ],
-    "a": 1,
+    "a": 0,
     "why": "(300,000 − 20,000) ÷ 10 = 28,000. Ignoring the residual value gives 30,000."
    },
    {
     "q": "Which item is recorded in equity and never in profit or loss?",
     "opts": [
-     "Gain on disposal of a machine",
-     "Resale of treasury shares at a premium",
      "Goodwill impairment",
-     "Interest expense"
+     "Resale of treasury shares at a premium",
+     "Interest expense",
+     "Gain on disposal of a machine"
     ],
     "a": 1,
     "why": "Treasury share transactions are with owners, so any difference goes to equity. The others pass through profit or loss."

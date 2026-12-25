@@ -818,89 +818,89 @@
    {
     "q": "أعلى نشاط ٨٬٠٠٠ ساعة بتكلفة ١٠٠٬٠٠٠ وأدنى نشاط ٥٬٠٠٠ ساعة بتكلفة ٧٦٬٠٠٠. ما المعدل المتغير؟",
     "opts": [
+     "٥ لكل ساعة",
      "٨ لكل ساعة",
      "١٢ لكل ساعة",
-     "١٠ لكل ساعة",
-     "٥ لكل ساعة"
+     "١٠ لكل ساعة"
     ],
-    "a": 0,
+    "a": 1,
     "why": "(١٠٠٬٠٠٠ − ٧٦٬٠٠٠) ÷ (٨٬٠٠٠ − ٥٬٠٠٠) = ٢٤٬٠٠٠ ÷ ٣٬٠٠٠ = ٨، والثابت ٣٦٬٠٠٠."
    },
    {
     "q": "إنتاج ١٠٬٠٠٠ ومبيعات ٨٬٠٠٠ وتكلفة متغيرة ٢٠ للوحدة وثابتة صناعية ٢٠٠٬٠٠٠. ما الفرق بين ربح التكلفة الكاملة والمتغيرة؟",
     "opts": [
-     "٤٠٬٠٠٠ لصالح الكاملة",
      "٤٠٬٠٠٠ لصالح المتغيرة",
+     "٤٠٬٠٠٠ لصالح الكاملة",
      "صفر",
      "٢٠٠٬٠٠٠"
     ],
-    "a": 0,
+    "a": 1,
     "why": "٢٬٠٠٠ وحدة في المخزون × ٢٠ ثابتة للوحدة = ٤٠٬٠٠٠، وربح الكاملة أعلى لأن الثابتة احتُجزت في المخزون."
    },
    {
     "q": "أي تكلفة تُعد تكلفة فترة؟",
     "opts": [
-     "المواد المباشرة",
-     "العمالة المباشرة",
      "مصاريف البيع والإدارة",
+     "العمالة المباشرة",
+     "المواد المباشرة",
      "التكاليف الصناعية المتغيرة"
     ],
-    "a": 2,
+    "a": 0,
     "why": "تكلفة المنتج تشمل المواد والعمالة والتكاليف الصناعية، أما مصاريف البيع والإدارة فتُصرف في الفترة."
    },
    {
     "q": "التحميل الناقص للتكاليف غير المباشرة يعني:",
     "opts": [
-     "تحميل أكثر من الفعلي",
      "تحميل أقل من الفعلي فيزيد تكلفة المبيعات",
+     "لا أثر له",
      "إلغاء التحميل",
-     "لا أثر له"
+     "تحميل أكثر من الفعلي"
     ],
-    "a": 1,
+    "a": 0,
     "why": "التحميل الناقص يعني أن المحمّل أقل من الفعلي، فيُضاف الفرق إلى تكلفة المبيعات ويخفض الربح."
    },
    {
     "q": "ما شرط صحة توقع التكلفة بمعادلة الأعلى والأدنى؟",
     "opts": [
-     "أن يكون النشاط داخل المدى الملائم",
-     "أن تكون التكلفة ثابتة تمامًا",
      "أن تكون البيانات شهرية",
-     "أن يكون هناك مخزون"
+     "أن يكون هناك مخزون",
+     "أن تكون التكلفة ثابتة تمامًا",
+     "أن يكون النشاط داخل المدى الملائم"
     ],
-    "a": 0,
+    "a": 3,
     "why": "المعادلة تعكس سلوك التكلفة داخل المدى الذي بُنيت عليه؛ خارج المدى قد تظهر تكاليف ثابتة جديدة فيفشل التوقع."
    },
    {
     "q": "عند تساوي الإنتاج والمبيعات فإن الربح في التكلفة الكاملة والمتغيرة:",
     "opts": [
-     "يختلف بفارق الثابتة",
-     "يتساوى",
      "يكون أعلى في المتغيرة",
-     "يكون سالبًا"
+     "يكون سالبًا",
+     "يختلف بفارق الثابتة",
+     "يتساوى"
     ],
-    "a": 1,
+    "a": 3,
     "why": "لا يتغير المخزون فلا تُحتجز ثابتة ولا تُصرف ثابتة سابقة، فيتساوى الربحان."
    },
    {
     "q": "في تخصيص التكلفة المشتركة، الأفضل استخدام:",
     "opts": [
+     "ساعات العمل",
      "الكميات المنتجة",
      "صافي القيمة القابلة للتحقق",
-     "ساعات العمل",
      "التكلفة المعيارية"
     ],
-    "a": 1,
+    "a": 2,
     "why": "صافي القيمة القابلة للتحقق يعكس المنفعة الاقتصادية لكل منتج، بخلاف الكميات التي تُحمّل منتجًا رخيصًا تكلفة لا يستحقها."
    },
    {
     "q": "قرار التصنيع الإضافي بعد نقطة الانفصال يُبنى على:",
     "opts": [
-     "التكلفة المشتركة المخصصة",
-     "الإيراد الإضافي مقابل التكلفة الإضافية",
      "التكلفة الكلية للمنتج",
-     "سعر السوق فقط"
+     "سعر السوق فقط",
+     "الإيراد الإضافي مقابل التكلفة الإضافية",
+     "التكلفة المشتركة المخصصة"
     ],
-    "a": 1,
+    "a": 2,
     "why": "التكلفة المشتركة غارقة في هذه المرحلة، فالقرار يعتمد على الإيراد الإضافي والتكلفة الإضافية فقط."
    }
   ],
@@ -991,30 +991,30 @@
    {
     "q": "High activity of 8,000 hours costs 100,000 and low activity of 5,000 hours costs 76,000. The variable rate is:",
     "opts": [
-     "8 per hour",
      "12 per hour",
-     "10 per hour",
-     "5 per hour"
+     "5 per hour",
+     "8 per hour",
+     "10 per hour"
     ],
-    "a": 0,
+    "a": 2,
     "why": "(100,000 − 76,000) ÷ (8,000 − 5,000) = 24,000 ÷ 3,000 = 8, with fixed cost of 36,000."
    },
    {
     "q": "Production 10,000, sales 8,000, variable cost 20 and fixed production cost 200,000. The profit difference between absorption and variable costing is:",
     "opts": [
-     "40,000 in favour of absorption",
      "40,000 in favour of variable",
-     "nil",
-     "200,000"
+     "40,000 in favour of absorption",
+     "200,000",
+     "nil"
     ],
-    "a": 0,
+    "a": 1,
     "why": "2,000 units in inventory × 20 fixed cost per unit = 40,000, with absorption profit higher because fixed cost was held in inventory."
    },
    {
     "q": "Which is a period cost?",
     "opts": [
-     "Direct materials",
      "Direct labour",
+     "Direct materials",
      "Selling and administration",
      "Variable production overhead"
     ],
@@ -1035,45 +1035,45 @@
    {
     "q": "A high-low forecast is valid only when:",
     "opts": [
-     "Activity is within the relevant range",
-     "Cost is entirely fixed",
      "Data are monthly",
-     "There is inventory"
+     "There is inventory",
+     "Cost is entirely fixed",
+     "Activity is within the relevant range"
     ],
-    "a": 0,
+    "a": 3,
     "why": "The equation reflects behaviour within the range it was built on; outside it new fixed costs appear and the forecast fails."
    },
    {
     "q": "When production equals sales, absorption and variable profit:",
     "opts": [
-     "Differ by fixed cost",
-     "Are equal",
      "Are higher under variable",
-     "Are negative"
+     "Are negative",
+     "Are equal",
+     "Differ by fixed cost"
     ],
-    "a": 1,
+    "a": 2,
     "why": "Inventory does not change, so no fixed cost is held or released, and the two profits are equal."
    },
    {
     "q": "Joint cost allocation is best based on:",
     "opts": [
-     "Units produced",
-     "Net realisable value",
      "Labour hours",
-     "Standard cost"
+     "Standard cost",
+     "Net realisable value",
+     "Units produced"
     ],
-    "a": 1,
+    "a": 2,
     "why": "Net realisable value reflects each product’s economic benefit, unlike volume which loads a cheap product with cost it does not deserve."
    },
    {
     "q": "A further processing decision after split-off is based on:",
     "opts": [
      "The allocated joint cost",
+     "Market price alone",
      "Incremental revenue against incremental cost",
-     "Total product cost",
-     "Market price alone"
+     "Total product cost"
     ],
-    "a": 1,
+    "a": 2,
     "why": "Joint cost is sunk at that point, so only the incremental revenue and incremental cost are relevant."
    }
   ],

@@ -759,41 +759,41 @@
    {
     "q": "قسم مبيعات ٥٠٠٬٠٠٠ وتكاليف متغيرة ٣٠٠٬٠٠٠ وثابتة قابلة للرقابة ٨٠٬٠٠٠ وموزعة ٥٠٬٠٠٠. ما الهامش القابل للرقابة؟",
     "opts": [
-     "٢٠٠٬٠٠٠",
      "١٢٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
      "٧٠٬٠٠٠",
-     "١٥٠٬٠٠٠"
+     "٢٠٠٬٠٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "هامش المساهمة ٢٠٠٬٠٠٠ ناقص الثابتة القابلة للرقابة ٨٠٬٠٠٠ = ١٢٠٬٠٠٠، وهي أساس تقييم المدير. الموزعة تُستبعد من تقييمه."
    },
    {
     "q": "تكلفة متغيرة ٤٠، سعر السوق ٧٥، والقسم يعمل بكامل طاقته. ما أقل سعر تحويل؟",
     "opts": [
-     "٤٠",
      "٧٥",
      "٧٠",
-     "٣٥"
+     "٣٥",
+     "٤٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "تكلفة الفرصة = ٧٥ − ٤٠ = ٣٥، فأقل سعر = ٤٠ + ٣٥ = ٧٥، أي سعر السوق لأنه لا يوجد فائض طاقة."
    },
    {
     "q": "نفس الحالة لكن مع طاقة عاطلة. ما أقل سعر تحويل؟",
     "opts": [
-     "٤٠",
      "٧٥",
+     "٤٠",
      "٧٠",
      "صفر"
     ],
-    "a": 0,
+    "a": 1,
     "why": "مع الطاقة العاطلة تكون تكلفة الفرصة صفرًا، فأقل سعر هو التكلفة المتغيرة ٤٠، وأي سعر فوقها يحسّن نتيجة الشركة."
    },
    {
     "q": "أي مركز مسؤولية يُقاس عادةً بالعائد على رأس المال المستثمر؟",
     "opts": [
-     "مركز التكلفة",
      "مركز الإيراد",
+     "مركز التكلفة",
      "مركز الربح",
      "مركز الاستثمار"
     ],
@@ -803,21 +803,21 @@
    {
     "q": "لماذا لا يُحاسب مدير القطاع على التكاليف الموزعة؟",
     "opts": [
-     "لأنها غير حقيقية",
-     "لأنه لا يستطيع التأثير فيها",
      "لأنها تُلغى عند التجميع",
-     "لأنها متغيرة"
+     "لأنها متغيرة",
+     "لأنها غير حقيقية",
+     "لأنه لا يستطيع التأثير فيها"
     ],
-    "a": 1,
+    "a": 3,
     "why": "مبدأ القابلية للرقابة: يُحاسب المدير على ما يستطيع التأثير فيه. الموزعة تُعرض لقياس ربحية القطاع لا لتقييم المدير."
    },
    {
     "q": "السعر المزدوج في التحويل يعني:",
     "opts": [
-     "سعرًا أعلى من السوق",
+     "سعرًا تفاوضيًا مفتوحًا",
      "البائع يحصل على سعر السوق والمشتري يُحمّل بالتكلفة",
-     "سعرين متغيرين شهريًا",
-     "سعرًا تفاوضيًا مفتوحًا"
+     "سعرًا أعلى من السوق",
+     "سعرين متغيرين شهريًا"
     ],
     "a": 1,
     "why": "السعر المزدوج يرضي الطرفين لكنه يُنشئ ربحًا وهميًا يجب إلغاؤه عند تجميع حسابات الشركة."
@@ -825,23 +825,23 @@
    {
     "q": "أي طريقة تحويل تُناسب غياب سوق تنافسي للمنتج الوسيط؟",
     "opts": [
-     "سعر السوق",
-     "التكلفة زائد هامش",
      "السعر المزدوج",
-     "سعر الصرف"
+     "سعر الصرف",
+     "سعر السوق",
+     "التكلفة زائد هامش"
     ],
-    "a": 1,
+    "a": 3,
     "why": "عند غياب سعر سوق واضح تُستخدم التكلفة زائد هامش، مع خطر تحميل عدم كفاءة البائع على المشتري."
    },
    {
     "q": "قرار إيقاف قطاع خاسر يجب أن يُبنى على:",
     "opts": [
-     "هامش المساهمة",
-     "الهامش القابل للرقابة",
      "هامش القطاع بعد التكاليف الموزعة",
-     "الإيراد"
+     "الهامش القابل للرقابة",
+     "الإيراد",
+     "هامش المساهمة"
     ],
-    "a": 2,
+    "a": 0,
     "why": "قرار الاستمرار أو التخارج يُبنى على ربحية القطاع كاملة بعد التكاليف الموزعة، لا على تقييم المدير."
    }
   ],
@@ -925,42 +925,42 @@
    {
     "q": "A segment has sales of 500,000, variable costs of 300,000, controllable fixed costs of 80,000 and allocations of 50,000. The controllable margin is:",
     "opts": [
-     "200,000",
      "120,000",
      "70,000",
-     "150,000"
+     "150,000",
+     "200,000"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Contribution of 200,000 less 80,000 controllable fixed costs gives 120,000, the basis for judging the manager; allocations are excluded from that judgement."
    },
    {
     "q": "Variable cost is 40, market price 75 and the division runs at full capacity. The minimum transfer price is:",
     "opts": [
      "40",
-     "75",
      "70",
+     "75",
      "35"
     ],
-    "a": 1,
+    "a": 2,
     "why": "Opportunity cost is 75 − 40 = 35, so the minimum is 40 + 35 = 75, the market price, because no capacity is spare."
    },
    {
     "q": "The same case with idle capacity gives a minimum price of:",
     "opts": [
-     "40",
      "75",
      "70",
+     "40",
      "nil"
     ],
-    "a": 0,
+    "a": 2,
     "why": "With idle capacity the opportunity cost is zero, so the minimum is the 40 variable cost, and any price above it improves the company result."
    },
    {
     "q": "Which centre is normally measured on return on capital employed?",
     "opts": [
-     "Cost centre",
-     "Revenue centre",
      "Profit centre",
+     "Revenue centre",
+     "Cost centre",
      "Investment centre"
     ],
     "a": 3,
@@ -969,45 +969,45 @@
    {
     "q": "Why is a segment manager not judged on allocated costs?",
     "opts": [
-     "Because they are not real",
      "Because the manager cannot influence them",
-     "Because they are eliminated on consolidation",
-     "Because they are variable"
+     "Because they are variable",
+     "Because they are not real",
+     "Because they are eliminated on consolidation"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Controllability: managers are judged on what they can influence. Allocations are shown to measure segment profitability, not manager performance."
    },
    {
     "q": "Dual pricing means:",
     "opts": [
      "A price above market",
-     "The seller receives market price while the buyer is charged cost",
+     "An open negotiated price",
      "A price changed monthly",
-     "An open negotiated price"
+     "The seller receives market price while the buyer is charged cost"
     ],
-    "a": 1,
+    "a": 3,
     "why": "Dual pricing satisfies both parties but creates fictitious profit that must be eliminated when the group accounts are consolidated."
    },
    {
     "q": "Which method suits an intermediate product with no competitive market?",
     "opts": [
-     "Market price",
-     "Cost plus",
+     "Exchange rate",
      "Dual pricing",
-     "Exchange rate"
+     "Market price",
+     "Cost plus"
     ],
-    "a": 1,
+    "a": 3,
     "why": "With no clear market price, cost plus is used, with the risk of loading the seller’s inefficiency onto the buyer."
    },
    {
     "q": "A decision to drop a loss-making segment should be based on:",
     "opts": [
      "Contribution margin",
-     "Controllable margin",
      "Segment margin after allocations",
-     "Revenue"
+     "Revenue",
+     "Controllable margin"
     ],
-    "a": 2,
+    "a": 1,
     "why": "The keep-or-drop decision uses full segment profitability after allocated costs, not the manager’s controllable measure."
    }
   ],

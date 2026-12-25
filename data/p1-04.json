@@ -867,54 +867,54 @@
    {
     "q": "منتج هامش مساهمته ١٢٠ ويستهلك ٤ ساعات آلة، وآخر هامشه ٩٠ ويستهلك ساعتين. عند وجود قيد على ساعات الآلة، أي المنتجين يُنتج أولًا؟",
     "opts": [
-     "الأول لأن هامشه أعلى",
      "الثاني لأن هامشه لكل ساعة أعلى (٤٥ مقابل ٣٠)",
+     "الأول لأن هامشه أعلى",
      "لا فرق بينهما",
      "يُنتج كلاهما بنسب متساوية"
     ],
-    "a": 1,
+    "a": 0,
     "why": "الترتيب الصحيح بهامش المساهمة لكل وحدة قيد: ٩٠ ÷ ٢ = ٤٥ و١٢٠ ÷ ٤ = ٣٠، فيُنتج صاحب الـ٤٥ أولًا لأن كل ساعة تُستخدم فيه تعطي مساهمة أعلى."
    },
    {
     "q": "أي مما يلي ليس من أغراض الموازنة؟",
     "opts": [
-     "التنسيق بين الإدارات",
-     "الرقابة على الأداء",
      "التنبؤ بما سيحدث في الاقتصاد",
+     "الرقابة على الأداء",
+     "التنسيق بين الإدارات",
      "توزيع الموارد"
     ],
-    "a": 2,
+    "a": 0,
     "why": "التنبؤ بوظيفة التوقعات الاقتصادية، والموازنة تحدد ما نخطط لفعله. التخطيط والتنسيق والرقابة والتحفيز وتوزيع الموارد هي أغراضها."
    },
    {
     "q": "قسم طلب ١٢٠٬٠٠٠ بينما استهلاكه الفعلي في سنة مماثلة ١٠٠٬٠٠٠. الفرق ٢٠٬٠٠٠ يُسمى:",
     "opts": [
      "انحراف موازنة",
+     "تكلفة فرصة بديلة",
      "فائض موازنة",
-     "تكلفة غارقة",
-     "تكلفة فرصة بديلة"
+     "تكلفة غارقة"
     ],
-    "a": 1,
+    "a": 2,
     "why": "الفائض هو الفرق بين الموارد المطلوبة والحاجة الفعلية، وهو سلوك يهدف لحماية المدير من عدم تحقيق الموازنة."
    },
    {
     "q": "ما دور لجنة الموازنة؟",
     "opts": [
-     "إعداد كل الموازنات الفرعية",
      "التوفيق بين الموازنات وإقرار الأولويات",
+     "تنفيذ الموازنة",
      "تدقيق الحسابات",
-     "تنفيذ الموازنة"
+     "إعداد كل الموازنات الفرعية"
     ],
-    "a": 1,
+    "a": 0,
     "why": "اللجنة توفّق بين خطط الإدارات وتحدد الأولويات وتقر التعديلات، أما الإعداد فيقوم به مديرو المراكز."
    },
    {
     "q": "الموازنة التي تُعدّ من أعلى لأسفل تتميز بـ:",
     "opts": [
+     "فائض موازنة أكبر",
      "دقة تفصيلية أعلى",
-     "التزام أكبر من المديرين",
      "اتساق مع الاستراتيجية وسرعة",
-     "فائض موازنة أكبر"
+     "التزام أكبر من المديرين"
     ],
     "a": 2,
     "why": "الإعداد من أعلى لأسفل يضمن الاتساق مع الاستراتيجية والسرعة، لكنه يضعف الالتزام ويقلل الدقة التشغيلية. الفائض عادةً يرتبط بالإعداد من أسفل لأعلى."
@@ -922,23 +922,23 @@
    {
     "q": "ما الفرق بين الموازنة والتنبؤ؟",
     "opts": [
-     "لا فرق",
-     "الموازنة خطة لما نريد تحقيقه والتنبؤ تقدير لما سيحدث",
+     "الموازنة تُعدّ بعد نهاية السنة",
      "التنبؤ أدق دائمًا",
-     "الموازنة تُعدّ بعد نهاية السنة"
+     "لا فرق",
+     "الموازنة خطة لما نريد تحقيقه والتنبؤ تقدير لما سيحدث"
     ],
-    "a": 1,
+    "a": 3,
     "why": "الموازنة أداة تخطيط ورقابة تحدد المطلوب، والتنبؤ تقدير للنتيجة المتوقعة. الخلط بينهما يجعل المدير يعدّل الخطة لتطابق التوقع."
    },
    {
     "q": "عندما تزيد ساعات الآلة المطلوبة على المتاحة، فإن الإنتاج الأمثل:",
     "opts": [
+     "يُنتج المنتج الأقل تكلفة",
      "يُنتج المنتج الأعلى سعرًا",
-     "يُنتج المنتج الأعلى هامشًا لكل ساعة",
      "يُوزع بالتساوي",
-     "يُنتج المنتج الأقل تكلفة"
+     "يُنتج المنتج الأعلى هامشًا لكل ساعة"
     ],
-    "a": 1,
+    "a": 3,
     "why": "القيد هو ساعات الآلة، فتُرتب البدائل بهامش المساهمة لكل ساعة. السعر أو الهامش للوحدة أو التكلفة وحدها لا يعطي الترتيب الصحيح."
    },
    {
@@ -946,8 +946,8 @@
     "opts": [
      "إلغاء الحاجة إلى الموازنة السنوية",
      "الفصل بين انحراف الحجم وانحراف الكفاءة",
-     "تحديد سعر البيع",
-     "حساب الإهلاك"
+     "حساب الإهلاك",
+     "تحديد سعر البيع"
     ],
     "a": 1,
     "why": "الموازنة المرنة تُعاد على الحجم الفعلي، فيظهر الفرق بين ما كان يجب أن يُنفق على الحجم الفعلي وما أُنفق فعلًا، أي انحراف الكفاءة منفصلًا عن أثر الحجم."
@@ -1051,23 +1051,23 @@
    {
     "q": "Product A contributes 120 and uses 4 machine hours; product B contributes 90 and uses 2 hours. With a machine-hour constraint, which is produced first?",
     "opts": [
-     "A, because its unit contribution is higher",
      "B, because its contribution per hour is 45 against 30",
+     "Both in equal quantities",
      "No difference",
-     "Both in equal quantities"
+     "A, because its unit contribution is higher"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Rank by contribution per unit of constraint: 90 ÷ 2 = 45 against 120 ÷ 4 = 30, so B goes first because each hour earns more."
    },
    {
     "q": "Which is not a purpose of a budget?",
     "opts": [
      "Coordination between departments",
-     "Control of performance",
      "Forecasting the economy",
-     "Resource allocation"
+     "Resource allocation",
+     "Control of performance"
     ],
-    "a": 2,
+    "a": 1,
     "why": "Forecasting the economy is the job of economic forecasting; the budget sets what the organisation plans to do."
    },
    {
@@ -1075,8 +1075,8 @@
     "opts": [
      "A variance",
      "Budget slack",
-     "A sunk cost",
-     "An opportunity cost"
+     "An opportunity cost",
+     "A sunk cost"
     ],
     "a": 1,
     "why": "Slack is the gap between requested resources and the real need, used to protect the manager from missing the budget."
@@ -1084,56 +1084,56 @@
    {
     "q": "What is the budget committee’s role?",
     "opts": [
-     "Preparing every departmental budget",
-     "Reconciling plans and approving priorities",
+     "Executing the budget",
      "Auditing the accounts",
-     "Executing the budget"
+     "Reconciling plans and approving priorities",
+     "Preparing every departmental budget"
     ],
-    "a": 1,
+    "a": 2,
     "why": "The committee reconciles departmental plans, sets priorities and approves changes; preparation belongs to responsibility centre managers."
    },
    {
     "q": "A top-down budget is characterised by:",
     "opts": [
-     "More operational detail",
-     "Greater commitment from managers",
      "Strategic consistency and speed",
-     "More slack"
+     "More slack",
+     "Greater commitment from managers",
+     "More operational detail"
     ],
-    "a": 2,
+    "a": 0,
     "why": "Top-down budgets keep consistency with strategy and are fast, but reduce commitment and operational detail. Slack is more associated with bottom-up preparation."
    },
    {
     "q": "The difference between a budget and a forecast is that:",
     "opts": [
-     "There is none",
-     "A budget plans what we intend to achieve while a forecast estimates what will happen",
+     "A budget is prepared after year end",
      "A forecast is always more accurate",
-     "A budget is prepared after year end"
+     "There is none",
+     "A budget plans what we intend to achieve while a forecast estimates what will happen"
     ],
-    "a": 1,
+    "a": 3,
     "why": "A budget is a planning and control tool setting what is required; a forecast estimates the likely outcome."
    },
    {
     "q": "When machine hours are short, the optimal plan produces:",
     "opts": [
-     "The highest-priced product",
-     "The highest contribution per machine hour",
      "Equal quantities of each",
-     "The lowest-cost product"
+     "The highest-priced product",
+     "The lowest-cost product",
+     "The highest contribution per machine hour"
     ],
-    "a": 1,
+    "a": 3,
     "why": "The constraint is machine hours, so alternatives rank by contribution per machine hour; price, unit margin or cost alone mislead."
    },
    {
     "q": "A flexible budget helps by:",
     "opts": [
-     "Removing the need for an annual budget",
-     "Separating volume effects from efficiency effects",
+     "Computing depreciation",
      "Setting the selling price",
-     "Computing depreciation"
+     "Separating volume effects from efficiency effects",
+     "Removing the need for an annual budget"
     ],
-    "a": 1,
+    "a": 2,
     "why": "A flexible budget is restated at actual volume, so the difference between what should have been spent and what was spent isolates efficiency from volume."
    }
   ],

@@ -942,54 +942,54 @@
    {
     "q": "مواد مشتراة ومستخدمة ١٥٬٦٠٠ كجم بسعر فعلي ٥٫٢ والسعر المعياري ٥. ما انحراف السعر؟",
     "opts": [
-     "٣٬١٢٠ غير مؤاتٍ",
+     "٦٬١٢٠ غير مؤاتٍ",
      "٣٬٠٠٠ غير مؤاتٍ",
      "٣٬١٢٠ مؤاتٍ",
-     "٦٬١٢٠ غير مؤاتٍ"
+     "٣٬١٢٠ غير مؤاتٍ"
     ],
-    "a": 0,
+    "a": 3,
     "why": "(٥٫٢ − ٥) × ١٥٬٦٠٠ = ٣٬١٢٠ غير مؤاتٍ. الخطأ الشائع استخدام الكمية المعيارية ١٥٬٠٠٠ بدل الفعلية."
    },
    {
     "q": "الإنتاج ٥٬٠٠٠ وحدة والكمية المعيارية ٣ كجم للوحدة، والمستخدم فعليًا ١٥٬٦٠٠ كجم بسعر معياري ٥. ما انحراف الكمية؟",
     "opts": [
+     "صفر",
      "٣٬٠٠٠ غير مؤاتٍ",
      "٣٬١٢٠ غير مؤاتٍ",
-     "٣٬٠٠٠ مؤاتٍ",
-     "صفر"
+     "٣٬٠٠٠ مؤاتٍ"
     ],
-    "a": 0,
+    "a": 1,
     "why": "الكمية المعيارية ١٥٬٠٠٠، والفرق ٦٠٠ كجم × ٥ = ٣٬٠٠٠ غير مؤاتٍ."
    },
    {
     "q": "ساعات فعلية ٩٬٨٠٠ وساعات معيارية ١٠٬٠٠٠ بمعدل معياري ١٢. ما انحراف الكفاءة؟",
     "opts": [
+     "صفر",
      "٢٬٤٠٠ مؤاتٍ",
      "٢٬٤٠٠ غير مؤاتٍ",
-     "٤٬٩٠٠ غير مؤاتٍ",
-     "صفر"
+     "٤٬٩٠٠ غير مؤاتٍ"
     ],
-    "a": 0,
+    "a": 1,
     "why": "(٩٬٨٠٠ − ١٠٬٠٠٠) × ١٢ = −٢٬٤٠٠، أي مؤاتٍ لأن الساعات الفعلية أقل من المعيارية."
    },
    {
     "q": "تكاليف صناعية ثابتة مخططة ٦٠٬٠٠٠ على طاقة ١٢٬٠٠٠ ساعة، والساعات المعيارية للحجم الفعلي ١٠٬٠٠٠. ما انحراف الطاقة؟",
     "opts": [
+     "١٠٬٠٠٠ مؤاتٍ",
      "١٠٬٠٠٠ غير مؤاتٍ",
      "٢٬٠٠٠ غير مؤاتٍ",
-     "١٠٬٠٠٠ مؤاتٍ",
      "صفر"
     ],
-    "a": 0,
+    "a": 1,
     "why": "المعدل الثابت ٥ للساعة، وانحراف الطاقة = (١٠٬٠٠٠ − ١٢٬٠٠٠) × ٥ = −١٠٬٠٠٠ أي غير مؤاتٍ بسبب طاقة غير مستغلة."
    },
    {
     "q": "أي انحراف يكون مدير الشراء مسؤولًا عنه أساسًا؟",
     "opts": [
-     "انحراف كمية المواد",
+     "انحراف طاقة الثابتة",
      "انحراف سعر المواد",
-     "انحراف كفاءة العمالة",
-     "انحراف طاقة الثابتة"
+     "انحراف كمية المواد",
+     "انحراف كفاءة العمالة"
     ],
     "a": 1,
     "why": "السعر مسؤولية الشراء، والكمية مسؤولية الإنتاج، مع مراعاة التداخل بينهما عند شراء جودة أعلى."
@@ -997,34 +997,34 @@
    {
     "q": "استخدام عمالة أقل مهارة يؤدي عادةً إلى:",
     "opts": [
-     "انحراف معدل مؤاتٍ وانحراف كفاءة غير مؤاتٍ",
-     "انحراف معدل غير مؤاتٍ وانحراف كفاءة مؤاتٍ",
      "انحرافين مؤاتيين",
+     "انحراف معدل غير مؤاتٍ وانحراف كفاءة مؤاتٍ",
+     "انحراف معدل مؤاتٍ وانحراف كفاءة غير مؤاتٍ",
      "لا أثر"
     ],
-    "a": 0,
+    "a": 2,
     "why": "الأجر الأقل يخفض المعدل (مؤاتٍ) لكن الوقت اللازم يزيد (كفاءة غير مؤاتية)، والقراءة الصحيحة لصافي الأثر."
    },
    {
     "q": "لماذا لا تُقارن التكلفة الفعلية بالموازنة الثابتة عند اختلاف الحجم؟",
     "opts": [
-     "لأن الموازنة الثابتة غير معتمدة",
      "لأن الفرق يشمل أثر الحجم فلا يعكس الكفاءة",
+     "لأن الموازنة الثابتة غير معتمدة",
      "لأن الحجم لا يؤثر",
      "لأن الموازنة الثابتة لا تحتوي تكاليف متغيرة"
     ],
-    "a": 1,
+    "a": 0,
     "why": "الموازنة الثابتة محسوبة على حجم مخطط، فالمقارنة تخلط أثر الحجم بالكفاءة. الموازنة المرنة تُعيد الحساب على الحجم الفعلي وتعزل الكفاءة."
    },
    {
     "q": "الإدارة بالاستثناء تعني:",
     "opts": [
-     "مراجعة كل الانحرافات",
-     "التركيز على الانحرافات التي تجاوزت حدود الأهمية أو تكررت",
      "إلغاء الانحرافات الصغيرة",
-     "التحقيق مع المسؤولين"
+     "التحقيق مع المسؤولين",
+     "التركيز على الانحرافات التي تجاوزت حدود الأهمية أو تكررت",
+     "مراجعة كل الانحرافات"
     ],
-    "a": 1,
+    "a": 2,
     "why": "تُحدد حدود أهمية ويُراجع ما تجاوزها أو تكرر في نفس الاتجاه، لأن الوقت محدود والانحراف المتكرر أهم من حادثة كبيرة."
    }
   ],
@@ -1112,54 +1112,54 @@
    {
     "q": "Output is 5,000 units, standard quantity 3 kg per unit and actual usage 15,600 kg at a standard price of 5. The usage variance is:",
     "opts": [
-     "3,000 adverse",
-     "3,120 adverse",
      "3,000 favourable",
-     "nil"
+     "3,000 adverse",
+     "nil",
+     "3,120 adverse"
     ],
-    "a": 0,
+    "a": 1,
     "why": "Standard quantity is 15,000 kg, so 600 kg × 5 = 3,000 adverse."
    },
    {
     "q": "Actual hours 9,800, standard hours 10,000 and standard rate 12. The efficiency variance is:",
     "opts": [
-     "2,400 favourable",
-     "2,400 adverse",
+     "nil",
      "4,900 adverse",
-     "nil"
+     "2,400 favourable",
+     "2,400 adverse"
     ],
-    "a": 0,
+    "a": 2,
     "why": "(9,800 − 10,000) × 12 = −2,400, favourable because fewer hours were used than standard."
    },
    {
     "q": "Fixed overhead budget is 60,000 on 12,000 hours and standard hours for actual output are 10,000. The volume variance is:",
     "opts": [
-     "10,000 adverse",
      "2,000 adverse",
      "10,000 favourable",
+     "10,000 adverse",
      "nil"
     ],
-    "a": 0,
+    "a": 2,
     "why": "The fixed rate is 5 an hour and (10,000 − 12,000) × 5 = −10,000, adverse because capacity was under-used."
    },
    {
     "q": "Which variance is primarily the purchasing manager’s responsibility?",
     "opts": [
      "Material usage",
+     "Fixed volume",
      "Material price",
-     "Labour efficiency",
-     "Fixed volume"
+     "Labour efficiency"
     ],
-    "a": 1,
+    "a": 2,
     "why": "Price belongs to purchasing and quantity to production, subject to the overlap when higher quality is bought."
    },
    {
     "q": "Using lower-skilled labour usually produces:",
     "opts": [
      "A favourable rate variance and an adverse efficiency variance",
-     "An adverse rate and a favourable efficiency",
+     "No effect",
      "Two favourable variances",
-     "No effect"
+     "An adverse rate and a favourable efficiency"
     ],
     "a": 0,
     "why": "A lower wage lowers the rate (favourable) but more hours are needed (adverse), so only the net effect should drive the decision."
@@ -1167,23 +1167,23 @@
    {
     "q": "Why is a fixed budget not used to judge cost at a different volume?",
     "opts": [
-     "Because it is not approved",
-     "Because the difference includes the volume effect and hides efficiency",
+     "Because fixed budgets contain no variable costs",
      "Because volume does not matter",
-     "Because fixed budgets contain no variable costs"
+     "Because the difference includes the volume effect and hides efficiency",
+     "Because it is not approved"
     ],
-    "a": 1,
+    "a": 2,
     "why": "The fixed budget is set at planned volume, so comparing with it mixes volume with efficiency. A flexible budget restates at actual volume."
    },
    {
     "q": "Management by exception means:",
     "opts": [
-     "Investigating every variance",
      "Focusing on variances beyond materiality or that repeat",
      "Ignoring small variances",
-     "Disciplining managers"
+     "Disciplining managers",
+     "Investigating every variance"
     ],
-    "a": 1,
+    "a": 0,
     "why": "Thresholds are set and breaches or repeated patterns are reviewed, because time is limited and a repeated small variance signals a structural issue."
    }
   ],

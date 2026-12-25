@@ -840,21 +840,21 @@
    {
     "q": "الوحدة الأولى استغرقت ١٠٠ ساعة ونسبة التعلم ٨٠٪ (نموذج المتوسط التراكمي). ما إجمالي الوقت لأربع وحدات؟",
     "opts": [
-     "٢٥٦ ساعة",
      "٣٢٠ ساعة",
      "٤٠٠ ساعة",
-     "١٦٠ ساعة"
+     "١٦٠ ساعة",
+     "٢٥٦ ساعة"
     ],
-    "a": 0,
+    "a": 3,
     "why": "المتوسط التراكمي: ١٠٠ ثم ٨٠ ثم ٦٤ ساعة للوحدة عند ٤ وحدات، فيكون الإجمالي ٦٤ × ٤ = ٢٥٦ ساعة. الخطأ الشائع تطبيق ٨٠٪ على زمن الوحدة مباشرة."
    },
    {
     "q": "في معادلة ص = ١٬٢٠٠ + ٨٫٥ س، ماذا يعني ٨٫٥؟",
     "opts": [
-     "التكلفة الثابتة",
-     "التغير في التكلفة لكل ساعة تشغيل",
      "إجمالي التكلفة عند ٨٫٥ ساعة",
-     "معامل التحديد"
+     "التغير في التكلفة لكل ساعة تشغيل",
+     "معامل التحديد",
+     "التكلفة الثابتة"
     ],
     "a": 1,
     "why": "٨٫٥ هو المعامل المتغير: كل ساعة تشغيل إضافية تزيد التكلفة المتوقعة بـ٨٫٥، أما ١٬٢٠٠ فهي الجزء الثابت."
@@ -863,9 +863,9 @@
     "q": "نموذج انحدار R² = ٠٫٨٦ وخطؤه المعياري ١٢٠. ما التفسير الصحيح؟",
     "opts": [
      "٨٦٪ من تغير التكلفة يفسره المتغير المستقل مع مدى خطأ حول التوقع",
+     "R² يقيس السببية",
      "النموذج يفسر كل التغير",
-     "الخطأ المعياري لا علاقة له بالدقة",
-     "R² يقيس السببية"
+     "الخطأ المعياري لا علاقة له بالدقة"
     ],
     "a": 0,
     "why": "R² يقيس نسبة التغير المفسَّر، والخطأ المعياري يقيس دقة التوقع. الاثنان يُقرآن معًا، وR² لا يثبت السببية."
@@ -873,12 +873,12 @@
    {
     "q": "القيمة المتوقعة للتوسيع: ٢٠٠٬٠٠٠ باحتمال ٦٠٪ و٥٠٬٠٠٠ باحتمال ٤٠٪. ما القيمة المتوقعة؟",
     "opts": [
-     "١٢٥٬٠٠٠",
      "١٤٠٬٠٠٠",
      "١٥٠٬٠٠٠",
-     "٢٠٠٬٠٠٠"
+     "٢٠٠٬٠٠٠",
+     "١٢٥٬٠٠٠"
     ],
-    "a": 1,
+    "a": 0,
     "why": "٠٫٦ × ٢٠٠٬٠٠٠ = ١٢٠٬٠٠٠، و٠٫٤ × ٥٠٬٠٠٠ = ٢٠٬٠٠٠، فالإجمالي ١٤٠٬٠٠٠."
    },
    {
@@ -895,34 +895,34 @@
    {
     "q": "أي مما يلي يُعد حدًّا لتطبيق منحنى التعلم؟",
     "opts": [
-     "العمل اليدوي المتكرر",
-     "العمل الآلي بالكامل",
      "ارتفاع سعر المواد",
-     "تغير سعر الصرف"
+     "العمل اليدوي المتكرر",
+     "تغير سعر الصرف",
+     "العمل الآلي بالكامل"
     ],
-    "a": 0,
+    "a": 1,
     "why": "منحنى التعلم ينطبق حيث يتعلم العامل من التكرار، أي العمل اليدوي المتكرر. العمل الآلي بالكامل لا «يتعلم» بالمعنى نفسه."
    },
    {
     "q": "معامل الموسمية لشهر ديسمبر = ١٫٢. ماذا يعني ذلك؟",
     "opts": [
-     "مبيعات ديسمبر أعلى من المتوسط بنسبة ٢٠٪",
-     "مبيعات ديسمبر أقل بنسبة ٢٠٪",
      "المبيعات ثابتة",
-     "الاتجاه العام صاعد ٢٠٪"
+     "مبيعات ديسمبر أقل بنسبة ٢٠٪",
+     "الاتجاه العام صاعد ٢٠٪",
+     "مبيعات ديسمبر أعلى من المتوسط بنسبة ٢٠٪"
     ],
-    "a": 0,
+    "a": 3,
     "why": "معامل الموسمية = القيمة الفعلية ÷ المتوسط، فـ١٫٢ يعني زيادة ٢٠٪ عن المتوسط الشهري، ويُستخدم لتوزيع الموازنة السنوية على الشهور."
    },
    {
     "q": "عند تضاعف الإنتاج التراكمي من ٢ إلى ٤ وحدات بنسبة تعلم ٨٠٪، يصبح المتوسط التراكمي:",
     "opts": [
      "٨٠٪ من متوسط الوحدتين",
-     "٦٤٪ من زمن الوحدة الأولى",
+     "ثابتًا",
      "٨٠٪ من زمن الوحدة الأولى",
-     "ثابتًا"
+     "٦٤٪ من زمن الوحدة الأولى"
     ],
-    "a": 1,
+    "a": 3,
     "why": "المتوسط عند وحدتين ٨٠ ساعة، وعند ٤ وحدات يصبح ٨٠٪ من ٨٠ = ٦٤ ساعة، أي ٦٤٪ من زمن الوحدة الأولى (١٠٠ ساعة)."
    }
   ],
@@ -1009,21 +1009,21 @@
    {
     "q": "The first unit took 100 hours and the learning rate is 80% on the cumulative average model. What is total time for four units?",
     "opts": [
-     "256 hours",
      "320 hours",
      "400 hours",
-     "160 hours"
+     "160 hours",
+     "256 hours"
     ],
-    "a": 0,
+    "a": 3,
     "why": "Cumulative average is 100, then 80, then 64 hours at four units, so the total is 64 × 4 = 256 hours. Applying 80% to unit time is the common error."
    },
    {
     "q": "In y = 1,200 + 8.5x, what does 8.5 represent?",
     "opts": [
-     "The fixed cost",
+     "The coefficient of determination",
      "The change in cost per machine hour",
      "Total cost at 8.5 hours",
-     "The coefficient of determination"
+     "The fixed cost"
     ],
     "a": 1,
     "why": "8.5 is the variable rate: each additional machine hour raises expected cost by 8.5, while 1,200 is the fixed element."
@@ -1031,23 +1031,23 @@
    {
     "q": "A regression has R-squared of 0.86 and a standard error of 120. The correct reading is:",
     "opts": [
-     "86% of cost variation is explained, with a range of error around the prediction",
      "The model explains all variation",
-     "The standard error is irrelevant to accuracy",
-     "R-squared measures causation"
+     "86% of cost variation is explained, with a range of error around the prediction",
+     "R-squared measures causation",
+     "The standard error is irrelevant to accuracy"
     ],
-    "a": 0,
+    "a": 1,
     "why": "R-squared measures explained variation and the standard error measures prediction precision; they are read together, and R-squared does not prove causation."
    },
    {
     "q": "Expansion gives 200,000 at 60% probability and 50,000 at 40%. The expected value is:",
     "opts": [
+     "150,000",
      "125,000",
      "140,000",
-     "150,000",
      "200,000"
     ],
-    "a": 1,
+    "a": 2,
     "why": "0.6 × 200,000 = 120,000 plus 0.4 × 50,000 = 20,000, so 140,000."
    },
    {
@@ -1065,33 +1065,33 @@
     "q": "Which is a limit on applying a learning curve?",
     "opts": [
      "Repetitive manual work",
+     "Exchange rate movements",
      "Fully automated work",
-     "Rising material prices",
-     "Exchange rate movements"
+     "Rising material prices"
     ],
-    "a": 1,
+    "a": 2,
     "why": "Learning curves apply where workers learn from repetition; fully automated processes do not learn in that sense."
    },
    {
     "q": "A December seasonal index of 1.2 means:",
     "opts": [
+     "Sales are flat",
      "December sales are 20% above the average",
      "December sales are 20% below the average",
-     "Sales are flat",
      "The trend is rising 20%"
     ],
-    "a": 0,
+    "a": 1,
     "why": "The seasonal index is actual divided by the average, so 1.2 is 20% above the monthly average and is used to spread the annual budget."
    },
    {
     "q": "With an 80% learning rate, cumulative average time at four units compared with the first unit is:",
     "opts": [
-     "80% of the two-unit average",
      "64% of the first unit time",
+     "unchanged",
      "80% of the first unit time",
-     "unchanged"
+     "80% of the two-unit average"
     ],
-    "a": 1,
+    "a": 0,
     "why": "The two-unit average is 80 hours and the four-unit average is 64 hours, which is 64% of the 100-hour first unit."
    }
   ],
