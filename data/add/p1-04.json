@@ -1,0 +1,318 @@
+{
+ "ar": [
+  {
+   "q": "أي موازنة تُعدّ أولًا لأنها أساس بقية الموازنات التشغيلية؟",
+   "opts": [
+    "موازنة المبيعات",
+    "موازنة الإنتاج",
+    "موازنة المشتريات",
+    "الموازنة النقدية"
+   ],
+   "a": 0,
+   "why": "المبيعات تحدد حجم النشاط الذي تُبنى عليه موازنات الإنتاج والمشتريات والموارد.",
+   "whyopt": [
+    "صحيح: المبيعات أولًا.",
+    "خطأ: الإنتاج يتبع المبيعات.",
+    "خطأ: المشتريات تتبع الإنتاج.",
+    "خطأ: النقدية تجميعية في النهاية."
+   ]
+  },
+  {
+   "q": "مبيعات مخططة ١٠٬٠٠٠ وحدة، مخزون آخر المدة ٢٬٠٠٠، مخزون أول المدة ١٬٥٠٠. ما وحدات الإنتاج؟",
+   "opts": [
+    "١٠٬٥٠٠",
+    "١٠٬٠٠٠",
+    "١١٬٥٠٠",
+    "٩٬٥٠٠"
+   ],
+   "a": 0,
+   "why": "١٠٬٠٠٠ + ٢٬٠٠٠ − ١٬٥٠٠ = ١٠٬٥٠٠ وحدة.",
+   "whyopt": [
+    "صحيح: مبيعات + مخزون آخر − مخزون أول.",
+    "خطأ: ١٠٬٠٠٠ أغفل المخزون.",
+    "خطأ: ١١٬٥٠٠ جمع بدل الطرح.",
+    "خطأ: ٩٬٥٠٠ عكس المعادلة."
+   ],
+   "exam": true
+  },
+  {
+   "q": "مبيعات يناير ١٠٠٬٠٠٠ وتحصيل ٦٠٪ في الشهر و٤٠٪ في الشهر التالي. كم يُحصَّل في فبراير من مبيعات يناير؟",
+   "opts": [
+    "٤٠٬٠٠٠",
+    "٦٠٬٠٠٠",
+    "١٠٠٬٠٠٠",
+    "٢٤٬٠٠٠"
+   ],
+   "a": 0,
+   "why": "٤٠٪ × ١٠٠٬٠٠٠ = ٤٠٬٠٠٠ تُحصَّل في الشهر التالي.",
+   "whyopt": [
+    "صحيح: النسبة المتأخرة من مبيعات الشهر السابق.",
+    "خطأ: ٦٠٬٠٠٠ تُحصَّل في يناير.",
+    "خطأ: ١٠٠٬٠٠٠ كل المبيعات.",
+    "خطأ: ٢٤٬٠٠٠ لا تنتج عن الحساب."
+   ],
+   "exam": true
+  },
+  {
+   "q": "ما الفائدة الأساسية للموازنة المرنة؟",
+   "opts": [
+    "تعزل أثر تغير حجم النشاط عن أثر الكفاءة عند المقارنة بالفعلي",
+    "تُعد مرة واحدة ولا تتغير",
+    "تُلغي الحاجة إلى الموازنة الساكنة في التخطيط",
+    "تقيس الربحية طويلة الأجل"
+   ],
+   "a": 0,
+   "why": "المرنة تُعاد على الحجم الفعلي، فيظهر الفرق الناتج عن الكفاءة وحده.",
+   "whyopt": [
+    "صحيح: عزل أثر الحجم.",
+    "خطأ: هذا وصف الساكنة.",
+    "خطأ: لا تُلغي دور الساكنة التخطيطي.",
+    "خطأ: ليست أداة ربحية طويلة الأجل."
+   ]
+  },
+  {
+   "q": "أي مما يلي عيب جوهري في الموازنة التزايدية (Incremental)؟",
+   "opts": [
+    "تُكرّس أوجه القصور والإنفاق التاريخي دون مراجعة",
+    "تستهلك وقتًا إداريًا كبيرًا في تحليل كل بند",
+    "تفشل في ربط الموازنة بالاستراتيجية فقط",
+    "تتجاهل التضخم تمامًا"
+   ],
+   "a": 0,
+   "why": "الأساس هو رقم العام الماضي مضافًا إليه نسبة، فتبقى البنود غير الفعالة محمية.",
+   "whyopt": [
+    "صحيح: تدعيم الإنفاق التاريخي.",
+    "خطأ: هذا عيب الموازنة الصفرية.",
+    "خطأ: الربط بالاستراتيجية عيب عام لا خاص.",
+    "خطأ: ليست المشكلة الجوهرية."
+   ]
+  },
+  {
+   "q": "إنتاج ١٠٬٥٠٠ وحدة، كل وحدة تحتاج ٣ كجم، مخزون آخر المدة ٢٬٠٠٠ كجم وأوله ١٬٥٠٠ كجم. كم كجم تُشترى؟",
+   "opts": [
+    "٣٢٬٠٠٠",
+    "٣١٬٥٠٠",
+    "٣٥٬٠٠٠",
+    "٣٠٬٥٠٠"
+   ],
+   "a": 0,
+   "why": "الاستهلاك ١٠٬٥٠٠ × ٣ = ٣١٬٥٠٠، والمشتريات ٣١٬٥٠٠ + ٢٬٠٠٠ − ١٬٥٠٠ = ٣٢٬٠٠٠.",
+   "whyopt": [
+    "صحيح: استهلاك + مخزون آخر − مخزون أول.",
+    "خطأ: ٣١٬٥٠٠ هو الاستهلاك فقط.",
+    "خطأ: ٣٥٬٠٠٠ لا ينتج عن الحساب.",
+    "خطأ: ٣٠٬٥٠٠ طرح خاطئ."
+   ],
+   "exam": true
+  },
+  {
+   "q": "«فضلات الموازنة» (Budget Slack) تعني:",
+   "opts": [
+    "تضمين هامش زائد في الأرقام المخططة لتسهيل تحقيقها",
+    "فائض نقدي غير مخصص",
+    "فرق بين الموازنة والفعلي",
+    "وقت فراغ في خطة الإنتاج"
+   ],
+   "a": 0,
+   "why": "المدير يبالغ في المصروفات أو يقلل الإيراد ليضمن تحقيق الموازنة.",
+   "whyopt": [
+    "صحيح: هامش زائد متعمد.",
+    "خطأ: الفائض النقدي مفهوم آخر.",
+    "خطأ: هذا الانحراف.",
+    "خطأ: ليس وقتًا فراغيًا."
+   ]
+  },
+  {
+   "q": "ما فكرة موازنة كايزن (Kaizen)؟",
+   "opts": [
+    "تخفيضات مستمرة ومخططة في التكلفة تُدمج في الموازنة سنة بعد سنة",
+    "إعداد الموازنة من الصفر كل عام",
+    "تحديث الموازنة كل ربع سنة",
+    "إعداد الموازنة على مستوى القسم فقط"
+   ],
+   "a": 0,
+   "why": "كايزن تفترض تحسنًا مستمرًا، فتُبنى الموازنة على تكلفة أقل من السنة السابقة بشكل مخطط.",
+   "whyopt": [
+    "صحيح: تخفيض مخطط مستمر.",
+    "خطأ: هذا وصف الموازنة الصفرية.",
+    "خطأ: هذا وصف الموازنة المتجددة.",
+    "خطأ: ليس تنظيماً هيكلياً."
+   ]
+  },
+  {
+   "q": "أي انحراف يكون في الغالب تحت سيطرة مدير الإنتاج مباشرة؟",
+   "opts": [
+    "انحراف كمية المواد المباشرة",
+    "انحراف سعر شراء المواد",
+    "انحراف حجم المبيعات",
+    "انحراف مصاريف البيع"
+   ],
+   "a": 0,
+   "why": "كمية المواد تُستهلك في الإنتاج فيتحكم بها المدير، بينما السعر تحدده إدارة المشتريات.",
+   "whyopt": [
+    "صحيح: الاستهلاك داخل الإنتاج.",
+    "خطأ: السعر مسؤولية المشتريات.",
+    "خطأ: الحجم مسؤولية البيع.",
+    "خطأ: مصاريف البيع خارج الإنتاج."
+   ]
+  }
+ ],
+ "en": [
+  {
+   "q": "Which budget is prepared first because it drives the other operating budgets?",
+   "opts": [
+    "The sales budget",
+    "The production budget",
+    "The purchases budget",
+    "The cash budget"
+   ],
+   "a": 0,
+   "why": "Sales set the activity volume on which production, purchasing and resource budgets are built.",
+   "whyopt": [
+    "Correct: sales comes first.",
+    "Wrong: production follows sales.",
+    "Wrong: purchases follow production.",
+    "Wrong: cash is the final consolidated budget."
+   ]
+  },
+  {
+   "q": "Planned sales are 10,000 units, ending inventory 2,000 and opening inventory 1,500. What are production units?",
+   "opts": [
+    "10,500",
+    "10,000",
+    "11,500",
+    "9,500"
+   ],
+   "a": 0,
+   "why": "10,000 + 2,000 - 1,500 = 10,500 units.",
+   "whyopt": [
+    "Correct: sales plus closing less opening inventory.",
+    "Wrong: 10,000 ignores inventory.",
+    "Wrong: 11,500 adds instead of subtracting.",
+    "Wrong: 9,500 reverses the formula."
+   ],
+   "exam": true
+  },
+  {
+   "q": "January sales are 100,000 with 60% collected in the month and 40% the next. How much of January sales is collected in February?",
+   "opts": [
+    "40,000",
+    "60,000",
+    "100,000",
+    "24,000"
+   ],
+   "a": 0,
+   "why": "40% x 100,000 = 40,000 is collected the following month.",
+   "whyopt": [
+    "Correct: the lagged share of the prior month sales.",
+    "Wrong: 60,000 is collected in January.",
+    "Wrong: 100,000 is total sales.",
+    "Wrong: 24,000 does not come from the calculation."
+   ],
+   "exam": true
+  },
+  {
+   "q": "What is the main benefit of a flexible budget?",
+   "opts": [
+    "It separates the volume effect from the efficiency effect when compared with actuals",
+    "It is set once and never changes",
+    "It removes the need for a static budget in planning",
+    "It measures long-term profitability"
+   ],
+   "a": 0,
+   "why": "A flexible budget is restated at actual volume, so the remaining variance reflects efficiency alone.",
+   "whyopt": [
+    "Correct: it isolates the volume effect.",
+    "Wrong: that describes a static budget.",
+    "Wrong: it does not remove the static budget planning role.",
+    "Wrong: it is not a long-term profitability tool."
+   ]
+  },
+  {
+   "q": "Which is a fundamental weakness of incremental budgeting?",
+   "opts": [
+    "It perpetuates past inefficiencies and historical spending without review",
+    "It consumes large management time analysing every line",
+    "It only fails to link the budget to strategy",
+    "It ignores inflation entirely"
+   ],
+   "a": 0,
+   "why": "It starts from last year plus a percentage, so ineffective lines stay protected.",
+   "whyopt": [
+    "Correct: it entrenches historical spending.",
+    "Wrong: that is a weakness of zero-based budgeting.",
+    "Wrong: strategic linkage is a general weakness, not specific.",
+    "Wrong: This is not the core weakness."
+   ]
+  },
+  {
+   "q": "Production is 10,500 units, each needs 3 kg, closing material inventory is 2,000 kg and opening 1,500 kg. How many kg are purchased?",
+   "opts": [
+    "32,000",
+    "31,500",
+    "35,000",
+    "30,500"
+   ],
+   "a": 0,
+   "why": "Usage is 10,500 x 3 = 31,500, so purchases are 31,500 + 2,000 - 1,500 = 32,000.",
+   "whyopt": [
+    "Correct: usage plus closing less opening.",
+    "Wrong: 31,500 is usage only.",
+    "Wrong: 35,000 does not come from the calculation.",
+    "Wrong: 30,500 comes from a wrong subtraction."
+   ],
+   "exam": true
+  },
+  {
+   "q": "Budget slack means:",
+   "opts": [
+    "Building an inflated cushion into planned figures so targets are easy to hit",
+    "An unallocated cash surplus",
+    "The gap between budget and actual",
+    "Idle time in the production plan"
+   ],
+   "a": 0,
+   "why": "A manager overstates costs or understates revenue to make the budget comfortably achievable.",
+   "whyopt": [
+    "Correct: a deliberate cushion.",
+    "Wrong: a cash surplus is a different concept.",
+    "Wrong: that is a variance.",
+    "Wrong: it is not idle time."
+   ]
+  },
+  {
+   "q": "What is the idea behind Kaizen budgeting?",
+   "opts": [
+    "Continuous planned cost reductions are built into the budget year after year",
+    "Building the budget from zero every year",
+    "Updating the budget every quarter",
+    "Building the budget at department level only"
+   ],
+   "a": 0,
+   "why": "Kaizen assumes continuous improvement, so the budget is set at a deliberately lower cost than the prior year.",
+   "whyopt": [
+    "Correct: planned continuous reduction.",
+    "Wrong: that describes zero-based budgeting.",
+    "Wrong: that describes a rolling budget.",
+    "Wrong: it is not a structural arrangement."
+   ]
+  },
+  {
+   "q": "Which variance is usually directly controllable by the production manager?",
+   "opts": [
+    "Direct material quantity variance",
+    "Material purchase price variance",
+    "Sales volume variance",
+    "Selling expense variance"
+   ],
+   "a": 0,
+   "why": "Material quantity is consumed in production so the manager controls it, while price is set by purchasing.",
+   "whyopt": [
+    "Correct: consumption inside production.",
+    "Wrong: price is purchasing responsibility.",
+    "Wrong: volume is a sales responsibility.",
+    "Wrong: selling expenses sit outside production."
+   ]
+  }
+ ]
+}
