@@ -18,12 +18,25 @@ OUT = os.path.join(ROOT, 'assets')
 os.makedirs(OUT, exist_ok=True)
 
 DIGITS = re.compile(r'[0-9\u0660-\u0669]')
+NUMTOK = re.compile(r'[0-9\u0660-\u0669][0-9\u0660-\u0669\u066b\u066c.,٫٬]*')
+CALC_HINT = re.compile(r'[٪%]|نسبة|لكل|معدل|احتمال|تقريب|متوسط|فرق|صافي')
+INTERP = re.compile(r'لماذا|التفسير|القراءة|الاستنتاج|دلالة|الفرق|أنسب|أفضل|مقارنة|أثر|كيف|معالجة|معنى|ماذا يحدث|التصرف|القرار|التصنيف|الأهم|يُفضل|يفضل|سبب')
 
 
 def difficulty(ar_q):
-    """تصنيف مؤقت: medium للجميع لأن التصنيف الحقيقي يحتاج معايرة،
-    والموقع يقدر يفلتر بالموضوع أو الجزء لحد ما يتحدد."""
-    return 'medium'
+    """قاعدة تصنيف واضحة:
+    hard   = حساب متعدد الخطوات (عدة أرقام أو نسبة/معدل مع أرقام)،
+    medium = تطبيق أو مقارنة أو تفسير (حساب خطوة واحدة أو سؤال تفسيري)،
+    easy   = تعريف أو مصطلح أو اختيار مباشر من النص.
+    """
+    nums = len(NUMTOK.findall(ar_q))
+    if nums:
+        if nums >= 3 or (CALC_HINT.search(ar_q) and nums >= 2):
+            return 'hard'
+        return 'medium'
+    if INTERP.search(ar_q):
+        return 'medium'
+    return 'easy'
 
 
 LEVEL = {'easy': 1, 'medium': 2, 'hard': 3}
