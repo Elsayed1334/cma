@@ -129,6 +129,10 @@ EXAM_CSS = ('<style>'
             '.keyt th{background:#eef5f9}'
             'html[lang="en"] .keyt th,html[lang="en"] .keyt td{text-align:left}'
             '.mks{display:inline-block;background:#0b3b5b;color:#fff;border-radius:999px;padding:2px 10px;font-size:.8rem;margin-inline-start:8px}'
+            '.cbq{border:1px solid #d7e3ec;border-radius:14px;padding:14px 16px;margin:0 0 22px;background:#fff}'
+            '.cbq .case{background:#f4f8fb;border-radius:12px;padding:12px 14px;line-height:1.95;margin:8px 0 14px}'
+            '.qtype{display:inline-block;background:#e8f3f1;color:#0b3b5b;border:1px solid #c9e3dd;border-radius:999px;padding:1px 9px;font-size:.78rem;margin-inline-start:6px}'
+            '.gate{background:#fff8e6;border:1px solid #f2d79b;border-radius:12px;padding:10px 14px;margin:12px 0}'
             '</style>')
 
 LETTERS = ['A', 'B', 'C', 'D']
@@ -137,7 +141,7 @@ def _mcq_block(items):
     out = ['<ol class="qlist" type="1">']
     for i, m in enumerate(items, 1):
         out.append('<li class="q"><p><span class="ar">%s</span><span class="en">%s</span></p><ol type="A">' % (esc(m['q_ar']), esc(m['q_en'])))
-        for j, (oa, oe) in enumerate(zip(m['opts_ar'], m['opts_en'])):
+        for oa, oe in zip(m['opts_ar'], m['opts_en']):
             out.append('<li><span class="ar">%s</span><span class="en">%s</span></li>' % (esc(oa), esc(oe)))
         out.append('</ol><p class="fine"><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></p></li>' % (
             m['topic'], esc(m['topic_ar']), esc(m['topic_en'])))
@@ -149,78 +153,97 @@ def _key_block(items):
     for i, m in enumerate(items, 1):
         rows.append('<tr><td>%d</td><td><b>%s</b></td><td><span class="ar">%s</span><span class="en">%s</span></td><td><a href="%s.html">%s</a></td></tr>' % (
             i, LETTERS[m['ans']], esc(m['why_ar']), esc(m['why_en']), m['topic'], m['topic']))
-    return ('<details><summary><span class="ar">مفتاح الإجابة والشرح (٤٠ سؤالًا)</span>'
-            '<span class="en">Answer key and explanations (40 questions)</span></summary>'
+    return ('<details><summary><span class="ar">مفتاح الإجابة والشرح (%d سؤالًا)</span>'
+            '<span class="en">Answer key and explanations (%d questions)</span></summary>'
             '<div class="tw"><table class="keyt"><thead><tr>'
             '<th><span class="ar">السؤال</span><span class="en">Q</span></th>'
             '<th><span class="ar">الإجابة</span><span class="en">Answer</span></th>'
             '<th><span class="ar">الشرح</span><span class="en">Explanation</span></th>'
             '<th><span class="ar">الموضوع</span><span class="en">Topic</span></th>'
-            '</tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div></details>')
+            '</tr></thead><tbody>' % (len(items), len(items)) + ''.join(rows) + '</tbody></table></div></details>')
 
-def _essay_block(items):
+def _cbq_block(sets_):
     out = []
-    for i, e in enumerate(items, 1):
-        out.append('<div class="q"><p><b>%d.</b> <span class="ar">%s</span><span class="en">%s</span>'
-                   '<span class="mks">20</span></p>' % (i, esc(e['q_ar']), esc(e['q_en'])))
-        out.append('<p class="fine"><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></p>' % (
-            e['topic'], esc(e['topic_ar']), esc(e['topic_en'])))
-        out.append('<details><summary><span class="ar">نموذج الإجابة</span><span class="en">Model answer</span></summary><div class="ar"><ul>')
-        for p in e['a_ar']:
-            out.append('<li>%s</li>' % esc(p))
-        out.append('</ul></div><div class="en"><ul>')
-        for p in e['a_en']:
-            out.append('<li>%s</li>' % esc(p))
-        out.append('</ul></div></details></div>')
+    for s in sets_:
+        out.append('<div class="cbq">')
+        out.append('<h3><span class="ar">%s</span><span class="en">%s</span><span class="mks">%d</span></h3>' % (
+            esc(s['title_ar']), esc(s['title_en']), s['marks']))
+        out.append('<div class="case"><div class="ar">%s</div><div class="en">%s</div></div>' % (
+            esc(s['case_ar']), esc(s['case_en'])))
+        for qi, q in enumerate(s['questions'], 1):
+            out.append('<div class="q"><p><b>%d.</b> <span class="ar">%s</span><span class="en">%s</span>'
+                       '<span class="qtype"><span class="ar">%s</span><span class="en">%s</span></span>'
+                       '<span class="mks">%d</span></p>' % (
+                           qi, esc(q['q_ar']), esc(q['q_en']), esc(q['type_ar']), esc(q['type_en']), q['marks']))
+            out.append('<details><summary><span class="ar">نموذج الإجابة وتوزيع الدرجات</span>'
+                       '<span class="en">Model answer and mark allocation</span></summary>'
+                       '<div class="ar"><ul>%s</ul></div><div class="en"><ul>%s</ul></div></details></div>' % (
+                           ''.join('<li>%s</li>' % esc(x) for x in q['a_ar']),
+                           ''.join('<li>%s</li>' % esc(x) for x in q['a_en'])))
+        out.append('</div>')
     return ''.join(out)
 
 def gen_exams():
     data = json.load(open(os.path.join(ROOT, 'data', 'exams.json'), encoding='utf-8'))
+    cbq = json.load(open(os.path.join(ROOT, 'data', 'cbq.json'), encoding='utf-8'))
     body = ['<h1><span class="ar">امتحانات CMA الكاملة والاستعداد لها</span><span class="en">Full CMA mock exams and how to prepare</span></h1>',
-            '<p class="sub"><span class="ar">بنية الامتحان، وتوزيع الوقت، وامتحانا محاكاة كاملان للجزئين — ٤٠ سؤال اختيار من متعدد و٣ أسئلة مقالية لكل جزء، بإجابات مشروحة مخفية تحت كل امتحان.</span>'
-            '<span class="en">The exam format, time strategy, and two complete mocks — 40 multiple-choice questions and 3 essays per part, with explained answers hidden under each exam.</span></p>',
+            '<p class="sub"><span class="ar">صيغة الامتحان الحالية بعد تغيير IMA، وتوزيع الوقت، وامتحانا محاكاة للجزئين: ٤٠ سؤال اختيار من متعدد و٤ حالات CBQ بإجابات مشروحة.</span>'
+            '<span class="en">The current exam format after IMA\'s change, time strategy, and two mocks: 40 multiple-choice questions and 4 case-based sets with explained answers.</span></p>',
             EXAM_CSS,
-            '<section class="sec"><h2><span class="ar">الشكل الرسمي</span><span class="en">The official format</span></h2><div class="tw"><table><thead><tr><th><span class="ar">البند</span><span class="en">Item</span></th><th><span class="ar">التفصيل</span><span class="en">Detail</span></th></tr></thead><tbody>'
-            '<tr><td><span class="ar">المدة</span><span class="en">Duration</span></td><td><span class="ar">٤ ساعات لكل جزء</span><span class="en">4 hours per part</span></td></tr>'
+            '<section class="sec"><h2><span class="ar">صيغة الامتحان الحالية (من نافذة سبتمبر/أكتوبر ٢٠٢٦)</span><span class="en">The current format (from the September/October 2026 window)</span></h2>'
+            '<p><span class="ar">أصبحت الأسئلة القائمة على الحالة (CBQ) هي الصيغة القياسية للامتحان، وتوقفت الأسئلة المقالية بالإنجليزية في الأمريكتين وأوروبا والشرق الأوسط وآسيا والمحيط الهادئ وأفريقيا. كل جزء يتكوّن من ١٠٠ سؤال اختيار من متعدد في ٣ ساعات، ثم مجموعتَي CBQ في ساعة واحدة (حوالي ٣٠ دقيقة لكل مجموعة).</span>'
+            '<span class="en">Case-based questions (CBQs) are now the standard format, and English essays are no longer offered in the Americas, Europe, the Middle East, Asia Pacific or Africa. Each part has 100 multiple-choice questions in three hours, then two CBQ sets in one hour, about 30 minutes per set.</span></p>'
+            '<div class="tw"><table><thead><tr><th><span class="ar">البند</span><span class="en">Item</span></th><th><span class="ar">التفصيل</span><span class="en">Detail</span></th></tr></thead><tbody>'
             '<tr><td><span class="ar">الاختيار من متعدد</span><span class="en">Multiple choice</span></td><td><span class="ar">١٠٠ سؤال في ٣ ساعات</span><span class="en">100 questions in 3 hours</span></td></tr>'
-            '<tr><td><span class="ar">المقالي</span><span class="en">Essays</span></td><td><span class="ar">مقالتان في ساعة، إجابة مكتوبة وكمية</span><span class="en">2 essays in 1 hour, written and quantitative</span></td></tr>'
-            '<tr><td><span class="ar">النجاح</span><span class="en">Passing score</span></td><td><span class="ar">٣٦٠ من ٥٠٠ لكل جزء</span><span class="en">360 out of 500 per part</span></td></tr>'
-            '<tr><td><span class="ar">الوزن</span><span class="en">Weighting</span></td><td><span class="ar">حسب نسب الأقسام الرسمية</span><span class="en">By the official section weights</span></td></tr>'
-            '</tbody></table></div><p class="fine"><span class="ar">المصدر: المحتوى الرسمي لامتحان CMA — IMA، ساري من ١ سبتمبر ٢٠٢٤.</span><span class="en">Source: IMA CMA Content Specification Outlines, effective September 1, 2024.</span></p></section>',
+            '<tr><td><span class="ar">قسم CBQ</span><span class="en">CBQ section</span></td><td><span class="ar">مجموعتان في ساعة، كل مجموعة حالة ~٢٥٠ كلمة تليها أسئلة سحب وإفلات وملء فراغ واختيار من قائمة وحساب</span><span class="en">Two sets in one hour; each is a ~250-word case followed by drag-and-drop, fill-in-the-blank, select-from-list and calculation questions</span></td></tr>'
+            '<tr><td><span class="ar">شرط فتح CBQ</span><span class="en">Gate to the CBQ section</span></td><td><span class="ar">لازم تجيب ٥٠٪ على الأقل في الاختيار من متعدد، وما ينفعش ترجع له بعد ما تخرج منه</span><span class="en">You must earn at least 50% on the multiple-choice section, and you cannot return to it once you leave</span></td></tr>'
+            '<tr><td><span class="ar">المقالي</span><span class="en">Essays</span></td><td><span class="ar">متوقفة بالإنجليزية في مناطقنا؛ الصين وهونج كونج وتايوان واليابان لسه فيهم مقالي</span><span class="en">No longer offered in English in our regions; mainland China, Hong Kong, Taiwan and Japan still have essays</span></td></tr>'
+            '<tr><td><span class="ar">النجاح</span><span class="en">Passing score</span></td><td><span class="ar">٣٦٠ من ٥٠٠ لكل جزء، والدرجات لا تُجمع بين الجزئين</span><span class="en">360 out of 500 per part; scores do not carry between parts</span></td></tr>'
+            '<tr><td><span class="ar">المواعيد</span><span class="en">Windows</span></td><td><span class="ar">ثلاث نوافذ سنويًا: يناير/فبراير، مايو/يونيو، سبتمبر/أكتوبر، في مراكز Prometric</span><span class="en">Three windows a year: January/February, May/June, September/October, at Prometric centres</span></td></tr>'
+            '</tbody></table></div>'
+            '<p class="fine"><span class="ar">المصدر: دليل IMA الرسمي — <a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">CMA Handbook: CMA Examinations</a> و<a href="https://www.imaglobal.org/pages/cma-enroll">صفحة التسجيل</a>.</span>'
+            '<span class="en">Source: IMA official handbook — <a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">CMA Handbook: CMA Examinations</a> and the <a href="https://www.imaglobal.org/pages/cma-enroll">enrolment page</a>.</span></p>'
+            '<div class="gate"><span class="ar"><b>انتبه:</b> قسم CBQ ما يفتحش غير بعد تحقيق ٥٠٪ في الاختيار من متعدد، ولذلك السرعة في القسم الأول ليست ترفًا: سؤال متروك قد يحرمك من ٦٠ درجة كاملة.</span>'
+            '<span class="en"><b>Note:</b> the CBQ section only unlocks after 50% on the multiple-choice section, so speed in section one is not optional: a skipped question can cost you the whole 60 marks.</span></div>'
+            '</section>',
             '<section class="sec"><h2><span class="ar">توزيع الوقت داخل الامتحان</span><span class="en">Budgeting time in the exam</span></h2><div class="ar"><ul>'
             '<li>١٠٠ سؤال في ١٨٠ دقيقة = ١٫٨ دقيقة للسؤال. أي سؤال ياخد أكثر من ٣ دقائق يُعلَّم ويُرجع له في الآخر.</li>'
-            '<li>لا تترك سؤالًا فارغًا: لا توجد خصومات على التخمين.</li>'
-            '<li>المقالي: اقرأ المطلوب أولًا، وابدأ بالحساب ثم اكتب الشرح. الإجابة المرتبة بجدول تكسب درجات أكثر من فقرة طويلة غير منظمة.</li>'
-            '<li>اذكر المعادلة قبل التعويض؛ التصحيح يعطي درجات للخطوات.</li></ul></div>'
+            '<li>لا تترك سؤالًا فارغًا: لا توجد خصومات على التخمين، وسؤال فارغ قد يمنعك من فتح قسم CBQ.</li>'
+            '<li>CBQ: اقرأ الحالة مرة سريعة، ثم اقرأ الأسئلة، ثم ارجع للحالة وأنت تعرف ما تبحث عنه. الحالة تُقرأ مرتين لا مرة.</li>'
+            '<li>في أسئلة الحساب اكتب المعادلة قبل التعويض، وفي أسئلة السحب والإفلات لا تترك خانة فارغة.</li>'
+            '<li>٣٠ دقيقة لكل مجموعة CBQ تعني ٦ دقائق لكل سؤال في حالة من ٥ أسئلة — توزيعها قبل البدء أهم من سرعة الكتابة.</li></ul></div>'
             '<div class="en"><ul><li>100 questions in 180 minutes is 1.8 minutes each. Flag anything over three minutes and return to it.</li>'
-            '<li>Never leave a blank: there is no penalty for guessing.</li>'
-            '<li>Essays: read the requirement first, compute, then explain. A clear table scores better than a long unstructured paragraph.</li>'
-            '<li>Write the formula before substituting; marks are given for steps.</li></ul></div></section>']
+            '<li>Never leave a blank: there is no penalty for guessing, and a blank can lock you out of the CBQ section.</li>'
+            '<li>CBQ: skim the case, read the questions, then return to the case knowing what to look for. The case is read twice, not once.</li>'
+            '<li>In calculation questions write the formula before substituting; in drag-and-drop questions leave no box empty.</li>'
+            '<li>Thirty minutes per CBQ set means six minutes per question in a five-question set; planning that split matters more than typing speed.</li></ul></div></section>']
 
     body.append('<section class="sec"><h2><span class="ar">كيف تستخدم الامتحانين</span><span class="en">How to use the two mocks</span></h2>'
-                '<div class="ar"><ul><li>حلّ الامتحان كاملًا بلا توقف ولا مراجعة للكتاب، وسجّل الزمن الفعلي لكل قسم.</li>'
-                '<li>صحّح من مفتاح الإجابة، ثم ارجع لصفحة الموضوع لأي سؤال أخطأت فيه — الرابط تحت كل سؤال.</li>'
-                '<li>الدرجة المستهدفة ٧٢٪ (تعادل ٣٦٠ من ٥٠٠). أقل من ذلك يعني إعادة الموضوعات التي جاءت منها الأسئلة الخاطئة.</li>'
-                '<li>المقالي: اكتب الإجابة كاملة بجدول وحساب قبل النظر لنموذج الإجابة، ثم قارن الخطوات لا النتيجة فقط.</li></ul></div>'
-                '<div class="en"><ul><li>Sit the whole exam without stopping or referring to the notes, and record your actual time per section.</li>'
-                '<li>Mark it from the answer key, then open the topic page for every question you missed — the link is under each question.</li>'
-                '<li>Aim for 72% (equivalent to 360 out of 500). Below that, redo the topics behind the missed questions.</li>'
-                '<li>Essays: write the full answer with a table and computations before opening the model answer, then compare the steps, not just the result.</li></ul></div></section>')
+                '<div class="ar"><ul><li>حلّ القسم الأول كاملًا بلا توقف ولا مراجعة للكتاب، بزمن ٧٢ دقيقة (١٫٨ دقيقة للسؤال).</li>'
+                '<li>لا تفتح قسم CBQ قبل ما تجيب ٤٠٪ على الأقل في الاختيار من متعدد، فالامتحان الحقيقي يمنعك عند ٥٠٪.</li>'
+                '<li>حلّ الحالتين في ٦٠ دقيقة، واكتب إجابتك قبل ما تفتح نموذج الإجابة، ثم قارن الخطوات لا النتيجة.</li>'
+                '<li>الدرجة من ١٠٠: ٤٠ للاختيار و٦٠ للحالتين. المستهدف ٧٢٪ أي ٧٢ درجة.</li>'
+                '<li>أي سؤال أخطأت فيه، افتح صفحة الموضوع من الرابط تحته وأعد قراءة القسم المتصل به.</li></ul></div>'
+                '<div class="en"><ul><li>Sit section one straight through with no notes, in 72 minutes (1.8 minutes a question).</li>'
+                '<li>Do not open the CBQ section until you have at least 40% on the multiple choice; the real exam locks you out below 50%.</li>'
+                '<li>Sit both cases in 60 minutes and write your answer before opening the model answer, then compare the steps, not just the result.</li>'
+                '<li>The mock is out of 100: 40 for multiple choice and 60 for the two cases. The target is 72%.</li>'
+                '<li>For every question you missed, open the topic page linked under it and reread the related section.</li></ul></div></section>')
 
     for key in ('exam1', 'exam2'):
         ex = data[key]
         body.append('<section class="sec"><h2><span class="ar">%s</span><span class="en">%s</span></h2>'
                     '<p class="sub"><span class="ar">%s</span><span class="en">%s</span></p>' % (
                         esc(ex['title_ar']), esc(ex['title_en']), esc(ex['sub_ar']), esc(ex['sub_en'])))
-        body.append('<h3><span class="ar">القسم الأول: اختيار من متعدد — ٤٠ درجة</span><span class="en">Section one: multiple choice — 40 marks</span></h3>')
+        body.append('<h3><span class="ar">القسم الأول: اختيار من متعدد — ٤٠ درجة (٧٢ دقيقة)</span><span class="en">Section one: multiple choice — 40 marks (72 minutes)</span></h3>')
         body.append(_mcq_block(ex['mcq']))
         body.append(_key_block(ex['mcq']))
-        body.append('<h3><span class="ar">القسم الثاني: أسئلة مقالية — ٦٠ درجة</span><span class="en">Section two: essays — 60 marks</span></h3>')
-        body.append(_essay_block(ex['essay']))
+        body.append('<h3><span class="ar">القسم الثاني: مجموعتا CBQ — ٦٠ درجة (٦٠ دقيقة)</span><span class="en">Section two: two CBQ sets — 60 marks (60 minutes)</span></h3>')
+        body.append(_cbq_block(cbq[key]))
         body.append('</section>')
 
     open(os.path.join(ROOT, 'exams.html'), 'w', encoding='utf-8').write(
-        B.page('امتحانات CMA الكاملة — إتقان CMA', 'Two full CMA mock exams with explained answer keys, both parts.', SITE + '/exams.html', ''.join(body)))
+        B.page('امتحانات CMA الكاملة — إتقان CMA', 'Two full CMA mocks with case-based question sets and explained answer keys, in the current IMA format.', SITE + '/exams.html', ''.join(body)))
     print('exams.html')
 
 # ---------- misc ----------
