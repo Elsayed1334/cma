@@ -144,6 +144,14 @@
     {
      "type": "p",
      "t": "لا يوجد مقياس واحد صالح لكل قسم: مركز التكلفة يُقاس بالموازنة المرنة، ومركز الربح بالهامش، ومركز الاستثمار بـROI أو RI، والوحدة الاستراتيجية بالبطاقة المتوازنة. والخطأ الشائع استخدام ROI لتقييم مدير إنتاج لا يتحكم في الأصول، أو استخدام مؤشر غير مالي وحده لبناء مكافأة مالية."
+    },
+    {
+     "type": "p",
+     "t": "وهناك تفصيل عملي في اختيار المقياس: يجب أن يتوافق مع نطاق مسؤولية المدير وصلاحياته. فمدير لا يقرر الاستثمار ولا يبيع الأصول لا يصح أن يُقاس بالعائد على الأصول، لأن الأصول خارجة عن سيطرته؛ ويُقاس بدلًا من ذلك بالهامش القابل للرقابة أو بالموازنة المرنة. أما مدير الوحدة الاستثمارية الذي يقرر شراء الأصول وبيعها فيصح قياسه بـROI أو RI، لأن قراره يغيّر قاعدة الأصول فعليًا."
+    },
+    {
+     "type": "p",
+     "t": "كما أن دورة القياس مهمة: قياس ربع سنوي لمؤشر بطيء الحركة مثل رضا العميل يُنتج تقلبات عشوائية تدفع إلى قرارات خاطئة، وقياس سنوي لمؤشر سريع مثل نسبة العيوب يُخفي المشكلة حتى تتفاقم. لكل مؤشر إيقاع مناسب، والمقارنة بين الفترات لا تكون ذات معنى إلا إذا كان الإيقاع ثابتًا."
     }
    ],
    "en": [
@@ -210,6 +218,14 @@
     {
      "type": "p",
      "t": "No single measure fits every unit: a cost centre is measured on a flexible budget, a profit centre on margin, an investment centre on ROI or RI, and a strategic business unit on the balanced scorecard. The common error is using ROI to judge a production manager who does not control assets, or using a single non-financial measure to build a financial reward."
+    },
+    {
+     "type": "p",
+     "t": "A practical point in choosing the measure: it must match the manager’s scope and authority. A manager who cannot decide on investment or dispose of assets should not be measured on return on assets, because assets are outside their control; a controllable margin or a flexible budget fits instead. The manager of an investment unit who does decide on assets is properly measured on ROI or RI, because their decision changes the asset base."
+    },
+    {
+     "type": "p",
+     "t": "Measurement frequency matters too: measuring a slow-moving indicator such as customer satisfaction quarterly produces random swings that drive wrong decisions, and measuring a fast indicator such as defect rates annually hides the problem until it grows. Each measure has a fitting rhythm, and comparisons across periods only mean something when the rhythm is constant."
     }
    ]
   },
