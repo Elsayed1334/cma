@@ -848,90 +848,342 @@
    {
     "q": "التزام مليون دولار وسعر حالي ٣٫٧٥ وآجل ٣٫٧٨. ما تكلفة التحوط الآجل مقابل السعر الحالي؟",
     "opts": [
-     "٣٠٬٠٠٠",
+     "٣٬٧٨٠٬٠٠٠",
+     "٣٬٧٥٠٬٠٠٠",
      "صفر",
-     "١٢٠٬٠٠٠",
-     "٣٬٧٨٠٬٠٠٠"
+     "٣٠٬٠٠٠"
     ],
-    "a": 0,
-    "why": "(٣٫٧٨ − ٣٫٧٥) × ١٬٠٠٠٬٠٠٠ = ٣٠٬٠٠٠."
+    "a": 3,
+    "why": "(٣٫٧٨ − ٣٫٧٥) × ١٬٠٠٠٬٠٠٠ = ٣٠٬٠٠٠، وهي علاوة الآجل مقابل السعر الحالي.",
+    "whyopt": [
+     "خطأ: ٣٬٧٨٠٬٠٠٠ هو إجمالي الالتزام بسعر الآجل.",
+     "خطأ: ٣٬٧٥٠٬٠٠٠ هو الإجمالي بالسعر الحالي.",
+     "خطأ: التكلفة ليست صفرًا.",
+     "صحيح: فرق السعرين × المبلغ."
+    ]
    },
    {
     "q": "فائدة محلية ٥٪ وأجنبية ٢٪ وسعر ٣٫٧٥. ما السعر الآجل تقريبًا لسنة؟",
     "opts": [
-     "٣٫٦٤",
      "٣٫٧٥",
-     "٤٫٠٠",
-     "٣٫٨٦"
+     "٣٫٦٤",
+     "٣٫٨٦",
+     "٤٫٢٥"
     ],
-    "a": 3,
-    "why": "٣٫٧٥ × (١٫٠٥ ÷ ١٫٠٢) ≈ ٣٫٨٦."
+    "a": 2,
+    "why": "٣٫٧٥ × (١٫٠٥ ÷ ١٫٠٢) = ٣٫٨٦، أي علاوة آجل تعكس فرق الفائدة.",
+    "whyopt": [
+     "خطأ: ٣٫٧٥ هو السعر الحالي.",
+     "خطأ: ٣٫٦٤ خصم لا علاوة.",
+     "صحيح: تعادل أسعار الفائدة.",
+     "خطأ: ٤٫٢٥ مبالغة."
+    ]
    },
    {
     "q": "ما الذي يفعله التحوط بالعائد المتوقع والتقلب؟",
     "opts": [
-     "يرفع الاثنين",
-     "يخفض الاثنين",
-     "يخفض التقلب ولا يزيد العائد المتوقع",
-     "لا يؤثر"
+     "يرفع العائد ويقلل التقلب",
+     "يقلل التقلب مع إبقاء العائد المتوقع قريبًا مع خصم تكلفة التحوط",
+     "يزيد التقلب",
+     "لا أثر له على أي منهما"
     ],
-    "a": 2,
-    "why": "التحوط أداة إدارة مخاطرة، وقيمته في تقليل التقلب لا في زيادة العائد."
+    "a": 1,
+    "why": "التحوط أداة لإدارة المخاطرة لا لزيادة العائد، فيخفض التقلب مقابل تكلفة صغيرة قد تخفض العائد قليلًا.",
+    "whyopt": [
+     "خطأ: لا يرفع العائد عادةً.",
+     "صحيح: تقليل تقلب لا زيادة عائد.",
+     "خطأ: يقلل التقلب.",
+     "خطأ: له أثر واضح."
+    ]
    },
    {
     "q": "ما أكبر خطر في التعرض الاقتصادي؟",
     "opts": [
-     "أنه يُترجم في النتيجة",
-     "أنه لا يظهر في أي قيد ويؤثر في التنافسية مستقبلًا",
-     "أنه يُعترف في حقوق الملكية",
-     "أنه يخص الفروع فقط"
+     "تأثير تغير سعر الصرف على القدرة التنافسية والتدفقات طويلة الأجل",
+     "فرق تسجيل المعاملة",
+     "تأخر التحصيل",
+     "خطأ الترجمة"
     ],
-    "a": 1,
-    "why": "يظهر كفقدان حصة سوقية بلا تغير في القيود، وقياسه طويل الأجل."
+    "a": 0,
+    "why": "التعرض الاقتصادي يخص أثر تغير العملة على الميزة التنافسية والتدفقات المستقبلية، وهو الأصعب في القياس والتحوط.",
+    "whyopt": [
+     "صحيح: القدرة التنافسية طويلة الأجل.",
+     "خطأ: هذا تعرض معاملة.",
+     "خطأ: تأخر التحصيل مسألة ائتمان.",
+     "خطأ: الترجمة أثر محاسبي."
+    ]
    },
    {
     "q": "متى يُفضّل الخيار على العقد الآجل؟",
     "opts": [
-     "عندما يكون المبلغ أو التاريخ غير مؤكد وتُحتاج مرونة",
-     "عندما تكون العلاوة مرتفعة",
-     "عندما يكون التعرض صفرًا",
-     "عندما يكون السعر ثابتًا"
+     "عندما يكون التدفق مؤكدًا",
+     "عندما تكون التكلفة هي العامل الوحيد",
+     "عندما لا توجد عملة أجنبية",
+     "عندما يكون التدفق الأجنبي غير مؤكد ويُريد الاحتفاظ بفرصة الاستفادة من حركة مواتية"
     ],
-    "a": 0,
-    "why": "الخيار حق لا التزام، فيناسب التعرض غير المؤكد مقابل علاوة."
+    "a": 3,
+    "why": "الخيار يمنح حقًا لا التزامًا، فيحمي من الحركة غير المواتية ويبقي فائدة الحركة المواتية مقابل علاوة.",
+    "whyopt": [
+     "خطأ: التدفق المؤكد يناسب الآجل.",
+     "خطأ: التكلفة ليست العامل الوحيد.",
+     "خطأ: بلا عملة أجنبية لا حاجة للخيار.",
+     "صحيح: حق لا التزام مع تدفق غير مؤكد."
+    ]
    },
    {
     "q": "ما معنى تعادل أسعار الفائدة؟",
     "opts": [
-     "أن أسعار الفائدة متساوية عالميًا",
-     "أن التضخم يحدد السعر",
-     "أن العملة لا تتغير",
-     "أن فرق الفائدة بين عملتين ينعكس في السعر الآجل"
+     "أن فرق الفائدة بين عملتين ينعكس في علاوة أو خصم الآجل فيمنع المراجحة",
+     "تساوي الفائدة في كل الدول",
+     "تساوي التضخم",
+     "تساوي الأسعار"
     ],
-    "a": 3,
-    "why": "الفرق في الآجل يعوّض فرق الفائدة ويمنع المراجحة."
+    "a": 0,
+    "why": "المراجحة تجعل علاوة الآجل تعادل فرق الفائدة، فلا يتحقق ربح بلا مخاطرة من الاقتراض والاستثمار بعملتين.",
+    "whyopt": [
+     "صحيح: فرق الفائدة = علاوة/خصم الآجل.",
+     "خطأ: الفائدة لا تتساوى بين الدول.",
+     "خطأ: التضخم يخص تعادل القوة الشرائية.",
+     "خطأ: الأسعار تخص تعادل القوة الشرائية."
+    ]
    },
    {
     "q": "لماذا قد يكون التحوط بنسبة ١٠٠٪ خطأً؟",
     "opts": [
-     "لأنه يخفض التقلب أكثر من اللازم",
-     "لأنه يرفع العائد",
-     "لأن التعرض قد لا يتحقق فينشأ تعرض معاكس",
-     "لأنه يلغي المطابقة"
+     "لأن التحوط ممنوع",
+     "لأنه يزيد التقلب دائمًا",
+     "لأنه يلغي الأرباح",
+     "لأنه يتحوط على صافي التعرض فقط ويُغفل التحوط الطبيعي وقد يكلف أكثر من المخاطرة"
     ],
-    "a": 2,
-    "why": "التحوط الزائد على تعرض غير مؤكد يخلق مخاطرة جديدة."
+    "a": 3,
+    "why": "التحوط يكون على صافي التعرض بعد التحوط الطبيعي، والتحوط الكامل قد يضيف تكلفة دون حماية فعلية.",
+    "whyopt": [
+     "خطأ: التحوط مسموح.",
+     "خطأ: يقلل التقلب عادةً.",
+     "خطأ: لا يلغي الأرباح.",
+     "صحيح: صافي التعرض والتكلفة."
+    ]
    },
    {
     "q": "كيف يُعالج أثر العملة في تحليل الهامش؟",
     "opts": [
-     "يُدمج في الهامش التشغيلي",
-     "يُفصل عن أثر التسعير ويُعرض منفصلًا",
-     "يُهمل لأنه غير متكرر",
-     "يُحسب في الضريبة"
+     "بإهمال الأثر",
+     "بإضافة الفرق إلى الإيراد",
+     "بتغيير العملة الوظيفية كل سنة",
+     "بإعادة العرض بعملة ثابتة أو عملة التقارير لعزل أثر الصرف"
+    ],
+    "a": 3,
+    "why": "إعادة العرض بعملة واحدة أو بأسعار ثابتة تعزل أثر الصرف وتظهر الهامش التشغيلي الحقيقي.",
+    "whyopt": [
+     "خطأ: الإهمال يضلل.",
+     "خطأ: الإضافة تشوه الإيراد.",
+     "خطأ: تغيير العملة كل سنة غير جائز.",
+     "صحيح: إعادة عرض بعملة ثابتة."
+    ]
+   },
+   {
+    "q": "ذمم بعملة أجنبية ٥٠٠٬٠٠٠ وسعر التسجيل ٤٫٠٠ والسعر عند التحصيل ٣٫٩٦. ما الأثر؟",
+    "opts": [
+     "مكسب ٢٠٬٠٠٠",
+     "لا أثر",
+     "خسارة ٢٠٬٠٠٠",
+     "خسارة ١٬٩٨٠٬٠٠٠"
+    ],
+    "a": 2,
+    "why": "٥٠٠٬٠٠٠ × (٣٫٩٦ − ٤٫٠٠) = ٢٠٬٠٠٠−، أي خسارة صرف عند التحصيل.",
+    "whyopt": [
+     "خطأ: انخفاض السعر خسارة لا مكسب.",
+     "خطأ: للأثر وجود.",
+     "صحيح: انخفاض السعر يخفض الحصيلة.",
+     "خطأ: ١٬٩٨٠٬٠٠٠ هو إجمالي الحصيلة."
+    ]
+   },
+   {
+    "q": "تضخم محلي ٨٪ وأجنبي ٣٪. وفق تعادل القوة الشرائية، ما التغير المتوقع في سعر الصرف؟",
+    "opts": [
+     "ارتفاعها ٥٪",
+     "انخفاض قيمة العملة الأجنبية نحو ٥٪",
+     "لا تغير",
+     "انخفاضها ١١٪"
     ],
     "a": 1,
-    "why": "الفصل يسمح بمقارنة الأداء بين الفترات وبمعرفة مصدر التغير."
+    "why": "فرق التضخم ٥٪ يعني أن العملة الأجنبية الأقل تضخمًا تفقد قيمة اسمية بنحو الفرق مقابل المحلية.",
+    "whyopt": [
+     "خطأ: الاتجاه معاكس.",
+     "صحيح: الفرق في التضخم ينعكس في السعر.",
+     "خطأ: الفرق يسبب تغيرًا.",
+     "خطأ: ١١٪ جمع لا فرق."
+    ]
+   },
+   {
+    "q": "سعر حالي ٣٫٧٥ وسعر آجل لسنة ٣٫٨٦. ما علاوة الآجل تقريبًا؟",
+    "opts": [
+     "١١٪",
+     "٠٫١١٪",
+     "٢٫٩٪",
+     "٥٪"
+    ],
+    "a": 2,
+    "why": "(٣٫٨٦ − ٣٫٧٥) ÷ ٣٫٧٥ = ٢٫٩٣٪.",
+    "whyopt": [
+     "خطأ: ١١٪ مبالغة.",
+     "خطأ: ٠٫١١٪ خطأ في موضع الفاصلة.",
+     "صحيح: فرق السعرين منسوبًا للسعر الحالي.",
+     "خطأ: ٥٪ هو فرق الفائدة لا العلاوة."
+    ]
+   },
+   {
+    "q": "أي أداة تمنح حقًا دون التزام؟",
+    "opts": [
+     "العقد الآجل",
+     "خيار العملة",
+     "المبادلة",
+     "الاتفاق المستقبلي (Futures)"
+    ],
+    "a": 1,
+    "why": "الخيار يمنح المشتري حق التنفيذ أو تركه، أما الآجل والمستقبلي فالتزام تنفيذي.",
+    "whyopt": [
+     "خطأ: الآجل التزام.",
+     "صحيح: حق بلا التزام.",
+     "خطأ: المبادلة التزام تبادل.",
+     "خطأ: المستقبلي التزام."
+    ]
+   },
+   {
+    "q": "ما استخدام مبادلة العملات (Currency swap)؟",
+    "opts": [
+     "تبادل أصل والتزام بعملتين بين طرفين لإدارة التعرض طويل الأجل",
+     "شراء خيار بسعر مخفض",
+     "تسجيل الأرباح",
+     "إلغاء الدين"
+    ],
+    "a": 0,
+    "why": "المبادلة تتبادل الأصل والالتزام أو الفوائد بعملتين، وهي مناسبة للتعرض طويل الأجل على الدين والإيراد.",
+    "whyopt": [
+     "صحيح: تبادل أصل والتزام بين عملتين.",
+     "خطأ: ليست خيارًا مخفضًا.",
+     "خطأ: ليست أداة تسجيل أرباح.",
+     "خطأ: لا تلغي الدين."
+    ]
+   },
+   {
+    "q": "ما التحوط الطبيعي؟",
+    "opts": [
+     "شراء عقد آجل دائمًا",
+     "تحويل كل الأعمال للعملة المحلية",
+     "الاقتراض بعملة ثالثة",
+     "مطابقة الإيراد والتكاليف في العملة نفسها"
+    ],
+    "a": 3,
+    "why": "عندما يكون الإيراد والتكلفة بالعملة نفسها، يتحركا معًا فيقل صافي التعرض دون أدوات مالية.",
+    "whyopt": [
+     "خطأ: الآجل أداة مالية لا تحوط طبيعي.",
+     "خطأ: التحويل الكامل غير ممكن.",
+     "خطأ: الاقتراض بعملة ثالثة يزيد التعرض.",
+     "صحيح: مطابقة عملة الإيراد والتكلفة."
+    ]
+   },
+   {
+    "q": "ما أسلوب التعجيل والتأجيل (Leading and lagging)؟",
+    "opts": [
+     "تأجيل التسجيل المحاسبي",
+     "تأجيل دفع الضرائب",
+     "تأجيل الترحيل",
+     "تعديل توقيت الدفع أو التحصيل بالعملة الأجنبية حسب توقع حركة السعر"
+    ],
+    "a": 3,
+    "why": "الشركة تُسرّع التحصيل أو تؤجل السداد عندما تتوقع حركة سعرية غير مواتية للعملة.",
+    "whyopt": [
+     "خطأ: التسجيل المحاسبي لا يُؤجل.",
+     "خطأ: ليس تجنبًا ضريبيًا.",
+     "خطأ: لا علاقة بالترحيل.",
+     "صحيح: تعديل التوقيت وفق التوقع."
+    ]
+   },
+   {
+    "q": "ما الفرق بين تعرض الترجمة والتعرض الاقتصادي؟",
+    "opts": [
+     "الترجمة أثر محاسبي عند تحويل القوائم، والاقتصادي أثر على التدفقات والتنافسية",
+     "الترجمة تخص النقد والاقتصادي تخص المخزون",
+     "لا فرق بينهما",
+     "الاقتصادي يظهر في الدخل الشامل"
+    ],
+    "a": 0,
+    "why": "الترجمة تنتج عن تحويل قوائم فرع بعملة أخرى وتُعرض في الدخل الشامل، أما الاقتصادي فيخص التدفقات والقدرة التنافسية.",
+    "whyopt": [
+     "صحيح: أثر محاسبي مقابل أثر اقتصادي.",
+     "خطأ: ليست مقسمة بين نقد ومخزون.",
+     "خطأ: الفرق جوهري.",
+     "خطأ: الترجمة هي ما يظهر في الدخل الشامل."
+    ]
+   },
+   {
+    "q": "أي مما يلي يُعد من مخاطر الدولة؟",
+    "opts": [
+     "خطر تقلب سعر الفائدة المحلي",
+     "خطر جودة المنتج",
+     "خطر دوران المخزون",
+     "خطر التأميم وتحويل الأموال خارج الدولة"
+    ],
+    "a": 3,
+    "why": "مخاطر الدولة تشمل الأحداث السياسية والتأميم وقيود تحويل النقد، وهي مخاطر تخص البيئة القُطرية.",
+    "whyopt": [
+     "خطأ: الفائدة مخاطرة سوقية.",
+     "خطأ: جودة المنتج مخاطرة تشغيلية.",
+     "خطأ: المخزون مخاطرة تشغيلية.",
+     "صحيح: تأميم وقيود تحويل."
+    ]
+   },
+   {
+    "q": "كيف يُعالج مخاطر الدولة في الموازنة الرأسمالية الدولية؟",
+    "opts": [
+     "بتجاهلها",
+     "باستخدام المعدل المحلي دائمًا",
+     "بإضافة علاوة مخاطرة قُطرية أو تعديل التدفقات باحتمالات السيناريو",
+     "بتخفيض معدل الخصم"
+    ],
+    "a": 2,
+    "why": "المخاطرة القُطرية تُضاف إلى العائد المطلوب أو تُعالج بتعديل التدفقات باحتمالات، وإلا بالغ المشروع في جاذبيته.",
+    "whyopt": [
+     "خطأ: التجاهل يبالغ في الجاذبية.",
+     "خطأ: المعدل المحلي قد لا يعكس المخاطرة.",
+     "صحيح: علاوة قُطرية أو تعديل التدفقات.",
+     "خطأ: تخفيض الخصم يزيد الخطأ."
+    ]
+   },
+   {
+    "q": "أي سبب لا يُعد سببًا مشروعًا للتحوط؟",
+    "opts": [
+     "تقليل تقلب التدفقات",
+     "محاولة تحقيق ربح من توقع حركة العملة",
+     "تثبيت تكلفة التزام معروف",
+     "تحسين دقة الموازنة"
+    ],
+    "a": 1,
+    "why": "التحوط لإدارة المخاطرة لا للمضاربة؛ فالمضاربة بالعملة تضيف مخاطرة بدل تقليلها.",
+    "whyopt": [
+     "خطأ: تقليل التقلب سبب مشروع.",
+     "صحيح: المضاربة ليست تحوطًا.",
+     "خطأ: تثبيت التكلفة سبب مشروع.",
+     "خطأ: دقة الموازنة سبب مشروع."
+    ]
+   },
+   {
+    "q": "ما أثر التحوط على الموازنة التقديرية؟",
+    "opts": [
+     "يجعل التدفقات المتوقعة أكثر ثباتًا فيسهل التخطيط",
+     "يرفع الإيراد دائمًا",
+     "يلغي الحاجة للموازنة",
+     "يزيد الانحرافات"
+    ],
+    "a": 0,
+    "why": "تثبيت سعر الصرف يقلل الانحرافات ويجعل التخطيط أدق، وهو من أهم مبررات التحوط.",
+    "whyopt": [
+     "صحيح: تدفقات أكثر ثباتًا.",
+     "خطأ: لا يرفع الإيراد.",
+     "خطأ: الموازنة تبقى.",
+     "خطأ: يقلل الانحرافات."
+    ]
    }
   ],
   "essay": [
@@ -1012,92 +1264,344 @@
   ],
   "mcq": [
    {
-    "q": "A one million dollar liability, current rate 3.75 and forward 3.78. What is the cost of the forward against the current rate?",
+    "q": "A liability of one million dollars, spot 3.75 and forward 3.78. What is the cost of the forward hedge against the spot rate?",
     "opts": [
-     "30,000",
+     "3,780,000",
+     "3,750,000",
      "Zero",
-     "120,000",
-     "3,780,000"
-    ],
-    "a": 0,
-    "why": "(3.78 − 3.75) × 1,000,000 = 30,000."
-   },
-   {
-    "q": "Local interest 5%, foreign 2%, current rate 3.75. What is the approximate one-year forward?",
-    "opts": [
-     "3.64",
-     "3.75",
-     "4.00",
-     "3.86"
+     "30,000"
     ],
     "a": 3,
-    "why": "3.75 × (1.05 ÷ 1.02) ≈ 3.86."
+    "why": "(3.78 - 3.75) x 1,000,000 = 30,000, the forward premium over the spot rate.",
+    "whyopt": [
+     "Wrong: 3,780,000 is the whole liability at the forward rate.",
+     "Wrong: 3,750,000 is the whole amount at spot.",
+     "Wrong: the cost is not zero.",
+     "Correct: the rate difference times the amount."
+    ]
    },
    {
-    "q": "What does hedging do to expected return and volatility?",
+    "q": "Domestic interest is 5%, foreign 2% and spot 3.75. What is the one-year forward rate, approximately?",
     "opts": [
-     "It raises both",
-     "It lowers both",
-     "It lowers volatility and does not raise expected return",
-     "It has no effect"
+     "3.75",
+     "3.64",
+     "3.86",
+     "4.25"
     ],
     "a": 2,
-    "why": "Hedging is a risk management tool, valued for lower volatility, not higher return."
+    "why": "3.75 x (1.05 / 1.02) = 3.86, a forward premium reflecting the interest differential.",
+    "whyopt": [
+     "Wrong: 3.75 is the spot rate.",
+     "Wrong: 3.64 is a discount, not a premium.",
+     "Correct: interest rate parity.",
+     "Wrong: 4.25 overstates it."
+    ]
    },
    {
-    "q": "What is the greatest danger of economic exposure?",
+    "q": "What does hedging do to expected return and variability?",
     "opts": [
-     "It is translated into profit",
-     "It appears in no entry and affects future competitiveness",
-     "It is recognised in equity",
-     "It affects only subsidiaries"
+     "It raises return and cuts variability",
+     "It reduces variability while keeping expected return close, less the cost of hedging",
+     "It increases variability",
+     "It affects neither"
     ],
     "a": 1,
-    "why": "It shows as lost market share with no entry changing, and is measured over the long term."
+    "why": "Hedging manages risk rather than raising return, so it lowers variability for a small cost that may trim the return slightly.",
+    "whyopt": [
+     "Wrong: it usually does not raise return.",
+     "Correct: less variability, not more return.",
+     "Wrong: it lowers variability.",
+     "Wrong: it clearly has an effect."
+    ]
    },
    {
-    "q": "When is an option preferred to a forward?",
+    "q": "What is the biggest risk in economic exposure?",
     "opts": [
-     "When the amount or date is uncertain and flexibility is needed",
-     "When the premium is high",
-     "When exposure is zero",
-     "When the rate is fixed"
+     "The effect of exchange rate change on competitiveness and long-term cash flows",
+     "The booking difference on a transaction",
+     "Late collection",
+     "A translation error"
     ],
     "a": 0,
-    "why": "An option is a right rather than an obligation, suited to uncertain exposure for a premium."
+    "why": "Economic exposure concerns the effect on competitive position and future cash flows, and it is the hardest to measure and hedge.",
+    "whyopt": [
+     "Correct: long-term competitiveness.",
+     "Wrong: that is transaction exposure.",
+     "Wrong: late collection is a credit matter.",
+     "Wrong: translation is an accounting effect."
+    ]
+   },
+   {
+    "q": "When is an option preferred to a forward contract?",
+    "opts": [
+     "When the cash flow is certain",
+     "When cost is the only factor",
+     "When there is no foreign currency",
+     "When the foreign cash flow is uncertain and the upside of a favourable move should be kept"
+    ],
+    "a": 3,
+    "why": "An option gives a right rather than an obligation, protecting against an adverse move while keeping the benefit of a favourable one for a premium.",
+    "whyopt": [
+     "Wrong: a certain flow suits a forward.",
+     "Wrong: cost is not the only factor.",
+     "Wrong: with no foreign currency there is no need.",
+     "Correct: a right, not an obligation, for an uncertain flow."
+    ]
    },
    {
     "q": "What does interest rate parity mean?",
     "opts": [
-     "That interest rates are equal worldwide",
-     "That inflation sets the rate",
-     "That the currency never moves",
-     "That the interest differential is reflected in the forward rate"
+     "The interest differential between two currencies is reflected in a forward premium or discount, preventing arbitrage",
+     "Interest rates are equal in every country",
+     "Inflation rates are equal",
+     "Prices are equal"
+    ],
+    "a": 0,
+    "why": "Arbitrage forces the forward premium to offset the interest differential, so no risk-free profit is available from borrowing and investing in two currencies.",
+    "whyopt": [
+     "Correct: the interest differential equals the forward premium or discount.",
+     "Wrong: rates are not equal across countries.",
+     "Wrong: inflation belongs to purchasing power parity.",
+     "Wrong: prices belong to purchasing power parity."
+    ]
+   },
+   {
+    "q": "Why might hedging 100% of exposure be wrong?",
+    "opts": [
+     "Because hedging is prohibited",
+     "Because it always raises variability",
+     "Because it eliminates profits",
+     "Because hedging applies to the net exposure after natural hedges, and full hedging may cost more than the risk it removes"
     ],
     "a": 3,
-    "why": "The forward differential offsets the interest differential and prevents arbitrage."
+    "why": "Hedging targets the net exposure after natural offsets, and hedging everything can add cost without adding protection.",
+    "whyopt": [
+     "Wrong: hedging is allowed.",
+     "Wrong: it usually lowers variability.",
+     "Wrong: it does not eliminate profits.",
+     "Correct: net exposure and cost."
+    ]
    },
    {
-    "q": "Why can hedging 100% be a mistake?",
+    "q": "How is the currency effect handled in margin analysis?",
     "opts": [
-     "Because it lowers volatility too much",
-     "Because it raises the return",
-     "Because the exposure may not materialise, creating an opposite exposure",
-     "Because it cancels matching"
+     "By ignoring the effect",
+     "By adding the difference to revenue",
+     "By changing the functional currency every year",
+     "By restating at a constant currency or in the reporting currency to isolate the exchange effect"
+    ],
+    "a": 3,
+    "why": "Restating in one currency or at constant rates isolates the exchange effect and reveals the real operating margin.",
+    "whyopt": [
+     "Wrong: ignoring it misleads.",
+     "Wrong: adding it distorts revenue.",
+     "Wrong: changing the functional currency yearly is not allowed.",
+     "Correct: restate at constant currency."
+    ]
+   },
+   {
+    "q": "A foreign currency receivable of 500,000 booked at 4.00 is collected at 3.96. What is the effect?",
+    "opts": [
+     "A gain of 20,000",
+     "No effect",
+     "A loss of 20,000",
+     "A loss of 1,980,000"
     ],
     "a": 2,
-    "why": "Over-hedging an uncertain exposure creates a new risk."
+    "why": "500,000 x (3.96 - 4.00) = -20,000, a foreign exchange loss on collection.",
+    "whyopt": [
+     "Wrong: a lower rate is a loss, not a gain.",
+     "Wrong: there is an effect.",
+     "Correct: a lower rate reduces the proceeds.",
+     "Wrong: 1,980,000 is the total proceeds."
+    ]
    },
    {
-    "q": "How is the currency effect treated in margin analysis?",
+    "q": "Domestic inflation is 8% and foreign 3%. Under purchasing power parity, what is the expected exchange rate change?",
     "opts": [
-     "Merged into the operating margin",
-     "Separated from the pricing effect and shown on its own",
-     "Ignored as non-recurring",
-     "Included in tax"
+     "It appreciates 5%",
+     "The foreign currency depreciates by about 5%",
+     "No change",
+     "It depreciates 11%"
     ],
     "a": 1,
-    "why": "Separation allows performance comparison and shows the source of the change."
+    "why": "An inflation differential of 5% means the lower-inflation foreign currency loses nominal value by roughly that difference against the domestic one.",
+    "whyopt": [
+     "Wrong: the direction is reversed.",
+     "Correct: the inflation gap shows up in the rate.",
+     "Wrong: the gap causes a change.",
+     "Wrong: 11% adds instead of taking the difference."
+    ]
+   },
+   {
+    "q": "Spot is 3.75 and the one-year forward 3.86. What is the forward premium, approximately?",
+    "opts": [
+     "11%",
+     "0.11%",
+     "2.9%",
+     "5%"
+    ],
+    "a": 2,
+    "why": "(3.86 - 3.75) / 3.75 = 2.93%.",
+    "whyopt": [
+     "Wrong: 11% overstates it.",
+     "Wrong: 0.11% misplaces the decimal point.",
+     "Correct: the rate difference over the spot rate.",
+     "Wrong: 5% is the interest differential, not the premium."
+    ]
+   },
+   {
+    "q": "Which instrument gives a right without an obligation?",
+    "opts": [
+     "A forward contract",
+     "A currency option",
+     "A swap",
+     "A futures contract"
+    ],
+    "a": 1,
+    "why": "An option lets the buyer exercise or walk away, while a forward or future is a binding commitment.",
+    "whyopt": [
+     "Wrong: a forward is an obligation.",
+     "Correct: a right without an obligation.",
+     "Wrong: a swap is an exchange commitment.",
+     "Wrong: a future is an obligation."
+    ]
+   },
+   {
+    "q": "What is a currency swap used for?",
+    "opts": [
+     "Exchanging principal and obligations in two currencies between parties to manage long-term exposure",
+     "Buying an option at a discount",
+     "Recording profits",
+     "Cancelling debt"
+    ],
+    "a": 0,
+    "why": "A swap exchanges principal and interest obligations in two currencies, which suits long-term exposure on debt and revenue.",
+    "whyopt": [
+     "Correct: exchanging principal and obligations across two currencies.",
+     "Wrong: it is not a discounted option.",
+     "Wrong: it is not a profit recognition tool.",
+     "Wrong: it does not cancel debt."
+    ]
+   },
+   {
+    "q": "What is a natural hedge?",
+    "opts": [
+     "Always buying a forward contract",
+     "Converting all business to the home currency",
+     "Borrowing in a third currency",
+     "Matching revenue and costs in the same currency"
+    ],
+    "a": 3,
+    "why": "When revenue and cost are in the same currency they move together, reducing the net exposure without financial instruments.",
+    "whyopt": [
+     "Wrong: a forward is a financial instrument, not a natural hedge.",
+     "Wrong: full conversion is not feasible.",
+     "Wrong: borrowing in a third currency increases exposure.",
+     "Correct: matching revenue and cost currencies."
+    ]
+   },
+   {
+    "q": "What is leading and lagging?",
+    "opts": [
+     "Deferring accounting recognition",
+     "Deferring tax payment",
+     "Deferring posting",
+     "Adjusting the timing of foreign currency payments or collections based on the expected rate move"
+    ],
+    "a": 3,
+    "why": "The company accelerates collection or delays payment when it expects an adverse currency move.",
+    "whyopt": [
+     "Wrong: accounting recognition is not deferred.",
+     "Wrong: it is not tax avoidance.",
+     "Wrong: it has nothing to do with posting.",
+     "Correct: timing adjusted to the expectation."
+    ]
+   },
+   {
+    "q": "What is the difference between translation and economic exposure?",
+    "opts": [
+     "Translation is an accounting effect of converting statements; economic is the effect on cash flows and competitiveness",
+     "Translation concerns cash and economic concerns inventory",
+     "There is no difference",
+     "Economic exposure appears in other comprehensive income"
+    ],
+    "a": 0,
+    "why": "Translation arises from converting a foreign subsidiary statements and sits in other comprehensive income, while economic exposure concerns cash flows and competitiveness.",
+    "whyopt": [
+     "Correct: an accounting effect versus an economic one.",
+     "Wrong: they are not split between cash and inventory.",
+     "Wrong: the difference is material.",
+     "Wrong: translation is what appears in other comprehensive income."
+    ]
+   },
+   {
+    "q": "Which of these is country risk?",
+    "opts": [
+     "Local interest rate volatility",
+     "Product quality risk",
+     "Inventory turnover risk",
+     "Expropriation risk and restrictions on transferring funds abroad"
+    ],
+    "a": 3,
+    "why": "Country risk covers political events, expropriation and restrictions on moving cash, which are specific to the national environment.",
+    "whyopt": [
+     "Wrong: interest rates are market risk.",
+     "Wrong: product quality is operational risk.",
+     "Wrong: inventory is operational risk.",
+     "Correct: expropriation and transfer restrictions."
+    ]
+   },
+   {
+    "q": "How is country risk handled in international capital budgeting?",
+    "opts": [
+     "By ignoring it",
+     "By always using the home rate",
+     "By adding a country risk premium or adjusting cash flows with scenario probabilities",
+     "By lowering the discount rate"
+    ],
+    "a": 2,
+    "why": "Country risk is added to the required return or reflected in probability-weighted cash flows, otherwise the project looks better than it is.",
+    "whyopt": [
+     "Wrong: ignoring it overstates the appeal.",
+     "Wrong: the home rate may not reflect the risk.",
+     "Correct: a country premium or adjusted cash flows.",
+     "Wrong: lowering the discount rate increases the error."
+    ]
+   },
+   {
+    "q": "Which is not a valid reason to hedge?",
+    "opts": [
+     "Reducing cash flow variability",
+     "Trying to profit from a forecast currency move",
+     "Fixing the cost of a known obligation",
+     "Improving budget accuracy"
+    ],
+    "a": 1,
+    "why": "Hedging manages risk rather than speculating, and speculating in currency adds risk instead of reducing it.",
+    "whyopt": [
+     "Wrong: reducing variability is valid.",
+     "Correct: speculation is not hedging.",
+     "Wrong: fixing a known cost is valid.",
+     "Wrong: budget accuracy is valid."
+    ]
+   },
+   {
+    "q": "What is the effect of hedging on the budget?",
+    "opts": [
+     "It makes expected cash flows more stable, which eases planning",
+     "It always raises revenue",
+     "It removes the need for a budget",
+     "It increases variances"
+    ],
+    "a": 0,
+    "why": "Fixing the exchange rate reduces variances and makes planning more accurate, a key reason to hedge.",
+    "whyopt": [
+     "Correct: more stable cash flows.",
+     "Wrong: it does not raise revenue.",
+     "Wrong: the budget remains.",
+     "Wrong: it reduces variances."
+    ]
    }
   ],
   "essay": [
