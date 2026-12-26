@@ -79,9 +79,10 @@ def source_html(slug):
     return ('<section class="sec" id="src"><h2><span class="ar">مصدر البند الرسمي</span><span class="en">Official source of this item</span></h2>'
             '<p><span class="ar">البند الرسمي: <b>%s. %s</b> — %s٪ (مستوى تغطية C) · البند الفرعي: <b>%s</b> · الجزء %s.</span>'
             '<span class="en">Official area: <b>%s. %s</b> — %d%% (coverage level C) · Subject area: <b>%s</b> · Part %d.</span></p>'
-            '<p class="fine"><span class="ar">المصدر: IMA — CMA Content Specification Outlines، سارية من ١ سبتمبر ٢٠٢٤. '
+            '<p style="font-size:13.5px;color:#4a5b6c"><span class="ar">المصدر: IMA — CMA Content Specification Outlines، سارية من ١ سبتمبر ٢٠٢٤. '
             '<a href="%s" target="_blank" rel="noopener">ملف المنهج الرسمي</a></span>'
             '<span class="en">Source: IMA CMA Content Specification Outlines, effective 1 September 2024. '
-            '<a href="%s" target="_blank" rel="noopener">Official outline PDF</a></span></p>%s</section>') % (
+            '<a href="%s" target="_blank" rel="noopener">Official outline PDF</a></span>'
+            '<span dir="ltr" style="display:block;font-size:12px;color:#6b7f91;word-break:break-all">%s</span></p>%s</section>') % (
             letter, sec_ar, ar_num(pct), area_ar, ar_num(part),
-            letter, sec_en, pct, area_en, part, CSO_URL, CSO_URL, note)
+            letter, sec_en, pct, area_en, part, CSO_URL, CSO_URL, CSO_URL, note)
