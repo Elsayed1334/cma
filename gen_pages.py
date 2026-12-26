@@ -9,6 +9,60 @@ SITE = 'https://cma.itqan-ifrs.com'
 
 def esc(t): return html.escape(str(t), quote=False)
 
+def ard(x):
+    return str(x).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))
+
+# ---- مطابقة المنهج الرسمي (IMA Content Specification Outlines, effective 1 Sept 2024) ----
+CSO_URL = 'https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf'
+OFFICIAL = {
+ 1: {
+  'A': [('Financial statements', 'القوائم المالية', ['p1-01']),
+        ('Recognition, measurement, and valuation', 'الاعتراف والقياس والتقييم', ['p1-02'])],
+  'B': [('Strategic planning', 'التخطيط الاستراتيجي', ['p1-03']),
+        ('Budgeting concepts', 'مفاهيم الموازنة', ['p1-04']),
+        ('Forecasting techniques', 'أساليب التنبؤ', ['p1-05']),
+        ('Budgeting methodologies', 'منهجيات الموازنة', ['p1-06']),
+        ('Annual profit plan and supporting schedules', 'خطة الربح السنوية والجداول المساندة', ['p1-07']),
+        ('Top-level planning and analysis', 'التخطيط والتحليل على المستوى الأعلى', ['p1-08'])],
+  'C': [('Cost and variance measures', 'التكلفة وقياسات الانحراف', ['p1-09']),
+        ('Responsibility centers and reporting segments', 'مراكز المسؤولية وقطاعات التقارير', ['p1-10']),
+        ('Performance measures', 'مقاييس الأداء', ['p1-11'])],
+  'D': [('Measurement concepts', 'مفاهيم القياس', ['p1-12']),
+        ('Costing systems', 'أنظمة التكلفة', ['p1-13']),
+        ('Overhead costs', 'التكاليف غير المباشرة', ['p1-14']),
+        ('Supply chain management', 'إدارة سلسلة التوريد', ['p1-15']),
+        ('Business process improvement', 'تحسين العمليات', ['p1-16'])],
+  'E': [('Governance, risk, and compliance', 'الحوكمة والمخاطر والامتثال', ['p1-17']),
+        ('System controls and security measures', 'رقابة الأنظمة وأمن المعلومات', ['p1-18'])],
+  'F': [('Information systems', 'نظم المعلومات', ['p1-19']),
+        ('Data governance', 'حوكمة البيانات', ['p1-20']),
+        ('Technology-enabled finance transformation', 'التحول التقني لوظيفة التمويل', ['p1-21']),
+        ('Data analytics', 'تحليلات البيانات', ['p1-22'])],
+ },
+ 2: {
+  'A': [('Comparative financial statement analysis', 'التحليل المقارن للقوائم المالية', ['p2-01']),
+        ('Financial ratios', 'النسب المالية', ['p2-02']),
+        ('Profitability analysis', 'تحليل الربحية', ['p2-03']),
+        ('Special issues', 'قضايا خاصة', ['p2-04'])],
+  'B': [('Financial risk and return', 'المخاطر والعائد', ['p2-05']),
+        ('Long-term financial management', 'الإدارة المالية طويلة الأجل وتكلفة رأس المال (والاندماج والاستحواذ)', ['p2-06', 'p2-09']),
+        ('Raising capital', 'جمع رأس المال', ['p2-07']),
+        ('Working capital management', 'إدارة رأس المال العامل', ['p2-08']),
+        ('International finance', 'التمويل الدولي', ['p2-10'])],
+  'C': [('Cost/volume/profit analysis', 'تحليل التكلفة والحجم والربح', ['p2-11']),
+        ('Marginal analysis', 'التحليل الحدّي', ['p2-12']),
+        ('Pricing', 'التسعير', ['p2-13'])],
+  'D': [('Enterprise risk', 'مخاطر المؤسسة', ['p2-14'])],
+  'E': [('Capital budgeting process', 'عملية إعداد الموازنة الرأسمالية', ['p2-15']),
+        ('Capital investment analysis methods', 'أساليب تحليل الاستثمار', ['p2-16'])],
+  'F': [('Business ethics', 'أخلاقيات الأعمال', ['p2-17']),
+        ('Ethical considerations for management accounting and financial management professionals', 'الأخلاقيات للممارس المحاسبي والمالي', ['p2-18']),
+        ('Ethical considerations for the organization', 'الأخلاقيات على مستوى المنظمة', ['p2-19'])],
+ },
+}
+TITLES = {}
+
+
 def published(slug): return os.path.exists(os.path.join(ROOT, slug + '.html'))
 
 def card(ar, en, href, note_ar='', note_en=''):
@@ -71,13 +125,47 @@ def gen_index():
     print('index.html')
 
 # ---------- part pages ----------
+
+def gen_coverage(p):
+    from topics import PARTS
+    n = p['n']
+    tmap = {}
+    for pp in PARTS:
+        for sec in pp['sections']:
+            for slug, ta, te in sec['topics']:
+                tmap[slug] = (ta, te)
+    off = OFFICIAL[n]
+    rows = []
+    total_areas = 0
+    for sec in p['sections']:
+        k = sec['k']
+        areas = off.get(k, [])
+        for i, (area_en, area_ar, slugs) in enumerate(areas):
+            total_areas += 1
+            links = ' · '.join('<a href="%s.html">%s</a>' % (sl, esc(tmap.get(sl, ('', ''))[0])) for sl in slugs if published(sl))
+            first = ('<b>%s. %s</b> — %s٪' % (k, esc(sec['ar']), ard(sec['pct']))) if i == 0 else ''
+            rows.append('<tr><td style="white-space:nowrap">%s</td><td><span class="ar">%s</span><span class="en">%s</span></td><td>%s</td></tr>' % (
+                first, esc(area_ar), esc(area_en), links))
+    out = []
+    out.append('<section class="sec"><h2><span class="ar">مطابقة المنهج الرسمي</span><span class="en">Official outline mapping</span></h2>')
+    out.append('<p><span class="ar">المنهج الرسمي للجزء %s فيه %s بندًا رئيسيًا بستة أقسام. الجدول يوضح كل بند رسمي وأي موضوع عندنا يغطيه، حتى تتأكد أن لا شيء ناقص ولا شيء من خارج المنهج.</span>'
+               '<span class="en">The official outline for Part %s has %s subject areas across six sections. The table maps every official area to the topic that covers it, so nothing is missing and nothing sits outside the outline.</span></p>'
+               % (ard(n), ard(total_areas), ard(n), ard(total_areas)))
+    out.append('<div class="tw"><table style="min-width:680px"><thead><tr><th><span class="ar">القسم والوزن</span><span class="en">Section and weight</span></th><th><span class="ar">البند الرسمي</span><span class="en">Official subject area</span></th><th><span class="ar">موضوعنا</span><span class="en">Our topic</span></th></tr></thead><tbody>%s</tbody></table></div>' % ''.join(rows))
+    if n == 2:
+        out.append('<p class="fine"><span class="ar">المنهج الرسمي في الجزء الثاني ١٨ بندًا، وعندنا ١٩ موضوعًا لأن «الإدارة المالية طويلة الأجل» مقسمة إلى موضوعين: التمويل طويل الأجل وتكلفة رأس المال (p2-06) وإعادة الهيكلة والاندماج (p2-09). التقسيم تفصيل لا زيادة على المنهج.</span>'
+                   '<span class="en">The Part 2 outline has 18 subject areas; we show 19 topics because long-term financial management is split into two: long-term financing and cost of capital (p2-06) and restructuring and mergers (p2-09). That is a finer split, not extra content.</span></p>')
+    out.append('<p class="fine"><span class="ar">المصدر: IMA — Content Specification Outlines للـCMA، سارية من ١ سبتمبر ٢٠٢٤ (كل الأقسام بمستوى تغطية C). <a href="%s" target="_blank" rel="noopener">ملف المنهج الرسمي</a></span>'
+               '<span class="en">Source: IMA CMA Content Specification Outlines, effective 1 September 2024 (every section at coverage level C). <a href="%s" target="_blank" rel="noopener">Official outline PDF</a></span></p></section>' % (CSO_URL, CSO_URL))
+    return ''.join(out)
+
 def gen_part(p):
     body = []
     body.append('<div class="crumb"><span class="ar">الجزء %d</span><span class="en">Part %d</span></div>' % (p['n'], p['n']))
     body.append('<h1><span class="ar">%s</span><span class="en">%s</span></h1>' % (esc(p['ar'].split(': ',1)[1]), esc(p['en'].split(': ',1)[1])))
     body.append('<p class="sub"><span class="ar">الأقسام الستة بنسبها الرسمية، وكل موضوع بصفحة كاملة.</span><span class="en">The six sections with their official weights, each topic on its own page.</span></p>')
     for s in p['sections']:
-        body.append('<section class="sec"><h2><span class="ar">%s. %s — %d%%</span><span class="en">%s. %s — %d%%</span></h2>' % (s['k'], esc(s['ar']), s['pct'], s['k'], esc(s['en']), s['pct']))
+        body.append('<section class="sec"><h2><span class="ar">%s. %s — %s٪</span><span class="en">%s. %s — %d%%</span></h2>' % (s['k'], esc(s['ar']), ard(s['pct']), s['k'], esc(s['en']), s['pct']))
         rows = []
         for slug, ta, te in s['topics']:
             if published(slug):
@@ -85,6 +173,7 @@ def gen_part(p):
             else:
                 rows.append('<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td><span class="muted" style="font-size:13px"><span class="ar">قيد الإعداد</span><span class="en">In progress</span></span></td></tr>' % (esc(ta), esc(te)))
         body.append('<div class="tw"><table><thead><tr><th><span class="ar">الموضوع</span><span class="en">Topic</span></th><th>PDF</th></tr></thead><tbody>%s</tbody></table></div></section>' % ''.join(rows))
+    body.append(gen_coverage(p))
     open(os.path.join(ROOT, 'part%d.html' % p['n']), 'w', encoding='utf-8').write(
         B.page('%s — إتقان CMA' % p['ar'], p['en'], '%s/part%d.html' % (SITE, p['n']), ''.join(body)))
     print('part%d.html' % p['n'])
@@ -339,7 +428,7 @@ def gen_registration():
                 '<span class="en">Rough total for both parts as a professional: 295 + 300 + (545 × 2) = 1,685 dollars, excluding rescheduling or a retake. As a student: 49 + 225 + (407 × 2) = 1,088 dollars.</span></div></section>')
 
     body.append('<section class="sec"><h2><span class="ar">نوافذ الاختبار</span><span class="en">Testing windows</span></h2>'
-                '<p><span class="ar">ثلاث نوافذ في السنة: يناير/فبراير، مايو/يونيو، سبتمبر/أكتوبر. والنافذة قد تمتد إلى الشهر التالي، وآخر يوم للتسجيل عادة ١٥ من الشهر الثاني في النافذة.</span>'
+                '<p><span class="ar">ثلاث نوافذ في السنة: يناير/فبراير، مايو/يونيو، سبتمبر/أكتوبر، وكل نافذة قد تمتد إلى الشهر التالي. النوافذ المعلنة حاليًا على صفحة IMA الشرق الأوسط هي التالية، وما بعدها يُعلن لاحقًا على نفس الصفحة.</span>'
                 '<span class="en">Three windows a year: January/February, May/June and September/October. A window can extend into the following month, and the last registration day is normally the 15th of the second month.</span></p>'
                 '<div class="tw"><table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>' % (
                     cell('النافذة', 'Window'), cell('أول يوم', 'First exam date'), cell('آخر يوم', 'Last exam date'), cell('آخر يوم للتسجيل', 'Last day to register')))
@@ -380,11 +469,14 @@ def gen_registration():
                 '<li><a href="https://www.imaglobal.org/pages/cma-enroll">التسجيل في برنامج CMA — IMA</a></li>'
                 '<li><a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">دليل CMA — صيغة الامتحان والدرجات</a></li>'
                 '<li><a href="https://imamiddleeast.org/en/cma-certification/requirements-getting-started/">IMA الشرق الأوسط — المتطلبات والرسوم والمواعيد</a></li>'
-                '<li><a href="https://help.imanet.org/s/article/CMA-exam-results-and-scoring-FAQ">أسئلة الدرجات والنتائج</a></li></ul></div>'
+                '<li><a href="https://help.imanet.org/s/article/CMA-exam-results-and-scoring-FAQ">أسئلة الدرجات والنتائج</a></li>'
+                '<li><a href="https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf">المنهج الرسمي (Content Specification Outlines)</a></li></ul></div>'
                 '<div class="en"><ul><li><a href="https://www.imaglobal.org/pages/cma-enroll">Enrol in the CMA program — IMA</a></li>'
                 '<li><a href="https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations">CMA Handbook — exam format and scoring</a></li>'
                 '<li><a href="https://imamiddleeast.org/en/cma-certification/requirements-getting-started/">IMA Middle East — requirements, fees and windows</a></li>'
-                '<li><a href="https://help.imanet.org/s/article/CMA-exam-results-and-scoring-FAQ">Results and scoring FAQ</a></li></ul></div></section>')
+                '<li><a href="https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf">IMA — CMA Content Specification Outlines (المنهج الرسمي)</a></li>'
+                '<li><a href="https://help.imanet.org/s/article/CMA-exam-results-and-scoring-FAQ">Results and scoring FAQ</a></li></ul></div>'
+                '<p class="fine"><span class="ar">آخر تحقق من كل رقم على صفحات IMA الرسمية: ٢٦ ديسمبر ٢٠٢٦. الأسعار بالدولار وقد تختلف حسب المنطقة، راجع صفحة التسجيل قبل الدفع.</span><span class="en">Every figure last checked against IMA official pages on 26 December 2026. Fees are in US dollars and may differ by region; check the enrolment page before paying.</span></p></section>')
 
     open(os.path.join(ROOT, 'registration.html'), 'w', encoding='utf-8').write(
         B.page('التسجيل والرسوم والمواعيد — إتقان CMA', 'CMA registration steps, official 2026 fees, testing windows, scoring and exam-day rules, with IMA sources.', SITE + '/registration.html', ''.join(body)))
