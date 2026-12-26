@@ -112,3 +112,41 @@ html[lang="ar"] [class~="en"]{display:none !important}
 html[lang="en"] [class~="ar"]{display:none !important}
 html[lang="ar"] .card b span.ar,html[lang="en"] .card b span.en{display:block}
 html[lang="ar"] .card > span span.ar,html[lang="en"] .card > span span.en{display:block}
+
+/* ===== هوية CMA: كحلي + ذهبي مستخرجة من اللوجو ===== */
+:root{
+  --navy:#0a2545;          /* كحلي اللوجو */
+  --navy-2:#123a63;
+  --gold:#d79d49;          /* ذهبي اللوجو */
+  --gold-ink:#a3701f;      /* ذهبي أغمق للنصوص على الأبيض */
+  --gold-soft:#f6e7c9;
+  --teal:#d79d49;          /* توحيد الأكسنت مع الذهبي */
+  --bg:#f5f7fa;
+  --line:#0a25451f;
+}
+header.top{background:linear-gradient(180deg,#0a2545,#0e3358);box-shadow:0 2px 12px #0a254540}
+.nav .brand{color:#fff}
+.nav .brand .ar,.nav .brand .en{color:#fff}
+.nav .brand img.lgcma{width:60px;height:62px;border-radius:9px;object-fit:contain;background:#06203a;box-shadow:0 1px 4px #0006}
+.nav a.l{color:#e8f0f8}
+.nav a.l:hover{color:var(--gold)}
+.lang{background:var(--gold);color:#0a2545}
+.lang.pb{background:var(--gold);color:#0a2545}
+.nav .brand:focus-visible,.nav a.l:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.card b{color:var(--gold-ink)}
+.card:hover{box-shadow:0 4px 14px #0a254522;transform:translateY(-1px);transition:.15s}
+.chip:hover{border-color:var(--gold)}
+.calc{background:#fbf6ec;border-color:#d79d4955}
+.calc .cl{border-bottom-color:#d79d4944}
+ul.tree li::before{background:var(--gold)}
+ul.tree ul{border-inline-start-color:#d79d4977}
+.cta{background:linear-gradient(135deg,#0a2545,#123a63)}
+.cta .btn,.btnpdf{background:var(--gold);color:#0a2545}
+.sec h2{border-bottom-color:var(--gold)}
+a{color:var(--navy-2)}
+footer{background:#071c33;color:#d8e4ef}
+@media(max-width:600px){
+  .nav{gap:10px;padding:10px 12px}
+  .nav .brand img.lgcma{width:54px;height:56px}
+  .nav .brand{font-size:16px}
+}
