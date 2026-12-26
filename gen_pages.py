@@ -91,7 +91,10 @@ def gen_index():
         npub = len([t for s in p['sections'] for t in s['topics'] if published(t[0])])
         body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
                          p['ar'].split(': ', 1)[1], p['en'].split(': ', 1)[1]))
-    body.append('</div><p class="fine"><span class="ar">%d موضوعًا في المنهج · %d منشور حتى الآن، والباقي بيتنزّل على دفعات.</span><span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span></p></section>' % (total, pub, total, pub))
+    if pub == total:
+        body.append('</div><p class="fine"><span class="ar">%s موضوعًا في المنهج، وكلهم منشورين الآن: صفحة كاملة وملف PDF لكل موضوع.</span><span class="en">%s topics in the outline, all published now: a full page and a PDF for every topic.</span></p></section>' % (ard(total), ard(total)))
+    else:
+        body.append('</div><p class="fine"><span class="ar">%s موضوعًا في المنهج · %s منشور حتى الآن، والباقي بيتنزّل على دفعات.</span><span class="en">%s topics in the outline · %s published so far, the rest arriving in batches.</span></p></section>' % (ard(total), ard(pub), ard(total), ard(pub)))
     body.append('<section class="sec"><h2><span class="ar">كل موضوع فيه إيه</span><span class="en">What every topic contains</span></h2><div class="grid">')
     for a, e, d_ar, d_en in [
         ('شجرة الفهم', 'Understanding tree', 'خريطة الموضوع كاملة قبل أي تفصيل', 'The whole topic mapped before the detail'),
