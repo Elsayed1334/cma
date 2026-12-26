@@ -127,7 +127,7 @@ html[lang="ar"] .card > span span.ar,html[lang="en"] .card > span span.en{displa
 header.top{background:linear-gradient(180deg,#0a2545,#0e3358);box-shadow:0 2px 12px #0a254540}
 .nav .brand{color:#fff}
 .nav .brand .ar,.nav .brand .en{color:#fff}
-.nav .brand img.lgcma{width:60px;height:62px;border-radius:9px;object-fit:contain;background:#06203a;box-shadow:0 1px 4px #0006}
+.nav .brand img.lgcma{width:72px;height:75px;border-radius:9px;object-fit:contain;background:#06203a;box-shadow:0 1px 4px #0006}
 .nav a.l{color:#e8f0f8}
 .nav a.l:hover{color:var(--gold)}
 .lang{background:var(--gold);color:#0a2545}
@@ -147,6 +147,6 @@ a{color:var(--navy-2)}
 footer{background:#071c33;color:#d8e4ef}
 @media(max-width:600px){
   .nav{gap:10px;padding:10px 12px}
-  .nav .brand img.lgcma{width:54px;height:56px}
+  .nav .brand img.lgcma{width:58px;height:60px}
   .nav .brand{font-size:16px}
 }
