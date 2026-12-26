@@ -304,6 +304,418 @@
    ]
   },
   {
+   "h_ar": "٢ب) شرح موسّع: كل بند لوحده",
+   "h_en": "2b) Extended explanation: item by item",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هذا القسم يوسّع كل بند من بنود المنهج على حدة: كيف يُبنى البند، وما الأسئلة التي تُطرح عليه في الامتحان، ومثال رقمي صغير يثبّت الفكرة، والفخ الذي يقع فيه أغلب الدارسين."
+    },
+    {
+     "type": "h",
+     "t": "١) قائمة المركز المالي: كيف تُبنى وكيف تُقرأ"
+    },
+    {
+     "type": "p",
+     "t": "تُبنى على معادلة واحدة: الأصول = الالتزامات + حقوق الملكية. والتصنيف إلى متداول وغير متداول ليس شكلًا، بل هو ما يحدد نسب السيولة التي تُبنى عليه كل تحليلات الجزء الثاني. القاعدة العملية: الأصل متداول إذا تحقق خلال دورة التشغيل العادية أو خلال اثني عشر شهرًا أو كان نقدًا أو ما يعادله؛ والالتزام متداول إذا استحق خلال الدورة أو خلال اثني عشر شهرًا."
+    },
+    {
+     "type": "p",
+     "t": "أسئلة الامتحان عليه ثلاثة أنواع: تصنيف بند (هل هذا متداول؟)، وأثر عملية على النسبة (شراء بالأجل، سداد مورد نقدًا)، واستخراج رقم ناقص من المعادلة. النوع الثالث هو الأسهل إذا حفظت المعادلة: إن أُعطيت الأصول والالتزامات فحقوق الملكية هي الفرق."
+    },
+    {
+     "type": "calc",
+     "lines": [
+      [
+       "إجمالي الأصول",
+       "١٬٨٠٠٬٠٠٠"
+      ],
+      [
+       "إجمالي الالتزامات",
+       "١٬١٠٠٬٠٠٠"
+      ],
+      [
+       "حقوق الملكية (الفرق)",
+       "٧٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الفخ: قرض طويل الأجل يُسدَّد على أقساط سنوية؛ الجزء المستحق خلال اثني عشر شهرًا يُنقل إلى الالتزامات المتداولة. لذلك قد ترى نفس القرض في بندين في السنة نفسها، وهذا التصنيف هو ما يسألون عنه لا المبلغ كله."
+    },
+    {
+     "type": "h",
+     "t": "٢) قائمة الدخل: من الإيراد إلى صافي الربح"
+    },
+    {
+     "type": "p",
+     "t": "يُعرض الدخل بطريقتين: بطبيعة المصروف (رواتب، إهلاك، مواد) أو بوظيفته (تكلفة مبيعات، مصاريف بيع، مصاريف إدارية). معيار CMA الرسمي يستخدم العرض بالوظيفة في أغلب الأمثلة، لكن السؤال قد يعطيك عرضًا بالطبيعة ويطلب إعادة ترتيبه."
+    },
+    {
+     "type": "p",
+     "t": "المسار الذي يجب أن يثبت في ذهنك: الإيراد − تكلفة المبيعات = إجمالي الربح؛ − مصاريف البيع والإدارة = الربح التشغيلي؛ +/− بنود أخرى = الربح قبل الفوائد والضريبة؛ − الفوائد = الربح قبل الضريبة؛ − الضريبة = صافي الربح. كل هامش في الجزء الثاني يُحسب من هذا المسار، فإن أخطأت في موضع بند انهارت كل النسب التي بعده."
+    },
+    {
+     "type": "p",
+     "t": "الفخ: مصروف إهلاك المصنع يخص تكلفة المبيعات لا المصاريف الإدارية؛ ومصروف إهلاك معدات المبيعات يخص مصاريف البيع. وضع الإهلاك في البند الخطأ يغيّر إجمالي الربح ويغيّر الهامش الإجمالي مع بقاء صافي الربح صحيحًا، وهذا بالضبط ما تختبره الأسئلة."
+    },
+    {
+     "type": "h",
+     "t": "٣) الدخل الشامل الآخر: ما يدخل وما لا يدخل"
+    },
+    {
+     "type": "p",
+     "t": "الدخل الشامل الآخر هو بنود تغيّرت قيمتها ولم تمر بقائمة الدخل، ومنها: فروق ترجمة القوائم الأجنبية، وإعادة تقييم الأصول الثابتة، والتغير في القيمة العادلة لأدوات مالية معينة، ومكاسب أو خسائر إعادة قياس خطط المزايا. ولا يدخل فيها ما مرّ بالربح أصلًا، ولا التوزيعات النقدية للمساهمين، ولا إصدار الأسهم."
+    },
+    {
+     "type": "p",
+     "t": "الفرق بين «الدخل الشامل الكلي» و«صافي الربح» يساوي مجموع بنود الدخل الشامل الآخر بعد الضريبة. إذا سألوا: كم الدخل الشامل الكلي؟ فالجواب صافي الربح + الدخل الشامل الآخر، وليس أحدهما."
+    },
+    {
+     "type": "p",
+     "t": "«إعادة التصنيف» (Reclassification) تعني نقل بند من الدخل الشامل الآخر إلى الربح عند تحقق شرطه، كما يُنقل مكسب بند تحوطي عند إغلاقه. أسئلة هذا الجزء تكون لفظية غالبًا، والمفتاح هو التمييز بين ما يُعاد تصنيفه وما لا يُعاد."
+    },
+    {
+     "type": "h",
+     "t": "٤) قائمة التغيرات في حقوق الملكية: جدول واحد يجمع كل شيء"
+    },
+    {
+     "type": "p",
+     "t": "تُقرأ كمعادلة: رصيد أول الفترة + صافي الربح + الدخل الشامل الآخر + إصدار أسهم − إعادة شراء − توزيعات = رصيد آخر الفترة. أي رقم مجهول في هذا الجدول يُستخرج بالفرق، لذلك يجب حفظ ترتيب البنود لا مجرد أسمائها."
+    },
+    {
+     "type": "calc",
+     "lines": [
+      [
+       "رصيد أول الفترة",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "+ صافي الربح",
+       "٣٦٠٬٠٠٠"
+      ],
+      [
+       "+ دخل شامل آخر",
+       "٤٠٬٠٠٠"
+      ],
+      [
+       "− توزيعات نقدية",
+       "(١٥٠٬٠٠٠)"
+      ],
+      [
+       "= رصيد آخر الفترة",
+       "١٬٤٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الفخ: التوزيعات تُخصم نقدًا عند الإعلان لا عند الدفع، والعكس في قائمة التدفقات النقدية حيث تظهر التوزيعات المدفوعة فقط. إذا خُلط بين التاريخين ظهر فرق في الحقوق لا وجود له."
+    },
+    {
+     "type": "h",
+     "t": "٥) قائمة التدفقات النقدية: ثلاث فئات ولا رابعة"
+    },
+    {
+     "type": "p",
+     "t": "التشغيلية تبدأ من صافي الربح وتُعدّل بالبنود غير النقدية وبالتغير في رأس المال العامل؛ الاستثمارية تشمل شراء وبيع الأصول طويلة الأجل؛ التمويلية تشمل الاقتراض والسداد وإصدار الأسهم وإعادة الشراء والتوزيعات المدفوعة. لا يوجد بند يقع في فئتين، والفوائد المدفوعة تُصنّف تشغيلية أو تمويلية وفق السياسة المعلنة، ويجب أن تكون ثابتة."
+    },
+    {
+     "type": "calc",
+     "lines": [
+      [
+       "صافي الربح",
+       "٣٦٠٬٠٠٠"
+      ],
+      [
+       "+ إهلاك",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "− زيادة المدينين",
+       "(٨٠٬٠٠٠)"
+      ],
+      [
+       "+ زيادة الدائنين",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "= التدفق التشغيلي",
+       "٤٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الفخ: زيادة المخزون أو المدينين تُخصم، وزيادة الدائنين تُضاف. والحفظ بلا فهم يقلب الإشارات، وهي أكثر نقطة تُفقد درجات في أسئلة التدفقات."
+    },
+    {
+     "type": "h",
+     "t": "٦) الإيضاحات: نصف القوائم المالية"
+    },
+    {
+     "type": "p",
+     "t": "الإيضاحات ليست ملحقًا اختياريًا: فيها أساس الإعداد، والسياسات المحاسبية الجوهرية، والأحكام والتقديرات المهمة، وتفاصيل البنود، والمعاملات مع الأطراف ذات العلاقة، والالتزامات المحتملة، والأحداث اللاحقة. أي معلومة تؤثر في قرار مستخدم القوائم ولا تظهر في الأرقام مكانها الإيضاح."
+    },
+    {
+     "type": "p",
+     "t": "أسئلة هذا البند لفظية في الغالب: أين يُفصح عن تغيير التقدير؟ ما الذي يجب الإفصاح عنه في الأطراف ذات العلاقة؟ والتقدير في الاختيار يكون لصالح الإفصاح الأوسع لأن التقارير المالية تُقيَّم بما تفصح عنه لا بما تخفيه."
+    },
+    {
+     "type": "h",
+     "t": "٧) الفروق الجوهرية بين IFRS وU.S. GAAP"
+    },
+    {
+     "type": "p",
+     "t": "أربعة فروق تتكرر في الأسئلة: أولًا، LIFO مسموح في GAAP وممنوع في IFRS. ثانيًا، إعادة تقييم الأصول الثابتة مسموحة في IFRS وممنوعة في GAAP. ثالثًا، تكاليف التطوير تُرسمل في IFRS عند تحقق شروط محددة بينما تُصرف في GAAP عمومًا. رابعًا، عكس خسارة الاضمحلال مسموح في IFRS لغير الشهرة وممنوع في GAAP."
+    },
+    {
+     "type": "p",
+     "t": "طريقة الإجابة: احفظ الفروق في جدول ثنائي الاتجاه (IFRS / GAAP) لا في نص طويل؛ فالامتحان يسأل «أي مما يلي مسموح في IFRS وغير مسموح في GAAP؟» والجدول يعطيك الجواب في ثانية."
+    },
+    {
+     "type": "table",
+     "title": "جدول الفروق التي تُسأل",
+     "head": [
+      "البند",
+      "IFRS",
+      "U.S. GAAP"
+     ],
+     "rows": [
+      [
+       "طريقة LIFO",
+       "ممنوعة",
+       "مسموحة"
+      ],
+      [
+       "إعادة تقييم الأصول الثابتة",
+       "مسموحة",
+       "ممنوعة"
+      ],
+      [
+       "تكاليف التطوير",
+       "تُرسمل بشروط",
+       "تُصرف عمومًا"
+      ],
+      [
+       "عكس اضمحلال غير الشهرة",
+       "مسموح",
+       "ممنوع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عامة لهذا الفصل: كل رقم في القوائم له موضع واحد صحيح. إذا شككت في تصنيف بند، اسأل: هل يخص التشغيل أم التمويل أم الاستثمار؟ وهل هو متداول أم غير متداول؟ ثم اكتب الرقم في مكانه الوحيد. هذا وحده يحل أكثر من نصف أسئلة الفصل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "This section expands each outline item on its own: how it is built, the question types used in the exam, a small numeric illustration, and the trap most candidates fall into."
+    },
+    {
+     "type": "h",
+     "t": "1) Statement of financial position: how it is built and read"
+    },
+    {
+     "type": "p",
+     "t": "It rests on one equation: assets = liabilities + equity. The current/non-current split is not cosmetic; it drives the liquidity ratios used throughout Part 2. Practical rule: an asset is current if it is realised in the normal operating cycle, within twelve months, or is cash or a cash equivalent; a liability is current if it falls due in the cycle or within twelve months."
+    },
+    {
+     "type": "p",
+     "t": "Three question types appear: classify an item (is it current?), trace the effect of a transaction on a ratio (buying on credit, paying a supplier in cash), or derive a missing figure from the equation. The third is easiest once the equation is memorised: given assets and liabilities, equity is the difference."
+    },
+    {
+     "type": "calc",
+     "lines": [
+      [
+       "Total assets",
+       "1,800,000"
+      ],
+      [
+       "Total liabilities",
+       "1,100,000"
+      ],
+      [
+       "Equity (difference)",
+       "700,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Trap: a long-term loan repaid in annual instalments has the portion due within twelve months reclassified to current liabilities. The same loan can appear in two lines in the same year, and the classification, not the full balance, is what is tested."
+    },
+    {
+     "type": "h",
+     "t": "2) Income statement: from revenue to net profit"
+    },
+    {
+     "type": "p",
+     "t": "Income can be presented by nature (salaries, depreciation, materials) or by function (cost of sales, selling, administrative). The CMA outline examples mostly use the function format, but a question may give the nature format and ask you to reorder it."
+    },
+    {
+     "type": "p",
+     "t": "Fix this path: revenue less cost of sales = gross profit; less selling and administrative = operating profit; plus or minus other items = profit before interest and tax; less interest = profit before tax; less tax = net profit. Every Part 2 margin is built on this path, so one misclassified item collapses the ratios after it."
+    },
+    {
+     "type": "p",
+     "t": "Trap: factory depreciation belongs in cost of sales, not administrative expense; sales equipment depreciation belongs in selling expense. Putting depreciation in the wrong line changes gross profit and the gross margin while net profit stays correct, which is exactly what the questions test."
+    },
+    {
+     "type": "h",
+     "t": "3) Other comprehensive income: what goes in and what does not"
+    },
+    {
+     "type": "p",
+     "t": "OCI holds items whose value changed without passing through profit or loss: foreign translation differences, revaluation of property, plant and equipment, fair value changes on certain financial instruments, and remeasurements of defined benefit plans. It excludes anything already in profit, cash dividends to shareholders and share issues."
+    },
+    {
+     "type": "p",
+     "t": "Total comprehensive income minus net profit equals the OCI items after tax. If asked for total comprehensive income, the answer is net profit plus OCI, never one of them alone."
+    },
+    {
+     "type": "p",
+     "t": "Reclassification means moving an item out of OCI into profit when its condition is met, as with a hedging gain on closure. Questions here are mostly verbal, and the key is separating what is reclassified from what is not."
+    },
+    {
+     "type": "h",
+     "t": "4) Statement of changes in equity: one schedule holding everything"
+    },
+    {
+     "type": "p",
+     "t": "Read it as an equation: opening balance + net profit + OCI + share issues less buybacks less dividends = closing balance. Any missing figure is derived by difference, so memorise the order of the lines, not just their names."
+    },
+    {
+     "type": "calc",
+     "lines": [
+      [
+       "Opening balance",
+       "1,200,000"
+      ],
+      [
+       "+ Net profit",
+       "360,000"
+      ],
+      [
+       "+ Other comprehensive income",
+       "40,000"
+      ],
+      [
+       "- Cash dividends",
+       "(150,000)"
+      ],
+      [
+       "= Closing balance",
+       "1,450,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Trap: dividends reduce equity when declared, not when paid, while the cash flow statement shows only dividends paid. Mixing the two dates creates an equity difference that does not exist."
+    },
+    {
+     "type": "h",
+     "t": "5) Cash flow statement: three sections, no fourth"
+    },
+    {
+     "type": "p",
+     "t": "Operating starts from net profit and adjusts for non-cash items and working capital movements; investing covers purchases and sales of long-term assets; financing covers borrowing, repayment, share issues, buybacks and dividends paid. No item belongs to two sections, and interest paid is classified as operating or financing under a stated policy that must stay consistent."
+    },
+    {
+     "type": "calc",
+     "lines": [
+      [
+       "Net profit",
+       "360,000"
+      ],
+      [
+       "+ Depreciation",
+       "120,000"
+      ],
+      [
+       "- Increase in receivables",
+       "(80,000)"
+      ],
+      [
+       "+ Increase in payables",
+       "50,000"
+      ],
+      [
+       "= Operating cash flow",
+       "450,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Trap: increases in inventory or receivables are deducted and increases in payables are added. Memorising without understanding flips the signs, which is the single largest source of lost marks in cash flow questions."
+    },
+    {
+     "type": "h",
+     "t": "6) Notes: half of the financial statements"
+    },
+    {
+     "type": "p",
+     "t": "The notes are not optional appendix: they carry the basis of preparation, significant accounting policies, critical judgements and estimates, breakdowns of line items, related party transactions, contingent liabilities and subsequent events. Any information that affects a user decision and is absent from the numbers belongs in the notes."
+    },
+    {
+     "type": "p",
+     "t": "Questions here are mostly verbal: where is a change in estimate disclosed, what must be disclosed for related parties. When in doubt, choose the broader disclosure, because reporting is judged by what it discloses, not by what it withholds."
+    },
+    {
+     "type": "h",
+     "t": "7) Key differences between IFRS and U.S. GAAP"
+    },
+    {
+     "type": "p",
+     "t": "Four differences recur: LIFO is permitted under GAAP and prohibited under IFRS; revaluation of property, plant and equipment is permitted under IFRS and prohibited under GAAP; development costs are capitalised under IFRS when conditions are met and generally expensed under GAAP; reversal of an impairment loss other than goodwill is permitted under IFRS and prohibited under GAAP."
+    },
+    {
+     "type": "p",
+     "t": "Answer strategy: keep the differences in a two-column table rather than prose, because the question asks which treatment is allowed under IFRS and not under GAAP, and the table answers it in a second."
+    },
+    {
+     "type": "table",
+     "title": "The differences that get tested",
+     "head": [
+      "Item",
+      "IFRS",
+      "U.S. GAAP"
+     ],
+     "rows": [
+      [
+       "LIFO",
+       "Prohibited",
+       "Permitted"
+      ],
+      [
+       "Revaluation of PP&E",
+       "Permitted",
+       "Prohibited"
+      ],
+      [
+       "Development costs",
+       "Capitalised on conditions",
+       "Generally expensed"
+      ],
+      [
+       "Impairment reversal (non-goodwill)",
+       "Permitted",
+       "Prohibited"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "One rule for the whole chapter: every number has exactly one correct home. If the classification is unclear, ask whether the item is operating, financing or investing, and whether it is current or non-current, then place it in its only home. That alone solves more than half the questions in this chapter."
+    }
+   ]
+  },
+  {
    "h_ar": "٣) الإفصاح والعرض والتطبيق الإداري",
    "h_en": "3) Disclosure, presentation and management use",
    "ar": [
