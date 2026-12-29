@@ -419,7 +419,7 @@
     },
     {
      "type": "p",
-     "t": "الاستنتاج: الخطة تنمو ٢٠٪ بينما الطاقة الذاتية ١٣٫٧٪، فالفجوة تُموّل خارجيًا. ولو أرادت الشركة نموًا ٢٠٪ بلا تمويل خارجي لاحتجت إما رفع الهامش إلى ١١٫٦٪ تقريبًا أو خفض التوزيعات إلى نحو ٢٠٪، أو زيادة دوران الأصول."
+     "t": "الاستنتاج: الخطة تنمو ٢٠٪ بينما الطاقة الذاتية ١٣٫٧٪، فالفجوة تُموّل خارجيًا. ولو أرادت الشركة نموًا ٢٠٪ بلا تمويل خارجي لاحتجت إما رفع الهامش إلى ١٢٫٥٪ تقريبًا أو خفض التوزيعات إلى نحو ٦٪، أو زيادة دوران الأصول."
     },
     {
      "type": "h",
@@ -443,17 +443,17 @@
       ],
       [
        "الأرباح المحتجزة = ٠٫٠٨ × ٩٠٠٬٠٠٠ × ٠٫٦",
-       "٥٤٬٠٠٠"
+       "٤٣٬٢٠٠"
       ],
       [
        "الاحتياج الإضافي (سالب = فائض نقدي)",
-       "(٩٩٬٠٠٠)"
+       "(٨٨٬٢٠٠)"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "في السيناريو المتشائم لا تحتاج الشركة تمويلًا بل يتولد لديها فائض نقدي ٩٩٬٠٠٠ (مع افتراض عدم الاستغناء عن أصول). وهذا ما يجعل السيناريو أداة قرار: قد يكون الأفضل عدم الالتزام بقرض طويل الأجل قبل اختبار الحالتين."
+     "t": "في السيناريو المتشائم لا تحتاج الشركة تمويلًا بل يتولد لديها فائض نقدي ٨٨٬٢٠٠ (مع افتراض عدم الاستغناء عن أصول). وهذا ما يجعل السيناريو أداة قرار: قد يكون الأفضل عدم الالتزام بقرض طويل الأجل قبل اختبار الحالتين."
     }
    ],
    "en": [
@@ -563,7 +563,7 @@
     },
     {
      "type": "p",
-     "t": "The plan grows 20% while internal capacity is 13.7%, so the gap is externally funded. To grow 20% with no external funding the company would need a margin near 11.6%, a payout near 20%, or faster asset turnover."
+     "t": "The plan grows 20% while internal capacity is 13.7%, so the gap is externally funded. To grow 20% with no external funding the company would need a margin near 12.5%, a payout near 6%, or faster asset turnover."
     },
     {
      "type": "h",
@@ -587,17 +587,17 @@
       ],
       [
        "Retained earnings = 0.08 × 900,000 × 0.6",
-       "54,000"
+       "43,200"
       ],
       [
        "Additional funds needed (negative = surplus)",
-       "(99,000)"
+       "(88,200)"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "In the pessimistic case the company needs no funding and generates a 99,000 surplus, assuming assets are not disposed of. That is what makes scenarios a decision tool: committing to a long-term loan before testing both cases may be unnecessary."
+     "t": "In the pessimistic case the company needs no funding and generates an 88,200 surplus, assuming assets are not disposed of. That is what makes scenarios a decision tool: committing to a long-term loan before testing both cases may be unnecessary."
     }
    ]
   },
@@ -1378,7 +1378,7 @@
     "a": [
      "AFN = ١٢٠٬٠٠٠ − ٣٠٬٠٠٠ − ٥٧٬٦٠٠ = ٣٢٬٤٠٠.",
      "ROE = ٨٠٬٠٠٠ ÷ ٣٥٠٬٠٠٠ = ٢٢٫٩٪، ومعدل النمو المستدام = ٢٢٫٩٪ × ٠٫٦ = ١٣٫٧٪، أي أقل من النمو المخطط ٢٠٪.",
-     "التمويل: تسهيل بنكي قصير الأجل بقيمة ٤٠٬٠٠٠ مع هامش أمان، أو خفض التوزيعات إلى نحو ٢٠٪ فيرتفع الاحتجاز ويغطي الفجوة، أو تحسين دوران المدينين لتقليل الأصول المتغيرة نسبةً للمبيعات."
+     "التمويل: تسهيل بنكي قصير الأجل بقيمة ٤٠٬٠٠٠ مع هامش أمان، أو خفض التوزيعات إلى نحو ٦٪ فيرتفع الاحتجاز ويغطي الفجوة، أو تحسين دوران المدينين لتقليل الأصول المتغيرة نسبةً للمبيعات."
     ]
    },
    {
