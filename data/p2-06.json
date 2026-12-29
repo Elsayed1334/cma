@@ -140,6 +140,14 @@
     {
      "type": "p",
      "t": "وسياسة التوزيع تُقرر بالتوازي: التوزيع يعيد النقد للمالكين ويخفض الأرباح المحتجزة المتاحة للنمو، والاحتفاظ يمول النمو بلا إصدار جديد. والقرار يُبنى على فرص الاستثمار المتاحة: شركة ناضجة بلا فرص تنموية تُوزع، وشركة في مرحلة نمو تحتفظ. والتوزيع غير المستدام الذي يُموّل بالاقتراض يُضعف الهيكل المالي ويُقرأ كإشارة سلبية."
+    },
+    {
+     "type": "p",
+     "t": "أنواع الأدوات المالية: الأسهم العادية (ملكية وتصويت وتوزيع متغير)، الأسهم الممتازة (توزيع ثابت وأولوية عند التصفية وغالبًا بدون تصويت)، السندات (دين بفائدة وأجل واستحقاق)، الأدوات المختلطة القابلة للتحويل، والصكوك في الأسواق المتوافقة مع الشريعة. اختيار الأداة بيحدد تكلفة التمويل وتوزيع المخاطر بين الملاك والمقرضين."
+    },
+    {
+     "type": "p",
+     "t": "تقييم الأدوات المالية: قيمة السند = القيمة الحالية لكوبوناته + القيمة الحالية لقيمة الاستحقاق، مخصومة بسعر السوق المطلوب؛ فلو السعر المطلوب أعلى من الكوبون، السند بيتداول بأقل من قيمته الاسمية والعكس. وقيمة السهم بنموذج جوردون = التوزيع المتوقع ÷ (تكلفة حقوق الملكية − معدل النمو)، والعائد حتى الاستحقاق هو معدل الخصم اللي بيساوي السعر الحالي بالتدفقات."
     }
    ],
    "en": [
@@ -202,6 +210,14 @@
     {
      "type": "p",
      "t": "Distribution policy is decided alongside: a distribution returns cash to owners and lowers retained earnings available for growth, while retention funds growth without a new issue. The decision rests on available investment opportunities: a mature company without growth opportunities distributes, and a growing company retains. An unsustainable distribution funded by borrowing weakens the structure and is read as a negative signal."
+    },
+    {
+     "type": "p",
+     "t": "Types of financial instruments: ordinary shares (ownership, voting, variable dividend), preference shares (fixed dividend, priority on liquidation, usually no vote), bonds (debt with coupon, term and maturity), convertible hybrid instruments, and sukuk in Sharia-compliant markets. The instrument chosen sets the cost of finance and how risk is split between owners and lenders."
+    },
+    {
+     "type": "p",
+     "t": "Valuing financial instruments: a bond value is the present value of its coupons plus the present value of the maturity amount, discounted at the required market rate, so a bond trades below par when the required rate exceeds the coupon and above par when it is lower. Under the Gordon model a share value is the expected dividend divided by (cost of equity minus growth rate), and yield to maturity is the discount rate that equates the current price with the cash flows."
     }
    ]
   },

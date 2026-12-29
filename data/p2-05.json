@@ -148,6 +148,10 @@
     {
      "type": "p",
      "t": "والمستثمر يرى المخاطرة الكلية في بيتا السهم، لأن السوق يسعّر أثر الرفع أيضًا. ولهذا فإن زيادة الدين لا ترفع العائد المطلوب على الدين فقط بل ترفع تكلفة حقوق الملكية كذلك، لأن حامل السهم يتحمل مخاطرة أكبر بعد الفوائد. وأي قرار تمويل يجب أن يوازن الوفر الضريبي للدين بهذه الزيادة."
+    },
+    {
+     "type": "p",
+     "t": "أنواع المخاطر المالية: مخاطر السوق (سعر الفائدة، سعر الصرف، سعر السهم، سعر السلعة)، مخاطر الائتمان (إن الطرف التاني ما يسددش)، مخاطر السيولة (إن مش قادر تحول أصل لنقد بدون خسارة أو مش قادر تسدد التزام في ميعاده)، ومخاطر التشغيل الناتجة عن فشل إجراءات أو أنظمة أو أفراد. كل نوع له أداة قياس وأداة تحوط مختلفة، والخلط بينهم بيوصل لقرار غلط."
     }
    ],
    "en": [
@@ -210,6 +214,10 @@
     {
      "type": "p",
      "t": "The investor sees total risk in the share's beta, because the market prices the effect of leverage too. Adding debt therefore raises not only the required return on debt but the cost of equity, because the shareholder carries more risk after interest. Any financing decision must weigh the tax saving of debt against that increase."
+    },
+    {
+     "type": "p",
+     "t": "Types of financial risk: market risk (interest rate, exchange rate, share price, commodity price), credit risk (the counterparty does not pay), liquidity risk (an asset cannot be converted to cash without loss, or an obligation cannot be met on time), and operational risk from failed processes, systems or people. Each type needs its own measure and hedge; conflating them produces the wrong decision."
     }
    ]
   },

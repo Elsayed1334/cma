@@ -160,6 +160,10 @@
     {
      "type": "p",
      "t": "وهناك اعتبار رابع يُغفل كثيرًا: قدرة النظام المحاسبي على توفير البيانات. الموازنة على أساس الأنشطة تحتاج تتبع تكاليف الأنشطة ومحركاتها، والموازنة المستمرة تحتاج دورة إعداد سريعة ومصادر بيانات آلية. اختيار منهجية لا يستطيع النظام دعمها يعني موازنة على الورق لا تُنفّذ."
+    },
+    {
+     "type": "p",
+     "t": "الموازنة الشاملة (خطة العمل السنوية): هي الموازنة الأم اللي بتتجمع من كل الموازنات الفرعية بالترتيب: المبيعات، الإنتاج، المشتريات والعمالة، التكاليف غير المباشرة، ثم الموازنة النقدية والقوائم المخططة. أي خلل في موازنة المبيعات بينتقل لباقي الخطة كلها، عشان كده هي أول حاجة بتتعمل وآخر حاجة بتتعدل."
     }
    ],
    "en": [
@@ -242,6 +246,10 @@
     {
      "type": "p",
      "t": "A fourth consideration is often ignored: whether the accounting system can supply the data. Activity-based budgeting needs activity and driver costs to be captured, and rolling budgets need a fast preparation cycle and automated data. Choosing a method the system cannot support produces a budget on paper that is never executed."
+    },
+    {
+     "type": "p",
+     "t": "The master budget (annual business plan) is the umbrella budget assembled in sequence: sales, production, purchases and labour, overhead, then the cash budget and the pro forma statements. An error in the sales budget carries through the whole plan, which is why it is prepared first and revised last."
     }
    ]
   },

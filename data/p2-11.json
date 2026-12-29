@@ -140,6 +140,10 @@
     {
      "type": "p",
      "t": "ويُستخدم لذلك أيضًا حجم التعادل بعد التغير: كم يجب أن تبيع لتعوّض خفض السعر؟ والجواب غالبًا أكبر مما تتحمله الطاقة أو السوق، وهو ما يجعل القرار واضحًا قبل تنفيذه لا بعده."
+    },
+    {
+     "type": "p",
+     "t": "المستويات البديلة للتشغيل: بعد نقطة التعادل بنقيس الربح عند مستويات مبيعات مختلفة، ونطلع هامش الأمان (المبيعات الحالية − مبيعات التعادل) ودرجة الرفع التشغيلي (هامش المساهمة ÷ الربح قبل الفوائد والضريبة). درجة الرفع بتقول: كل ١٪ تغير في المبيعات بيعمل كام ٪ تغير في الربح، وهي اللي بتفسر إن الأرباح بتتحسن أسرع من المبيعات فوق التعادل وبتنهار أسرع تحته."
     }
    ],
    "en": [
@@ -194,6 +198,10 @@
     {
      "type": "p",
      "t": "Break-even after the change is also used: how much must you sell to make up for a price cut? The answer is often more than capacity or the market can bear, which makes the decision clear before it is taken rather than after."
+    },
+    {
+     "type": "p",
+     "t": "Alternative operating levels: above breakeven we compute profit at different sales levels, then the margin of safety (current sales minus breakeven sales) and the degree of operating leverage (contribution margin divided by profit before interest and tax). Leverage says how many percent profit moves for a 1% move in sales, which is why profit improves faster than sales above breakeven and collapses faster below it."
     }
    ]
   },

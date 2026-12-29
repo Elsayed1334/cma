@@ -148,6 +148,10 @@
     {
      "type": "p",
      "t": "والسحابة مقابل داخل المنشأة قرار يوازن الكلفة والمرونة والرقابة: السحابة تخفض الاستثمار الأولي وتنقل العبء التقني، لكنها تنقل جزءًا من الرقابة إلى المزود وتجعل الوصول مشروطًا بالشبكة والعقد. والقرار يُبنى على حساسية البيانات، ومتطلبات الإقامة النظامية، وقدرة المنشأة على إدارة الإعدادات، لا على السعر الاشتراكي وحده."
+    },
+    {
+     "type": "p",
+     "t": "أنظمة إدارة أداء المؤسسة (EPM): منصة فوق الأنظمة التشغيلية بتجمع الموازنة والتوقعات وبطاقة الأداء والتقارير الإدارية في مكان واحد، وتسمح بمحاكاة السيناريوهات ومتابعة الفعلي مقابل المخطط على مستوى الشركة والقطاع. الفرق بينها وبين ERP إن ERP بتسجل المعاملات، وEPM بتستخدم الناتج للتحليل والقرار."
     }
    ],
    "en": [
@@ -218,6 +222,10 @@
     {
      "type": "p",
      "t": "Cloud against on-premise balances cost, flexibility and control: the cloud lowers the initial investment and moves the technical burden, but it moves part of control to the provider and makes access conditional on the network and the contract. The decision rests on data sensitivity, statutory residence requirements and the entity's ability to manage configuration, not on the subscription price alone."
+    },
+    {
+     "type": "p",
+     "t": "Enterprise performance management (EPM) systems sit above the transaction systems and bring budgeting, forecasting, the scorecard and management reporting into one place, with scenario modelling and actual-versus-plan tracking by company and segment. ERP records transactions; EPM uses the output for analysis and decisions."
     }
    ]
   },

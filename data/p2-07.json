@@ -132,6 +132,18 @@
     {
      "type": "p",
      "t": "والتصنيف الائتماني ليس شهادة دائمة: تخفيضه يرفع تكلفة الدين القائم عند التجديد وقد يفعّل اتفاقيات تمويل تُلزم بسداد مبكر. ولهذا تُقرأ اتفاقيات الدين كجزء من قرار جمع رأس المال لا كتفصيل قانوني."
+    },
+    {
+     "type": "p",
+     "t": "الأسواق المالية: السوق الأولي هو اللي بيتم فيه الإصدار وبيع الأوراق لأول مرة وجمع المال للشركة، والسوق الثانوي هو تداول الأوراق بعده بين المستثمرين (البورصة) وهو اللي بيوفر السيولة. وفي تقسيم تاني: أسواق منظمة (بورصة) وأسواق خارج البورصة (OTC)، وسوق نقدي لأدوات قصيرة الأجل وسوق رأسمالي لطويلة الأجل."
+    },
+    {
+     "type": "p",
+     "t": "المؤسسات المالية: البنوك التجارية (ودائع وإقراض قصير)، بنوك الاستثمار (طرح وتعهد وإدماج)، شركات التأمين وصناديق المعاشات (مستثمرون مؤسسيون)، وصناديق الاستثمار. دورها إنها بتجمع المدخرات من وحدات الفائض وتوجّهها لوحدات العجز، وبتقلل تكلفة البحث والمخاطرة عن طريق التنويع والتقييم."
+    },
+    {
+     "type": "p",
+     "t": "تمويل الإيجار: بدل ما تشتري أصل بثمنه الكامل، بتدفع أقساط إيجار. الإيجار التشغيلي قصير الأجل وبيغطي عمرًا أقل من عمر الأصل والمخاطر بتفضل على المؤجر؛ والإيجار التمويلي بيغطي أغلب عمر الأصل والمخاطر والمنافع بتنتقل للمستأجر. ميزته إنه بيحافظ على النقد والطاقة الاقتراضية، وتكلفته إن إجمالي المدفوعات أعلى من الثمن النقدي، ومحاسبيًا (IFRS 16) معظم عقود الإيجار بتظهر أصلًا والتزامًا في الميزانية."
     }
    ],
    "en": [
@@ -186,6 +198,18 @@
     {
      "type": "p",
      "t": "A credit rating is not a permanent certificate: a downgrade raises the cost of existing debt at refinancing and may trigger covenants requiring early repayment. Covenants are therefore read as part of the financing decision, not as a legal detail."
+    },
+    {
+     "type": "p",
+     "t": "Financial markets: the primary market is where securities are first issued and the company raises money; the secondary market is later trading between investors, which supplies liquidity. Another split is organized exchanges versus over-the-counter markets, and money markets for short-term instruments versus capital markets for long-term ones."
+    },
+    {
+     "type": "p",
+     "t": "Financial institutions: commercial banks (deposits and short-term lending), investment banks (underwriting, issuance, M&A), insurers and pension funds as institutional investors, and mutual funds. They pool savings from surplus units and channel them to deficit units, cutting search costs and diversifying risk through assessment and scale."
+    },
+    {
+     "type": "p",
+     "t": "Lease financing: instead of buying an asset outright, the user pays rentals. An operating lease is short relative to the asset life and the lessor keeps the risk; a finance lease covers most of the life and transfers risks and rewards to the lessee. Leasing preserves cash and borrowing capacity, while total payments exceed the cash price, and under IFRS 16 most leases put an asset and a liability on the balance sheet."
     }
    ]
   },

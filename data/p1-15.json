@@ -156,6 +156,14 @@
     {
      "type": "p",
      "t": "وأثر السوط هو تضخم تقلبات الطلب كلما ابتعدنا عن العميل النهائي في اتجاه المورد: طلب عميل يتقلب قليلًا يظهر عند المصنع تقلبًا أكبر، وعند مورد المواد الخام أكبر بكثير، بسبب تكديس الطلبات وتأخير المعلومات وحجم الدفعات. والعلاج: مشاركة بيانات الطلب الفعلية، وتقصير مدة التوريد، وتقليل حجم الدفعات، وإدارة المخزون من قبل المورد حيث يرى الطلب الحقيقي."
+    },
+    {
+     "type": "p",
+     "t": "تخطيط موارد المؤسسة (ERP): نظام واحد بقاعدة بيانات مركزية، وحدات للمالية والمخزون والمشتريات والإنتاج والمبيعات بتتكلم مع بعضها لحظيًا. ميزته إن فيه مصدر واحد للحقيقة، فمفيش ملفات إكسل متضاربة؛ وتكلفته إن تنفيذه طويل ومكلف ويحتاج تدريب وضبط صلاحيات، وفشل التنفيذ بيكلّف أضعاف ثمن الرخصة."
+    },
+    {
+     "type": "p",
+     "t": "إدارة الطاقة الإنتاجية: نقيس الطاقة المتاحة (نظريًا والعملية) والطاقة المستخدمة والفائضة، ونحدد الاختناق (Bottleneck) لأن الإنتاج الكلي بيتحدد بأبطأ مرحلة. نظرية القيود بتقول: استغل الاختناق بالكامل، وابقى غذي باقي المراحل بما يكفي فقط، لأن التوسع في مرحلة غير مختنقة بيزود مخزون تحت التشغيل مش مبيعات."
     }
    ],
    "en": [
@@ -234,6 +242,14 @@
     {
      "type": "p",
      "t": "The bullwhip effect is the amplification of demand variation as we move away from the end customer toward the supplier: a small swing in customer demand appears larger at the plant and much larger at the raw material supplier, because of order batching, information delay and lot sizing. The remedies: share actual demand data, shorten lead time, reduce lot size, and let the supplier manage inventory where it can see real demand."
+    },
+    {
+     "type": "p",
+     "t": "Enterprise resource planning (ERP): a single system on one central database, with finance, inventory, purchasing, production and sales modules that talk to each other in real time. Its value is one source of truth instead of conflicting spreadsheets; its cost is a long, expensive implementation with training and access controls, and a failed rollout costs far more than the licence."
+    },
+    {
+     "type": "p",
+     "t": "Capacity management measures theoretical and practical capacity, capacity used and idle capacity, and identifies the bottleneck, because total output is set by the slowest stage. Theory of constraints says: exploit the bottleneck fully and feed other stages only what it can absorb, since expanding a non-bottleneck adds work-in-process, not sales."
     }
    ]
   },

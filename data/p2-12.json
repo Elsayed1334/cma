@@ -140,6 +140,10 @@
     {
      "type": "p",
      "t": "وعند وجود مورد نادر، يُرتّب المنتجات بهامش المساهمة لكل وحدة من المورد النادر لا لكل وحدة منتج. ثم يُخصّص المورد للأعلى ترتيبًا، ويُقارن بالطلب المتوقع: إن كان الطلب على الأعلى ترتيبًا أقل من الطاقة، يُنتقل إلى التالي، وتُحسب التكلفة الفرصية لكل قرار يستهلك المورد النادر."
+    },
+    {
+     "type": "p",
+     "t": "الطلبات الخاصة والتسعير: الطلب الخاص بسعر أقل من السعر العادي مقبول لو فيه طاقة فائضة، والتكاليف الثابتة مش هتزيد، ومفيش تأثير على سعر السوق أو على العملاء الحاليين، والإيراد الحدّي بيغطي التكلفة المتغيرة والفرصة البديلة. لو الطلب بيستهلك طاقة مطلوبة لعميل أعلى سعر، تكلفة الفرصة هي اللي بتحكم، مش التكلفة المتغيرة."
     }
    ],
    "en": [
@@ -202,6 +206,10 @@
     {
      "type": "p",
      "t": "Where a resource is scarce, products are ranked by contribution per unit of the scarce resource rather than per unit of product. The scarce resource is then allocated to the highest rank and compared with expected demand: where demand for the top rank is below capacity, the next is taken, and opportunity cost is computed for any decision that consumes the scarce resource."
+    },
+    {
+     "type": "p",
+     "t": "Special orders and pricing: an order at a price below the normal one is acceptable when idle capacity exists, fixed costs will not increase, the market price and existing customers are unaffected, and incremental revenue covers variable cost plus any opportunity cost. If the order consumes capacity wanted by a higher-priced customer, opportunity cost governs, not variable cost."
     }
    ]
   },

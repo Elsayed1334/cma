@@ -164,6 +164,10 @@
     {
      "type": "p",
      "t": "والمراجعة تكشف أيضًا المشروعات التي تغيّر شكلها أثناء التنفيذ، وهي كثيرة. والمشروع الذي يتضخم بلا مراجعة يستهلك رأس مال لم يُعتمد، وهذا سبب وجيه لأن تكون المراجعة على مراحل لا في النهاية فقط."
+    },
+    {
+     "type": "p",
+     "t": "تقييم عدم التأكد: التدفقات النقدية المتوقعة أرقام مقدّرة، فبنختبرها بأكثر من أسلوب: تحليل الحساسية (تغيير متغير واحد ونشوف أثره على صافي القيمة الحالية)، تحليل السيناريوهات (أفضل/أساسي/أسوأ معًا)، شجرة القرار للاختيارات المتتابعة، ومعامل التكافؤ المؤكد اللي بيعادل التدفق المخاطر بتدفق مؤكد أقل، أو رفع معدل الخصم بعلاوة مخاطرة. الأسلوب الواحد مش كفاية لقرار كبير."
     }
    ],
    "en": [
@@ -250,6 +254,10 @@
     {
      "type": "p",
      "t": "The audit also reveals projects that changed shape during implementation, which is common. A project that expands without review consumes capital that was never approved, a good reason to audit at stages rather than only at the end."
+    },
+    {
+     "type": "p",
+     "t": "Evaluating uncertainty: projected cash flows are estimates, so they are tested several ways: sensitivity analysis on one variable at a time, scenario analysis with best, base and worst cases together, decision trees for sequential choices, and certainty-equivalent factors that convert a risky flow into a smaller certain one, or a discount rate plus a risk premium. One method is not enough for a large decision."
     }
    ]
   },

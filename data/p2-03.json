@@ -140,6 +140,10 @@
     {
      "type": "p",
      "t": "وقيمة هذا الرقم أنه يربط الطموح بالتمويل: خطة نمو ٢٥٪ مع معدل مستدام ١٢٪ تعني فجوة تمويل تُذكر صريحة، لا أن تُترك لتظهر في صورة نقص نقدي لاحقًا. وكثير من حالات التعثر لا تنتج عن خسارة بل عن نمو أسرع من قدرة التمويل."
+    },
+    {
+     "type": "p",
+     "t": "تحليل قياس الدخل: نفكك قائمة الدخل إلى مكوناتها: الإيراد، تكلفة المبيعات، المصروفات التشغيلية، بنود غير تشغيلية، بنود استثنائية، والضريبة، ونشوف نصيب كل مكوّن من كل جنيه مبيعات ونسبة تغيره عبر السنوات. الهدف إن نعرف الدخل جه من التشغيل الأساسي ولا من بند استثنائي مش هيتكرر."
     }
    ],
    "en": [
@@ -202,6 +206,10 @@
     {
      "type": "p",
      "t": "The value of the number is that it ties ambition to funding: a 25% growth plan against a 12% sustainable rate means a funding gap stated explicitly rather than left to appear later as a cash shortage. Many failures come not from a loss but from growth faster than the funding capacity."
+    },
+    {
+     "type": "p",
+     "t": "Income measurement analysis breaks the income statement into revenue, cost of sales, operating expenses, non-operating items, unusual items and tax, then measures each component share of every sales pound and how it moved across years. The aim is to see whether income came from core operations or from a non-recurring item."
     }
    ]
   },

@@ -172,6 +172,10 @@
     {
      "type": "p",
      "t": "وتُضاف إلى ذلك مسألة العملة الوظيفية وعملة التقارير: أي عملة تُقاس بها العمليات، وأي عملة تُعد بها القوائم، وكيف تُترجم. والفرق بينهما يحدد أين يظهر فرق العملة: في النتيجة أم في حقوق الملكية. وهو تفصيل محاسبي له أثر في الربح الموزع وفي نسب الرفع."
+    },
+    {
+     "type": "p",
+     "t": "تمويل التجارة الدولية: الأدوات اللي بتحمي المصدّر والمستورد في نفس الوقت: الاعتماد المستندي (خطاب ضمان بنكي بدفع مقابل مستندات مطابقة)، التحصيل المستندي (أقل حماية)، خطابات الضمان، والتوريق أو خصم الأوراق (Forfaiting). كل أداة بتوزع مخاطر عدم السداد ومخاطر الدولة ومخاطر النقل بشكل مختلف، وبتكلّف عمولة بنكية مختلفة."
     }
    ],
    "en": [
@@ -266,6 +270,10 @@
     {
      "type": "p",
      "t": "Add to that the question of functional and reporting currency: which currency the operations are measured in, which currency the statements are prepared in, and how they are translated. The difference determines where the exchange difference appears: in profit or in equity. That is an accounting detail with an effect on distributable profit and on leverage ratios."
+    },
+    {
+     "type": "p",
+     "t": "Financing international trade uses instruments that protect both exporter and importer: the letter of credit (a bank undertaking to pay against conforming documents), documentary collection (weaker protection), guarantees, and forfaiting of receivables. Each instrument splits default, country and transit risk differently and carries a different bank fee."
     }
    ]
   },

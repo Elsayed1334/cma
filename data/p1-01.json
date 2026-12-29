@@ -189,6 +189,14 @@
        "ممنوع (نفس القاعدة)"
       ]
      ]
+    },
+    {
+     "type": "p",
+     "t": "القوائم المجمعة: لو الشركة الأم تملك أكثر من ٥٠٪ من شركة تابعة، مش بنعرض الاستثمار كأصل، لكن بنجمع قوائم الأم والتابعة بندًا ببند ونشيل المعاملات البينية والأرباح غير المحققة، ونطلع حصة الأقلية (Non-controlling interest) في حقوق الملكية. والقوائم المجمعة غير القوائم المدمجة: التجميع بيضم شركات ليست تحت سيطرة واحدة."
+    },
+    {
+     "type": "p",
+     "t": "التقرير المتكامل: تقرير واحد يجمع الأداء المالي وغير المالي حول نموذج العمل وستة أنواع من رأس المال (المالي، الصناعي، الفكري، البشري، الاجتماعي والعلائقي، الطبيعي)، ويشرح إزاي المنظمة بتخلق قيمة على المدى القصير والمتوسط والطويل. الفكرة إن المستثمر مش عايز أرقام السنة بس، لكن يقدر يشوف المخاطر والموارد اللي هتنتج الأرقام بعد كام سنة."
     }
    ],
    "en": [
@@ -300,6 +308,14 @@
        "Prohibited"
       ]
      ]
+    },
+    {
+     "type": "p",
+     "t": "Consolidated statements: when the parent owns more than 50% of a subsidiary, the investment is not shown as an asset. Instead the parent and subsidiary statements are combined line by line, intercompany transactions and unrealized profit are eliminated, and the non-controlling interest appears within equity. Consolidated statements differ from combined statements, which bring together entities not under common control."
+    },
+    {
+     "type": "p",
+     "t": "Integrated reporting: one report that combines financial and non-financial performance around the business model and six capitals (financial, manufactured, intellectual, human, social and relationship, natural). It explains how the organization creates value over the short, medium and long term, so a reader sees the resources and risks behind future numbers, not only this year figures."
     }
    ]
   },

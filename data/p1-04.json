@@ -152,6 +152,14 @@
     {
      "type": "p",
      "t": "الموازنة السنوية تفترض استقرارًا نسبيًا، وتصبح عبئًا حين تتغير البيئة أسرع من الدورة. لذلك ظهرت بدائل: التنبؤ المتجدد (تحديث التوقع كل شهر أو ربع لأفق ١٢ شهرًا) بدل الانتظار لنهاية السنة، والموازنة المستمرة، والموازنة على أساس الأنشطة، ونهج ما بعد الموازنة الذي يستبدل التخصيص السنوي بأهداف نسبية ومؤشرات مقارنة. وكل بديل يعالج ضعفًا محددًا، ولا يُلغي الحاجة إلى خطة ورقابة."
+    },
+    {
+     "type": "p",
+     "t": "خصائص عملية موازنة ناجحة: هدف مكتوب ومربوط بالاستراتيجية، جدول زمني معروف لكل مرحلة، مشاركة مديري التشغيل لأنهم أصحاب الأرقام، بيانات تاريخية سليمة كأساس، مرونة تسمح بالتعديل عند تغير الظروف، ومتابعة دورية للفعلي مقابل المخطط. العملية اللي بتتعمل في الإدارة المالية لوحدها وفي آخر أسبوع بتطلع موازنة دقيقة حسابيًا وغير واقعية تشغيليًا."
+    },
+    {
+     "type": "p",
+     "t": "تخصيص الموارد: الموازنة هي أداة توزيع الموارد المحدودة (نقد، عمالة، طاقة، وقت إدارة) على الأنشطة والأقسام حسب الأولوية والعائد المتوقع. القرار هنا مفاضلة: كل جنيه يروح لقسم هو جنيه مش موجود لقسم تاني، ولذلك لازم كل طلب موارد يوضح المنفعة المتوقعة وتكلفة الفرصة."
     }
    ],
    "en": [
@@ -226,6 +234,14 @@
     {
      "type": "p",
      "t": "The annual budget assumes relative stability and becomes a burden when the environment moves faster than the cycle. Alternatives include rolling forecasts updated monthly over a twelve-month horizon, continuous budgeting, activity-based budgeting, and beyond budgeting with relative targets and benchmarks. Each fixes a specific weakness; none removes the need for a plan and control."
+    },
+    {
+     "type": "p",
+     "t": "A successful budget process has a written objective tied to strategy, a timetable for every stage, participation from operating managers who own the numbers, sound historical data as a base, enough flexibility to revise when conditions change, and periodic actual-versus-plan follow-up. A budget prepared by finance alone in the final week is arithmetically neat and operationally unrealistic."
+    },
+    {
+     "type": "p",
+     "t": "Resource allocation: the budget is the tool for distributing scarce resources (cash, labour, capacity, management time) across activities and departments by priority and expected return. Every pound given to one unit is a pound unavailable to another, so each request should state the expected benefit and the opportunity cost."
     }
    ]
   },

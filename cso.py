@@ -49,9 +49,9 @@ SRC = {
  'p2-06': (2,'B','الإدارة المالية طويلة الأجل','Long-term financial management','',''),
  'p2-07': (2,'B','جمع رأس المال','Raising capital','',''),
  'p2-08': (2,'B','إدارة رأس المال العامل','Working capital management','',''),
- 'p2-09': (2,'B','الإدارة المالية طويلة الأجل','Long-term financial management',
-           'بند فرعي داخل هذا البند الرسمي (الاندماج والاستحواذ وإعادة الهيكلة)، مفصول عندنا في موضوع مستقل.',
-           'A sub-area of this official area (mergers, acquisitions and restructuring), shown here as a separate topic.'),
+ 'p2-09': (2,'B','إدارة رأس المال العامل','Working capital management',
+           'الاندماج والاستحواذ وإعادة الهيكلة بندان فرعيان رسميًا داخل هذا البند، مفصولان عندنا في موضوع مستقل.',
+           'Mergers and acquisitions and restructuring are official sub-items of this area, shown here as a separate topic.'),
  'p2-10': (2,'B','التمويل الدولي','International finance','',''),
  'p2-11': (2,'C','تحليل التكلفة والحجم والربح','Cost/volume/profit analysis','',''),
  'p2-12': (2,'C','التحليل الحدّي','Marginal analysis','',''),
@@ -63,6 +63,9 @@ SRC = {
  'p2-18': (2,'F','الأخلاقيات للممارس المحاسبي والمالي','Ethical considerations for management accounting and financial management professionals','',''),
  'p2-19': (2,'F','الأخلاقيات على مستوى المنظمة','Ethical considerations for the organization','',''),
 }
+
+from cso_subs import SUBS
+from cso_subs_en import SUBS_EN
 
 def ar_num(x):
     return str(x).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'))
@@ -86,3 +89,18 @@ def source_html(slug):
             '<span dir="ltr" style="display:block;font-size:12px;color:#6b7f91;word-break:break-all">%s</span></p>%s</section>') % (
             letter, sec_ar, ar_num(pct), area_ar, ar_num(part),
             letter, sec_en, pct, area_en, part, CSO_URL, CSO_URL, CSO_URL, note)
+
+
+def subs_html(slug):
+    """قائمة البنود الفرعية الرسمية للموضوع (صياغة عربية مختصرة)."""
+    items = SUBS.get(slug)
+    if not items:
+        return ''
+    en = SUBS_EN.get(slug) or [''] * len(items)
+    li = ''.join('<li style="margin:0 0 6px"><span class="ar">✔ %s</span><span class="en">&#10003; %s</span></li>'
+                 % (a, b) for a, b in zip(items, en))
+    return ('<section class="sec" id="subs"><h2><span class="ar">البنود الفرعية الرسمية</span>'
+            '<span class="en">Official sub-topics</span></h2>'
+            '<p><span class="ar">دي البنود الفرعية اللي المنهج الرسمي بيقسّم بيها البند، وكلها مشروحة جوّه الموضوع ده:</span>'
+            '<span class="en">These are the official sub-items the outline splits this area into; each one is explained in this topic:</span></p>'
+            '<ul style="line-height:1.9;padding-inline-start:22px">%s</ul></section>' % li)

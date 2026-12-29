@@ -185,6 +185,10 @@
     {
      "type": "p",
      "t": "والقاعدة أن كل تعديل يُعرض بجانب الرقم المُعلن مع أثره بالأرقام، لا أن يُستبدل به بلا تفسير. فالتحليل الذي يعرض «ربحًا معدلًا» بلا جدول تسوية غير قابل للتحقق، ويصبح رأيًا لا تحليلًا."
+    },
+    {
+     "type": "p",
+     "t": "أثر تغير المعالجة المحاسبية: لما الشركة تغيّر مبدأ محاسبي (مثل طريقة تقييم المخزون) أو تقديرًا (مثل العمر الإنتاجي) أو طريقة عرض، لازم نفرق: تغير المبدأ بيتطبق بأثر رجعي مع إعادة عرض سنوات المقارنة، وتغير التقدير بأثر مستقبلي، وتغير العرض بإعادة تصنيف. من غير الفصل ده، مقارنة السنة الحالية بالسابقة تطلع مضللة."
     }
    ],
    "en": [
@@ -292,6 +296,10 @@
     {
      "type": "p",
      "t": "The rule is that every adjustment is shown beside the reported number with its effect in figures, never substituted for it without explanation. Analysis that presents \"adjusted profit\" without a reconciliation table is not verifiable, and becomes an opinion rather than analysis."
+    },
+    {
+     "type": "p",
+     "t": "Impact of a change in accounting treatment: when a company changes an accounting principle (such as inventory costing), an estimate (such as useful life) or a presentation, the three must be separated. A principle change applies retrospectively with restated comparatives, an estimate change applies prospectively, and a presentation change is reclassified. Without that separation, year-on-year comparison misleads."
     }
    ]
   },

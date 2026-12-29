@@ -183,6 +183,10 @@
     {
      "type": "p",
      "t": "والاعتماد على مورد واحد في الأدوات خطر حقيقي: تغيير سياسة تسعير، أو إيقاف خدمة، أو تغيير واجهة برمجية يوقف العملية كلها. ويُدار بتوثيق المنطق في مكان مستقل عن الأداة، وبخطة بديلة يدوية معروفة، وبعقد يحدد مستوى الخدمة وحق المنشأة في بياناتها."
+    },
+    {
+     "type": "p",
+     "t": "دورة حياة تطوير النظام (SDLC): مراحل معروفة بالترتيب: تحليل الاحتياج، التصميم، التطوير، الاختبار، التنفيذ والتحويل، ثم الصيانة. المحاسب والمدير المالي لازم يكونوا موجودين في التحليل والاختبار، لأن ضوابط الرقابة والتقارير بتتصمم في المراحل دي، وإضافتها بعد التنفيذ أغلى بمرات. وضوابط تغيير النظام (Change controls) بتمنع تعديل البرنامج بعد التنفيذ بدون موافقة واختبار."
     }
    ],
    "en": [
@@ -288,6 +292,10 @@
     {
      "type": "p",
      "t": "Single-vendor dependence in the tools is a real risk: a pricing change, a service withdrawal or an interface change stops the whole process. It is managed by documenting the logic independently of the tool, keeping a known manual fallback, and a contract that sets service levels and the entity's right to its data."
+    },
+    {
+     "type": "p",
+     "t": "The system development life cycle (SDLC) runs through requirements analysis, design, development, testing, implementation and conversion, then maintenance. Finance belongs in analysis and testing, because controls and reporting are designed in those stages and adding them later costs multiples more. Change controls prevent post-implementation modification without approval and testing."
     }
    ]
   },

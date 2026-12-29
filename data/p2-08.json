@@ -154,6 +154,18 @@
     {
      "type": "p",
      "t": "والحد الأدنى الدائم للأصول المتداولة — وهو المستوى الذي لا ينزل عنه المخزون والمدينون حتى في أهدأ شهر — أصل طويل الأجل في طبيعته، ويُموّل بتمويل طويل الأجل. تمويله بقرض قصير يُجدَّد سنويًا يعرّض الشركة لخطر التجديد، وهو ما يظهر عند أول تشديد ائتماني."
+    },
+    {
+     "type": "p",
+     "t": "إدارة الأوراق المالية القابلة للتسويق: هي استثمار مؤقت للنقد الفائض في أدوات عالية السيولة منخفضة المخاطرة (أذون خزانة، شهادات إيداع، صناديق سوق نقدي). معايير الاختيار ثلاثة بتتصارع: الأمان، السيولة، العائد؛ وكل ما زاد العائد زادت المخاطرة أو قلّت السيولة، ولذلك بنحدد أولًا احتياج النقد المتوقع وتاريخه."
+    },
+    {
+     "type": "p",
+     "t": "أنواع الائتمان قصير الأجل: ائتمان الموردين (الشراء بالأجل وشروط مثل ٢/١٠ صافي ٣٠)، قروض بنكية قصيرة الأجل، السحب على المكشوف، أوراق تجارية، وخصم الأوراق أو بيع المدينين (Factoring). كل مصدر له تكلفة صريحة وتكلفة مستترة ومرونة مختلفة."
+    },
+    {
+     "type": "p",
+     "t": "إدارة الائتمان قصير الأجل: القرار الأساسي هو المفاضلة بين الخصم النقدي وفترة الائتمان. تكلفة فقدان الخصم السنوية = (الخصم ÷ (١ − الخصم)) × (٣٦٠ ÷ (فترة السداد − فترة الخصم))؛ فشروط ٢/١٠ صافي ٣٠ معناها تكلفة سنوية ٣٦٫٧٪ تقريبًا لفقدان الخصم، ولو تكلفة الاقتراض البنكي أقل منها فالاقتراض للاستفادة بالخصم أوفر."
     }
    ],
    "en": [
@@ -230,6 +242,18 @@
     {
      "type": "p",
      "t": "The permanent minimum of current assets, the level inventory and receivables never fall below even in the quietest month, is long-term in nature and is funded long term. Funding it with a loan renewed annually exposes the company to refinancing risk, which appears at the first credit tightening."
+    },
+    {
+     "type": "p",
+     "t": "Marketable securities management invests temporary surplus cash in highly liquid, low-risk instruments (treasury bills, certificates of deposit, money market funds). Three criteria compete: safety, liquidity and yield; higher yield means more risk or less liquidity, so the expected cash need and its date are set first."
+    },
+    {
+     "type": "p",
+     "t": "Types of short-term credit: trade credit from suppliers on terms such as 2/10 net 30, short-term bank loans, overdrafts, commercial paper, and discounting receivables or factoring. Each source carries an explicit cost, a hidden cost and a different degree of flexibility."
+    },
+    {
+     "type": "p",
+     "t": "Short-term credit management: the core decision is trading the cash discount against the credit period. The annual cost of forgoing the discount is (discount / (1 - discount)) x (360 / (payment period - discount period)); terms of 2/10 net 30 imply roughly 36.7% a year, so if bank borrowing costs less, borrowing to take the discount is cheaper."
     }
    ]
   },

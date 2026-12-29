@@ -160,6 +160,10 @@
     {
      "type": "p",
      "t": "والاستقالة الصامتة أسوأ من الاستقالة المعللة: من يترك العمل بلا إبلاغ يترك المخالفة تستمر بلا شاهد. والترتيب الصحيح: إبلاغ، ثم تصعيد، ثم استقالة مع توثيق. والاستقالة التي تُستخدم كتهديد في أول خلاف تُفقد المحاسب أثره المهني لأن التهديد المتكرر لا يُنفَّذ."
+    },
+    {
+     "type": "p",
+     "t": "مثلث الاحتيال: الاحتيال في التقارير أو في الأصول بيحتاج تلاتة مع بعض: ضغط أو حافز (هدف ربح، مكافأة مرتبطة بالأداء، دين شخصي)، فرصة (ضعف رقابة، صلاحيات واسعة، احتكار معرفة)، وتبرير (الشركة مدينة لي، الكل بيعمل كده، هستلف وهرد). الضوابط بتشتغل على الفرصة أكثر من غيرها لأنها الضلع الوحيد اللي المنظمة تقدر تقفله فعلًا، مع ثقافة عمل ورقابة تكشف الضغط والتبرير."
     }
    ],
    "en": [
@@ -242,6 +246,10 @@
     {
      "type": "p",
      "t": "Silent resignation is worse than a stated one: whoever leaves without reporting leaves the violation running with no witness. The right order is report, escalate, then resign with documentation. Resignation used as a threat in a first disagreement costs the accountant professional influence, because a repeated threat is never carried out."
+    },
+    {
+     "type": "p",
+     "t": "The fraud triangle: fraud in reporting or in assets needs three elements together, a pressure or incentive (a profit target, performance-linked pay, personal debt), an opportunity (weak control, wide authority, monopoly over information), and rationalization (the company owes me, everyone does it, I will pay it back). Controls act mainly on opportunity because it is the side the organization can actually close, backed by a culture that surfaces pressure and rationalization."
     }
    ]
   },

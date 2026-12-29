@@ -152,6 +152,18 @@
     {
      "type": "p",
      "t": "كما أن دورة القياس مهمة: قياس ربع سنوي لمؤشر بطيء الحركة مثل رضا العميل يُنتج تقلبات عشوائية تدفع إلى قرارات خاطئة، وقياس سنوي لمؤشر سريع مثل نسبة العيوب يُخفي المشكلة حتى تتفاقم. لكل مؤشر إيقاع مناسب، والمقارنة بين الفترات لا تكون ذات معنى إلا إذا كان الإيقاع ثابتًا."
+    },
+    {
+     "type": "p",
+     "t": "تحليل ربحية المنتج: نقارن إيراد كل منتج بالتكاليف المتتبعة له (مواد، عمالة، تكاليف غير مباشرة مخصصة بأساس منطقي) ونطلع هامش مساهمته وهامشه الصافي. النتيجة بتخدم قرارات المزيج والإيقاف والتسعير، بشرط إن التخصيص يكون عادل ومفهوم."
+    },
+    {
+     "type": "p",
+     "t": "تحليل ربحية العميل: مش كل عميل مربح. بنحسب إيراد العميل ناقص تكاليف خدمته المباشرة (خصومات، مرتجعات، توصيل، زيارات دعم، شروط سداد طويلة)، فنجد عملاء بيبيعوا كتير وبيخسّروا، وقرارنا يبقى تعديل الشروط أو التسعير أو الاستغناء."
+    },
+    {
+     "type": "p",
+     "t": "قضايا قاعدة الاستثمار: العائد على الاستثمار والدخل المتبقي بيتقاسوا على قاعدة أصول، واختيار القاعدة بيغيّر النتيجة: إجمالي الأصول أم صافيها بعد الاستهلاك، الأصول التشغيلية فقط أم كل الأصول، قيمة دفترية أم إجمالية، بداية الفترة أم المتوسط. لازم القاعدة تكون ثابتة ومعلنة، وإلا المقارنة بين السنوات والأقسام تبقى بلا معنى."
     }
    ],
    "en": [
@@ -226,6 +238,18 @@
     {
      "type": "p",
      "t": "Measurement frequency matters too: measuring a slow-moving indicator such as customer satisfaction quarterly produces random swings that drive wrong decisions, and measuring a fast indicator such as defect rates annually hides the problem until it grows. Each measure has a fitting rhythm, and comparisons across periods only mean something when the rhythm is constant."
+    },
+    {
+     "type": "p",
+     "t": "Product profitability analysis compares each product revenue with the costs traceable to it (materials, labour, and overhead assigned on a defensible base) to produce its contribution and net margin. The result drives mix, keep-or-drop and pricing decisions, provided the allocation is fair and understood."
+    },
+    {
+     "type": "p",
+     "t": "Customer profitability analysis starts from the premise that not every customer is profitable. Customer revenue less the direct cost of serving that customer (discounts, returns, delivery, support visits, long payment terms) shows accounts that buy a lot and lose money, so the decision becomes repricing, changing terms, or exiting."
+    },
+    {
+     "type": "p",
+     "t": "Investment base issues: ROI and residual income are measured against an asset base, and the choice of base changes the result: gross or net of depreciation, operating assets only or all assets, book or gross value, opening balance or average. The base must be consistent and disclosed, otherwise comparisons across years and divisions mean nothing."
     }
    ]
   },

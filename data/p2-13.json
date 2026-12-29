@@ -144,6 +144,10 @@
     {
      "type": "p",
      "t": "وفي العطاءات، يُسعّر العرض بالتكلفة ذات الصلة لا بالتكلفة الكاملة، لأن التكاليف الثابتة مدفوعة. ويُضاف إلى ذلك احتمال الفوز: العطاء المرتفع يربح هامشًا كبيرًا باحتمال منخفض، والمنخفض يربح هامشًا صغيرًا باحتمال مرتفع، والقيمة المتوقعة تجمع الاثنين. والعطاء الذي يُقدَّم بلا حساب احتمال الفوز ليس قرارًا بل رهانًا."
+    },
+    {
+     "type": "p",
+     "t": "اعتبارات دورة حياة المنتج: في مرحلة المقدمة السعر عالي والتكلفة عالية والحجم صغير، وفي النمو السعر بيبدأ ينزل مع المنافسة، وفي النضج السعر بيتحدد بالسوق والمنافسة والهامش بيضيق فبيبقى التركيز على الكفاءة، وفي الانحدار إما تخفيض سعر للتصفية أو سحب المنتج. يعني منهجية التسعير نفسها لازم تتغير مع المرحلة، مش تفضل ثابتة."
     }
    ],
    "en": [
@@ -210,6 +214,10 @@
     {
      "type": "p",
      "t": "In bidding, the offer is priced on relevant cost rather than full cost, because fixed costs are already paid. The probability of winning is added: a high bid wins a large margin with low probability, a low bid wins a small margin with high probability, and expected value combines the two. A bid submitted without a probability estimate is a gamble, not a decision."
+    },
+    {
+     "type": "p",
+     "t": "Product life-cycle considerations: at introduction prices and costs are high and volume small; in growth price falls with competition; in maturity price is set by the market and margins narrow so efficiency dominates; in decline the choice is a clearance price or withdrawal. The pricing method itself should change with the stage rather than stay fixed."
     }
    ]
   },

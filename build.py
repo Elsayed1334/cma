@@ -156,6 +156,7 @@ def render_topic(d):
         q_en.append('<details style="margin:0 0 8px;background:rgba(0,0,0,.03);border-radius:10px;padding:10px 12px">'
                     '<summary style="cursor:pointer;font-weight:700">Essay %d: %s</summary><div style="margin-top:8px;line-height:1.85">%s</div></details>'
                     % (j, esc(q['q']), ''.join('<p>%s</p>' % esc(p) for p in q['a'])))
+    out.append(cso.subs_html(slug))
     out.append(cso.source_html(slug))
     out.append('<section class="sec" id="q"><h2><span class="ar">أسئلة الفصل</span><span class="en">Chapter questions</span></h2>'
                '<div class="ar">%s</div><div class="en">%s</div></section>' % (''.join(q_ar), ''.join(q_en)))

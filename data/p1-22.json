@@ -171,6 +171,18 @@
     {
      "type": "p",
      "t": "والقراءة النقدية لأي تقرير تحليل تبدأ بثلاثة أسئلة: ما الفترة، وما الأساس، وما الذي استُثني. الانخفاض ٢٠٪ يعني شيئًا مختلفًا إذا كان من رقم كبير أو صغير، وإذا كان عن الفترة السابقة أو عن الخطة، وإذا كان بعد استثناء بند غير متكرر أو قبله."
+    },
+    {
+     "type": "p",
+     "t": "ذكاء الأعمال (BI): طبقة عرض بتجمع البيانات من الأنظمة في مستودع بيانات، وتبني منها تقارير ولوحات معلومات (Dashboards) بمؤشرات محددة، بحيث المدير يشوف الأداء لحظة بلحظة بدل ما يستنى تقرير آخر الشهر."
+    },
+    {
+     "type": "p",
+     "t": "التنقيب في البيانات (Data mining): البحث الآلي عن أنماط في بيانات كبيرة بأسلوب إحصائي: التجميع (Clustering)، التصنيف (Classification)، قواعد الارتباط (Association rules)، الانحدار. النتيجة نمط إحصائي محتمل، مش علاقة سببية مؤكدة، ولازم تُختبر قبل ما يُبنى عليها قرار."
+    },
+    {
+     "type": "p",
+     "t": "تصور البيانات (Data visualization): اختيار الرسم المناسب لنوع البيانات والمقارنة المطلوبة، مع أخطاء شائعة لازم نتجنبها: محور مقصوص يبالغ في الفرق، محورين بمقياسين مختلفين، رسم دايري بأجزاء كتير، وألوان بتخفي عيوب الأرقام. الشكل الجيد بيوضح الفكرة في ثانية، والشكل المضلل بيوصل استنتاج غلط بثقة."
     }
    ],
    "en": [
@@ -264,6 +276,18 @@
     {
      "type": "p",
      "t": "Critical reading of any analysis starts with three questions: what period, what base, and what was excluded. A 20% fall means something different from a large or small number, against the prior period or against plan, and before or after excluding a non-recurring item."
+    },
+    {
+     "type": "p",
+     "t": "Business intelligence (BI): a presentation layer that pulls data from source systems into a data warehouse and builds reports and dashboards on defined indicators, so a manager sees performance as it happens instead of waiting for a month-end report."
+    },
+    {
+     "type": "p",
+     "t": "Data mining searches large data sets automatically for patterns using statistical methods: clustering, classification, association rules and regression. The output is a probable statistical pattern, not proven causation, and it needs testing before a decision rests on it."
+    },
+    {
+     "type": "p",
+     "t": "Data visualization means choosing the right chart for the data and the comparison, while avoiding common distortions: a truncated axis that exaggerates a difference, dual axes on different scales, pie charts with too many slices, and colour choices that hide the numbers. A good chart carries the point in a second; a misleading one delivers a wrong conclusion with confidence."
     }
    ]
   },

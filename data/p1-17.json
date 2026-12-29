@@ -167,6 +167,10 @@
     {
      "type": "p",
      "t": "والخطر الأكبر عمليًا هو الضابط الموجود على الورق ولا يعمل: إجراء مكتوب يوقّعه الجميع بلا فحص، أو مطابقة تُنجز آليًا بلا نظر. ولذلك لا يكفي تصميم الضابط بل يُختبر عمله، ويُختبر عشوائيًا لا في المواعيد المتوقعة."
+    },
+    {
+     "type": "p",
+     "t": "معالجة أوجه القصور: كل قصور في الرقابة بيتصنف: قصور في التصميم (الضابط نفسه غير كافٍ) أو قصور في التشغيل (الضابط موجود ومش بيتنفذ). وبعد التصنيف بنحدد مسؤول التصحيح وميعاده، نعيد الاختبار بعد التصحيح، والقيود الجوهرية بتتصعّد للجنة المراجعة والإدارة العليا مع خطة زمنية، مش بتتسجل في ورقة وتُنسى."
     }
    ],
    "en": [
@@ -256,6 +260,10 @@
     {
      "type": "p",
      "t": "The greatest practical risk is the control that exists on paper and does not work: a written procedure everyone signs without checking, or a reconciliation completed automatically without being looked at. Designing a control is not enough; its operation is tested, and tested on a surprise basis rather than at expected times."
+    },
+    {
+     "type": "p",
+     "t": "Control deficiency remediation classifies each deficiency as a design deficiency (the control itself is inadequate) or an operating deficiency (the control exists but is not performed). Then an owner and a due date are assigned, the control is retested after remediation, and material weaknesses are escalated to the audit committee and senior management with a timetable rather than filed and forgotten."
     }
    ]
   },

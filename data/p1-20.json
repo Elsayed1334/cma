@@ -181,6 +181,10 @@
     {
      "type": "p",
      "t": "والربط هو الفرق بين أرشيف ومصدر دليل. أرشيف يحفظ الملفات يجيب عن سؤال «هل عندنا نسخة؟»، ومصدر دليل يجيب عن سؤال «على أي مستند استند هذا القيد؟». والثاني هو ما يحتاجه المراجع وما تحتاجه المحكمة، والأول هو ما تنتجه معظم المنشآت."
+    },
+    {
+     "type": "p",
+     "t": "ضوابط مواجهة الاختراقات الأمنية: الاختراق بيبدأ غالبًا من الداخل أو من كلمة سر مسروقة، فالضوابط بتتوزع على ثلاث طبقات: الوقاية (صلاحيات بأقل قدر، مصادقة متعددة العوامل، تشفير البيانات أثناء التخزين والنقل، فصل بيئات التشغيل)، الكشف (سجلات الدخول والمراقبة والتنبيهات عند سلوك غير معتاد)، والاستجابة (خطة تعامل مع الحادث، إبلاغ، استعادة من نسخة سليمة، وتوثيق الدرس المستفاد). ومفيش ضابط واحد بيكفي: التشفير بدون مراقبة مش هيكشف اختراقًا داخليًا، والمراقبة بدون صلاحيات محدودة مش هتمنعه."
     }
    ],
    "en": [
@@ -272,6 +276,10 @@
     {
      "type": "p",
      "t": "Effective quality controls sit at the point of entry, not at the end of reporting: a closed value list instead of a free field, validation of the reference code, prevention of duplicates by a national or tax identifier, mandatory critical fields, and approval before a master record changes. Every control placed later costs more and corrects less, because the error has already spread into reports and decisions."
+    },
+    {
+     "type": "p",
+     "t": "Controls against security breaches: a breach usually starts inside or with a stolen password, so controls sit in three layers. Prevention: least-privilege access, multi-factor authentication, encryption at rest and in transit, and separation of environments. Detection: access logs, monitoring and alerts on unusual behaviour. Response: an incident plan, notification, restoration from a clean backup, and a documented lesson learned. No single control is enough: encryption without monitoring will not reveal an insider breach, and monitoring without restricted access will not prevent one."
     }
    ]
   },

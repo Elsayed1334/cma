@@ -172,6 +172,10 @@
     {
      "type": "p",
      "t": "ومؤشرات المخاطر المبكرة أرقام تُنبّه قبل وقوع الخسارة: عدد الشكاوى، ومعدل دوران الموظفين، وتأخر السداد، وتكرار أعطال النظام، وحجم التعديلات اليدوية في القيود. وقيمة المؤشر في اتجاهه لا في قيمته المطلقة، فالمؤشر الذي يتجه صاعدًا لثلاثة أشهر يقول ما لا يقوله رقم واحد."
+    },
+    {
+     "type": "p",
+     "t": "أنواع المخاطر في المؤسسة: مخاطر استراتيجية (سوق ومنافسة وتقنية)، تشغيلية (أفراد وعمليات وأنظمة)، مالية (سيولة وائتمان وسعر)، مخاطر امتثال وقانونية، مخاطر سمعة، ومخاطر سيبرانية. التصنيف مهم لأنه بيحدد مين المسؤول عن كل نوع وأداة التعامل معاه: تجنب، تخفيض، تحويل (تأمين)، أو قبول."
     }
    ],
    "en": [
@@ -266,6 +270,10 @@
     {
      "type": "p",
      "t": "Key risk indicators give warning before the loss: complaints, staff turnover, late payments, system failures, manual journal entries. The value is in the trend, not the level: an indicator rising for three months says what one number cannot."
+    },
+    {
+     "type": "p",
+     "t": "Types of enterprise risk: strategic (market, competition, technology), operational (people, process, systems), financial (liquidity, credit, price), compliance and legal, reputational, and cyber risk. The classification matters because it assigns ownership and the response tool for each: avoid, reduce, transfer through insurance, or accept."
     }
    ]
   },
