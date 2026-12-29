@@ -144,6 +144,10 @@
     {
      "type": "p",
      "t": "مشاركة الإدارة العليا في الصياغة لا التصديق فقط، وربط كل هدف بمبادرة وميزانية ومسؤول، ومراجعة دورية بمؤشرات محددة مسبقًا، ومرونة تسمح بتعديل الخطة عند تغير البيئة دون تغيير الهدف الاستراتيجي، وشفافية في الافتراضات حتى يمكن اختبارها لاحقًا."
+    },
+    {
+     "type": "p",
+     "t": "كيف يتحول التخطيط إلى أرقام: الخطة الاستراتيجية لا تُقبل إلا إذا نزلت إلى فروض قابلة للقياس، والفروض تُترجم إلى ثلاثة محركات فقط: حجم السوق، الحصة، والسعر. مثال: سوق حجمه ٢٠٠٬٠٠٠ وحدة ينمو ٥٪، وحصة الشركة الحالية ١٠٪، والخطة رفعها إلى ١٢٪. المبيعات المخططة = ٢٠٠٬٠٠٠ × ١٫٠٥ × ١٢٪ = ٢٥٬٢٠٠ وحدة مقابل ٢٠٬٠٠٠ اليوم، أي نمو ٢٦٪. ولو كان السعر ٥٠ للإيراد المخطط ١٬٢٦٠٬٠٠٠. الفرق بين ٢٠٬٠٠٠ و٢٥٬٢٠٠ هو المسؤولية الحقيقية للخطة: نمو السوق وحده يعطي ٢١٬٠٠٠، والباقي ٤٬٢٠٠ يأتي من الحصة، وهو الذي يحتاج إنفاقًا تسويقيًا أو منتجًا جديدًا أو قناة توزيع. ولو لم تُفصل المكونات، تُنسب الزيادة كلها إلى «الخطة» ولا يُعرف ما يُموّل فعليًا. والقاعدة: كل هدف بلا محرك رقمي ومسؤول وميعاد يبقى نية لا خطة، وكل محرك بلا تكلفة مرتبطة به يبقى أمنية."
     }
    ],
    "en": [
@@ -210,6 +214,10 @@
     {
      "type": "p",
      "t": "Senior management shapes rather than approves, every objective has an initiative, a budget and an owner, review happens periodically against pre-agreed KPIs, the plan flexes when the environment changes without moving the strategic goal, and assumptions are written down so they can be tested later."
+    },
+    {
+     "type": "p",
+     "t": "How strategy becomes numbers: a strategic plan is only usable once it drops into measurable assumptions, and those assumptions reduce to three drivers: market size, share and price. Example: a market of 200,000 units growing 5%, a current share of 10%, and a plan to reach 12%. Planned sales = 200,000 x 1.05 x 12% = 25,200 units against 20,000 today, growth of 26%. At a price of 50 revenue would be 1,260,000. The gap between 20,000 and 25,200 is the real job of the plan: market growth alone gives 21,000, and the remaining 4,200 comes from share, which needs marketing spend, a new product or a new channel. If the two are not separated, the whole increase is credited to \"the plan\" and nobody knows what is actually funded. The rule: every target without a numeric driver, an owner and a date is an intention, and every driver without its attached cost is a wish."
     }
    ]
   },

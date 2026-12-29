@@ -140,6 +140,14 @@
     {
      "type": "p",
      "t": "سعر التحويل الجيد يجعل القرار الذي يخدم القسم يخدم الشركة أيضًا. فإذا رفض القسم المشتري الشراء داخليًا لأنه يجد سعرًا أقل خارجيًا بينما القسم البائع لديه طاقة عاطلة، فالشركة تخسر هامشًا كان ممكنًا؛ والحل خفض السعر إلى التكلفة المتغيرة مع توزيع المنفعة، أو استخدام سعر مزدوج بحدود. وإذا رفض البائع البيع داخليًا لأنه يبيع خارجيًا بهامش أعلى، فقراره صحيح للشركة كلها ويجب ألا يُجبر على غيره."
+    },
+    {
+     "type": "p",
+     "t": "أسعار التحويل بين الأقسام: السعر الذي يدفعه قسم لقسم آخر يحدد ربح كل مركز، ولذلك يحدد سلوكه. القاعدة العامة أن السعر العادل هو التكلفة المتغيرة زائد تكلفة الفرصة: قسم بلا طاقة فائضة تكلفة فرصته هي هامش المساهمة الذي يتنازل عنه، فيصبح السعر قريبًا من سعر السوق؛ وقسم بطاقة فائضة تكلفة فرصته صفر، فيكفي سعر يغطي التكلفة المتغيرة. مثال: تكلفة متغيرة للوحدة ٤٠، وسعر السوق ٤٨، وطاقة القسم البائع كاملة. لو حُوّل بسعر ٤٥ يظهر البائع خاسرًا ٣ للوحدة ويظهر المشتري رابحًا، والشركة كلها بلا مكسب، فالقرار الصحيح رفض التحويل. ولو كانت هناك طاقة فائضة، فالسعر ٤٥ يزيد ربح الشركة ٥ للوحدة. ومن هنا قواعد عملية: سعر السوق عندما يوجد سوق تنافسي وطاقة ممتلئة، والتكلفة المتغيرة عند الطاقة الفائضة، وسعر تفاوضي عندما تكون الأرقام مشتركة، وسعر مزدوج عند الحاجة لتحفيز الطرفين مع تحميل الفرق لحساب الشركة. والخطأ الأشهر أن يُحاسب المدير على ربح قسمه فقط، فيرفض تحويلًا مربحًا للشركة لأن سعر التحويل يخفض رقمه."
+    },
+    {
+     "type": "p",
+     "t": "ROI والدخل المتبقي: صراع ممكن بين مصلحة القسم ومصلحة الشركة. قسم أصوله ١٬٠٠٠٬٠٠٠ وربحه التشغيلي ١٥٠٬٠٠٠، فالعائد ١٥٪. أمامه مشروع باستثمار ٢٠٠٬٠٠٠ وربح ٢٨٬٠٠٠ أي عائد ١٤٪، وتكلفة رأس مال الشركة ١٠٪. بمقياس ROI يرفض المدير المشروع لأن ١٤٪ أقل من ١٥٪ وسيخفض متوسط قسمه. وبمقياس الدخل المتبقي: قبل المشروع ١٥٠٬٠٠٠ − (١٠٪ × ١٬٠٠٠٬٠٠٠) = ٥٠٬٠٠٠، وبعده ١٧٨٬٠٠٠ − (١٠٪ × ١٬٢٠٠٬٠٠٠) = ٥٨٬٠٠٠، فيقبله. المشروع مربح للشركة (١٤٪ > ١٠٪) لكن ROI يعاقب القسم الناجح لأنه يقارن بالمتوسط التاريخي لا بتكلفة رأس المال. الحل: استخدام الدخل المتبقي أو EVA في قرارات الاستثمار، أو معدل عائد مستهدف ثابت لا متوسط متجدد، مع مراجعة قاعدة الأصول حتى لا يُعاقب قسم استثمر في أصول جديدة."
     }
    ],
    "en": [
@@ -202,6 +210,14 @@
     {
      "type": "p",
      "t": "A good transfer price makes the decision that serves the division serve the company. If the buyer refuses an internal purchase because it finds a cheaper external price while the seller has idle capacity, the company loses a margin it could have had; the answer is to price at variable cost with a share of the benefit, or to use dual pricing within limits. If the seller refuses because it can sell outside at a higher margin, its decision is right for the company and should not be overridden."
+    },
+    {
+     "type": "p",
+     "t": "Transfer pricing between divisions: the price one division charges another sets each center profit and therefore its behaviour. The general rule is that a fair price equals variable cost plus opportunity cost: a division with no spare capacity has an opportunity cost equal to the contribution it gives up, so the price approaches market; a division with idle capacity has zero opportunity cost, and a price covering variable cost is enough. Example: variable cost 40, market price 48, and the selling division fully loaded. Transferring at 45 makes the seller 3 worse per unit and the buyer better off, with no gain for the company, so the right decision is to refuse the transfer. With idle capacity, a price of 45 adds 5 a unit to company profit. Hence the practical rules: market price when a competitive market exists and capacity is full, variable cost at idle capacity, a negotiated price when the numbers are shared, and dual pricing when both sides need an incentive, with the difference absorbed at company level. The commonest error is judging a manager on divisional profit alone, so a transfer that benefits the company is refused because it lowers that manager number."
+    },
+    {
+     "type": "p",
+     "t": "ROI and residual income: a possible clash between divisional and corporate interest. A division holds assets of 1,000,000 and earns operating profit of 150,000, an ROI of 15%. It is offered a project requiring 200,000 and earning 28,000, an ROI of 14%, while the company cost of capital is 10%. Measured by ROI the manager refuses, because 14% is below 15% and would drag the divisional average down. Measured by residual income: before the project 150,000 - (10% x 1,000,000) = 50,000, and after it 178,000 - (10% x 1,200,000) = 58,000, so the manager accepts. The project is profitable for the company (14% above 10%), yet ROI punishes the successful division because it compares with a historical average rather than with the cost of capital. The fix is to use residual income or EVA for investment decisions, or a fixed target rate rather than a rolling average, and to review the asset base so a division that invests in new assets is not penalised."
     }
    ]
   },

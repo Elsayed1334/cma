@@ -136,6 +136,14 @@
     {
      "type": "p",
      "t": "التنبؤ الموسمي يفيد في الموازنة الشهرية: شركة تبيع ١٢٠٬٠٠٠ في ديسمبر ومتوسطها الشهري ١٠٠٬٠٠٠ يكون معامل موسميتها ١٫٢، فتُوزّع الموازنة السنوية على الشهور بضرب المتوسط في المعامل."
+    },
+    {
+     "type": "p",
+     "t": "كيف تُقرأ مخرجات الانحدار: المعادلة وحدها لا تكفي، ومعها ثلاثة أرقام تحدد هل يُبنى عليها قرار. معامل التحديد R² يقيس نسبة التغير المفسَّر: R² = ٠٫٨٧ يعني أن ٨٧٪ من تغير التكلفة يفسره المتغير المستقل، والباقي ١٣٪ يفسره شيء آخر لم يدخل النموذج. الخطأ المعياري يقيس دقة التنبؤ: لو كانت المعادلة «التكلفة = ٤٠٬٠٠٠ + ٦ × عدد الساعات» والخطأ المعياري ٥٬٠٠٠، فالتنبؤ عند ٩٬٠٠٠ ساعة = ٤٠٬٠٠٠ + ٥٤٬٠٠٠ = ٩٤٬٠٠٠، ونطاق الثقة العملي ±١٠٬٠٠٠. وt-statistic يختبر هل المعامل مختلف عن الصفر أصلًا. وفي البيانات الزمنية يضاف الموسمية والاتجاه: المتوسط المتحرك لثلاث فترات يُنقّي التقلب العشوائي، والانحدار على بيانات فيها موسمية بلا تعديل موسمي يعطي معاملًا مضللًا. والخطأ الشائع أن تُستخدم معادلة تاريخية للتنبؤ خارج نطاق البيانات التي بُنيت عليها، أو أن يُفسَّر الارتباط causation فيُقال إن الساعات «سببت» التكلفة بينما الاثنان يتحركان مع حجم النشاط."
+    },
+    {
+     "type": "p",
+     "t": "القيمة المتوقعة وقيمة المعلومة الكاملة: القرار تحت عدم التأكد يُبنى على متوسط مرجح لا على الحالة الأفضل. طلب كبير باحتمال ٦٠٪ وطلب صغير ٤٠٪، ومصنع كبير يربح ٥٠٠٬٠٠٠ في الطلب الكبير ويخسر ١٠٠٬٠٠٠ في الصغير، ومصنع صغير يربح ٢٠٠٬٠٠٠ أو ٥٠٬٠٠٠. القيمة المتوقعة للكبير = ٠٫٦ × ٥٠٠٬٠٠٠ − ٠٫٤ × ١٠٠٬٠٠٠ = ٢٦٠٬٠٠٠، وللصغير = ٠٫٦ × ٢٠٠٬٠٠٠ + ٠٫٤ × ٥٠٬٠٠٠ = ١٤٠٬٠٠٠، فيُختار الكبير. ومع معلومة كاملة عن الطلب قبل القرار: ٠٫٦ × ٥٠٠٬٠٠٠ + ٠٫٤ × ٥٠٬٠٠٠ = ٣٢٠٬٠٠٠، فقيمة المعلومة الكاملة = ٣٢٠٬٠٠٠ − ٢٦٠٬٠٠٠ = ٦٠٬٠٠٠. أي أن أي دراسة سوق تكلفتها أقل من ٦٠٬٠٠٠ تستحق التنفيذ، وما فوقها لا. وهذا يربط التنبؤ بقرار الإنفاق على التنبؤ نفسه."
     }
    ],
    "en": [
@@ -194,6 +202,14 @@
     {
      "type": "p",
      "t": "Seasonality matters in monthly budgets: a company selling 120,000 in December against a 100,000 monthly average has a seasonal index of 1.2, and the annual budget is spread across months by multiplying the average by the index."
+    },
+    {
+     "type": "p",
+     "t": "Reading regression output: the equation alone is not enough; three numbers decide whether it can carry a decision. R-squared measures the explained variation: R2 = 0.87 means 87% of the change in cost is explained by the independent variable, and the other 13% by something outside the model. The standard error measures forecast accuracy: with cost = 40,000 + 6 x hours and a standard error of 5,000, a forecast at 9,000 hours is 94,000 with a practical band of about 10,000 either way. The t-statistic tests whether the coefficient differs from zero at all. In time-series data seasonality and trend must be handled: a three-period moving average smooths random noise, and regressing raw seasonal data without a seasonal adjustment produces a misleading coefficient. Two common errors: using a historical equation to forecast outside the range it was built on, and reading correlation as causation, saying hours \"caused\" the cost when both simply move with activity."
+    },
+    {
+     "type": "p",
+     "t": "Expected value and the value of perfect information: a decision under uncertainty rests on a weighted average, not on the best case. Demand is large with 60% probability and small with 40%; a large plant earns 500,000 on large demand and loses 100,000 on small, while a small plant earns 200,000 or 50,000. Expected value of the large plant = 0.6 x 500,000 - 0.4 x 100,000 = 260,000, and of the small = 0.6 x 200,000 + 0.4 x 50,000 = 140,000, so the large plant is chosen. With perfect information before deciding: 0.6 x 500,000 + 0.4 x 50,000 = 320,000, so the value of perfect information is 320,000 - 260,000 = 60,000. Any market study costing less than 60,000 is worth running, and more than that is not. This links forecasting to the decision to spend on forecasting itself."
     }
    ]
   },

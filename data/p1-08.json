@@ -164,6 +164,10 @@
     {
      "type": "p",
      "t": "ولهذا فإن مراجعة القوائم المخططة ليست مراجعة أرقام بل مراجعة مصادر: كل بند يُتتبع إلى موازنته. وإذا لم يوجد مصدر، فإما أن الموازنة التفصيلية ناقصة، أو أن الرقم مقدّر تقديرًا مباشرًا لم يُختبر. وفي الحالتين لا تُعتمد الخطة قبل استكمال المصدر."
+    },
+    {
+     "type": "p",
+     "t": "ما لا يتناسب مع المبيعات: طريقة نسبة المبيعات تفترض أن كل بند متغير، والواقع أن بنودًا كثيرة لا تتحرك بهذا الشكل. الأصول الثابتة تُشترى بخطوات: مصنع مستغل ٩٥٪ لا يحتاج ٢٠٪ أصول إضافية، بل استثمارًا واحدًا كاملًا يكفي لعشر سنوات، فالتوسع يظهر كقفزة لا كخط. والمخزون قد ينمو أبطأ من المبيعات لو تحسّن دورانه، والمدينون ينمون مع المبيعات فقط لو بقيت أيام التحصيل كما هي، والدائنون ينمون مع المشتريات لا مع المبيعات. وهناك وفورات الحجم: زيادة ٢٠٪ في المبيعات قد ترفع التكاليف الإدارية ٥٪ فقط. ولذلك يُفضّل بناء الخطة من البنود واحدًا واحدًا: بند يتناسب مع المبيعات، بند ثابت، بند بخطوات، بند يُحسب بقاعدة دوران. والاختبار العملي: لو تغيّرت نسبة البند إلى المبيعات في آخر ثلاث سنوات فليس متغيرًا، ويحتاج قاعدة خاصة."
     }
    ],
    "en": [
@@ -250,6 +254,10 @@
     {
      "type": "p",
      "t": "Reviewing projected statements is therefore a review of sources rather than of numbers: each line is traced back to its budget. Where no source exists, either the detailed budget is incomplete or the figure is a direct estimate that has not been tested, and the plan should not be approved until the source is completed."
+    },
+    {
+     "type": "p",
+     "t": "What does not move with sales: the percent-of-sales method assumes every item is variable, while many are not. Fixed assets arrive in steps: a plant at 95% utilization does not need 20% more assets, it needs one full investment that lasts ten years, so expansion appears as a jump, not a line. Inventory can grow slower than sales if turnover improves, receivables grow with sales only while collection days stay the same, and payables grow with purchases rather than sales. There are economies of scale too: 20% more sales may add 5% to administrative cost. The better practice is to build the plan item by item: one item that varies with sales, one fixed, one in steps, one computed from a turnover rule. The practical test: if an item ratio to sales moved over the last three years, it is not variable and needs its own rule."
     }
    ]
   },

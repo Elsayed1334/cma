@@ -144,6 +144,10 @@
     {
      "type": "p",
      "t": "وهناك تفصيل يغفله كثيرون: انحراف السعر يُحسب عادةً على الكمية المشتراة كلها في الفترة، لا على الكمية المستخدمة فقط، لأن قرار الشراء اتُّخذ على الكمية المشتراة. أما إذا كانت الكمية المشتراة تُخزن لفترات قادمة، فإن تحميلها كاملة على إنتاج الفترة الحالية يُشوّه مقارنة الأداء، ويُفضّل في هذه الحالة فصل الانحراف إلى جزء يخص الاستخدام وجزء يبقى في المخزون."
+    },
+    {
+     "type": "p",
+     "t": "ربط الانحرافات ببطاقة التكلفة المعيارية: الانحرافات ليست أرقامًا منفصلة، بل مجموعها يجب أن يساوي الفرق بين التكلفة الفعلية والتكلفة المعيارية للإنتاج الفعلي. بطاقة الوحدة: مواد ٣ كجم × ٥ = ١٥، عمالة ساعتان × ١٢ = ٢٤، متغيرة ٣ × ٢ = ٦، ثابتة ٥ × ٢ = ١٠، فالإجمالي ٥٥ للوحدة. لخمسة آلاف وحدة التكلفة المعيارية ٢٧٥٬٠٠٠، والفعلية ٢٩٤٬٦٢٠، فالفرق ١٩٬٦٢٠ غير مؤاتٍ، ويجب أن يساوي مجموع الانحرافات: مواد ٦٬١٢٠ + عمالة ٢٬٥٠٠ + متغيرة صفر + ثابتة ١١٬٠٠٠ = ١٩٬٦٢٠. ولو لم يتساوَ المجموع ففي التحليل خطأ حسابي أو انحراف مفقود. والانحراف الذي لا يُفهم سببه لا يُصحح: انحراف كفاءة العمالة غير مؤاتٍ قد يكون تدريبًا ناقصًا أو مواد رديئة، وعلاجه في المشتريات لا في الإنتاج. والانحرافات تُقرأ معًا لا فرادى، لأن تحسينًا في انحراف يظهر كتدهور في آخر: شراء مواد رخيصة يخفض انحراف السعر ويرفع انحراف الكمية والكفاءة."
     }
    ],
    "en": [
@@ -210,6 +214,10 @@
     {
      "type": "p",
      "t": "One detail is often missed: the price variance is normally computed on the whole quantity purchased in the period, not only the quantity used, because the purchase decision was taken on that quantity. Where purchased quantities are held for future periods, charging them all to current output distorts the performance comparison, and the variance is better split between the part used and the part carried in inventory."
+    },
+    {
+     "type": "p",
+     "t": "Tying variances back to the standard cost card: variances are not separate numbers; together they must equal the gap between actual cost and the standard cost of actual output. A unit card of materials 3 kg x 5 = 15, labour 2 hours x 12 = 24, variable overhead 3 x 2 = 6 and fixed overhead 5 x 2 = 10 totals 55 a unit. For 5,000 units the standard cost is 275,000 against actual 294,620, an unfavorable 19,620, and that must equal the sum of the variances: materials 6,120 + labour 2,500 + variable zero + fixed 11,000 = 19,620. If the sum does not tie, the analysis has an arithmetic error or a missing variance. A variance whose cause is unknown cannot be corrected: an unfavorable labour efficiency variance may come from poor training or poor material, and its fix sits in purchasing, not production. Variances must be read together, because improving one often worsens another: buying cheaper material lowers the price variance and raises the quantity and efficiency variances."
     }
    ]
   },

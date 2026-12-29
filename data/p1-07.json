@@ -144,6 +144,10 @@
     {
      "type": "p",
      "t": "قائمة الدخل المخططة تُبنى على أساس الاستحقاق (مبيعات، تكلفة مبيعات، مصاريف، إهلاك، فائدة، ضريبة)، والميزانية المخططة تُبنى من أرصدة البداية مضافًا إليها حركة الفترة: نقد، مدينون، مخزون، أصول ثابتة، دائنون، قروض، حقوق ملكية. وأي اختلاف بين النقد في الموازنة النقدية والنقد في الميزانية المخططة يعني خطأً في السلسلة."
+    },
+    {
+     "type": "p",
+     "t": "سلسلة الموازنات من المبيعات إلى المشتريات: الترتيب هو نصف الدقة. مبيعات مخططة ٢٥٬٢٠٠ وحدة، ومخزون تام آخر الفترة ٣٬٠٠٠، وأوله ٢٬٥٠٠، فالإنتاج المطلوب = ٢٥٬٢٠٠ + ٣٬٠٠٠ − ٢٬٥٠٠ = ٢٥٬٧٠٠ وحدة. وكل وحدة تحتاج ٣ كجم، فالاحتياج للإنتاج = ٧٧٬١٠٠ كجم، والمشتريات = ٧٧٬١٠٠ + مخزون مواد آخر ٥٬٠٠٠ − أوله ٤٬٥٠٠ = ٧٧٬٦٠٠ كجم. لو أضفت مخزون آخر الفترة للإنتاج بدل المشتريات لطلبت مواد أكثر من اللازم، ولو نسيته لتعطّل الخط. وبعد الكميات تأتي القيمة: المواد بسعر ٥ تعني ٣٨٨٬٠٠٠، والعمالة بساعات معيارية، ثم التكاليف غير المباشرة بمعدل تحميل. وفي الموازنة النقدية لا تُصرف التكاليف عند حدوثها بل عند الدفع: لو التحصيل ٦٠٪ في شهر البيع و٤٠٪ في الشهر التالي، فمبيعات يناير تظهر نقدًا موزعة على شهرين، وهذا الفارق هو سبب أزمة السيولة في الشركات الرابحة."
     }
    ],
    "en": [
@@ -210,6 +214,10 @@
     {
      "type": "p",
      "t": "The budgeted income statement is accrual based (sales, cost of sales, expenses, depreciation, interest, tax), and the budgeted balance sheet starts from opening balances and adds the period’s movements. Cash in the budgeted balance sheet must equal the closing cash in the cash budget; if it does not, the chain contains an error."
+    },
+    {
+     "type": "p",
+     "t": "From sales budget to purchases: sequence is half the accuracy. Planned sales of 25,200 units with finished goods closing of 3,000 and opening of 2,500 gives production of 25,200 + 3,000 - 2,500 = 25,700 units. At three kilograms per unit the production requirement is 77,100 kg, and purchases are 77,100 + closing materials 5,000 - opening 4,500 = 77,600 kg. Adding closing inventory to production instead of purchases over-orders material; omitting it stops the line. Quantities then become values: materials at 5 give 388,000, labour at standard hours, then overhead at the absorption rate. In the cash budget costs are not paid when incurred but when settled: with 60% collected in the month of sale and 40% the next month, January sales arrive as cash across two months, and that timing gap is why profitable companies still run out of cash."
     }
    ]
   },

@@ -140,6 +140,10 @@
     {
      "type": "p",
      "t": "التكلفة المرحلية تناسب الإنتاج المستمر المتجانس، وتُستخدم الوحدات المكافئة لقياس الإنتاج غير المكتمل: الوحدات المكافئة = الوحدات المكتملة + (الوحدات تحت التشغيل × نسبة الإتمام). والتكلفة المعيارية يمكن دمجها داخل أي نظام لتصبح أساس الرقابة."
+    },
+    {
+     "type": "p",
+     "t": "تحميل التكاليف غير المباشرة وتوزيع الفرق: في تكلفة أوامر التشغيل يُحدد معدل تحميل مقدّم = التكاليف غير المباشرة المخططة ÷ أساس النشاط المخطط، مثل ٢٤٠٬٠٠٠ ÷ ١٢٬٠٠٠ ساعة آلة = ٢٠ للساعة. أمر تشغيل استهلك ٣٥٠ ساعة يُحمّل ٧٬٠٠٠. وفي نهاية الفترة تُقارن التكاليف غير المباشرة المحملة بالفعلية: لو كانت الفعلية ٢٤٥٬٠٠٠ والساعات الفعلية ١٢٬٣٠٠ فالمحمّل ٢٤٦٬٠٠٠، أي تحميل زائد ١٬٠٠٠ يُغلق على تكلفة المبيعات أو يُوزع. والتحميل الناقص أو الزائد ليس خطأً في حد ذاته، لكنه يكبر إذا كان المعدل مبنيًا على طاقة مخططة غير واقعية. أما مقارنة ABC بالتكلفة التقليدية فتُظهر الفرق في توزيع التكلفة لا في إجماليها: منتج بحجم كبير ودفعات قليلة يتحمل في النظام التقليدي نصيبًا كبيرًا لأنه يستهلك ساعات كثيرة، بينما ABC تحمّله أقل وتحمّل المنتج صغير الحجم كثير الدفعات أكثر، لأن محرك التكلفة الحقيقي عدد الدفعات والتجهيزات لا ساعات التشغيل. والإجمالي واحد، لكن قرار التسعير والمزيج يتغير تمامًا."
     }
    ],
    "en": [
@@ -202,6 +206,10 @@
     {
      "type": "p",
      "t": "Process costing suits continuous homogeneous production and uses equivalent units for work in progress: equivalent units = completed units + (closing work in progress × percentage complete). Standard costing can be embedded in any system as the control basis."
+    },
+    {
+     "type": "p",
+     "t": "Applying overhead and disposing of the difference: in job order costing a predetermined rate is planned overhead divided by planned activity, say 240,000 / 12,000 machine hours = 20 an hour. A job using 350 hours absorbs 7,000. At period end absorbed overhead is compared with actual: if actual is 245,000 on 12,300 actual hours, absorbed is 246,000, so 1,000 is over-absorbed and is closed to cost of sales or prorated. Under- or over-absorption is not an error in itself, but it grows when the rate rests on unrealistic planned capacity. Comparing ABC with traditional costing shows a difference in distribution, not in total: a high-volume product with few batches absorbs a large share under the traditional system because it consumes many hours, while ABC charges it less and charges a low-volume, high-batch product more, because the real driver is batches and setups, not run hours. The total is the same, yet pricing and mix decisions change completely."
     }
    ]
   },

@@ -144,6 +144,14 @@
     {
      "type": "p",
      "t": "قاعدة القرار: التكلفة المشتركة غارقة بالنسبة لقرار ما بعد نقطة الانفصال، فلا تدخل في قرار البيع عند الانفصال أو التصنيع الإضافي. القرار يُبنى على الإيراد الإضافي مقابل التكلفة الإضافية فقط."
+    },
+    {
+     "type": "p",
+     "t": "تقدير دالة التكلفة بطريقة الأعلى والأدنى: عند أعلى مستوى نشاط ١٢٬٠٠٠ ساعة كانت التكلفة ١٣٠٬٠٠٠، وعند أدنى مستوى ٨٬٠٠٠ ساعة كانت ٩٨٬٠٠٠. التكلفة المتغيرة للساعة = (١٣٠٬٠٠٠ − ٩٨٬٠٠٠) ÷ (١٢٬٠٠٠ − ٨٬٠٠٠) = ٣٢٬٠٠٠ ÷ ٤٬٠٠٠ = ٨، والتكلفة الثابتة = ٩٨٬٠٠٠ − (٨ × ٨٬٠٠٠) = ٣٤٬٠٠٠، فالدالة ٣٤٬٠٠٠ + ٨ × الساعات، ويُتحقق عند الأعلى: ٣٤٬٠٠٠ + ٩٦٬٠٠٠ = ١٣٠٬٠٠٠. الطريقة سريعة لكنها تستخدم نقطتين فقط وتتجاهل بقية البيانات، فتتأثر بأي نقطة شاذة؛ لذلك تُستخدم للتقريب السريع ويُفضّل الانحدار عند توفر البيانات. وفي التكاليف المتدرجة (Step costs) لا تكون الدالة خطًا واحدًا: مشرف لكل ٢٬٠٠٠ ساعة يعني تكلفة ثابتة تقفز عند كل حد، والتحليل داخل النطاق الملائم فقط هو الذي يعطي معاملًا صحيحًا. والخطأ الشائع استخدام دالة مبنية على نطاق ٨٬٠٠٠–١٢٬٠٠٠ ساعة للتنبؤ عند ٢٠٬٠٠٠ ساعة، حيث تتغير البنية نفسها."
+    },
+    {
+     "type": "p",
+     "t": "الفرق بين الاستيعابية والمتغيرة في قائمة الدخل: أنتجت الشركة ١٠٬٠٠٠ وحدة وباعت ٨٬٠٠٠ بسعر ٦٠، والتكلفة المتغيرة ٢٠ للوحدة، والثابتة الصناعية ١٠٠٬٠٠٠. في التكلفة الاستيعابية تُحمّل الثابتة على الإنتاج: ١٠٠٬٠٠٠ ÷ ١٠٬٠٠٠ = ١٠ للوحدة، فتكلفة الوحدة ٣٠، وتكلفة المبيعات ٨٬٠٠٠ × ٣٠ = ٢٤٠٬٠٠٠، والربح ٤٨٠٬٠٠٠ − ٢٤٠٬٠٠٠ = ٢٤٠٬٠٠٠. وفي التكلفة المتغيرة: هامش المساهمة ٨٬٠٠٠ × (٦٠ − ٢٠) = ٣٢٠٬٠٠٠، ناقص الثابتة ١٠٠٬٠٠٠ = ٢٢٠٬٠٠٠. الفرق ٢٠٬٠٠٠ هو بالضبط ٢٬٠٠٠ وحدة في المخزون × ١٠ ثابتة للوحدة، أي أن الربح في الاستيعابية يتأثر بحجم الإنتاج لا البيع فقط: زيادة الإنتاج بلا بيع ترفع الربح لأن جزءًا من التكلفة الثابتة يذهب إلى المخزون. ولهذا يُمنع تحفيز المدير على ربح الاستيعابية وحده، ويُستخدم هامش المساهمة في القرارات الداخلية."
     }
    ],
    "en": [
@@ -210,6 +218,14 @@
     {
      "type": "p",
      "t": "The decision rule: joint cost is sunk for any decision after split-off, so it does not enter the sell-or-process-further decision. That decision compares incremental revenue with incremental cost only."
+    },
+    {
+     "type": "p",
+     "t": "Estimating a cost function with the high-low method: at the highest activity of 12,000 hours cost was 130,000, and at the lowest of 8,000 hours it was 98,000. Variable cost per hour = (130,000 - 98,000) / (12,000 - 8,000) = 32,000 / 4,000 = 8, and fixed cost = 98,000 - (8 x 8,000) = 34,000, giving cost = 34,000 + 8 x hours, checked at the top: 34,000 + 96,000 = 130,000. The method is quick but uses only two points and ignores the rest, so one outlier distorts it; use it for a rough estimate and regression when data allow. With step costs the function is not one line: one supervisor per 2,000 hours means fixed cost jumps at each threshold, and only analysis inside the relevant range gives a valid coefficient. The common error is using a function built on 8,000 to 12,000 hours to forecast at 20,000 hours, where the structure itself changes."
+    },
+    {
+     "type": "p",
+     "t": "The difference between absorption and variable costing in the income statement: a company produced 10,000 units and sold 8,000 at 60, with variable cost of 20 a unit and fixed production cost of 100,000. Under absorption, fixed cost is absorbed into production: 100,000 / 10,000 = 10 a unit, so unit cost is 30, cost of sales is 8,000 x 30 = 240,000, and profit is 480,000 - 240,000 = 240,000. Under variable costing, contribution is 8,000 x (60 - 20) = 320,000, less fixed 100,000 = 220,000. The 20,000 difference is exactly the 2,000 units left in inventory times 10 fixed per unit, meaning absorption profit responds to production, not only to sales: producing without selling raises profit because part of the fixed cost moves into inventory. That is why a manager should never be rewarded on absorption profit alone, and why contribution margin governs internal decisions."
     }
    ]
   },
