@@ -1,0 +1,1149 @@
+{
+ "slug": "fmaa-b",
+ "crumb_ar": "FMAA · البند ب · ٢٥٪ من الامتحان",
+ "crumb_en": "FMAA · Area B · 25% of the exam",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هذا البند يجيب سؤالين: كيف تُعترف البنود وتُقاس أصلًا، وكيف تُقرأ بعد ما تُعرض. الأول قواعد (اعتراف وقياس)، والثاني أدوات (تحليل). ومن غير الأول لا معنى للثاني: نسبة مخزون مبنية على تقييم خاطئ ليست تحليلًا بل تضليل."
+    },
+    {
+     "type": "p",
+     "t": "والأدوات ثلاث درجات: القوائم ذات الحجم المشترك تجعل شركتين مختلفتي الحجم قابلتين للمقارنة، والقوائم بسنة أساس مشتركة تُظهر مسار النمو، والنسب تلخص العلاقة بين بندين. وكلها تُقرأ معًا: نسبة سيولة عالية قد تخفي مخزونًا بطيئًا، وربحية عالية قد تخفي مديونية عالية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "This area answers two questions: how items are recognised and measured in the first place, and how they are read once presented. The first is rules (recognition and measurement), the second is tools (analysis). Without the first the second misleads: an inventory ratio built on a wrong valuation is not analysis."
+    },
+    {
+     "type": "p",
+     "t": "The tools come in three degrees: common-size statements make companies of different size comparable, common base year statements show the path of growth, and ratios summarise the relation between two items. They are read together: a high liquidity ratio can hide slow inventory, and high profitability can hide heavy debt."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) الاعتراف والقياس"
+    },
+    {
+     "type": "p",
+     "t": "تقييم الأصول يتبع قاعدتين: التكلفة التاريخية عند الشراء، ثم القياس اللاحق بحسب نوع الأصل — مخزون بالتكلفة أو الأقل منها ومن القيمة القابلة للتحقق، أصول ثابتة بالتكلفة ناقص الإهلاك، ومدينون بصافي القيمة القابلة للتحصيل بعد مخصص الديون المشكوك فيها. وتقييم الالتزامات يشمل المبالغ المؤكدة والمقدرة (مثل الضمانات) والمستحقة غير المدفوعة. والاعتراف بالإيراد يحدث عند انتقال السيطرة على السلعة أو الخدمة بمبلغ متوقع تحصيله، لا عند التوقيع ولا عند التحصيل. ومعاملات حقوق الملكية (إصدار أسهم، إعادة شراء، توزيعات) تُعرض في حقوق الملكية لا في الدخل. وقياس الدخل يقوم على الاستحقاق والمقابلة، مع الفصل بين نتائج التشغيل والبنود غير المتكررة حتى يُقرأ الأداء المستدام."
+    },
+    {
+     "type": "h",
+     "t": "ب) التحليل الأساسي: الحجم المشترك وسنة الأساس"
+    },
+    {
+     "type": "p",
+     "t": "القوائم ذات الحجم المشترك تعرض كل بند كنسبة من المبيعات في قائمة الدخل، ومن إجمالي الأصول في المركز المالي. فائدتها أن الحجم يختفي وتظهر البنية: شركتان مبيعاتهما مليون وعشرة ملايين تصبحان قابلتين للمقارنة لو كانت تكلفة المبيعات ٦٠٪ في الأولى و٧٢٪ في الثانية. والقوائم بسنة الأساس تختار سنة = ١٠٠ وتُعرض باقي السنوات كأرقام قياسية، فيظهر أن المبيعات نمت ٤٠٪ بينما المدينون نموا ٨٠٪ — وهذه الملاحظة أهم من الرقمين نفسيهما."
+    },
+    {
+     "type": "h",
+     "t": "ج) النسب المالية: أربع عائلات"
+    },
+    {
+     "type": "p",
+     "t": "نسب السيولة (التداول والسريعة) تقيس القدرة على سداد الالتزامات المتداولة، ونسب الرفع (الدين إلى الأصول، الدين إلى حقوق الملكية، تغطية الفوائد) تقيس المخاطرة المالية، ونسب النشاط (دوران المخزون والمدينين والأصول) تقيس كفاءة استخدام الموارد، ونسب الربحية (هامش إجمالي، هامش صافي، عائد على الأصول، عائد على حقوق الملكية) تقيس النتيجة. والقاعدة في القراءة: نسبة واحدة لا تقول شيئًا؛ المقارنة تكون عبر الزمن، أو مع منافس، أو مع متوسط القطاع، وسبب التغير هو المطلوب لا الرقم."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Recognition and measurement"
+    },
+    {
+     "type": "p",
+     "t": "Asset valuation follows two steps: historical cost at acquisition, then subsequent measurement by asset type, inventory at the lower of cost and net realisable value, fixed assets at cost less depreciation, and receivables at net collectible value after the doubtful debt allowance. Liability valuation covers certain amounts, estimated amounts such as warranties, and accrued unpaid items. Revenue is recognised when control of the good or service passes, at an amount expected to be collected, not at signature and not at collection. Equity transactions such as share issues, buybacks and dividends are presented in equity rather than income. Income measurement rests on accrual and matching, separating operating results from non-recurring items so sustainable performance can be read."
+    },
+    {
+     "type": "h",
+     "t": "B) Basic analysis: common size and base year"
+    },
+    {
+     "type": "p",
+     "t": "Common-size statements show each income statement line as a share of sales and each balance sheet line as a share of total assets. Size disappears and structure appears: companies with sales of one million and ten million become comparable when cost of sales is 60% in the first and 72% in the second. Common base year statements set one year at 100 and express the rest as index numbers, which reveals that sales grew 40% while receivables grew 80%, and that observation matters more than either number."
+    },
+    {
+     "type": "h",
+     "t": "C) Financial ratios: four families"
+    },
+    {
+     "type": "p",
+     "t": "Liquidity ratios (current and quick) measure the ability to settle current liabilities, leverage ratios (debt to assets, debt to equity, interest cover) measure financial risk, activity ratios (inventory, receivable and asset turnover) measure how efficiently resources are used, and profitability ratios (gross margin, net margin, return on assets, return on equity) measure the result. The reading rule: one ratio says nothing; compare across time, against a competitor or against the sector, and explain the cause rather than recite the number."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، هذا البند هو ما يُطلب منك في أول أسبوع: بناء جدول تحليل لسنتين. ابدأ بالحجم المشترك لأنه يكشف البنية، ثم احسب النسب، ثم اكتب ثلاث ملاحظات فقط — كل ملاحظة تبدأ بتغير وتنتهي بسبب محتمل وسؤال للإدارة. التحليل الذي ينتهي بقائمة نسب بلا استنتاج لا يُقرأ."
+    },
+    {
+     "type": "p",
+     "t": "وانتبه لأربعة أخطاء عملية: مقارنة شركة بمتوسط قطاع مختلف في نموذج الأعمال، وحساب النسب على أرصدة آخر يوم بدل المتوسطات، وتجاهل الموسمية في شركة بيعها موسمي، وتفسير نسبة واحدة بلا سياق زمني. وأي رقم شاذ يُعاد حساب مصدره قبل تفسيره — غالبًا يكون الخطأ في التصنيف لا في الأداء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice this area is the first assignment you get: build a two-year analysis table. Start with common size because it exposes structure, then compute ratios, then write only three observations, each beginning with a change and ending with a likely cause and a question for management. An analysis that ends in a list of ratios without a conclusion is never read."
+    },
+    {
+     "type": "p",
+     "t": "Four practical errors to avoid: comparing a company with a sector average built on a different business model, computing ratios on year-end balances instead of averages, ignoring seasonality in a seasonal business, and interpreting one ratio with no time context. Any outlier should be recomputed at source before it is explained; usually the error is in classification, not performance."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة «الرصانة»: سنة ٢ مبيعات ١٬٢٠٠٬٠٠٠ وتكلفة مبيعات ٧٢٠٬٠٠٠ ومصروفات تشغيل ٣٠٠٬٠٠٠ وفوائد ٢٠٬٠٠٠ وضريبة ٤٠٬٠٠٠. سنة ١ مبيعات ١٬٠٠٠٬٠٠٠ وتكلفة ٦٢٠٬٠٠٠ ومصروفات ٢٦٠٬٠٠٠ وفوائد ٢٠٬٠٠٠ وضريبة ٢٥٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "قائمة الدخل بالحجم المشترك",
+     "lines": [
+      [
+       "سنة ٢: تكلفة المبيعات = ٧٢٠٬٠٠٠ ÷ ١٬٢٠٠٬٠٠٠",
+       "٦٠٪ (سنة ١: ٦٢٪)"
+      ],
+      [
+       "هامش الربح الإجمالي",
+       "٤٠٪ (سنة ١: ٣٨٪)"
+      ],
+      [
+       "مصروفات التشغيل",
+       "٢٥٪ (سنة ١: ٢٦٪)"
+      ],
+      [
+       "الربح التشغيلي",
+       "١٨٠٬٠٠٠ = ١٥٪ (سنة ١: ١٢٪)"
+      ],
+      [
+       "صافي الربح",
+       "١٢٠٬٠٠٠ = ١٠٪ (سنة ١: ٧٫٥٪)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المركز المالي",
+     "lines": [
+      [
+       "أصول متداولة سنة ٢ (نقد ٧٠٬٠٠٠ + مدينون ١٨٠٬٠٠٠ + مخزون ١٥٠٬٠٠٠)",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "أصول ثابتة",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "إجمالي الأصول",
+       "١٬٠٠٠٬٠٠٠ (سنة ١: ٨٥٠٬٠٠٠)"
+      ],
+      [
+       "التزامات متداولة",
+       "٢٥٠٬٠٠٠ (سنة ١: ٢٢٠٬٠٠٠)"
+      ],
+      [
+       "دين طويل الأجل",
+       "٢٠٠٬٠٠٠ (سنة ١: ١٨٠٬٠٠٠)"
+      ],
+      [
+       "حقوق الملكية",
+       "٥٥٠٬٠٠٠ (سنة ١: ٤٥٠٬٠٠٠)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "النسب ومقارنتها",
+     "lines": [
+      [
+       "نسبة التداول = ٤٠٠٬٠٠٠ ÷ ٢٥٠٬٠٠٠",
+       "١٫٦٠ (سنة ١: ١٫٥٠)"
+      ],
+      [
+       "النسبة السريعة = (٤٠٠٬٠٠٠ − ١٥٠٬٠٠٠) ÷ ٢٥٠٬٠٠٠",
+       "١٫٠٠ (سنة ١: ٠٫٩١)"
+      ],
+      [
+       "الدين إلى الأصول = ٤٥٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠",
+       "٤٥٪ (سنة ١: ٤٧٪)"
+      ],
+      [
+       "دوران المخزون = ٧٢٠٬٠٠٠ ÷ ١٤٠٬٠٠٠",
+       "٥٫١٤ مرة"
+      ],
+      [
+       "أيام المدينين = ١٨٠٬٠٠٠ ÷ (١٬٢٠٠٬٠٠٠ ÷ ٣٦٥)",
+       "٥٥ يومًا تقريبًا"
+      ],
+      [
+       "العائد على الأصول = ١٢٠٬٠٠٠ ÷ ٩٢٥٬٠٠٠",
+       "١٣٪"
+      ],
+      [
+       "العائد على حقوق الملكية = ١٢٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠",
+       "٢٤٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: الهامش الإجمالي تحسن نقطتين والمصروفات انخفضت نقطة، فصافي الهامش ارتفع من ٧٫٥٪ إلى ١٠٪ رغم نمو المبيعات ٢٠٪ — أي أن التحسن جاء من التسعير والتكلفة لا من الحجم وحده. وفي نفس الوقت ارتفعت أيام المدينين، فالنمو استُهلك جزء منه في رأس المال العامل، وهذا هو السؤال الذي يُطرح على الإدارة: هل شروط البيع الجديدة هي التي جابت النمو أم أن النمو جاء بخسارة سيولة؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Al-Rasana: year 2 sales 1,200,000, cost of sales 720,000, operating expenses 300,000, interest 20,000, tax 40,000. Year 1 sales 1,000,000, cost 620,000, expenses 260,000, interest 20,000, tax 25,000."
+    },
+    {
+     "type": "calc",
+     "title": "Income statement in common size",
+     "lines": [
+      [
+       "Year 2 cost of sales = 720,000 / 1,200,000",
+       "60% (year 1: 62%)"
+      ],
+      [
+       "Gross margin",
+       "40% (year 1: 38%)"
+      ],
+      [
+       "Operating expenses",
+       "25% (year 1: 26%)"
+      ],
+      [
+       "Operating profit",
+       "180,000 = 15% (year 1: 12%)"
+      ],
+      [
+       "Net profit",
+       "120,000 = 10% (year 1: 7.5%)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Balance sheet",
+     "lines": [
+      [
+       "Year 2 current assets (cash 70,000 + receivables 180,000 + inventory 150,000)",
+       "400,000"
+      ],
+      [
+       "Fixed assets",
+       "600,000"
+      ],
+      [
+       "Total assets",
+       "1,000,000 (year 1: 850,000)"
+      ],
+      [
+       "Current liabilities",
+       "250,000 (year 1: 220,000)"
+      ],
+      [
+       "Long-term debt",
+       "200,000 (year 1: 180,000)"
+      ],
+      [
+       "Equity",
+       "550,000 (year 1: 450,000)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Ratios and comparison",
+     "lines": [
+      [
+       "Current ratio = 400,000 / 250,000",
+       "1.60 (year 1: 1.50)"
+      ],
+      [
+       "Quick ratio = (400,000 - 150,000) / 250,000",
+       "1.00 (year 1: 0.91)"
+      ],
+      [
+       "Debt to assets = 450,000 / 1,000,000",
+       "45% (year 1: 47%)"
+      ],
+      [
+       "Inventory turnover = 720,000 / 140,000",
+       "5.14 times"
+      ],
+      [
+       "Receivable days = 180,000 / (1,200,000 / 365)",
+       "about 55 days"
+      ],
+      [
+       "Return on assets = 120,000 / 925,000",
+       "13%"
+      ],
+      [
+       "Return on equity = 120,000 / 500,000",
+       "24%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: gross margin improved two points and expenses fell one, so net margin rose from 7.5% to 10% while sales grew 20%, meaning the improvement came from pricing and cost, not volume alone. At the same time receivable days lengthened, so part of the growth was absorbed by working capital, and that is the question for management: did the new selling terms bring the growth, or did the growth arrive at the cost of liquidity?"
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الحجم المشترك يقارن البنية، وسنة الأساس تقارن المسار، والنسب تقارن العلاقات — الثلاثة معًا لا واحد.",
+      "الاعتراف بالإيراد عند انتقال السيطرة لا عند التحصيل ولا عند التوقيع.",
+      "المخزون يُقاس بالأقل من التكلفة والقيمة القابلة للتحقق، والمدينون بصافي القيمة القابلة للتحصيل.",
+      "نسبة التداول بلا النسبة السريعة ناقصة؛ الفارق بينهما هو المخزون.",
+      "العائد على حقوق الملكية يتأثر بالرفع: شركة عالية المديونية تعطي عائدًا أعلى بمخاطرة أعلى.",
+      "خطأ شائع: حساب النسب على أرصدة آخر يوم فقط بدل المتوسطات.",
+      "خطأ شائع: مقارنة نسبة شركة بمتوسط قطاع مختلف في نموذج العمل.",
+      "خطأ شائع: تفسير ارتفاع المبيعات نجاحًا بينما المدينون ينمون أسرع — النمو غير المحصل ليس نجاحًا بعد."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Common size compares structure, base year compares path, ratios compare relations; all three together, not one.",
+      "Revenue is recognised when control passes, not when collected and not at signature.",
+      "Inventory is measured at the lower of cost and net realisable value, receivables at net collectible value.",
+      "The current ratio without the quick ratio is incomplete; the gap between them is inventory.",
+      "Return on equity is shaped by leverage: a heavily indebted company shows a higher return with higher risk.",
+      "Common error: computing ratios on year-end balances only instead of averages.",
+      "Common error: comparing a ratio with a sector average built on a different business model.",
+      "Common error: reading sales growth as success while receivables grow faster; uncollected growth is not success yet."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند ب يعلّم قاعدتين: كيف يُعترف بالبند ويُقاس، وكيف يُقرأ بعد ذلك. والخلاصة العملية أن التحليل ليس حساب نسب بل تفسير تغيّر: الحجم المشترك يكشف البنية، وسنة الأساس تكشف المسار، والنسب تكشف العلاقة — والاستنتاج هو المطلوب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Area B teaches two rules: how an item is recognised and measured, and how it is then read. The practical conclusion is that analysis is not ratio arithmetic but explaining change: common size exposes structure, base year exposes the path, ratios expose the relationship, and the conclusion is the deliverable."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "الحجم المشترك",
+       "البند ÷ المبيعات (أو ÷ إجمالي الأصول)",
+       "مقارنة البنية"
+      ],
+      [
+       "الرقم القياسي",
+       "(السنة الحالية ÷ سنة الأساس) × ١٠٠",
+       "مسار النمو"
+      ],
+      [
+       "نسبة التداول",
+       "المتداول ÷ الالتزامات المتداولة",
+       "السيولة"
+      ],
+      [
+       "النسبة السريعة",
+       "(المتداول − المخزون) ÷ الالتزامات المتداولة",
+       "السيولة الفورية"
+      ],
+      [
+       "الدين إلى حقوق الملكية",
+       "إجمالي الالتزامات ÷ حقوق الملكية",
+       "الرفع"
+      ],
+      [
+       "تغطية الفوائد",
+       "الربح التشغيلي ÷ الفوائد",
+       "خدمة الدين"
+      ],
+      [
+       "دوران المخزون",
+       "تكلفة المبيعات ÷ متوسط المخزون",
+       "الكفاءة"
+      ],
+      [
+       "أيام المدينين",
+       "(المدينون ÷ المبيعات) × ٣٦٥",
+       "التحصيل"
+      ],
+      [
+       "هامش صافي الربح",
+       "صافي الربح ÷ المبيعات",
+       "الربحية"
+      ],
+      [
+       "العائد على الأصول",
+       "صافي الربح ÷ متوسط إجمالي الأصول",
+       "كفاءة الأصول"
+      ],
+      [
+       "العائد على حقوق الملكية",
+       "صافي الربح ÷ متوسط حقوق الملكية",
+       "عائد الملاك"
+      ]
+     ],
+     "title": "معادلات البند ب"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Common size",
+       "Item / sales (or / total assets)",
+       "Structure comparison"
+      ],
+      [
+       "Index number",
+       "(Current year / base year) x 100",
+       "Growth path"
+      ],
+      [
+       "Current ratio",
+       "Current assets / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Quick ratio",
+       "(Current assets - inventory) / current liabilities",
+       "Immediate liquidity"
+      ],
+      [
+       "Debt to equity",
+       "Total liabilities / equity",
+       "Leverage"
+      ],
+      [
+       "Interest cover",
+       "Operating profit / interest",
+       "Debt service"
+      ],
+      [
+       "Inventory turnover",
+       "Cost of sales / average inventory",
+       "Efficiency"
+      ],
+      [
+       "Receivable days",
+       "(Receivables / sales) x 365",
+       "Collection"
+      ],
+      [
+       "Net profit margin",
+       "Net profit / sales",
+       "Profitability"
+      ],
+      [
+       "Return on assets",
+       "Net profit / average total assets",
+       "Asset efficiency"
+      ],
+      [
+       "Return on equity",
+       "Net profit / average equity",
+       "Owner return"
+      ]
+     ],
+     "title": "Area B equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إعداد القوائم المالية وتحليلها",
+  "sub": "البند الثاني في FMAA بوزن ٢٥٪: الاعتراف والقياس، الحجم المشترك وسنة الأساس، ونسب السيولة والرفع والنشاط والربحية — بمثال من سنتين وأرقام محلولة.",
+  "tree": [
+   {
+    "t": "الاعتراف والقياس",
+    "kids": [
+     "تقييم الأصول",
+     "تقييم الالتزامات",
+     "الاعتراف بالإيراد",
+     "معاملات حقوق الملكية",
+     "قياس الدخل"
+    ]
+   },
+   {
+    "t": "التحليل الأساسي",
+    "kids": [
+     "الحجم المشترك",
+     "سنة الأساس"
+    ]
+   },
+   {
+    "t": "النسب",
+    "kids": [
+     "السيولة",
+     "الرفع",
+     "النشاط",
+     "الربحية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قبضت الشركة ٢٠٬٠٠٠ من عميل عن مبيعات آجلة الشهر الماضي. الأثر على قائمة الدخل هذا الشهر:",
+    "opts": [
+     "زيادة المبيعات ٢٠٬٠٠٠",
+     "لا أثر",
+     "زيادة النقد فقط",
+     "زيادة المصروف"
+    ],
+    "a": 1,
+    "why": "التحصيل حركة ميزانية (نقد مقابل مدينين) ولا يمس الإيراد لأنه سُجل عند البيع بالاستحقاق.",
+    "whyopt": [
+     "الإيراد سُجل سابقًا.",
+     "صحيح: لا أثر على الدخل.",
+     "النقد يزيد فعلًا لكن ليس في الدخل.",
+     "التحصيل ليس مصروفًا."
+    ]
+   },
+   {
+    "q": "مخزون تكلفته ٥٠٬٠٠٠ وقيمته القابلة للتحقق ٤٥٬٠٠٠. يُعرض بـ:",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "٤٥٬٠٠٠",
+     "٤٧٬٥٠٠",
+     "القيمة الأعلى"
+    ],
+    "a": 1,
+    "why": "القاعدة الأقل من التكلفة والقيمة القابلة للتحقق، فالخفض واجب ويُعترف به مصروفًا.",
+    "whyopt": [
+     "يتجاهل الانخفاض.",
+     "صحيح: الأقل من الاثنين.",
+     "متوسط لا أساس له.",
+     "القاعدة هي الأقل."
+    ]
+   },
+   {
+    "q": "شركة تكلفة مبيعاتها ٦٥٪ من المبيعات ومبيعاتها ٨٠٠٬٠٠٠. تكلفة المبيعات:",
+    "opts": [
+     "٥٢٠٬٠٠٠",
+     "٦٥٠٬٠٠٠",
+     "٢٨٠٬٠٠٠",
+     "٨٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٥٪ × ٨٠٠٬٠٠٠ = ٥٢٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: ٦٥٪ من المبيعات.",
+     "خطأ في النسبة.",
+     "هذا الهامش لا التكلفة.",
+     "المبيعات كلها ليست تكلفة."
+    ]
+   },
+   {
+    "q": "المبيعات نمت ٢٥٪ والمدينون ٦٠٪. الاستنتاج الأدق:",
+    "opts": [
+     "تحسن التحصيل",
+     "تباطؤ التحصيل واحتجاز نقد",
+     "زيادة النقد",
+     "انخفاض المخزون"
+    ],
+    "a": 1,
+    "why": "نمو المدينين أسرع من المبيعات يعني أيام تحصيل أطول ونقدًا محتجزًا.",
+    "whyopt": [
+     "التحسن يظهر في نمو أبطأ للمدينين.",
+     "صحيح: تباطؤ واضح.",
+     "العكس هو الصحيح.",
+     "لا علاقة مباشرة."
+    ]
+   },
+   {
+    "q": "نسبة التداول ١٫٢ والسريعة ٠٫٤. السبب المرجح:",
+    "opts": [
+     "نقد كبير",
+     "مخزون كبير",
+     "دين طويل الأجل كبير",
+     "مبيعات كبيرة"
+    ],
+    "a": 1,
+    "why": "الفارق الكبير بين النسبتين مصدره المخزون، والسيولة الفورية ضعيفة.",
+    "whyopt": [
+     "النقد يرفع السريعة أيضًا.",
+     "صحيح: المخزون هو الفارق.",
+     "الدين الطويل خارج النسبتين.",
+     "المبيعات ليست أصلًا متداولًا."
+    ]
+   },
+   {
+    "q": "إصدار أسهم جديدة نقدًا يؤثر على:",
+    "opts": [
+     "قائمة الدخل بالزيادة",
+     "حقوق الملكية والنقد",
+     "المصروفات",
+     "الإهلاك"
+    ],
+    "a": 1,
+    "why": "إصدار الأسهم زيادة في حقوق الملكية ونقد، وليس إيرادًا.",
+    "whyopt": [
+     "الإصدار ليس إيرادًا.",
+     "صحيح: ملكية ونقد.",
+     "لا مصروف.",
+     "لا علاقة."
+    ]
+   },
+   {
+    "q": "الدين إلى الأصول ٦٠٪. معناها:",
+    "opts": [
+     "٦٠٪ من الأصول ممولة بحقوق الملكية",
+     "٦٠٪ من الأصول ممولة بالالتزامات",
+     "الشركة معسرة",
+     "السيولة ٦٠٪"
+    ],
+    "a": 1,
+    "why": "النسبة تقيس نصيب الالتزامات من التمويل الكلي.",
+    "whyopt": [
+     "هذا المتبقي ٤٠٪.",
+     "صحيح: نصيب الالتزامات.",
+     "٦٠٪ مرتفعة لكنها ليست تعثرًا.",
+     "ليست نسبة سيولة."
+    ]
+   },
+   {
+    "q": "أي نسبة تقيس كفاءة استخدام المخزون؟",
+    "opts": [
+     "هامش الربح الإجمالي",
+     "دوران المخزون",
+     "نسبة التداول",
+     "تغطية الفوائد"
+    ],
+    "a": 1,
+    "why": "دوران المخزون = تكلفة المبيعات ÷ متوسط المخزون ويقيس سرعة تصريفه.",
+    "whyopt": [
+     "الهامش يقيس الربحية.",
+     "صحيح: كفاءة المخزون.",
+     "التداول يقيس السيولة.",
+     "التغطية تقيس خدمة الدين."
+    ]
+   },
+   {
+    "q": "الربح التشغيلي ١٨٠٬٠٠٠ والفوائد ٢٠٬٠٠٠. تغطية الفوائد:",
+    "opts": [
+     "٩ مرات",
+     "٠٫١١ مرة",
+     "٢٠٠٬٠٠٠ مرة",
+     "٢٠٠ مرة"
+    ],
+    "a": 0,
+    "why": "١٨٠٬٠٠٠ ÷ ٢٠٬٠٠٠ = ٩ مرات.",
+    "whyopt": [
+     "صحيح: ٩.",
+     "مقلوب النسبة.",
+     "جمع لا قسمة.",
+     "خطأ حسابي."
+    ]
+   },
+   {
+    "q": "مصروف مدفوع مقدمًا عن السنة القادمة يُعرض:",
+    "opts": [
+     "مصروفًا كاملًا",
+     "أصلًا (مصروف مقدم)",
+     "التزامًا",
+     "خارج القوائم"
+    ],
+    "a": 1,
+    "why": "الاستحقاق يقتضي تحميل الفترة بنصيبها فقط، والباقي أصل.",
+    "whyopt": [
+     "يخالف الاستحقاق.",
+     "صحيح: مصروف مقدم أصل.",
+     "ليس التزامًا.",
+     "يجب عرضه."
+    ]
+   },
+   {
+    "q": "شركة رفعت هامشها الإجمالي من ٣٠٪ إلى ٣٥٪ مع ثبات المبيعات. الأثر المتوقع على الربح:",
+    "opts": [
+     "زيادة",
+     "نقصان",
+     "لا تغيير",
+     "زيادة الالتزامات"
+    ],
+    "a": 0,
+    "why": "ارتفاع الهامش الإجمالي يزيد الربح الإجمالي بنفس المبيعات.",
+    "whyopt": [
+     "صحيح: تكلفة أقل بنفس الإيراد.",
+     "العكس.",
+     "الهامش تغير فالربح يتغير.",
+     "لا علاقة بالالتزامات."
+    ]
+   },
+   {
+    "q": "أي بند يُعد غير متكرر ويجب فصله في التحليل؟",
+    "opts": [
+     "إيراد المبيعات",
+     "أرباح بيع أصل ثابت",
+     "إيجار المصنع",
+     "تكلفة المواد"
+    ],
+    "a": 1,
+    "why": "بيع أصل ليس من التشغيل اليومي، وفصله يكشف الأداء المستدام.",
+    "whyopt": [
+     "المبيعات متكررة.",
+     "صحيح: بند غير متكرر.",
+     "الإيجار تشغيلي متكرر.",
+     "المواد متكررة."
+    ]
+   },
+   {
+    "q": "العائد على حقوق الملكية ٢٤٪ والعائد على الأصول ١٣٪. الفارق يفسره:",
+    "opts": [
+     "المخزون",
+     "الرفع المالي",
+     "المبيعات",
+     "الإهلاك"
+    ],
+    "a": 1,
+    "why": "الفرق بين العائدين ناتج عن استخدام الدين: الأصول أكبر من حقوق الملكية بمقدار الالتزامات.",
+    "whyopt": [
+     "المخزون لا يفسر الفارق.",
+     "صحيح: أثر الرفع.",
+     "المبيعات مشتركة في البسط.",
+     "الإهلاك جزء من الربح."
+    ]
+   },
+   {
+    "q": "مقارنة شركة بمتوسط قطاع مختلف في نموذج العمل:",
+    "opts": [
+     "مقارنة صحيحة",
+     "مقارنة مضللة",
+     "مقارنة إلزامية",
+     "مقارنة غير ممكنة"
+    ],
+    "a": 1,
+    "why": "المقارنة تحتاج تشابهًا في النشاط وهيكل التمويل وإلا صار الفارق تفسيرًا خاطئًا.",
+    "whyopt": [
+     "تفترض تماثل غير موجود.",
+     "صحيح: مضللة.",
+     "ليست إلزامية.",
+     "ممكنة لكن بحذر."
+    ]
+   },
+   {
+    "q": "زيادة المخصص للديون المشكوك فيها تؤثر فورًا على:",
+    "opts": [
+     "النقد",
+     "المدينين والربح",
+     "حقوق الملكية فقط",
+     "المخزون"
+    ],
+    "a": 1,
+    "why": "المخصص يخفض صافي المدينين ويرفع المصروف فيخفض الربح.",
+    "whyopt": [
+     "لا نقد يتحرك.",
+     "صحيح: أصل أقل وربح أقل.",
+     "يخفض الملكية عبر الربح.",
+     "لا علاقة بالمخزون."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح الفرق بين الحجم المشترك وسنة الأساس، ومتى تستخدم كل واحد.",
+    "a": [
+     "الحجم المشترك يعرض البند كنسبة من المبيعات أو من إجمالي الأصول، فيُستخدم لمقارنة البنية بين شركتين مختلفتي الحجم أو لمقارنة سنة بأخرى بعد إزالة أثر الحجم.",
+     "سنة الأساس تختار سنة = ١٠٠ وتعرض الباقي كأرقام قياسية، فتُستخدم لإظهار مسار النمو ومقارنة سرعة نمو بند بآخر.",
+     "الاثنان لا يغنيان عن النسب: الحجم المشترك يكشف البنية، وسنة الأساس تكشف المسار، والنسب تكشف العلاقة."
+    ]
+   },
+   {
+    "q": "شركة عائدها على حقوق الملكية مرتفع بينما سيولتها ضعيفة. حلل الاحتمالات وبيّن المخاطر.",
+    "a": [
+     "العائد المرتفع قد يكون من هامش ربح عالٍ أو دوران أصول سريع أو رفع مالي مرتفع؛ والثالث هو الأكثر خطرًا لأنه يرفع العائد بالمخاطرة لا بالكفاءة.",
+     "ضعف السيولة قد يكون مخزونًا بطيئًا أو مدينين متأخرين أو اعتمادًا على تمويل قصير الأجل لتمويل أصول طويلة.",
+     "العلاج: تحسين دورة التحويل النقدي وإعادة هيكلة الدين بمدد متوافقة مع الأصول، ومتابعة تغطية الفوائد لا العائد وحده."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial Statement Preparation and Analysis",
+  "sub": "The second FMAA area at 25%: recognition and measurement, common-size and base year analysis, and the liquidity, leverage, activity and profitability ratios, with a two-year worked example.",
+  "tree": [
+   {
+    "t": "Recognition and measurement",
+    "kids": [
+     "Asset valuation",
+     "Liability valuation",
+     "Revenue recognition",
+     "Equity transactions",
+     "Income measurement"
+    ]
+   },
+   {
+    "t": "Basic analysis",
+    "kids": [
+     "Common size",
+     "Base year"
+    ]
+   },
+   {
+    "t": "Ratios",
+    "kids": [
+     "Liquidity",
+     "Leverage",
+     "Activity",
+     "Profitability"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The company collected 20,000 from a customer for last month credit sales. Effect on this month income statement:",
+    "opts": [
+     "Sales increase 20,000",
+     "No effect",
+     "Cash increases only",
+     "Expense increases"
+    ],
+    "a": 1,
+    "why": "Collection is a balance sheet movement, cash against receivables, and does not touch revenue already recognised at sale.",
+    "whyopt": [
+     "Revenue was recognised earlier.",
+     "Correct: no income effect.",
+     "Cash does rise but not in income.",
+     "Collection is not an expense."
+    ]
+   },
+   {
+    "q": "Inventory costs 50,000 and its net realisable value is 45,000. It is shown at:",
+    "opts": [
+     "50,000",
+     "45,000",
+     "47,500",
+     "The higher value"
+    ],
+    "a": 1,
+    "why": "The rule is the lower of cost and net realisable value, so the write-down is required and recognised as an expense.",
+    "whyopt": [
+     "Ignores the decline.",
+     "Correct: the lower of the two.",
+     "No basis for an average.",
+     "The rule is the lower."
+    ]
+   },
+   {
+    "q": "Cost of sales is 65% of sales and sales are 800,000. Cost of sales is:",
+    "opts": [
+     "520,000",
+     "650,000",
+     "280,000",
+     "800,000"
+    ],
+    "a": 0,
+    "why": "65% x 800,000 = 520,000.",
+    "whyopt": [
+     "Correct.",
+     "Wrong percentage.",
+     "That is the margin.",
+     "Sales are not all cost."
+    ]
+   },
+   {
+    "q": "Sales grew 25% while receivables grew 60%. The better conclusion:",
+    "opts": [
+     "Collection improved",
+     "Collection slowed and cash is tied up",
+     "Cash increased",
+     "Inventory fell"
+    ],
+    "a": 1,
+    "why": "Receivables growing faster than sales means longer collection days and tied-up cash.",
+    "whyopt": [
+     "Improvement shows the reverse.",
+     "Correct: clear slowdown.",
+     "The opposite holds.",
+     "No direct link."
+    ]
+   },
+   {
+    "q": "The current ratio is 1.2 and the quick ratio 0.4. The likely cause:",
+    "opts": [
+     "Large cash",
+     "Large inventory",
+     "Large long-term debt",
+     "Large sales"
+    ],
+    "a": 1,
+    "why": "The wide gap between the ratios comes from inventory, so immediate liquidity is weak.",
+    "whyopt": [
+     "Cash raises the quick ratio too.",
+     "Correct: inventory is the gap.",
+     "Long-term debt sits outside both.",
+     "Sales are not a current asset."
+    ]
+   },
+   {
+    "q": "Issuing new shares for cash affects:",
+    "opts": [
+     "Income statement, upwards",
+     "Equity and cash",
+     "Expenses",
+     "Depreciation"
+    ],
+    "a": 1,
+    "why": "A share issue raises equity and cash and is not revenue.",
+    "whyopt": [
+     "An issue is not revenue.",
+     "Correct: equity and cash.",
+     "No expense.",
+     "Unrelated."
+    ]
+   },
+   {
+    "q": "Debt to assets is 60%. It means:",
+    "opts": [
+     "60% of assets funded by equity",
+     "60% of assets funded by liabilities",
+     "The company is insolvent",
+     "Liquidity is 60%"
+    ],
+    "a": 1,
+    "why": "The ratio measures the liability share of total funding.",
+    "whyopt": [
+     "That is the remaining 40%.",
+     "Correct: the liability share.",
+     "60% is high but not insolvency.",
+     "It is not a liquidity ratio."
+    ]
+   },
+   {
+    "q": "Which ratio measures how efficiently inventory is used?",
+    "opts": [
+     "Gross margin",
+     "Inventory turnover",
+     "Current ratio",
+     "Interest cover"
+    ],
+    "a": 1,
+    "why": "Inventory turnover is cost of sales divided by average inventory and measures how fast stock moves.",
+    "whyopt": [
+     "Margin measures profitability.",
+     "Correct.",
+     "The current ratio measures liquidity.",
+     "Cover measures debt service."
+    ]
+   },
+   {
+    "q": "Operating profit is 180,000 and interest 20,000. Interest cover is:",
+    "opts": [
+     "9 times",
+     "0.11 times",
+     "200,000 times",
+     "200 times"
+    ],
+    "a": 0,
+    "why": "180,000 / 20,000 = 9 times.",
+    "whyopt": [
+     "Correct.",
+     "Inverted.",
+     "Added instead of divided.",
+     "Arithmetic error."
+    ]
+   },
+   {
+    "q": "An expense paid in advance for next year is shown as:",
+    "opts": [
+     "A full expense",
+     "An asset (prepaid expense)",
+     "A liability",
+     "Off the statements"
+    ],
+    "a": 1,
+    "why": "Accrual charges the period only its share and carries the rest as an asset.",
+    "whyopt": [
+     "Breaches accrual.",
+     "Correct: prepaid expense is an asset.",
+     "Not a liability.",
+     "It must be presented."
+    ]
+   },
+   {
+    "q": "Gross margin rose from 30% to 35% with sales unchanged. Expected effect on profit:",
+    "opts": [
+     "Increase",
+     "Decrease",
+     "No change",
+     "Higher liabilities"
+    ],
+    "a": 0,
+    "why": "A higher gross margin raises gross profit on the same sales.",
+    "whyopt": [
+     "Correct: lower cost on the same revenue.",
+     "The reverse.",
+     "Margin changed so profit changes.",
+     "Unrelated to liabilities."
+    ]
+   },
+   {
+    "q": "Which item is non-recurring and should be separated in analysis?",
+    "opts": [
+     "Sales revenue",
+     "Gain on sale of a fixed asset",
+     "Factory rent",
+     "Material cost"
+    ],
+    "a": 1,
+    "why": "Selling an asset is not daily operations, and separating it reveals sustainable performance.",
+    "whyopt": [
+     "Sales recur.",
+     "Correct: non-recurring.",
+     "Rent is recurring operating cost.",
+     "Materials recur."
+    ]
+   },
+   {
+    "q": "Return on equity is 24% and return on assets 13%. The gap is explained by:",
+    "opts": [
+     "Inventory",
+     "Financial leverage",
+     "Sales",
+     "Depreciation"
+    ],
+    "a": 1,
+    "why": "The difference between the two returns comes from debt: assets exceed equity by liabilities.",
+    "whyopt": [
+     "Inventory does not explain it.",
+     "Correct: the leverage effect.",
+     "Sales appear in both numerators.",
+     "Depreciation is inside profit."
+    ]
+   },
+   {
+    "q": "Comparing a company with a sector average built on a different business model is:",
+    "opts": [
+     "A valid comparison",
+     "A misleading comparison",
+     "A mandatory comparison",
+     "An impossible comparison"
+    ],
+    "a": 1,
+    "why": "Comparison needs similar activity and funding structure, otherwise the gap becomes a wrong explanation.",
+    "whyopt": [
+     "Assumes a similarity that is absent.",
+     "Correct: misleading.",
+     "Not mandatory.",
+     "Possible, but with care."
+    ]
+   },
+   {
+    "q": "Increasing the allowance for doubtful debts immediately affects:",
+    "opts": [
+     "Cash",
+     "Receivables and profit",
+     "Equity only",
+     "Inventory"
+    ],
+    "a": 1,
+    "why": "The allowance reduces net receivables and raises the expense, lowering profit.",
+    "whyopt": [
+     "No cash moves.",
+     "Correct: lower asset and lower profit.",
+     "It lowers equity through profit.",
+     "Unrelated to inventory."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain the difference between common-size and common base year statements and when to use each.",
+    "a": [
+     "Common-size presents an item as a share of sales or total assets, used to compare structure across companies of different size or across years after removing size effects.",
+     "Common base year sets one year at 100 and shows the rest as index numbers, used to display the growth path and compare the growth rate of one item with another.",
+     "Neither replaces ratios: common size exposes structure, base year exposes the path, and ratios expose the relationship."
+    ]
+   },
+   {
+    "q": "A company has a high return on equity but weak liquidity. Analyse the possibilities and the risks.",
+    "a": [
+     "A high return can come from a high margin, fast asset turnover or high leverage, and the third is the riskiest because it lifts the return through risk rather than efficiency.",
+     "Weak liquidity may be slow inventory, late receivables, or short-term funding of long-term assets.",
+     "The remedy is improving the cash conversion cycle, restructuring debt to maturities that match the assets, and tracking interest cover rather than return alone."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1123 @@
+{
+ "slug": "fmaa-d",
+ "crumb_ar": "FMAA · البند د · ٢٠٪ من الامتحان",
+ "crumb_en": "FMAA · Area D · 20% of the exam",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إدارة التكلفة تجيب سؤالين: كم تكلّف الوحدة فعلًا؟ وهل ما نفعله يستحق تكلفته؟ الأول قياس (سلوك التكلفة، التحميل، الانحرافات)، والثاني قرار (تعادل، تكلفة فرصة، تكلفة حدية). والخطأ الشائع أن يُستخدم رقم تكلفة واحد للغرضين: التكلفة الكاملة تُستخدم للتقارير المالية، والتكلفة المتغيرة والحدية تُستخدم للقرار."
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة الحاكمة: التكلفة الثابتة لا تتغير بالقرار في المدى القصير، فلا تُستخدم لتبرير قرار قصير الأجل إلا إذا كان القرار سيغيّرها. ولهذا تُبنى قرارات الطلبات الخاصة والإضافة والسحب على التكلفة الحدية وتكلفة الفرصة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Cost management answers two questions: what does a unit really cost, and is what we do worth its cost? The first is measurement (cost behaviour, absorption, variances), the second is decision (breakeven, opportunity cost, marginal cost). The common error is using one cost number for both purposes: full cost belongs in financial reporting, while variable and marginal cost belong in decisions."
+    },
+    {
+     "type": "p",
+     "t": "The governing rule: fixed cost does not change with the decision in the short run, so it cannot justify a short-term decision unless the decision changes it. That is why special orders and add-or-drop decisions rest on marginal cost and opportunity cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) مفاهيم قياس التكلفة"
+    },
+    {
+     "type": "p",
+     "t": "سلوك التكلفة يصنّفها متغيرة (تتغير مع الحجم بنسبة ثابتة للوحدة)، وثابتة (لا تتغير داخل النطاق الملائم)، ومختلطة (جزء ثابت وجزء متغير مثل فاتورة الكهرباء)، ومتدرجة (تقفز عند حدود معينة مثل مشرف لكل ٢٬٠٠٠ ساعة). والتكلفة الفعلية تُسجل بعد الحدوث، والعادية تُحمّل بمعدل مخطط مسبقًا لتفادي تأخر البيانات، والمعيارية تُحدد سلفًا لكل عنصر بكميته وسعره. وأنظمة تكلفة المنتج تختلف بحسب طبيعة النشاط: أوامر تشغيل للمشروعات، مراحل للإنتاج المتسلسل، تكلفة على أساس الأنشطة عندما تختلف الدفعات والتجهيزات."
+    },
+    {
+     "type": "h",
+     "t": "ب) التكاليف غير المباشرة"
+    },
+    {
+     "type": "p",
+     "t": "تُصنّف التكاليف غير المباشرة إلى ثابتة ومتغيرة ومختلطة، ويُفصل ما هو على مستوى الشركة عن مستوى القسم لأن القسم لا يتحكم فيما لا يقرره. وتوزيع التكاليف على المنتجات يحتاج أساسًا منطقيًا (ساعات آلة، ساعات عمل، عدد الدفعات)، وأي أساس غير منطقي ينتج تكلفة منتج مضللة وقرار تسعير خاطئ."
+    },
+    {
+     "type": "h",
+     "t": "ج) الانحرافات"
+    },
+    {
+     "type": "p",
+     "t": "المقارنة بين الفعلي والمخطط تبدأ من الموازنة المرنة لا الأصلية. وانحراف السعر = (السعر الفعلي − المعياري) × الكمية الفعلية، وانحراف الكمية = (الكمية الفعلية − المعيارية) × السعر المعياري. وللعمالة انحراف معدل وانحراف كفاءة، وللتكاليف غير المباشرة انحراف إنفاق وانحراف طاقة أو كفاءة. والقاعدة: الانحرافات تُقرأ معًا لأن تحسينًا في أحدها يظهر كتدهور في الآخر."
+    },
+    {
+     "type": "h",
+     "t": "د) قياس الأداء"
+    },
+    {
+     "type": "p",
+     "t": "ربحية المنتج تقارن إيراده بتكاليفه المتتبعة، وربحية وحدة الأعمال تجمع ذلك على مستوى القسم، وربحية العميل تخصم تكاليف خدمته (خصومات، مرتجعات، توصيل، شروط سداد). والعائد على الاستثمار = الربح التشغيلي ÷ الأصول المستخدمة، ويُقرأ مع الدخل المتبقي لأن ROI قد يرفض مشروعًا مربحًا للشركة."
+    },
+    {
+     "type": "h",
+     "t": "هـ) معلومات التكلفة للقرار"
+    },
+    {
+     "type": "p",
+     "t": "تحليل التعادل يحدد الحجم الذي يغطي التكاليف الثابتة، والتكاليف الغارقة لا تدخل القرار لأنها حدثت ولا تُسترد، وتكلفة الفرصة تدخل لأنها تمثل البديل المتنازل عنه. والتكلفة الحدية مقابل الإيراد الحدّي هي أساس قرار الطلب الخاص والإضافة أو السحب والبيع أو التصنيع الإضافي."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Cost measurement concepts"
+    },
+    {
+     "type": "p",
+     "t": "Cost behaviour classifies cost as variable (changing with volume at a constant rate per unit), fixed (unchanging inside the relevant range), mixed (a fixed part plus a variable part, as in a utility bill), and step (jumping at thresholds, such as one supervisor per 2,000 hours). Actual cost is recorded after the fact, normal cost is applied at a predetermined rate to avoid delayed data, and standard cost is set in advance for each element at its quantity and price. Product costing systems follow the activity: job order for projects, process costing for continuous production, and activity-based costing where batches and setups differ."
+    },
+    {
+     "type": "h",
+     "t": "B) Overhead costs"
+    },
+    {
+     "type": "p",
+     "t": "Overhead is classified into fixed, variable and mixed, and corporate-level cost is separated from departmental cost because a department does not control what it does not decide. Allocating overhead to products needs a logical base (machine hours, labour hours, number of batches), and an illogical base produces a misleading product cost and a wrong pricing decision."
+    },
+    {
+     "type": "h",
+     "t": "C) Variances"
+    },
+    {
+     "type": "p",
+     "t": "Comparison of actual with plan starts from the flexible budget, not the original. Price variance = (actual price - standard price) x actual quantity, and quantity variance = (actual quantity - standard quantity) x standard price. Labour has a rate and an efficiency variance, and overhead has a spending variance plus a capacity or efficiency variance. The rule: variances are read together, since improving one shows up as a deterioration in another."
+    },
+    {
+     "type": "h",
+     "t": "D) Performance measurement"
+    },
+    {
+     "type": "p",
+     "t": "Product profitability compares revenue with traceable cost, business unit profitability aggregates that at divisional level, and customer profitability deducts the cost of serving the customer (discounts, returns, delivery, payment terms). Return on investment is operating profit divided by assets employed, and it is read with residual income because ROI can reject a project that benefits the company."
+    },
+    {
+     "type": "h",
+     "t": "E) Cost information for decisions"
+    },
+    {
+     "type": "p",
+     "t": "Breakeven analysis finds the volume that covers fixed cost, sunk cost stays out of the decision because it has already happened and cannot be recovered, and opportunity cost enters because it is the alternative given up. Marginal cost against marginal revenue is the basis of the special order, add-or-drop and sell-or-process-further decisions."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، هذه هي الأدوات التي تُستخدم أسبوعيًا: بطاقة تكلفة معيارية لكل منتج، تحميل بمعدل مخطط، تحليل انحرافات شهري، ومراجعة ربحية العملاء والمنتجات مرة كل ربع. والخطر العملي أن يتحول تحليل الانحرافات إلى لعبة أرقام: مدير يخفض انحراف السعر بشراء مواد رديئة فيرتفع انحراف الكفاءة، والنتيجة تكلفة أعلى وجودة أقل."
+    },
+    {
+     "type": "p",
+     "t": "والجانب الثاني: قرارات التسعير. السعر الذي يغطي التكلفة الكاملة قد يكون أعلى من سعر السوق، والسعر الذي يغطي المتغيرة فقط قد يكون مجديًا للطاقة الفائضة وغير مجدٍ إذا استهلك طاقة مطلوبة لعميل أعلى سعرًا. الفرق دائمًا في تكلفة الفرصة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice these are weekly tools: a standard cost card per product, application at a predetermined rate, a monthly variance analysis, and a quarterly review of product and customer profitability. The practical risk is variance analysis turning into a numbers game: a manager lowers the price variance by buying poor material, the efficiency variance rises, and the result is higher cost and lower quality."
+    },
+    {
+     "type": "p",
+     "t": "The second side is pricing. A price covering full cost may sit above the market, and a price covering only variable cost may be worthwhile with idle capacity and wrong when it consumes capacity wanted by a higher-priced customer. The difference is always opportunity cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة «الفرقان»: المعيار للوحدة ٢ كجم بسعر ٥، و٠٫٥ ساعة بمعدل ٢٠، وتكاليف متغيرة ٦ للساعة (٣ للوحدة)، وثابتة مخططة ٩٠٬٠٠٠، وسعر البيع ٤٠. أنتجت وباعت ٥٬٠٠٠ وحدة. الفعلي: مواد ١٠٬٤٠٠ كجم بتكلفة ٥٣٬٠٤٠، عمالة ٢٬٦٠٠ ساعة بتكلفة ٥٠٬٧٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "التكلفة المعيارية والانحرافات",
+     "lines": [
+      [
+       "التكلفة المتغيرة المعيارية للوحدة = ١٠ + ١٠ + ٣",
+       "٢٣"
+      ],
+      [
+       "هامش المساهمة للوحدة = ٤٠ − ٢٣",
+       "١٧"
+      ],
+      [
+       "التعادل = ٩٠٬٠٠٠ ÷ ١٧",
+       "٥٬٢٩٤ وحدة"
+      ],
+      [
+       "انحراف سعر المواد = (٥٫١ − ٥) × ١٠٬٤٠٠",
+       "١٬٠٤٠ غير مؤاتٍ"
+      ],
+      [
+       "انحراف كمية المواد = (١٠٬٤٠٠ − ١٠٬٠٠٠) × ٥",
+       "٢٬٠٠٠ غير مؤاتٍ"
+      ],
+      [
+       "انحراف معدل العمالة = (١٩٫٥ − ٢٠) × ٢٬٦٠٠",
+       "(١٬٣٠٠) مؤاتٍ"
+      ],
+      [
+       "انحراف كفاءة العمالة = (٢٬٦٠٠ − ٢٬٥٠٠) × ٢٠",
+       "٢٬٠٠٠ غير مؤاتٍ"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قرار الطلب الخاص",
+     "lines": [
+      [
+       "طاقة فائضة ١٬٥٠٠ وحدة، وطلب خاص ١٬٠٠٠ وحدة بسعر ٢٥",
+       "الإيراد ٢٥٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ١٬٠٠٠ × ٢٣",
+       "(٢٣٬٠٠٠)"
+      ],
+      [
+       "المساهمة الإضافية",
+       "٢٬٠٠٠"
+      ],
+      [
+       "لو استهلكت الطاقة طلبًا بسعر ٤٠",
+       "تكلفة الفرصة ١٧٬٠٠٠ فالطلب مرفوض"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: الشركة دفعت أكثر في المواد واستخدمت كمية وساعات أكثر من المعيار، فمجموع الانحرافات غير المؤاتية ١٬٠٤٠ + ٢٬٠٠٠ + ٢٬٠٠٠ = ٥٬٠٤٠، مقابل انحراف معدل مؤاتٍ ١٬٣٠٠، فصافي ٣٬٧٤٠ غير مؤاتٍ. والسبب المرجح واحد: مواد بجودة مختلفة تستهلك كمية وساعات أكثر — وهو مثال نموذجي على أن الانحرافات تُقرأ معًا لا فرادى. والطلب الخاص مربح بشرط وجود طاقة فائضة؛ ولو كانت الطاقة مطلوبة لعميل عادي لصار القرار رفضًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Al-Furqan: standard per unit is 2 kg at 5, 0.5 hours at 20, variable overhead 6 an hour (3 a unit), planned fixed 90,000, selling price 40. It produced and sold 5,000 units. Actual: 10,400 kg costing 53,040, and 2,600 hours costing 50,700."
+    },
+    {
+     "type": "calc",
+     "title": "Standard cost and variances",
+     "lines": [
+      [
+       "Standard variable cost per unit = 10 + 10 + 3",
+       "23"
+      ],
+      [
+       "Contribution per unit = 40 - 23",
+       "17"
+      ],
+      [
+       "Breakeven = 90,000 / 17",
+       "5,294 units"
+      ],
+      [
+       "Material price variance = (5.1 - 5) x 10,400",
+       "1,040 unfavourable"
+      ],
+      [
+       "Material quantity variance = (10,400 - 10,000) x 5",
+       "2,000 unfavourable"
+      ],
+      [
+       "Labour rate variance = (19.5 - 20) x 2,600",
+       "(1,300) favourable"
+      ],
+      [
+       "Labour efficiency variance = (2,600 - 2,500) x 20",
+       "2,000 unfavourable"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Special order decision",
+     "lines": [
+      [
+       "Idle capacity 1,500 units, special order 1,000 units at 25",
+       "Revenue 25,000"
+      ],
+      [
+       "Variable cost 1,000 x 23",
+       "(23,000)"
+      ],
+      [
+       "Incremental contribution",
+       "2,000"
+      ],
+      [
+       "If it consumed capacity wanted at 40",
+       "Opportunity cost 17,000, so reject"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: the company paid more for materials and used more kilos and hours than standard, so unfavourable variances of 1,040 + 2,000 + 2,000 = 5,040 against a favourable rate variance of 1,300 give a net 3,740 unfavourable. The likely single cause is material of different quality consuming more quantity and more hours, a textbook case of reading variances together rather than one at a time. The special order is profitable provided capacity is idle; if that capacity were wanted by a regular customer at 40, the decision would be to reject."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التكلفة الكاملة للتقارير، والمتغيرة والحدية للقرارات.",
+      "الانحراف = (الفعلي − المعياري) × المعياري للكمية، أو (الفعلي − المعياري) × الفعلي للسعر.",
+      "الانحرافات تُقرأ معًا: تحسين السعر قد يرفع الكمية والكفاءة.",
+      "التكلفة الغارقة لا تدخل القرار، وتكلفة الفرصة تدخل دائمًا.",
+      "الطلب الخاص يُقبل بالطاقة الفائضة وبشرط عدم تأثر السعر العادي.",
+      "التعادل = الثابتة ÷ هامش المساهمة للوحدة.",
+      "خطأ شائع: تحميل التكاليف الثابتة على قرار قصير الأجل.",
+      "خطأ شائع: استخدام معدل تحميل عام للشركة كلها مع أقسام مختلفة الأنشطة.",
+      "خطأ شائع: مقارنة الفعلي بالموازنة الأصلية عند اختلاف الحجم."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Full cost for reporting, variable and marginal cost for decisions.",
+      "Variance = (actual - standard) x standard for quantity, or (actual - standard) x actual for price.",
+      "Variances are read together: a price improvement can raise quantity and efficiency variances.",
+      "Sunk cost stays out of the decision, opportunity cost always enters.",
+      "A special order is accepted with idle capacity and no effect on the normal price.",
+      "Breakeven = fixed cost / contribution per unit.",
+      "Common error: charging fixed cost into a short-term decision.",
+      "Common error: using one company-wide overhead rate across divisions with different activities.",
+      "Common error: comparing actual with the original budget when volume changed."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند د يجمع القياس والقرار: سلوك التكلفة والتحميل والانحرافات من جهة، والتعادل وتكلفة الفرصة والتكلفة الحدية من جهة أخرى. والقاعدة الجامعة: كل رقم تكلفة يُستخدم في الغرض الذي بُني له، والانحراف يُفسَّر بسببه لا بمقداره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Area D joins measurement and decision: cost behaviour, absorption and variances on one side, breakeven, opportunity cost and marginal cost on the other. The governing rule: every cost number is used for the purpose it was built for, and a variance is explained by its cause rather than its size."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "التعادل بالوحدات",
+       "التكاليف الثابتة ÷ هامش المساهمة للوحدة",
+       "حجم التعادل"
+      ],
+      [
+       "هامش المساهمة",
+       "سعر البيع − التكلفة المتغيرة للوحدة",
+       "قرارات قصيرة الأجل"
+      ],
+      [
+       "انحراف سعر المواد",
+       "(السعر الفعلي − المعياري) × الكمية الفعلية",
+       "المشتريات"
+      ],
+      [
+       "انحراف كمية المواد",
+       "(الكمية الفعلية − المعيارية) × السعر المعياري",
+       "الإنتاج"
+      ],
+      [
+       "انحراف معدل العمالة",
+       "(المعدل الفعلي − المعياري) × الساعات الفعلية",
+       "الموارد البشرية"
+      ],
+      [
+       "انحراف كفاءة العمالة",
+       "(الساعات الفعلية − المعيارية) × المعدل المعياري",
+       "الإنتاج"
+      ],
+      [
+       "معدل التحميل",
+       "التكاليف غير المباشرة المخططة ÷ أساس النشاط المخطط",
+       "تحميل التكلفة"
+      ],
+      [
+       "العائد على الاستثمار",
+       "الربح التشغيلي ÷ الأصول المستخدمة",
+       "قياس الأداء"
+      ],
+      [
+       "الدخل المتبقي",
+       "الربح التشغيلي − (تكلفة رأس المال × الأصول)",
+       "قرار الاستثمار"
+      ]
+     ],
+     "title": "معادلات البند د"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Breakeven units",
+       "Fixed cost / contribution per unit",
+       "Breakeven volume"
+      ],
+      [
+       "Contribution per unit",
+       "Price - variable cost per unit",
+       "Short-term decisions"
+      ],
+      [
+       "Material price variance",
+       "(Actual price - standard) x actual quantity",
+       "Purchasing"
+      ],
+      [
+       "Material quantity variance",
+       "(Actual quantity - standard) x standard price",
+       "Production"
+      ],
+      [
+       "Labour rate variance",
+       "(Actual rate - standard) x actual hours",
+       "Human resources"
+      ],
+      [
+       "Labour efficiency variance",
+       "(Actual hours - standard) x standard rate",
+       "Production"
+      ],
+      [
+       "Overhead rate",
+       "Planned overhead / planned activity base",
+       "Absorption"
+      ],
+      [
+       "Return on investment",
+       "Operating profit / assets employed",
+       "Performance"
+      ],
+      [
+       "Residual income",
+       "Operating profit - (cost of capital x assets)",
+       "Investment decisions"
+      ]
+     ],
+     "title": "Area D equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إدارة التكلفة ومقاييس الأداء",
+  "sub": "البند الرابع في FMAA بوزن ٢٠٪: سلوك التكلفة والتحميل والانحرافات، ربحية المنتج والعميل والعائد على الاستثمار، وقرارات التعادل والتكلفة الحدية — بمثال محلول.",
+  "tree": [
+   {
+    "t": "قياس التكلفة",
+    "kids": [
+     "سلوك التكلفة",
+     "فعلية وعادية ومعيارية",
+     "أنظمة تكلفة المنتج"
+    ]
+   },
+   {
+    "t": "التكاليف غير المباشرة",
+    "kids": [
+     "التصنيف",
+     "مستوى الشركة والأقسام",
+     "التوزيع على المنتجات"
+    ]
+   },
+   {
+    "t": "الانحرافات",
+    "kids": [
+     "الموازنة المرنة",
+     "السعر والكمية",
+     "المعدل والكفاءة"
+    ]
+   },
+   {
+    "t": "قياس الأداء",
+    "kids": [
+     "ربحية المنتج",
+     "ربحية العميل",
+     "ROI والدخل المتبقي"
+    ]
+   },
+   {
+    "t": "قرارات التكلفة",
+    "kids": [
+     "التعادل",
+     "الغارقة والفرصة",
+     "الحدية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "تكاليف ثابتة ٩٠٬٠٠٠ وسعر ٤٠ وتكلفة متغيرة ٢٣. التعادل بالوحدات:",
+    "opts": [
+     "٥٬٢٩٤",
+     "٣٬٩١٣",
+     "٢٬٢٥٠",
+     "٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٬٠٠٠ ÷ (٤٠ − ٢٣) = ٩٠٬٠٠٠ ÷ ١٧ ≈ ٥٬٢٩٤.",
+    "whyopt": [
+     "صحيح.",
+     "قسمة على السعر خطأ.",
+     "قسمة على المتغيرة خطأ.",
+     "رقم اعتباطي."
+    ]
+   },
+   {
+    "q": "أنفقت الشركة ٥٠٬٠٠٠ على دراسة جدوى لمشروع قررت إلغاءه. التكلفة في قرار الإلغاء:",
+    "opts": [
+     "تؤخذ بالكامل",
+     "غارقة ولا تدخل",
+     "تؤخذ نصفها",
+     "تكلفة فرصة"
+    ],
+    "a": 1,
+    "why": "الدراسة تمت ولا تُسترد، فلا تؤثر في قرار المستقبل.",
+    "whyopt": [
+     "تخالف مفهوم الغارقة.",
+     "صحيح.",
+     "لا تجزئة.",
+     "ليست فرصة بديلة."
+    ]
+   },
+   {
+    "q": "طاقة فائضة وطلب خاص بسعر أقل من التكلفة الكاملة وأعلى من المتغيرة. القرار:",
+    "opts": [
+     "الرفض",
+     "القبول إن لم يؤثر على السعر العادي",
+     "القبول دائمًا",
+     "رفع السعر"
+    ],
+    "a": 1,
+    "why": "المساهمة الإضافية موجبة والطاقة فائضة، بشرط عدم تأثر العملاء الحاليين.",
+    "whyopt": [
+     "يرفض مساهمة موجبة.",
+     "صحيح.",
+     "يشترط عدم التأثير.",
+     "ليس بالضرورة."
+    ]
+   },
+   {
+    "q": "معدل تحميل = تكاليف غير مباشرة مخططة ٢٤٠٬٠٠٠ ÷ ١٢٬٠٠٠ ساعة. المعدل:",
+    "opts": [
+     "٢٠ للساعة",
+     "١٢ للساعة",
+     "٢٤ للساعة",
+     "٢٤٠ للساعة"
+    ],
+    "a": 0,
+    "why": "٢٤٠٬٠٠٠ ÷ ١٢٬٠٠٠ = ٢٠.",
+    "whyopt": [
+     "صحيح.",
+     "خطأ حسابي.",
+     "خطأ حسابي.",
+     "خطأ حسابي."
+    ]
+   },
+   {
+    "q": "انحراف كمية المواد غير المؤاتي يعني:",
+    "opts": [
+     "شراء بأعلى من المعيار",
+     "استخدام كمية أكبر من المعيار",
+     "سعر بيع أقل",
+     "طاقة غير مستغلة"
+    ],
+    "a": 1,
+    "why": "انحراف الكمية يقيس فرق الاستخدام عن المعيار بالأسعار المعيارية.",
+    "whyopt": [
+     "هذا انحراف السعر.",
+     "صحيح.",
+     "لا علاقة بالبيع.",
+     "هذا انحراف الطاقة."
+    ]
+   },
+   {
+    "q": "التكلفة المتدرجة (Step cost) مثالها:",
+    "opts": [
+     "المواد المباشرة",
+     "مشرف لكل ٢٬٠٠٠ ساعة",
+     "إيجار ثابت سنوي",
+     "عمولة بيع"
+    ],
+    "a": 1,
+    "why": "تقفز عند حدود محددة ثم تثبت، وهذا مثالها النموذجي.",
+    "whyopt": [
+     "المواد متغيرة خطية.",
+     "صحيح.",
+     "الإيجار ثابت لا متدرج.",
+     "العمولة متغيرة."
+    ]
+   },
+   {
+    "q": "العائد على الاستثمار ١٥٪ وتكلفة رأس المال ١٠٪. مشروع جديد بعائد ١٢٪:",
+    "opts": [
+     "يُرفض بـROI ويُقبل بالدخل المتبقي",
+     "يُقبل بالاثنين",
+     "يُرفض بالاثنين",
+     "لا يظهر في أي منهما"
+    ],
+    "a": 0,
+    "why": "ROI يقارن بمتوسط القسم فيرفضه، والدخل المتبقي يقارن بتكلفة رأس المال فيقبله.",
+    "whyopt": [
+     "صحيح: هذا صراع المقاييس.",
+     "ROI قد يرفضه.",
+     "الدخل المتبقي يقبله.",
+     "كلاهما يقيسه."
+    ]
+   },
+   {
+    "q": "أي تكلفة تُستبعد من قرار قصير الأجل؟",
+    "opts": [
+     "تكلفة الفرصة",
+     "التكلفة الغارقة",
+     "التكلفة الحدية",
+     "التكلفة المتغيرة"
+    ],
+    "a": 1,
+    "why": "الغارقة حدثت ولا تُسترد فلا تؤثر في القرار.",
+    "whyopt": [
+     "الفرصة تدخل دائمًا.",
+     "صحيح.",
+     "الحدية أساس القرار.",
+     "المتغيرة تدخل."
+    ]
+   },
+   {
+    "q": "ربحية العميل تُحسب بعد خصم:",
+    "opts": [
+     "التكاليف الثابتة للشركة",
+     "تكاليف خدمة العميل المباشرة",
+     "الإهلاك فقط",
+     "الضرائب"
+    ],
+    "a": 1,
+    "why": "الخصومات والمرتجعات والتوصيل وشروط السداد هي تكاليف خدمة العميل.",
+    "whyopt": [
+     "توزيعها تحكمي.",
+     "صحيح.",
+     "الإهلاك ليس خاصًا بالعميل.",
+     "الضرائب ليست تكلفة عميل."
+    ]
+   },
+   {
+    "q": "هامش مساهمة الوحدة ١٧ والتكاليف الثابتة ٩٠٬٠٠٠. لتحقيق ربح ٣٤٬٠٠٠ الحجم المطلوب:",
+    "opts": [
+     "٧٬٢٩٤",
+     "٥٬٢٩٤",
+     "٢٬٠٠٠",
+     "٧٬٥٠٠"
+    ],
+    "a": 0,
+    "why": "(٩٠٬٠٠٠ + ٣٤٬٠٠٠) ÷ ١٧ = ٧٬٢٩٤.",
+    "whyopt": [
+     "صحيح.",
+     "هذا التعادل.",
+     "هذا الربح مقسومًا على ١٧.",
+     "رقم اعتباطي."
+    ]
+   },
+   {
+    "q": "انحراف معدل العمالة مؤاتٍ وانحراف الكفاءة غير مؤاتٍ في نفس الوقت. التفسير المرجح:",
+    "opts": [
+     "عمالة أقل مهارة",
+     "عمالة أعلى مهارة",
+     "خطأ في القياس",
+     "زيادة الإنتاج"
+    ],
+    "a": 0,
+    "why": "العمالة الأقل مهارة أرخص في المعدل لكنها أبطأ فتزيد الساعات.",
+    "whyopt": [
+     "صحيح.",
+     "العكس هو المتوقع مع الأجر الأعلى.",
+     "محتمل لكن ليس التفسير المنهجي.",
+     "الحجم يعالَج بالموازنة المرنة."
+    ]
+   },
+   {
+    "q": "أساس التوزيع المنطقي للتكاليف غير المباشرة في قسم يعتمد على الآلات:",
+    "opts": [
+     "ساعات العمل المباشر",
+     "ساعات الآلة",
+     "قيمة المبيعات",
+     "عدد الموظفين"
+    ],
+    "a": 1,
+    "why": "الأساس يجب أن يعكس استهلاك المورد المسبب للتكلفة.",
+    "whyopt": [
+     "مناسب لقسم يدوي.",
+     "صحيح.",
+     "لا يعكس الاستهلاك.",
+     "لا يعكس الاستهلاك."
+    ]
+   },
+   {
+    "q": "الفرق بين التكلفة الفعلية والعادية:",
+    "opts": [
+     "لا فرق",
+     "العادية تُحمّل بمعدل مخطط مقدّمًا",
+     "الفعلية تُحمّل مقدّمًا",
+     "العادية لا تُسجل"
+    ],
+    "a": 1,
+    "why": "العادية تستخدم معدلًا مخططًا لتفادي تأخر البيانات الفعلية.",
+    "whyopt": [
+     "يوجد فرق في التوقيت.",
+     "صحيح.",
+     "العكس.",
+     "تُسجل وتُقارن."
+    ]
+   },
+   {
+    "q": "قرار الصنع أو الشراء يعتمد على:",
+    "opts": [
+     "التكلفة الكاملة",
+     "التكاليف المتغيرة المتجنبة وتكلفة الفرصة",
+     "التكاليف الغارقة",
+     "سعر السوق فقط"
+    ],
+    "a": 1,
+    "why": "المقارنة تكون بين ما يُوفَّر فعليًا من تكاليف وما يُدفع للمورد.",
+    "whyopt": [
+     "تشمل تكاليف لا تتجنب.",
+     "صحيح.",
+     "الغارقة لا تدخل.",
+     "السعر وحده لا يكفي."
+    ]
+   },
+   {
+    "q": "الموازنة المرنة تُستخدم في تحليل الانحرافات لأنها:",
+    "opts": [
+     "تُعد قبل السنة فقط",
+     "تعزل أثر الحجم",
+     "تلغي التكاليف الثابتة",
+     "تعتمد على الفعلي"
+    ],
+    "a": 1,
+    "why": "بإعادة الصياغة عند الحجم الفعلي يبقى الفرق بسبب الأداء.",
+    "whyopt": [
+     "تُعد للقياس أيضًا.",
+     "صحيح.",
+     "الثابتة تبقى.",
+     "تُبنى على المعايير."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح لماذا لا تُستخدم التكلفة الغارقة في القرار وتُستخدم تكلفة الفرصة.",
+    "a": [
+     "الغارقة مبلغ أُنفق فعلًا ولا يمكن استرداده بأي قرار، فإدخالها يجعل القرار يعتمد على الماضي لا على المستقبل.",
+     "تكلفة الفرصة هي قيمة البديل المتنازل عنه عند اختيار بديل، وهي تكلفة حقيقية لأنها تمنع منفعة كان يمكن تحقيقها.",
+     "مثال: آلة مشتراة بـ٥٠٠٬٠٠٠ لا تُباع — ثمنها غارق؛ لكن استخدامها في طلب خاص يمنع استخدامها لعميل عادي، وهامشه المفقود هو تكلفة الفرصة."
+    ]
+   },
+   {
+    "q": "كيف تُقرأ الانحرافات معًا لتحديد السبب الحقيقي؟",
+    "a": [
+     "انحراف السعر المؤاتي مع انحراف كمية وكفاءة غير مؤاتٍ يشير إلى مواد أرخص أو أقل جودة استهلكت أكثر وأبطأت الإنتاج.",
+     "وانحراف معدل مؤاتٍ مع كفاءة غير مؤاتية يشير إلى عمالة أقل مهارة: أجر أقل وساعات أكثر.",
+     "ولذلك لا يُكافأ مدير على انحراف واحد بمعزل عن الآخرين، ويُقرأ صافي الانحرافات مع مؤشرات الجودة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Cost Management and Performance Metrics",
+  "sub": "The fourth FMAA area at 20%: cost behaviour, absorption and variances, product, customer and return measures, and breakeven and marginal decisions, fully worked.",
+  "tree": [
+   {
+    "t": "Cost measurement",
+    "kids": [
+     "Cost behaviour",
+     "Actual, normal, standard",
+     "Product costing systems"
+    ]
+   },
+   {
+    "t": "Overhead",
+    "kids": [
+     "Classification",
+     "Corporate vs departmental",
+     "Allocation to products"
+    ]
+   },
+   {
+    "t": "Variances",
+    "kids": [
+     "Flexible budget",
+     "Price and quantity",
+     "Rate and efficiency"
+    ]
+   },
+   {
+    "t": "Performance",
+    "kids": [
+     "Product profitability",
+     "Customer profitability",
+     "ROI and residual income"
+    ]
+   },
+   {
+    "t": "Cost for decisions",
+    "kids": [
+     "Breakeven",
+     "Sunk and opportunity",
+     "Marginal"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Fixed cost 90,000, price 40 and variable cost 23. Breakeven units:",
+    "opts": [
+     "5,294",
+     "3,913",
+     "2,250",
+     "5,000"
+    ],
+    "a": 0,
+    "why": "90,000 / (40 - 23) = 90,000 / 17, about 5,294.",
+    "whyopt": [
+     "Correct.",
+     "Dividing by price is wrong.",
+     "Dividing by variable cost is wrong.",
+     "No basis."
+    ]
+   },
+   {
+    "q": "A company spent 50,000 on a feasibility study for a project it has now cancelled. In the cancellation decision the cost is:",
+    "opts": [
+     "Fully relevant",
+     "Sunk and excluded",
+     "Half relevant",
+     "An opportunity cost"
+    ],
+    "a": 1,
+    "why": "The study is done and unrecoverable, so it cannot affect a future decision.",
+    "whyopt": [
+     "Contradicts the sunk cost idea.",
+     "Correct.",
+     "No splitting.",
+     "It is not an alternative."
+    ]
+   },
+   {
+    "q": "With idle capacity, a special order priced below full cost but above variable cost should be:",
+    "opts": [
+     "Rejected",
+     "Accepted if it does not affect the normal price",
+     "Always accepted",
+     "Repriced higher"
+    ],
+    "a": 1,
+    "why": "Incremental contribution is positive with idle capacity, provided existing customers are unaffected.",
+    "whyopt": [
+     "Rejects a positive contribution.",
+     "Correct.",
+     "The condition matters.",
+     "Not necessarily."
+    ]
+   },
+   {
+    "q": "Overhead rate = planned overhead 240,000 / 12,000 hours. The rate is:",
+    "opts": [
+     "20 an hour",
+     "12 an hour",
+     "24 an hour",
+     "240 an hour"
+    ],
+    "a": 0,
+    "why": "240,000 / 12,000 = 20.",
+    "whyopt": [
+     "Correct.",
+     "Arithmetic error.",
+     "Arithmetic error.",
+     "Arithmetic error."
+    ]
+   },
+   {
+    "q": "An unfavourable material quantity variance means:",
+    "opts": [
+     "Bought above standard",
+     "Used more than the standard quantity",
+     "Sold at a lower price",
+     "Idle capacity"
+    ],
+    "a": 1,
+    "why": "The quantity variance measures usage against standard at standard prices.",
+    "whyopt": [
+     "That is the price variance.",
+     "Correct.",
+     "Unrelated to selling.",
+     "That is a capacity variance."
+    ]
+   },
+   {
+    "q": "A step cost example is:",
+    "opts": [
+     "Direct materials",
+     "One supervisor per 2,000 hours",
+     "Fixed annual rent",
+     "Sales commission"
+    ],
+    "a": 1,
+    "why": "It jumps at thresholds then stays flat, which is the classic example.",
+    "whyopt": [
+     "Materials are linear variable.",
+     "Correct.",
+     "Rent is fixed, not stepped.",
+     "Commission is variable."
+    ]
+   },
+   {
+    "q": "ROI is 15% and the cost of capital 10%. A new project returning 12% would be:",
+    "opts": [
+     "Rejected by ROI and accepted by residual income",
+     "Accepted by both",
+     "Rejected by both",
+     "Shown by neither"
+    ],
+    "a": 0,
+    "why": "ROI compares with the divisional average and rejects it, while residual income compares with the cost of capital and accepts.",
+    "whyopt": [
+     "Correct: the measure conflict.",
+     "ROI may reject it.",
+     "Residual income accepts.",
+     "Both measure it."
+    ]
+   },
+   {
+    "q": "Which cost is excluded from a short-term decision?",
+    "opts": [
+     "Opportunity cost",
+     "Sunk cost",
+     "Marginal cost",
+     "Variable cost"
+    ],
+    "a": 1,
+    "why": "A sunk cost has occurred and is unrecoverable, so it cannot affect the decision.",
+    "whyopt": [
+     "Opportunity always enters.",
+     "Correct.",
+     "Marginal is the basis.",
+     "Variable enters."
+    ]
+   },
+   {
+    "q": "Customer profitability is computed after deducting:",
+    "opts": [
+     "Company fixed costs",
+     "The direct cost of serving that customer",
+     "Depreciation only",
+     "Taxes"
+    ],
+    "a": 1,
+    "why": "Discounts, returns, delivery and payment terms are the cost of serving the customer.",
+    "whyopt": [
+     "Allocating them is arbitrary.",
+     "Correct.",
+     "Depreciation is not customer specific.",
+     "Tax is not a customer cost."
+    ]
+   },
+   {
+    "q": "Contribution per unit is 17 and fixed cost 90,000. Volume for a profit of 34,000:",
+    "opts": [
+     "7,294",
+     "5,294",
+     "2,000",
+     "7,500"
+    ],
+    "a": 0,
+    "why": "(90,000 + 34,000) / 17 = 7,294.",
+    "whyopt": [
+     "Correct.",
+     "That is breakeven.",
+     "That is profit divided by 17.",
+     "No basis."
+    ]
+   },
+   {
+    "q": "A favourable labour rate variance with an unfavourable efficiency variance suggests:",
+    "opts": [
+     "Less skilled labour",
+     "More skilled labour",
+     "A measurement error",
+     "Higher output"
+    ],
+    "a": 0,
+    "why": "Cheaper labour costs less per hour but takes longer, raising hours.",
+    "whyopt": [
+     "Correct.",
+     "The opposite would be expected with higher pay.",
+     "Possible but not the standard reading.",
+     "Volume is handled by the flexible budget."
+    ]
+   },
+   {
+    "q": "The logical allocation base for overhead in a machine-intensive department is:",
+    "opts": [
+     "Direct labour hours",
+     "Machine hours",
+     "Sales value",
+     "Headcount"
+    ],
+    "a": 1,
+    "why": "The base must reflect consumption of the resource that causes the cost.",
+    "whyopt": [
+     "Fits a manual department.",
+     "Correct.",
+     "Does not reflect consumption.",
+     "Does not reflect consumption."
+    ]
+   },
+   {
+    "q": "The difference between actual and normal cost is:",
+    "opts": [
+     "None",
+     "Normal cost is applied at a predetermined rate",
+     "Actual cost is applied in advance",
+     "Normal cost is never recorded"
+    ],
+    "a": 1,
+    "why": "Normal costing uses a planned rate to avoid waiting for actual data.",
+    "whyopt": [
+     "The difference is timing.",
+     "Correct.",
+     "The reverse.",
+     "It is recorded and compared."
+    ]
+   },
+   {
+    "q": "A make-or-buy decision rests on:",
+    "opts": [
+     "Full cost",
+     "Avoidable variable costs and opportunity cost",
+     "Sunk costs",
+     "Market price alone"
+    ],
+    "a": 1,
+    "why": "The comparison is between the cost actually avoided and what the supplier charges.",
+    "whyopt": [
+     "Includes costs that remain.",
+     "Correct.",
+     "Sunk costs are excluded.",
+     "Price alone is insufficient."
+    ]
+   },
+   {
+    "q": "The flexible budget is used in variance analysis because it:",
+    "opts": [
+     "Is prepared only before the year",
+     "Isolates the volume effect",
+     "Removes fixed costs",
+     "Uses actuals"
+    ],
+    "a": 1,
+    "why": "Restating at actual volume leaves the difference attributable to performance.",
+    "whyopt": [
+     "It is also a measurement tool.",
+     "Correct.",
+     "Fixed cost stays.",
+     "It uses standards."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain why sunk cost is excluded from a decision while opportunity cost is included.",
+    "a": [
+     "A sunk cost has already been spent and cannot be recovered by any decision, so including it makes the decision depend on the past rather than the future.",
+     "Opportunity cost is the value of the alternative given up, and it is a real cost because it forgoes a benefit that could have been obtained.",
+     "Example: a machine bought for 500,000 that cannot be sold is a sunk cost; using it for a special order blocks a regular customer, and the lost contribution is the opportunity cost."
+    ]
+   },
+   {
+    "q": "How are variances read together to identify the real cause?",
+    "a": [
+     "A favourable price variance with unfavourable quantity and efficiency variances points to cheaper or lower-grade material that consumed more and slowed production.",
+     "A favourable rate variance with an unfavourable efficiency variance points to less skilled labour: lower pay and more hours.",
+     "No manager should be rewarded on one variance in isolation; net variances are read alongside quality indicators."
+    ]
+   }
+  ]
+ }
+}

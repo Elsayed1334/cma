@@ -1,0 +1,1019 @@
+{
+ "slug": "fmaa-e",
+ "crumb_ar": "FMAA · البند هـ · ١٠٪ من الامتحان",
+ "crumb_en": "FMAA · Area E · 10% of the exam",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأخلاقيات في FMAA ليست قائمة فضائل بل إجراء: كيف تعرف أن القرار فيه مشكلة، وماذا تفعل عندما تعرف. والامتحان يسأل عن الخطوة التالية الصحيحة في موقف، لا عن رأي أخلاقي. والقاعدة العامة التي تحل أغلب الأسئلة: اتبع سياسة المنشأة أولًا، ثم تصعّد للمستوى الأعلى، ثم استشر جهة مختصة، ولا تشارك في الفعل ولا تتستر عليه."
+    },
+    {
+     "type": "p",
+     "t": "ومعنى ذلك أن الأخلاق ليست نقيض الربح: التقارير الصادقة تحمي الشركة من قرارات مبنية على أرقام مزيفة، والاحتيال في أي شكل ينتهي بخسارة أكبر من المكسب الذي يحققه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Ethics in FMAA is not a list of virtues but a procedure: how to recognise that a decision has a problem, and what to do once you know. The exam asks for the correct next step in a situation, not for a moral opinion. The general rule that settles most questions: follow the organisation policy first, escalate to the next level, consult a qualified party, and neither participate in the act nor conceal it."
+    },
+    {
+     "type": "p",
+     "t": "This means ethics is not the opposite of profit: honest reporting protects a company from decisions built on false numbers, and fraud in any form ends in a loss larger than its gain."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) أخلاقيات الأعمال والقرار الأخلاقي"
+    },
+    {
+     "type": "p",
+     "t": "القرار الأخلاقي يُختبر بثلاثة أسئلة: هل هو قانوني؟ وهل هو عادل لكل الأطراف المتأثرة؟ وهل أقبله لو نُشر على الملأ؟ وإذا كان القرار يخالف سياسة المنشأة أو القانون فلا مجال للموازنة بين المنافع. وأخلاقيات الأعمال تشمل أيضًا تضارب المصالح، والهدايا، واستخدام معلومات داخلية، والتعامل مع الموردين، والإفصاح عن الأخطاء."
+    },
+    {
+     "type": "h",
+     "t": "ب) أنواع الاحتيال في الأعمال"
+    },
+    {
+     "type": "p",
+     "t": "الاحتيال في التقارير المالية: تحسين الأرقام أو إخفاء التزامات لتضليل المستخدمين. والاحتيال في الأصول: اختلاس نقد أو مخزون أو أصول، ويُكتشف غالبًا بغياب مستند أو تكرار دفع أو فروق جرد. واحتيال الموظفين مقابل احتيال الإدارة: الأول يخفي بالضوابط، والثاني أخطر لأن من يستطيع تجاوز الضوابط هو من يصممها."
+    },
+    {
+     "type": "h",
+     "t": "ج) بيان IMA للممارسة المهنية الأخلاقية"
+    },
+    {
+     "type": "p",
+     "t": "البيان يقوم على أربعة مبادئ توجّه النية: الصدق، والعدالة، والموضوعية، والمسؤولية. وأربعة معايير تحكم السلوك: الكفاءة (تطوير المعرفة وأداء العمل بالمستوى المطلوب)، والسرية (عدم إفشاء المعلومة إلا بإذن أو إلزام قانوني)، والنزاهة (تجنب تضارب المصالح ورفض التأثير على الحكم)، والمصداقية (إبلاغ المعلومات بعدالة وشفافية وتأخير أي عائق). والسرية ليست حجبًا عن الجهة المختصة داخل المنشأة أو عن المراجع."
+    },
+    {
+     "type": "h",
+     "t": "د) مثلث الاحتيال"
+    },
+    {
+     "type": "p",
+     "t": "الاحتيال يحتاج ثلاثة عناصر معًا: ضغط أو حافز (هدف أداء، دين شخصي، مكافأة مرتبطة بالربح)، وفرصة (ضعف رقابة، صلاحيات واسعة، احتكار معرفة)، وتبرير (الشركة مدينة لي، الكل يفعل ذلك). والضوابط تعمل على الفرصة لأنها الضلع الذي تستطيع المنشأة إغلاقه فعلًا."
+    },
+    {
+     "type": "h",
+     "t": "هـ) تقييم المعضلة وحلها"
+    },
+    {
+     "type": "p",
+     "t": "الخطوات: اجمع الوقائع، حدد القضايا الأخلاقية، راجع سياسة المنشأة والقانون والمعايير، استشر المشرف أو لجنة الأخلاقيات أو المستشار القانوني، ثم اتخذ القرار ووثّقه. وإذا لم يُحل داخل المنشأة فقد يصل الأمر إلى التصعيد خارجها، وقد يصل في حالات معينة إلى الاستقالة — لكنها الخطوة الأخيرة لا الأولى، وبعد استنفاد القنوات."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Business ethics and ethical decisions"
+    },
+    {
+     "type": "p",
+     "t": "An ethical decision is tested by three questions: is it legal, is it fair to every affected party, and would I accept it if published? If the decision breaches policy or law there is no trade-off to weigh. Business ethics also covers conflicts of interest, gifts, use of inside information, dealing with suppliers and disclosing errors."
+    },
+    {
+     "type": "h",
+     "t": "B) Types of business fraud"
+    },
+    {
+     "type": "p",
+     "t": "Fraudulent financial reporting improves the numbers or hides liabilities to mislead users. Asset misappropriation steals cash, inventory or assets and is often found through missing documents, duplicate payments or count differences. Employee fraud differs from management fraud: the first is contained by controls, while the second is more dangerous because whoever can override controls often designs them."
+    },
+    {
+     "type": "h",
+     "t": "C) The IMA Statement of Ethical Professional Practice"
+    },
+    {
+     "type": "p",
+     "t": "The statement rests on four principles guiding intent: honesty, fairness, objectivity and responsibility. Four standards govern conduct: competence (develop knowledge and perform to the required level), confidentiality (do not disclose except with authorisation or legal obligation), integrity (avoid conflicts of interest and refuse to be influenced), and credibility (communicate information fairly and disclose any impediment). Confidentiality is not a shield against the appropriate internal authority or the auditor."
+    },
+    {
+     "type": "h",
+     "t": "D) The fraud triangle"
+    },
+    {
+     "type": "p",
+     "t": "Fraud needs three elements together: pressure or incentive (a performance target, personal debt, profit-linked pay), opportunity (weak control, wide authority, monopoly over information) and rationalisation (the company owes me, everyone does it). Controls act on opportunity because it is the side the organisation can actually close."
+    },
+    {
+     "type": "h",
+     "t": "E) Evaluating and resolving an ethical issue"
+    },
+    {
+     "type": "p",
+     "t": "The steps are: gather the facts, identify the ethical issues, review policy, law and standards, consult the supervisor, the ethics committee or legal counsel, then decide and document. If it cannot be resolved inside the organisation it may be escalated externally, and in some cases resignation follows, but that is the last step, not the first, and only after the channels are exhausted."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، أكثر المواقف تكرارًا ليس الاختلاس بل ضغط على الأرقام: تأجيل مصروف، تقديم إيراد، تغيير تقدير مخصص، إخفاء التزام. والموقف المهني الصحيح ليس الرفض الصامت ولا التنفيذ ثم الشكوى، بل الاعتراض المكتوب والتصعيد عبر القنوات، وتوثيق الطلب وردّك."
+    },
+    {
+     "type": "p",
+     "t": "والمحاسب الذي ينفذ تعليمات مضللة يتحمل مسؤولية مهنية حتى لو كان الآمر مديره، لأن المعايير تحكم سلوك الفرد لا سلوك المنشأة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice the commonest situation is not theft but pressure on the numbers: deferring an expense, pulling revenue forward, changing an allowance estimate, hiding a liability. The professional response is neither silent refusal nor compliance followed by complaint, but a written objection, escalation through the channels, and a record of the request and your response."
+    },
+    {
+     "type": "p",
+     "t": "An accountant who carries out misleading instructions carries professional responsibility even when the instruction came from a manager, because the standards govern the individual, not the organisation."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "موقف: مديرك يطلب تأجيل تسجيل مصروف ٨٠٬٠٠٠ للشهر القادم «لأننا سنحقق الهدف بهذا الشهر فقط»، والمصروف مستحق وموثق."
+    },
+    {
+     "type": "calc",
+     "title": "تحليل الموقف",
+     "lines": [
+      [
+       "القضية: الاعتراف بالمصروف في فترته (الاستحقاق والمصداقية)",
+       "مخالفة معيار أخلاقي وقاعدة محاسبية"
+      ],
+      [
+       "الأطراف المتأثرة",
+       "الملاك، المستثمرون، البنك، الزملاء، المدير نفسه"
+      ],
+      [
+       "الخطوة الأولى",
+       "مراجعة السياسة المحاسبية وسياسة المنشأة"
+      ],
+      [
+       "الخطوة الثانية",
+       "إبلاغ المدير بالنتيجة كتابةً: التأجيل يخالف الاستحقاق"
+      ],
+      [
+       "الخطوة الثالثة",
+       "التصعيد للمدير المالي أو لجنة الأخلاقيات عند الإصرار"
+      ],
+      [
+       "الخطوة الأخيرة",
+       "التصعيد خارج المنشأة عند بقاء المخالفة ووثّق كل خطوة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "التحليل بالأرقام: تأجيل ٨٠٬٠٠٠ يرفع ربح الشهر بنفس المبلغ ويخفض ربح الشهر القادم، فالمجموع لا يتغير — أي أن الأثر الحقيقي ليس في الربح الكلي بل في تضليل قارئ القوائم وفي مكافأة مرتبطة بربح شهر واحد. ولهذا لا يوجد مبرر «مؤقت» لتأجيل مصروف مستحق."
+    },
+    {
+     "type": "p",
+     "t": "والصياغة العملية للرد: «المصروف مستحق وموثق، وتسجيله في الشهر القادم يخالف سياسة الاستحقاق وسيظهر فرقًا عند المراجعة؛ أطلب تعليماتك كتابةً إذا كان هناك سبب نظامي للتأجيل». هذا الرد لا يتهم أحدًا، ويترك أثرًا مكتوبًا، ويحمي المحاسب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Situation: your manager asks you to defer recording an 80,000 expense to next month, saying the target is only missed this month, and the expense is accrued and documented."
+    },
+    {
+     "type": "calc",
+     "title": "Analysing the situation",
+     "lines": [
+      [
+       "Issue: recognising the expense in its period (accrual and credibility)",
+       "A breach of an ethical standard and an accounting rule"
+      ],
+      [
+       "Affected parties",
+       "Owners, investors, the bank, colleagues, the manager himself"
+      ],
+      [
+       "First step",
+       "Review the accounting policy and the organisation policy"
+      ],
+      [
+       "Second step",
+       "Tell the manager in writing that deferral breaches accrual"
+      ],
+      [
+       "Third step",
+       "Escalate to the CFO or the ethics committee if insisted on"
+      ],
+      [
+       "Last step",
+       "Escalate externally if the breach stands, documenting every step"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In numbers: deferring 80,000 raises this month profit by the same amount and lowers next month, so the total is unchanged. The real effect is not on total profit but on misleading the reader of the statements and on a bonus tied to a single month, which is why no temporary justification exists for deferring an accrued expense."
+    },
+    {
+     "type": "p",
+     "t": "The practical wording of the reply: the expense is accrued and documented, recording it next month breaches the accrual policy and will show up in the audit, and I ask for written instructions if there is a regulatory reason to defer. That reply accuses nobody, leaves a written trail and protects the accountant."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القاعدة العملية: سياسة المنشأة ثم التصعيد ثم الاستشارة، ولا مشاركة ولا تستر.",
+      "المبادئ الأربعة: الصدق والعدالة والموضوعية والمسؤولية. والمعايير الأربعة: الكفاءة والسرية والنزاهة والمصداقية.",
+      "السرية ليست حجبًا عن الجهة المختصة أو المراجع.",
+      "مثلث الاحتيال: ضغط وفرصة وتبرير؛ والضوابط تعمل على الفرصة.",
+      "احتيال الإدارة أخطر من احتيال الموظف لأن من يتجاوز الضوابط غالبًا هو من يصممها.",
+      "الاستقالة خطوة أخيرة بعد استنفاد القنوات لا أول رد فعل.",
+      "خطأ شائع: اعتبار التأجيل المؤقت للمصروف تصرفًا مقبولًا — الاستحقاق لا يقبل التأجيل.",
+      "خطأ شائع: كتم المخالفة حفاظًا على السرية المهنية."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The practical rule: organisation policy, then escalation, then consultation, and neither participation nor concealment.",
+      "Four principles: honesty, fairness, objectivity and responsibility. Four standards: competence, confidentiality, integrity and credibility.",
+      "Confidentiality is not a shield against the appropriate authority or the auditor.",
+      "The fraud triangle: pressure, opportunity, rationalisation, and controls act on opportunity.",
+      "Management fraud is more dangerous than employee fraud because whoever overrides controls often designs them.",
+      "Resignation is a last step after the channels are exhausted, not a first reaction.",
+      "Common error: treating a temporary deferral of an expense as acceptable; accrual does not allow deferral.",
+      "Common error: concealing a breach in the name of professional confidentiality."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند هـ يعطي إجراءً لا خطبة: القرار الأخلاقي يُختبر بالقانون والعدالة والعلن، والاحتيال يُفهم بمثلثه، والمعضلة تُحل بخطوات موثقة تبدأ بالسياسة وتنتهي بالتصعيد. والقاعدة الجامعة: المحاسب مسؤول عن سلوكه حتى لو جاءه الأمر من أعلى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Area E supplies a procedure rather than a sermon: an ethical decision is tested by legality, fairness and publicity, fraud is understood through its triangle, and a dilemma is resolved through documented steps from policy to escalation. The governing rule: the accountant is responsible for his own conduct even when the instruction comes from above."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "الأداة",
+      "المحتوى",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "المبادئ الأربعة",
+       "الصدق، العدالة، الموضوعية، المسؤولية",
+       "توجيه النية"
+      ],
+      [
+       "المعايير الأربعة",
+       "الكفاءة، السرية، النزاهة، المصداقية",
+       "حكم السلوك"
+      ],
+      [
+       "مثلث الاحتيال",
+       "ضغط + فرصة + تبرير",
+       "تشخيص المخاطر"
+      ],
+      [
+       "خطوات الحل",
+       "وقائع ← قضايا ← سياسة وقانون ← استشارة ← قرار موثق",
+       "التصرف"
+      ],
+      [
+       "اختبار القرار",
+       "قانوني؟ عادل؟ يقبل النشر؟",
+       "فحص سريع"
+      ]
+     ],
+     "title": "أدوات البند هـ"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Tool",
+      "Content",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Four principles",
+       "Honesty, fairness, objectivity, responsibility",
+       "Guiding intent"
+      ],
+      [
+       "Four standards",
+       "Competence, confidentiality, integrity, credibility",
+       "Judging conduct"
+      ],
+      [
+       "Fraud triangle",
+       "Pressure + opportunity + rationalisation",
+       "Risk diagnosis"
+      ],
+      [
+       "Resolution steps",
+       "Facts, issues, policy and law, consultation, documented decision",
+       "Action"
+      ],
+      [
+       "Decision test",
+       "Legal? Fair? Publishable?",
+       "Quick check"
+      ]
+     ],
+     "title": "Area E tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الأخلاقيات المهنية",
+  "sub": "البند الخامس في FMAA بوزن ١٠٪: القرار الأخلاقي وأنواع الاحتيال، بيان IMA بمبادئه ومعاييره، مثلث الاحتيال، وخطوات حل المعضلة — بحالة عملية محلولة.",
+  "tree": [
+   {
+    "t": "أخلاقيات الأعمال",
+    "kids": [
+     "القرار الأخلاقي",
+     "أنواع الاحتيال"
+    ]
+   },
+   {
+    "t": "بيان IMA",
+    "kids": [
+     "المبادئ الأربعة",
+     "المعايير الأربعة"
+    ]
+   },
+   {
+    "t": "مثلث الاحتيال",
+    "kids": [
+     "ضغط",
+     "فرصة",
+     "تبرير"
+    ]
+   },
+   {
+    "t": "حل المعضلة",
+    "kids": [
+     "الوقائع",
+     "السياسة والقانون",
+     "التصعيد",
+     "التوثيق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المبادئ الأربعة في بيان IMA هي:",
+    "opts": [
+     "الكفاءة والسرية والنزاهة والمصداقية",
+     "الصدق والعدالة والموضوعية والمسؤولية",
+     "الربح والنمو والاستدامة",
+     "القانون واللوائح والسياسات"
+    ],
+    "a": 1,
+    "why": "المبادئ توجّه النية، والمعايير تحكم السلوك.",
+    "whyopt": [
+     "هذه المعايير لا المبادئ.",
+     "صحيح.",
+     "ليست من البيان.",
+     "ليست من البيان."
+    ]
+   },
+   {
+    "q": "أفشيت معلومة سرية لمراجع الحسابات الخارجي بناءً على طلبه الرسمي. التصرف:",
+    "opts": [
+     "مخالفة للسرية",
+     "مقبول لأن المراجع جهة مختصة",
+     "يحتاج موافقة كل الزملاء",
+     "ممنوع دائمًا"
+    ],
+    "a": 1,
+    "why": "السرية لا تحجب عن الجهة المختصة والمراجع.",
+    "whyopt": [
+     "المراجع جهة مختصة.",
+     "صحيح.",
+     "لا يشترط.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "أي ضلع من مثلث الاحتيال تستطيع المنشأة إغلاقه بالضوابط؟",
+    "opts": [
+     "الضغط",
+     "الفرصة",
+     "التبرير",
+     "الثلاثة بالتساوي"
+    ],
+    "a": 1,
+    "why": "الفرصة هي الضلع الذي تصممه المنشأة وتتحكم فيه.",
+    "whyopt": [
+     "الضغط شخصي.",
+     "صحيح.",
+     "التبرير داخلي.",
+     "ليست متساوية."
+    ]
+   },
+   {
+    "q": "مدير يطلب تغيير تقدير مخصص الديون لأهداف الربح. الخطوة الأولى:",
+    "opts": [
+     "التنفيذ",
+     "مراجعة السياسة والقواعد والتأثير",
+     "الاستقالة",
+     "إبلاغ الجهات الخارجية"
+    ],
+    "a": 1,
+    "why": "البداية بالسياسة وتقييم الأثر لا بالتصعيد ولا بالتنفيذ.",
+    "whyopt": [
+     "مخالفة مهنية.",
+     "صحيح.",
+     "خطوة أخيرة.",
+     "تجاوز للقنوات."
+    ]
+   },
+   {
+    "q": "احتيال الإدارة أخطر من احتيال الموظف لأن:",
+    "opts": [
+     "مبلغه أكبر دائمًا",
+     "من يتجاوز الضوابط غالبًا هو من يصممها",
+     "الموظف لا يحتال",
+     "القانون لا يطبقه"
+    ],
+    "a": 1,
+    "why": "القدرة على التجاوز تنسف فاعلية الرقابة.",
+    "whyopt": [
+     "ليس شرطًا.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "أي سلوك يخالف معيار النزاهة؟",
+    "opts": [
+     "رفض هدية من مورد",
+     "قبول عمولة من مورد بلا إفصاح",
+     "الإبلاغ عن خطأ",
+     "تطوير المعرفة"
+    ],
+    "a": 1,
+    "why": "تضارب المصالح غير المفصح عنه يخالف النزاهة.",
+    "whyopt": [
+     "الرفض سلوك سليم.",
+     "صحيح.",
+     "الإبلاغ مصداقية.",
+     "التطوير كفاءة."
+    ]
+   },
+   {
+    "q": "مصروف مستحق طُلب تأجيله شهرًا. الأثر على إجمالي الربح:",
+    "opts": [
+     "يزيد",
+     "ينقص",
+     "لا يتغير لكنه يضلل",
+     "لا أثر على القوائم"
+    ],
+    "a": 2,
+    "why": "التبديل بين شهرين لا يغير الإجمالي لكنه يضلل قارئ القوائم.",
+    "whyopt": [
+     "يخفض الشهر القادم بنفس المبلغ.",
+     "العكس.",
+     "صحيح.",
+     "يظهر في القوائم."
+    ]
+   },
+   {
+    "q": "الخطوة الأخيرة في حل معضلة أخلاقية بعد استنفاد القنوات الداخلية:",
+    "opts": [
+     "تجاهل الموضوع",
+     "التصعيد خارج المنشأة ثم الاستقالة",
+     "تنفيذ التعليمات",
+     "تأجيل القرار"
+    ],
+    "a": 1,
+    "why": "التصعيد الخارجي والاستقالة آخر الخيارات لا أولها.",
+    "whyopt": [
+     "تستر.",
+     "صحيح.",
+     "مشاركة في المخالفة.",
+     "ليست حلًا."
+    ]
+   },
+   {
+    "q": "معيار الكفاءة في البيان يقتضي:",
+    "opts": [
+     "إخفاء الأخطاء",
+     "تطوير المعرفة والأداء بالمستوى المطلوب",
+     "رفض أي تعليمات",
+     "الاحتفاظ بالمعلومات"
+    ],
+    "a": 1,
+    "why": "الكفاءة مسؤولية مستمرة لتطوير القدرة المهنية.",
+    "whyopt": [
+     "إخفاء يخالف المصداقية.",
+     "صحيح.",
+     "الرفض ليس قاعدة.",
+     "الاحتفاظ يخالف السرية والإفصاح."
+    ]
+   },
+   {
+    "q": "الموظف الذي ينفذ تعليمات مضللة من مديره:",
+    "opts": [
+     "لا مسؤولية عليه",
+     "مسؤول مهنيًا عن سلوكه",
+     "مسؤولية المدير وحده",
+     "مسؤولية المنشأة"
+    ],
+    "a": 1,
+    "why": "المعايير تحكم الفرد لا المنشأة.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "المدير مسؤول أيضًا لكن الفرد لا يُعفى.",
+     "المنشأة مسؤولة إضافة لا بدلًا."
+    ]
+   },
+   {
+    "q": "تضارب المصالح يظهر عندما:",
+    "opts": [
+     "يعمل المحاسب ساعات إضافية",
+     "لمصلحة شخصية تأثير على قرار مهني",
+     "يطلب عميل خصمًا",
+     "يُطلب تقرير شهري"
+    ],
+    "a": 1,
+    "why": "تضارب المصالح هو تأثير مصلحة شخصية على الحكم المهني.",
+    "whyopt": [
+     "الساعات ليست تضاربًا.",
+     "صحيح.",
+     "الخصم قرار تجاري.",
+     "التقرير عمل عادي."
+    ]
+   },
+   {
+    "q": "أي مما يلي احتيال في التقارير المالية؟",
+    "opts": [
+     "تأجيل إيراد لم يتحقق",
+     "إخفاء التزام مؤكد",
+     "تسجيل مصروف في فترته",
+     "الإفصاح عن خطأ"
+    ],
+    "a": 1,
+    "why": "إخفاء الالتزامات يضلل المستخدمين وهو احتيال في التقارير.",
+    "whyopt": [
+     "التأجيل سلوك صحيح.",
+     "صحيح.",
+     "التسجيل في الفترة صحيح.",
+     "الإفصاح سلوك صحيح."
+    ]
+   },
+   {
+    "q": "الاختبار الثلاثي للقرار الأخلاقي:",
+    "opts": [
+     "قانوني، عادل، يقبل النشر",
+     "مربح، سريع، سهل",
+     "مقبول من المدير",
+     "لا يظهر في القوائم"
+    ],
+    "a": 0,
+    "why": "القانون والعدالة والقابلية للنشر هي الاختبار العملي السريع.",
+    "whyopt": [
+     "صحيح.",
+     "لا علاقة بالأخلاق.",
+     "ليس معيارًا.",
+     "معيار مضلل."
+    ]
+   },
+   {
+    "q": "الضغط في مثلث الاحتيال قد يكون:",
+    "opts": [
+     "هدف أداء أو دين شخصي",
+     "فرصة رقابية",
+     "تبرير داخلي",
+     "سياسة مكتوبة"
+    ],
+    "a": 0,
+    "why": "الضغط حافز مالي أو شخصي يدفع للفعل.",
+    "whyopt": [
+     "صحيح.",
+     "هذا الضلع الثاني.",
+     "هذا الضلع الثالث.",
+     "ليست ضغطًا."
+    ]
+   },
+   {
+    "q": "السرية المهنية تعني:",
+    "opts": [
+     "عدم إفشاء المعلومة إلا بإذن أو إلزام",
+     "إخفاء المخالفات",
+     "عدم التحدث مع المراجع",
+     "عدم مشاركة أي معلومة داخل المنشأة"
+    ],
+    "a": 0,
+    "why": "الحد هو الإذن أو الإلزام، لا الحجب المطلق.",
+    "whyopt": [
+     "صحيح.",
+     "إخفاء المخالفة يخالف المصداقية.",
+     "المراجع جهة مختصة.",
+     "الداخلية المختصة مستثناة."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح خطوات حل معضلة أخلاقية عملية، وحدد متى تكون الاستقالة مبررة.",
+    "a": [
+     "الخطوات: جمع الوقائع، تحديد القضايا الأخلاقية، مراجعة السياسة والقانون والمعايير، استشارة المشرف أو لجنة الأخلاقيات أو المستشار القانوني، ثم القرار الموثق.",
+     "وإذا رُفض التصحيح داخل المنشأة يُصعَّد إلى المستوى الأعلى، ثم إلى الجهة الرقابية المختصة عند وجود مخالفة قانونية.",
+     "الاستقالة مبررة عندما تُستنفد القنوات ويبقى الطلب المخالف قائمًا ويُطلب منك تنفيذه أو التوقيع عليه؛ وهي حماية للمهنة وللشخص لا وسيلة ضغط أولى."
+    ]
+   },
+   {
+    "q": "لماذا يعمل ضبط الرقابة على الفرصة دون الضغط والتبرير؟",
+    "a": [
+     "الفرصة هي العنصر الذي تصممه المنشأة وتتحكم فيه: فصل المهام، الصلاحيات، المراجعة، المطابقة.",
+     "الضغط شخصي وخارج سيطرة المنشأة، والتبرير داخلي في الشخص؛ ويمكن التأثير عليهما بالثقافة والتدريب والقدوة لكن لا إغلاقهما بضابط.",
+     "ولذلك تُبنى الضوابط على تقليل الفرصة، وتُضاف إليها ثقافة تُشجّع الإبلاغ وتُقلل الضغط عبر أهداف واقعية."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Professional Ethics",
+  "sub": "The fifth FMAA area at 10%: ethical decisions and types of fraud, the IMA Statement with its principles and standards, the fraud triangle, and the resolution steps, with a worked case.",
+  "tree": [
+   {
+    "t": "Business ethics",
+    "kids": [
+     "Ethical decisions",
+     "Types of fraud"
+    ]
+   },
+   {
+    "t": "IMA Statement",
+    "kids": [
+     "Four principles",
+     "Four standards"
+    ]
+   },
+   {
+    "t": "Fraud triangle",
+    "kids": [
+     "Pressure",
+     "Opportunity",
+     "Rationalisation"
+    ]
+   },
+   {
+    "t": "Resolution",
+    "kids": [
+     "Facts",
+     "Policy and law",
+     "Escalation",
+     "Documentation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The four principles in the IMA Statement are:",
+    "opts": [
+     "Competence, confidentiality, integrity, credibility",
+     "Honesty, fairness, objectivity, responsibility",
+     "Profit, growth, sustainability",
+     "Law, regulation, policy"
+    ],
+    "a": 1,
+    "why": "Principles guide intent while standards govern conduct.",
+    "whyopt": [
+     "Those are the standards.",
+     "Correct.",
+     "Not part of the statement.",
+     "Not part of the statement."
+    ]
+   },
+   {
+    "q": "You disclosed confidential information to the external auditor at their formal request. This is:",
+    "opts": [
+     "A confidentiality breach",
+     "Acceptable because the auditor is an appropriate authority",
+     "Requires all colleagues consent",
+     "Always forbidden"
+    ],
+    "a": 1,
+    "why": "Confidentiality does not block the appropriate authority or the auditor.",
+    "whyopt": [
+     "The auditor is an authority.",
+     "Correct.",
+     "No consent needed.",
+     "Not correct."
+    ]
+   },
+   {
+    "q": "Which leg of the fraud triangle can the organisation close through controls?",
+    "opts": [
+     "Pressure",
+     "Opportunity",
+     "Rationalisation",
+     "All three equally"
+    ],
+    "a": 1,
+    "why": "Opportunity is the leg the organisation designs and controls.",
+    "whyopt": [
+     "Pressure is personal.",
+     "Correct.",
+     "Rationalisation is internal.",
+     "Not equally."
+    ]
+   },
+   {
+    "q": "A manager asks you to change the doubtful debt estimate to hit a profit target. The first step is:",
+    "opts": [
+     "Comply",
+     "Review the policy, the rules and the effect",
+     "Resign",
+     "Report to outside regulators"
+    ],
+    "a": 1,
+    "why": "Start with policy and an assessment of effect, not escalation and not compliance.",
+    "whyopt": [
+     "Professional breach.",
+     "Correct.",
+     "A last step.",
+     "Skips the channels."
+    ]
+   },
+   {
+    "q": "Management fraud is more dangerous than employee fraud because:",
+    "opts": [
+     "It is always larger",
+     "Whoever overrides controls often designed them",
+     "Employees never commit fraud",
+     "The law does not apply"
+    ],
+    "a": 1,
+    "why": "The ability to override destroys control effectiveness.",
+    "whyopt": [
+     "Not necessarily.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Which behaviour breaches the integrity standard?",
+    "opts": [
+     "Refusing a supplier gift",
+     "Taking an undisclosed commission from a supplier",
+     "Reporting an error",
+     "Developing your knowledge"
+    ],
+    "a": 1,
+    "why": "An undisclosed conflict of interest breaches integrity.",
+    "whyopt": [
+     "Refusal is sound.",
+     "Correct.",
+     "Reporting is credibility.",
+     "Development is competence."
+    ]
+   },
+   {
+    "q": "An accrued expense is deferred one month at a manager request. The effect on total profit:",
+    "opts": [
+     "Higher",
+     "Lower",
+     "Unchanged but misleading",
+     "No effect on the statements"
+    ],
+    "a": 2,
+    "why": "Swapping months leaves the total unchanged while misleading the reader.",
+    "whyopt": [
+     "It lowers next month by the same amount.",
+     "The reverse.",
+     "Correct.",
+     "It appears in the statements."
+    ]
+   },
+   {
+    "q": "The last step in resolving an ethical dilemma after internal channels are exhausted:",
+    "opts": [
+     "Ignore it",
+     "Escalate externally, then resign",
+     "Follow the instruction",
+     "Postpone the decision"
+    ],
+    "a": 1,
+    "why": "External escalation and resignation are the last options, not the first.",
+    "whyopt": [
+     "Concealment.",
+     "Correct.",
+     "Participation in the breach.",
+     "Not a resolution."
+    ]
+   },
+   {
+    "q": "The competence standard requires:",
+    "opts": [
+     "Hiding errors",
+     "Developing knowledge and performing to the required level",
+     "Refusing all instructions",
+     "Retaining information"
+    ],
+    "a": 1,
+    "why": "Competence is a continuing duty to develop professional ability.",
+    "whyopt": [
+     "Hiding breaches credibility.",
+     "Correct.",
+     "Refusal is not a rule.",
+     "Retention breaches confidentiality and disclosure."
+    ]
+   },
+   {
+    "q": "An employee who carries out a manager misleading instruction:",
+    "opts": [
+     "Bears no responsibility",
+     "Is professionally responsible for his own conduct",
+     "Only the manager is responsible",
+     "Only the organisation is responsible"
+    ],
+    "a": 1,
+    "why": "The standards govern the individual, not the organisation.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "The manager is also responsible but the individual is not excused.",
+     "The organisation is additionally responsible, not instead."
+    ]
+   },
+   {
+    "q": "A conflict of interest appears when:",
+    "opts": [
+     "The accountant works extra hours",
+     "A personal interest can influence a professional decision",
+     "A customer asks for a discount",
+     "A monthly report is requested"
+    ],
+    "a": 1,
+    "why": "A conflict exists when personal interest can affect professional judgement.",
+    "whyopt": [
+     "Hours are not a conflict.",
+     "Correct.",
+     "A discount is a commercial decision.",
+     "A report is normal work."
+    ]
+   },
+   {
+    "q": "Which is fraudulent financial reporting?",
+    "opts": [
+     "Deferring revenue not yet earned",
+     "Hiding a confirmed liability",
+     "Recording an expense in its period",
+     "Disclosing an error"
+    ],
+    "a": 1,
+    "why": "Hiding liabilities misleads users and is fraudulent reporting.",
+    "whyopt": [
+     "Deferral is correct.",
+     "Correct.",
+     "Recording in period is correct.",
+     "Disclosure is correct."
+    ]
+   },
+   {
+    "q": "The three-question test of an ethical decision:",
+    "opts": [
+     "Legal, fair, publishable",
+     "Profitable, fast, easy",
+     "Approved by the manager",
+     "Invisible in the statements"
+    ],
+    "a": 0,
+    "why": "Legality, fairness and publishability form the quick practical test.",
+    "whyopt": [
+     "Correct.",
+     "Unrelated to ethics.",
+     "Not a standard.",
+     "A misleading standard."
+    ]
+   },
+   {
+    "q": "Pressure in the fraud triangle can be:",
+    "opts": [
+     "A performance target or personal debt",
+     "A control opportunity",
+     "Internal rationalisation",
+     "A written policy"
+    ],
+    "a": 0,
+    "why": "Pressure is a financial or personal incentive driving the act.",
+    "whyopt": [
+     "Correct.",
+     "That is the second leg.",
+     "That is the third leg.",
+     "Not pressure."
+    ]
+   },
+   {
+    "q": "Professional confidentiality means:",
+    "opts": [
+     "No disclosure except with authorisation or legal obligation",
+     "Concealing breaches",
+     "Not speaking to the auditor",
+     "Not sharing anything inside the organisation"
+    ],
+    "a": 0,
+    "why": "The limit is authorisation or obligation, not blanket concealment.",
+    "whyopt": [
+     "Correct.",
+     "Concealing breaches breaches credibility.",
+     "The auditor is an authority.",
+     "The appropriate internal authority is excepted."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain the steps of resolving a practical ethical dilemma and when resignation is justified.",
+    "a": [
+     "The steps: gather the facts, identify the ethical issues, review policy, law and standards, consult the supervisor, ethics committee or legal counsel, then make and document the decision.",
+     "If correction is refused internally it is escalated to the next level, and then to the relevant regulator where a legal breach exists.",
+     "Resignation is justified when the channels are exhausted, the improper request still stands and you are asked to carry it out or sign it; it protects the profession and the person, and is not a first lever."
+    ]
+   },
+   {
+    "q": "Why do controls act on opportunity rather than on pressure and rationalisation?",
+    "a": [
+     "Opportunity is the element the organisation designs and controls: segregation of duties, authority limits, review, reconciliation.",
+     "Pressure is personal and outside the organisation control, and rationalisation is internal to the person; culture, training and example can influence them but no control can close them.",
+     "Controls therefore reduce opportunity, supported by a culture that encourages reporting and realistic targets that lower pressure."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1463 @@
+{
+ "slug": "fmaa-a",
+ "crumb_ar": "FMAA · البند أ · ٢٥٪ من الامتحان",
+ "crumb_en": "FMAA · Area A · 25% of the exam",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحاسبة هي لغة تسجيل ما يحدث في المنشأة ثم عرضه. كل معاملة لها أثر مزدوج: شيء يزيد وشيء يقابله، وهذا هو القيد المزدوج الذي يقوم عليه كل شيء بعد ذلك. ومن المعاملة إلى دفتر اليومية إلى الأستاذ إلى ميزان المراجعة إلى القوائم المالية: خمس خطوات لو التزمت بها لا يضيع رقم، ولو اختصرت واحدة صار الرصيد غير مفسَّر."
+    },
+    {
+     "type": "p",
+     "t": "والفرق الجوهري الذي يسأل عنه الامتحان: المحاسبة المالية تخدم طرفًا خارجيًا بقواعد موحدة وتاريخي، والمحاسبة الإدارية تخدم مديرًا داخليًا بلا قواعد موحدة وبنظرة مستقبلية. المالية تسأل «ماذا حدث؟»، والإدارية تسأل «ماذا نفعل؟». والاثنتان تستخدمان نفس الأرقام لكن لغرضين مختلفين."
+    },
+    {
+     "type": "p",
+     "t": "وفي نهاية البند يأتي الجزء الذي يهم المحاسب الشاب في عمله اليومي: إدارة المالية اليومية — النقد والمدينون والمخزون والدائنون. الشركة قد تكون رابحة في قائمة الدخل ومتعثرة في البنك، والفرق بينهما هو رأس المال العامل وإدارته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Accounting is the language that records what happens in a business and then presents it. Every transaction has two sides: something increases and something answers it, which is double entry, and everything after that rests on it. From transaction to journal to ledger to trial balance to financial statements: five steps that keep every number traceable when followed, and leave an unexplained balance when one is skipped."
+    },
+    {
+     "type": "p",
+     "t": "The distinction the exam keeps testing: financial accounting serves an outside party under shared rules and looks backwards, while management accounting serves an internal manager under no fixed rules and looks forward. Financial asks what happened; managerial asks what to do. Both use the same numbers for different purposes."
+    },
+    {
+     "type": "p",
+     "t": "The last part of this area is the one a junior accountant meets daily: managing the company finances, meaning cash, receivables, inventory and payables. A company can be profitable on the income statement and stuck at the bank, and the difference is working capital and how it is managed."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) المصطلحات والمبادئ: الأساس الذي يُبنى عليه كل شيء"
+    },
+    {
+     "type": "p",
+     "t": "الأصل مورد يملكه المشروع ويتوقع منه منفعة مستقبلية، والالتزام ما عليه لغيره، وحقوق الملكية الباقي بعد طرح الالتزام من الأصل، فالمعادلة: الأصول = الالتزامات + حقوق الملكية. والإيراد زيادة في حقوق الملكية من النشاط الأساسي، والمصروف نقص منها، والربح هو الفرق بعد مقابلة الإيراد بالمصروف عن نفس الفترة. والمبادئ التي تحكم الاعتراف: الاستحقاق (الإيراد عند تحققه لا عند تحصيله)، والمقابلة (المصروف في نفس فترة إيراده)، والتكلفة التاريخية، والاستمرارية، والحيطة. وأنواع الأعمال — فردية وشركات أشخاص وشركات أموال — تحدد مسؤولية المالك وطريقة عرض حقوق الملكية."
+    },
+    {
+     "type": "h",
+     "t": "ب) تسجيل المعاملات: الدورة المحاسبية"
+    },
+    {
+     "type": "p",
+     "t": "تحليل المعاملة يبدأ بسؤالين: أي حساب يتأثر؟ وهل يزيد أم ينقص؟ ثم يُترجم إلى قيد يومية متوازن (مدين = دائن)، ويُرحّل إلى دفتر الأستاذ حيث يُجمع كل حساب على حدة، ثم يُستخرج ميزان المراجعة للتحقق من تساوي المدين بالدائن. وميزان المراجعة المتوازن لا يعني صحة القيود: قيد صحيح المبالغ في الحساب الخطأ يظل متوازنًا. ولهذا تأتي التسويات الجردية — مخزون آخر الفترة، إهلاك، مصروفات مستحقة ومقدمة — قبل إعداد القوائم."
+    },
+    {
+     "type": "h",
+     "t": "ج) القوائم المالية وعناصرها"
+    },
+    {
+     "type": "p",
+     "t": "قائمة المركز المالي تعرض الأصول والالتزامات وحقوق الملكية في لحظة معينة، وقائمة الدخل تعرض الإيراد والمصروف والنتيجة عن فترة، وقائمة التغيرات في حقوق الملكية تربط بداية الفترة بنهايتها (ربح، توزيعات، إصدار أسهم)، وقائمة التدفقات النقدية تقسم الحركة إلى تشغيلية واستثمارية وتمويلية وتشرح لماذا تغيّر النقد. والعلاقة بينها هي ما يُسأل عنه: صافي الربح يظهر في حقوق الملكية وفي التدفق التشغيلي غير المباشر، والنقد آخر قائمة التدفقات يساوي النقد في المركز المالي."
+    },
+    {
+     "type": "h",
+     "t": "د) الرقابة الداخلية: أساس الثقة في الأرقام"
+    },
+    {
+     "type": "p",
+     "t": "الرقابة الداخلية ليست إجراءً واحدًا بل بيئة: هيكل تنظيمي يفصل بين من يعتمد ومن ينفذ ومن يسجل، وفلسفة إدارة تحدد سلوكها تجاه المخالفة، وسياسات تحفظ الأصول وتؤكد دقة السجلات. ومخاطر الرقابة تظهر عندما يتولى شخص واحد أكثر من دور متعارض — من يستلم النقد ويسجل الدفاتر ويعد المطابقة — أو عندما تكون الصلاحيات أوسع من الحاجة. والفصل بين المهام والمطابقة الدورية والتوقيع المزدوج هي الضوابط الثلاثة التي تُذكر في كل سؤال تقريبًا."
+    },
+    {
+     "type": "h",
+     "t": "هـ) إدارة المالية اليومية: رأس المال العامل"
+    },
+    {
+     "type": "p",
+     "t": "رأس المال العامل = الأصول المتداولة − الالتزامات المتداولة، وهو المال المحتجز في دورة التشغيل. إدارة النقد تعني معرفة التدفق المتوقع لا الرصيد الحالي فقط، وإدارة المدينين تعني سياسة ائتمان ومتابعة أعمار الديون وتكلفة التأخير، وإدارة المخزون توازن بين تكلفة الاحتفاظ وخطر النفاد، وإدارة الدائنون تعني استخدام فترة السماح بلا إضرار بالسمعة ولا بخصم مغرٍ. والقاعدة الحاكمة: كل جنيه محتجز في المخزون أو المدينين هو جنيه لا يعمل في مكان آخر، وله تكلفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Terminology and principles: the foundation"
+    },
+    {
+     "type": "p",
+     "t": "An asset is a resource the business owns with expected future benefit, a liability is what it owes others, and equity is the remainder after liabilities are deducted from assets, giving assets = liabilities + equity. Revenue increases equity from core activity, an expense reduces it, and profit is the difference after matching revenue with expense for the same period. Recognition is governed by accrual (revenue when earned, not when collected), matching (expense in the period of its revenue), historical cost, going concern and prudence. Business types, sole trader, partnership and corporation, set owner liability and how equity is presented."
+    },
+    {
+     "type": "h",
+     "t": "B) Recording transactions: the accounting cycle"
+    },
+    {
+     "type": "p",
+     "t": "Analysing a transaction starts with two questions: which accounts are affected, and does each rise or fall? The answer becomes a balanced journal entry (debits equal credits), is posted to the ledger where each account accumulates, and a trial balance then tests that debits equal credits. A balanced trial balance does not prove correctness: an entry of the right amount in the wrong account still balances. That is why adjusting entries come first, for closing inventory, depreciation, accrued and prepaid items, before the statements are prepared."
+    },
+    {
+     "type": "h",
+     "t": "C) The financial statements and their elements"
+    },
+    {
+     "type": "p",
+     "t": "The balance sheet shows assets, liabilities and equity at a moment, the income statement shows revenue, expense and the result for a period, the statement of changes in equity links opening to closing equity through profit, dividends and share issues, and the cash flow statement splits movement into operating, investing and financing and explains why cash changed. Their links are what gets examined: profit appears in equity and inside operating cash flow under the indirect method, and closing cash on the cash flow statement equals cash on the balance sheet."
+    },
+    {
+     "type": "h",
+     "t": "D) Internal control: the basis of trust in the numbers"
+    },
+    {
+     "type": "p",
+     "t": "Internal control is not one procedure but an environment: an organisational structure separating approval, custody and recording; a management philosophy that shows how violations are treated; and policies that safeguard assets and assure the records. Control risk appears when one person holds conflicting roles, receiving cash, keeping the books and preparing the reconciliation, or when authority is wider than the job needs. Segregation of duties, periodic reconciliation and dual authorisation are the three controls named in almost every question."
+    },
+    {
+     "type": "h",
+     "t": "E) Managing daily finances: working capital"
+    },
+    {
+     "type": "p",
+     "t": "Working capital is current assets minus current liabilities, the money tied up in the operating cycle. Cash management means knowing the expected flow rather than the current balance, receivables management means a credit policy, ageing review and the cost of delay, inventory management balances holding cost against stockout risk, and payables management uses the credit period without damaging reputation or losing a worthwhile discount. The governing rule: every pound held in inventory or receivables is a pound not working elsewhere, and it carries a cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل اليومي، هذا البند هو دورة الشهر: تُسجل المعاملات أولًا بأول لا في آخر الشهر، وتُرحّل أسبوعيًا، وتُطابق الحسابات البنكية شهريًا، وتُعد التسويات قبل إقفال الفترة. والخطأ الذي يكلّف أكثر من غيره هو تأجيل التسجيل ثم إدخال كل شيء في يوم واحد: تختفي القدرة على اكتشاف الخطأ وقت حدوثه، ويصبح الإقفال عملية إنقاذ لا عملية مراجعة."
+    },
+    {
+     "type": "p",
+     "t": "والجانب الإداري: المدير المالي يستخدم نفس الأرقام لسؤال مختلف. ميزان المراجعة يقول له أرصدة، لكن أعمار المدينين تقول له أي أرصدة لن تُحصّل؛ وقائمة الدخل تقول ربح، لكن دورة التحويل النقدي تقول متى يتحول هذا الربح إلى نقد. والقرارات اليومية — منح عميل مهلة أطول، شراء مخزون بخصم، تأجيل سداد مورد — كلها قرارات رأس مال عامل، وأثرها يظهر في النقد بعد شهرين لا في قائمة الدخل اليوم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In daily work this area is the monthly cycle: transactions recorded as they happen rather than at month end, postings weekly, bank accounts reconciled monthly, and adjustments before the period is closed. The costliest habit is deferring entry and then posting everything in one day: the ability to catch an error when it happens disappears, and closing becomes a rescue rather than a review."
+    },
+    {
+     "type": "p",
+     "t": "The managerial side uses the same numbers for a different question. A trial balance gives balances, but an ageing of receivables says which balances will not be collected; an income statement reports profit, but the cash conversion cycle says when that profit becomes cash. Daily decisions, giving a customer longer terms, buying inventory at a discount, delaying a supplier payment, are all working capital decisions, and their effect shows in cash two months later, not in today income statement."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة «النور» في بداية الشهر: النقد ٥٠٬٠٠٠، المدينون ٣٠٬٠٠٠، المخزون ٤٠٬٠٠٠، الأصول الثابتة ١٨٠٬٠٠٠؛ الدائنون ٤٠٬٠٠٠، قرض قصير الأجل ٢٠٬٠٠٠، حقوق الملكية ٢٤٠٬٠٠٠. تحقق المعادلة: ٣٠٠٬٠٠٠ = ٦٠٬٠٠٠ + ٢٤٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الحركات خلال الشهر",
+     "lines": [
+      [
+       "١) بيع آجل ٦٠٬٠٠٠ وتكلفة المبيعات ٣٦٬٠٠٠",
+       "مدين مدينون / دائن مبيعات ٦٠٬٠٠٠، ومدين تكلفة مبيعات / دائن مخزون ٣٦٬٠٠٠"
+      ],
+      [
+       "٢) تحصيل من المدينين نقدًا",
+       "٤٥٬٠٠٠"
+      ],
+      [
+       "٣) شراء مخزون بالأجل",
+       "٢٥٬٠٠٠"
+      ],
+      [
+       "٤) سداد للموردين",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "٥) مصروفات نقدية (إيجار ورواتب)",
+       "١٨٬٠٠٠"
+      ],
+      [
+       "٦) إهلاك الشهر",
+       "٣٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الأرصدة بعد التسويات",
+     "lines": [
+      [
+       "النقد = ٥٠٬٠٠٠ + ٤٥٬٠٠٠ − ٣٠٬٠٠٠ − ١٨٬٠٠٠",
+       "٤٧٬٠٠٠"
+      ],
+      [
+       "المدينون = ٣٠٬٠٠٠ + ٦٠٬٠٠٠ − ٤٥٬٠٠٠",
+       "٤٥٬٠٠٠"
+      ],
+      [
+       "المخزون = ٤٠٬٠٠٠ + ٢٥٬٠٠٠ − ٣٦٬٠٠٠",
+       "٢٩٬٠٠٠"
+      ],
+      [
+       "الأصول الثابتة = ١٨٠٬٠٠٠ − ٣٬٠٠٠",
+       "١٧٧٬٠٠٠"
+      ],
+      [
+       "إجمالي الأصول",
+       "٢٩٨٬٠٠٠"
+      ],
+      [
+       "الدائنون = ٤٠٬٠٠٠ + ٢٥٬٠٠٠ − ٣٠٬٠٠٠",
+       "٣٥٬٠٠٠"
+      ],
+      [
+       "القرض قصير الأجل",
+       "٢٠٬٠٠٠"
+      ],
+      [
+       "حقوق الملكية = ٢٤٠٬٠٠٠ + ٣٬٠٠٠",
+       "٢٤٣٬٠٠٠"
+      ],
+      [
+       "الإجمالي: ٣٥٬٠٠٠ + ٢٠٬٠٠٠ + ٢٤٣٬٠٠٠",
+       "٢٩٨٬٠٠٠ ✓"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قائمة الدخل وقراءتها",
+     "lines": [
+      [
+       "المبيعات",
+       "٦٠٬٠٠٠"
+      ],
+      [
+       "(−) تكلفة المبيعات",
+       "(٣٦٬٠٠٠)"
+      ],
+      [
+       "هامش الربح الإجمالي",
+       "٢٤٬٠٠٠ (٤٠٪)"
+      ],
+      [
+       "(−) مصروفات نقدية",
+       "(١٨٬٠٠٠)"
+      ],
+      [
+       "(−) إهلاك",
+       "(٣٬٠٠٠)"
+      ],
+      [
+       "صافي الربح",
+       "٣٬٠٠٠ (٥٪ من المبيعات)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مؤشرات رأس المال العامل والنسب",
+     "lines": [
+      [
+       "رأس المال العامل = (٤٧٬٠٠٠ + ٤٥٬٠٠٠ + ٢٩٬٠٠٠) − ٣٥٬٠٠٠",
+       "٨٦٬٠٠٠"
+      ],
+      [
+       "نسبة التداول = ١٢١٬٠٠٠ ÷ ٣٥٬٠٠٠",
+       "٣٫٤٦"
+      ],
+      [
+       "النسبة السريعة = (١٢١٬٠٠٠ − ٢٩٬٠٠٠) ÷ ٣٥٬٠٠٠",
+       "٢٫٦٣"
+      ],
+      [
+       "الرفع = ٥٥٬٠٠٠ ÷ ٢٩٨٬٠٠٠",
+       "١٨٫٥٪"
+      ],
+      [
+       "العائد على حقوق الملكية (للشهر) = ٣٬٠٠٠ ÷ ٢٤٣٬٠٠٠",
+       "١٫٢٣٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لاحظ ثلاث نقاط. الأولى: الميزانية متوازنة بعد كل خطوة لأن كل قيد متوازن، وهذا ليس حظًا بل نتيجة القيد المزدوج. الثانية: الربح ٣٬٠٠٠ بينما النقد نقص من ٥٠٬٠٠٠ إلى ٤٧٬٠٠٠ — أي أن الشركة رابحة ودفعت نقدًا أكثر مما حصّلت، والسبب أن ١٥٬٠٠٠ من المبيعات ما زالت عند العملاء و٢٥٬٠٠٠ ذهبت إلى المخزون. الثالثة: نسبة التداول ٣٫٤٦ تبدو مريحة جدًا، لكن جزءًا كبيرًا منها مخزون؛ ولهذا تُقرأ مع النسبة السريعة لا وحدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Al-Noor at the start of the month: cash 50,000, receivables 30,000, inventory 40,000, fixed assets 180,000; payables 40,000, short-term loan 20,000, equity 240,000. The equation checks: 300,000 = 60,000 + 240,000."
+    },
+    {
+     "type": "calc",
+     "title": "Transactions during the month",
+     "lines": [
+      [
+       "1) Credit sale 60,000, cost of sales 36,000",
+       "Dr receivables / Cr sales 60,000, and Dr cost of sales / Cr inventory 36,000"
+      ],
+      [
+       "2) Cash collected from customers",
+       "45,000"
+      ],
+      [
+       "3) Inventory purchased on credit",
+       "25,000"
+      ],
+      [
+       "4) Paid to suppliers",
+       "30,000"
+      ],
+      [
+       "5) Cash expenses (rent and salaries)",
+       "18,000"
+      ],
+      [
+       "6) Depreciation for the month",
+       "3,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Balances after adjustments",
+     "lines": [
+      [
+       "Cash = 50,000 + 45,000 - 30,000 - 18,000",
+       "47,000"
+      ],
+      [
+       "Receivables = 30,000 + 60,000 - 45,000",
+       "45,000"
+      ],
+      [
+       "Inventory = 40,000 + 25,000 - 36,000",
+       "29,000"
+      ],
+      [
+       "Fixed assets = 180,000 - 3,000",
+       "177,000"
+      ],
+      [
+       "Total assets",
+       "298,000"
+      ],
+      [
+       "Payables = 40,000 + 25,000 - 30,000",
+       "35,000"
+      ],
+      [
+       "Short-term loan",
+       "20,000"
+      ],
+      [
+       "Equity = 240,000 + 3,000",
+       "243,000"
+      ],
+      [
+       "Total: 35,000 + 20,000 + 243,000",
+       "298,000 checked"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Income statement and how to read it",
+     "lines": [
+      [
+       "Sales",
+       "60,000"
+      ],
+      [
+       "(-) Cost of sales",
+       "(36,000)"
+      ],
+      [
+       "Gross profit",
+       "24,000 (40%)"
+      ],
+      [
+       "(-) Cash expenses",
+       "(18,000)"
+      ],
+      [
+       "(-) Depreciation",
+       "(3,000)"
+      ],
+      [
+       "Net profit",
+       "3,000 (5% of sales)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Working capital and ratios",
+     "lines": [
+      [
+       "Working capital = (47,000 + 45,000 + 29,000) - 35,000",
+       "86,000"
+      ],
+      [
+       "Current ratio = 121,000 / 35,000",
+       "3.46"
+      ],
+      [
+       "Quick ratio = (121,000 - 29,000) / 35,000",
+       "2.63"
+      ],
+      [
+       "Leverage = 55,000 / 298,000",
+       "18.5%"
+      ],
+      [
+       "Return on equity (monthly) = 3,000 / 243,000",
+       "1.23%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Three points stand out. First, the balance sheet stays balanced at every step because every entry is balanced; that is double entry, not luck. Second, profit is 3,000 while cash fell from 50,000 to 47,000: the company is profitable and paid out more cash than it collected, because 15,000 of sales sit with customers and 25,000 went into inventory. Third, a current ratio of 3.46 looks comfortable, yet much of it is inventory, which is why it must be read with the quick ratio rather than alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القيد المزدوج: لكل معاملة طرفان متساويان، والميزانية تتوازن لأن القيود متوازنة لا لأن الأرقام صحيحة بالضرورة.",
+      "الاستحقاق يفرق بين الربح والنقد: إيراد محقق لم يُحصّل يرفع الربح ولا يرفع النقد.",
+      "ميزان المراجعة المتوازن لا يكشف: القيد في الحساب الخطأ، أو القيد المكرر، أو إغفال قيد كامل متوازن.",
+      "الإهلاك مصروف غير نقدي: يخفض الربح والأصل ولا يمس النقد، ويظهر في التدفق التشغيلي مضافًا في الطريقة غير المباشرة.",
+      "الفصل بين المهام هو الضابط الأول ضد اختلاس النقد: من يستلم لا يسجل، ومن يسجل لا يعتمد.",
+      "كل جنيه في المخزون أو المدينين له تكلفة تمويل؛ رأس المال العامل ليس مجانًا.",
+      "خطأ شائع: اعتبار الشراء بالأجل مصروفًا — هو أصل وخصم من الدائنين، والمصروف يظهر عند البيع بتكلفة المبيعات.",
+      "خطأ شائع: قراءة نسبة التداول وحدها؛ المخزون البطيء يجعلها مريحة كذبًا.",
+      "خطأ شائع: الخلط بين حقوق الملكية والربح: التوزيعات تخفض حقوق الملكية ولا تخفض الربح."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Double entry: every transaction has two equal sides, and the balance sheet balances because entries balance, not because the numbers are necessarily right.",
+      "Accrual separates profit from cash: revenue earned but not collected raises profit and not cash.",
+      "A balanced trial balance hides an entry in the wrong account, a duplicated entry, or a wholly omitted balanced entry.",
+      "Depreciation is a non-cash expense: it reduces profit and the asset, never cash, and is added back in operating cash flow under the indirect method.",
+      "Segregation of duties is the first control against cash theft: whoever receives does not record, and whoever records does not approve.",
+      "Every pound in inventory or receivables carries a financing cost; working capital is not free.",
+      "Common error: treating a credit purchase as an expense; it is an asset against payables, and the expense appears on sale as cost of sales.",
+      "Common error: reading the current ratio alone; slow inventory makes it look comfortable when it is not.",
+      "Common error: confusing equity with profit; dividends reduce equity and do not reduce profit."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند أ يبني الأساس: معادلة الميزانية وقيد مزدوج ودورة محاسبية تنتهي بأربع قوائم مترابطة، ثم رقابة داخلية تحمي الأرقام، ثم إدارة يومية للنقد والمدينين والمخزون والدائنين. والقاعدة الجامعة: كل رقم في القوائم يجب أن يكون له أثر يمكن تتبعه إلى معاملة، وكل قرار يومي يجب أن يُقرأ بأثره على النقد لا على الربح فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Area A builds the foundation: the balance sheet equation, double entry and an accounting cycle ending in four linked statements, then internal control protecting the numbers, then daily management of cash, receivables, inventory and payables. The unifying rule: every number in the statements must trace back to a transaction, and every daily decision must be read for its cash effect, not only its profit effect."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "معادلة الميزانية",
+       "الأصول = الالتزامات + حقوق الملكية",
+       "أساس كل قيد"
+      ],
+      [
+       "صافي الربح",
+       "الإيراد − المصروف",
+       "نتيجة الفترة"
+      ],
+      [
+       "رأس المال العامل",
+       "الأصول المتداولة − الالتزامات المتداولة",
+       "قدرة التشغيل"
+      ],
+      [
+       "نسبة التداول",
+       "الأصول المتداولة ÷ الالتزامات المتداولة",
+       "السيولة العامة"
+      ],
+      [
+       "النسبة السريعة",
+       "(المتداول − المخزون) ÷ الالتزامات المتداولة",
+       "السيولة الفورية"
+      ],
+      [
+       "دورة التحويل النقدي",
+       "أيام المخزون + أيام المدينين − أيام الدائنين",
+       "النقد المحتجز"
+      ],
+      [
+       "معدل دوران المخزون",
+       "تكلفة المبيعات ÷ متوسط المخزون",
+       "كفاءة المخزون"
+      ],
+      [
+       "الإهلاك بالقسط الثابت",
+       "(التكلفة − القيمة المتبقية) ÷ العمر الإنتاجي",
+       "مصروف غير نقدي"
+      ]
+     ],
+     "title": "معادلات البند أ"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Balance sheet equation",
+       "Assets = Liabilities + Equity",
+       "Basis of every entry"
+      ],
+      [
+       "Net profit",
+       "Revenue - Expense",
+       "Result for the period"
+      ],
+      [
+       "Working capital",
+       "Current assets - Current liabilities",
+       "Operating capability"
+      ],
+      [
+       "Current ratio",
+       "Current assets / Current liabilities",
+       "General liquidity"
+      ],
+      [
+       "Quick ratio",
+       "(Current assets - Inventory) / Current liabilities",
+       "Immediate liquidity"
+      ],
+      [
+       "Cash conversion cycle",
+       "Inventory days + Receivable days - Payable days",
+       "Cash tied up"
+      ],
+      [
+       "Inventory turnover",
+       "Cost of sales / Average inventory",
+       "Inventory efficiency"
+      ],
+      [
+       "Straight-line depreciation",
+       "(Cost - Residual value) / Useful life",
+       "Non-cash expense"
+      ]
+     ],
+     "title": "Area A equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المحاسبة العامة والإدارة المالية",
+  "sub": "البند الأول في FMAA بوزن ٢٥٪: المصطلحات والمبادئ، الدورة المحاسبية، القوائم المالية، الرقابة الداخلية، وإدارة المالية اليومية — مشروحة بالعربي مع مثال كامل بالأرقام.",
+  "tree": [
+   {
+    "t": "المصطلحات والمبادئ",
+    "kids": [
+     "معادلة الميزانية",
+     "الاستحقاق والمقابلة",
+     "أنواع الأعمال",
+     "المحاسبة الإدارية مقابل المالية"
+    ]
+   },
+   {
+    "t": "الدورة المحاسبية",
+    "kids": [
+     "تحليل المعاملة",
+     "قيد اليومية",
+     "دفتر الأستاذ",
+     "ميزان المراجعة",
+     "التسويات"
+    ]
+   },
+   {
+    "t": "القوائم المالية",
+    "kids": [
+     "المركز المالي",
+     "قائمة الدخل",
+     "التغيرات في حقوق الملكية",
+     "التدفقات النقدية"
+    ]
+   },
+   {
+    "t": "الرقابة الداخلية",
+    "kids": [
+     "فصل المهام",
+     "حفظ الأصول",
+     "مخاطر الرقابة"
+    ]
+   },
+   {
+    "t": "إدارة المالية اليومية",
+    "kids": [
+     "رأس المال العامل",
+     "النقد",
+     "المدينون",
+     "المخزون",
+     "الدائنون"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "شركة أصولها ٥٠٠٬٠٠٠ والتزاماتها ١٨٠٬٠٠٠. حقوق الملكية تساوي:",
+    "opts": [
+     "٣٢٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "٦٨٠٬٠٠٠",
+     "لا يمكن حسابها من هذه البيانات"
+    ],
+    "a": 0,
+    "why": "حقوق الملكية = الأصول − الالتزامات = ٥٠٠٬٠٠٠ − ١٨٠٬٠٠٠ = ٣٢٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الباقي بعد سداد الالتزامات.",
+     "هذا هو رقم الالتزامات نفسه.",
+     "جمع لا طرح، ويخالف المعادلة.",
+     "البيانات كافية تمامًا للمعادلة."
+    ]
+   },
+   {
+    "q": "دفعت الشركة إيجار الشهر ١٠٬٠٠٠ نقدًا. الأثر على المعادلة:",
+    "opts": [
+     "نقص النقد ونقص حقوق الملكية",
+     "نقص النقد ونقص الالتزامات",
+     "زيادة المصروف وزيادة النقد",
+     "لا أثر على المعادلة"
+    ],
+    "a": 0,
+    "why": "المصروف يخفض الربح وبالتالي حقوق الملكية، والنقد ينقص بنفس المبلغ، فتبقى المعادلة متوازنة.",
+    "whyopt": [
+     "صحيح: النقد −١٠٬٠٠٠ والملكية −١٠٬٠٠٠.",
+     "الإيجار مصروف لا التزام هنا لأنه مدفوع.",
+     "النقد ينقص لا يزيد عند الدفع.",
+     "كل معاملة تؤثر على طرفين."
+    ]
+   },
+   {
+    "q": "أي مما يلي لا يظهر في ميزان المراجعة؟",
+    "opts": [
+     "أرصدة حسابات الأستاذ",
+     "المبيعات الآجلة",
+     "مصروف الإهلاك غير المسجل بعد",
+     "النقد بالصندوق"
+    ],
+    "a": 2,
+    "why": "ميزان المراجعة يُستخرج من الأستاذ بعد الترحيل؛ فما لم يُسجل بعد (كإهلاك لم يُقيّد) لا يظهر فيه، ولهذا تُجرى التسويات.",
+    "whyopt": [
+     "الأرصدة هي مضمون الميزان.",
+     "المبيعات الآجلة تُقيّد وتُرحّل فتظهر.",
+     "صحيح: غير المسجل لا يظهر حتى يُقيّد.",
+     "النقد حساب في الأستاذ."
+    ]
+   },
+   {
+    "q": "ميزان مراجعة متوازن يعني بالضرورة:",
+    "opts": [
+     "أن كل القيود صحيحة",
+     "أن مجموع المدين يساوي مجموع الدائن",
+     "أن القوائم جاهزة للنشر",
+     "أنه لا يوجد اختلاس"
+    ],
+    "a": 1,
+    "why": "التوازن يثبت تساوي المدين بالدائن فقط؛ قد يكون القيد في حساب خطأ أو مكررًا أو محذوفًا كاملًا ويظل الميزان متوازنًا.",
+    "whyopt": [
+     "التوازن لا يضمن صحة الحساب المختار.",
+     "صحيح: هذا كل ما يثبته الميزان.",
+     "التسويات تلزم قبل القوائم.",
+     "الاختلاس قد يخفيه قيد متوازن."
+    ]
+   },
+   {
+    "q": "باعت الشركة بضاعة آجلة بتكلفة ٦٬٠٠٠ وسعر ١٠٬٠٠٠. صافي أثر العملية على حقوق الملكية:",
+    "opts": [
+     "زيادة ١٠٬٠٠٠",
+     "زيادة ٤٬٠٠٠",
+     "زيادة ٦٬٠٠٠",
+     "لا أثر حتى التحصيل"
+    ],
+    "a": 1,
+    "why": "المبيعات تزيد ١٠٬٠٠٠ وتكلفة المبيعات تزيد ٦٬٠٠٠، فصافي الربح ٤٬٠٠٠ وهو أثر حقوق الملكية.",
+    "whyopt": [
+     "الإيراد وحده لا يُقرأ دون مقابلة التكلفة.",
+     "صحيح: ١٠٬٠٠٠ − ٦٬٠٠٠.",
+     "٦٬٠٠٠ مصروف لا ربح.",
+     "الاستحقاق يعترف بالإيراد عند البيع."
+    ]
+   },
+   {
+    "q": "الإهلاك السنوي ٢٤٬٠٠٠. أثره على قائمة التدفقات النقدية بالطريقة غير المباشرة:",
+    "opts": [
+     "يُطرح من صافي الربح",
+     "يُضاف إلى صافي الربح",
+     "لا يظهر لأنه غير نقدي",
+     "يظهر في التدفق الاستثماري"
+    ],
+    "a": 1,
+    "why": "الإهلاك مصروف خفّض الربح ولم يستهلك نقدًا، فيُضاف مرة أخرى للوصول إلى التدفق التشغيلي.",
+    "whyopt": [
+     "الطرح يخفض التدفق خطأً.",
+     "صحيح: إضافة لأنه غير نقدي.",
+     "يظهر وجوبًا كتسوية.",
+     "شراء الأصل هو الاستثماري لا الإهلاك."
+    ]
+   },
+   {
+    "q": "أي إجراء يمثل ضعفًا في الرقابة الداخلية؟",
+    "opts": [
+     "مطابقة بنكية شهرية يقوم بها محاسب مستقل",
+     "أمين الصندوق يستلم النقد ويسجل دفتر النقدية",
+     "اعتماد الصرف من مديرين اثنين",
+     "جرد مخزون دوري مفاجئ"
+    ],
+    "a": 1,
+    "why": "جمع الاستلام والتسجيل في يد واحدة يفتح باب الاختلاس وتغطيته؛ الفصل بين المهام هو الضابط الأساسي.",
+    "whyopt": [
+     "المطابقة المستقلة ضابط سليم.",
+     "صحيح: استلام + تسجيل = تعارض أدوار.",
+     "الاعتماد المزدوج ضابط سليم.",
+     "الجرد المفاجئ ضابط سليم."
+    ]
+   },
+   {
+    "q": "رأس المال العامل لشركة أصولها المتداولة ١٥٠٬٠٠٠ والتزاماتها المتداولة ٩٠٬٠٠٠:",
+    "opts": [
+     "٦٠٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "١٫٦٧٪"
+    ],
+    "a": 0,
+    "why": "رأس المال العامل = ١٥٠٬٠٠٠ − ٩٠٬٠٠٠ = ٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح: الفرق بين المتداول والالتزامات.",
+     "الجمع خطأ.",
+     "هذا الالتزام المتداول.",
+     "هذه نسبة لا مبلغ."
+    ]
+   },
+   {
+    "q": "نسبة التداول ٣٫٥ والسريعة ٠٫٩. التفسير الأدق:",
+    "opts": [
+     "سيولة ممتازة",
+     "السيولة تعتمد على تسييل المخزون",
+     "الشركة معسرة",
+     "النسبتان متكافئتان"
+    ],
+    "a": 1,
+    "why": "الفارق الكبير بين النسبتين يعني أن معظم الأصول المتداولة مخزون؛ فالقدرة على السداد الفوري محدودة ومرهونة ببيع المخزون.",
+    "whyopt": [
+     "النسبة السريعة لا تدعم ذلك.",
+     "صحيح: المخزون هو الفارق.",
+     "٠٫٩ ليست تعثرًا لكنها تستدعي حذرًا.",
+     "النسبتان تقيسان شيئين مختلفين."
+    ]
+   },
+   {
+    "q": "منح عميلًا مهلة سداد أطول سيؤثر أولًا على:",
+    "opts": [
+     "الربح",
+     "النقد",
+     "رأس المال العامل",
+     "الإهلاك"
+    ],
+    "a": 2,
+    "why": "زيادة أيام التحصيل ترفع المدينين وتخفض النقد، فيكبر رأس المال العامل المحتجز قبل أن يظهر أي أثر في الربح.",
+    "whyopt": [
+     "الربح لا يتأثر بمنح المهلة.",
+     "النقد يتأثر لاحقًا مع التحصيل البطيء.",
+     "صحيح: المدينون يرتفعون فورًا.",
+     "الإهلاك لا علاقة له."
+    ]
+   },
+   {
+    "q": "مصروف مستحق لم يُدفع بعد (رواتب الشهر). القيد الصحيح:",
+    "opts": [
+     "مدين مصروف / دائن نقدية",
+     "مدين مصروف / دائن مصروفات مستحقة",
+     "مدين مصروفات مستحقة / دائن مصروف",
+     "لا قيد حتى الدفع"
+    ],
+    "a": 1,
+    "why": "الاستحقاق يقتضي تسجيل المصروف في شهره مع التزام مقابل، والنقد لم يُمس بعد.",
+    "whyopt": [
+     "لا نقد دُفع.",
+     "صحيح: يزيد المصروف والالتزام.",
+     "عكس القيد الصحيح.",
+     "الإغفال يخالف الاستحقاق."
+    ]
+   },
+   {
+    "q": "قائمة التغيرات في حقوق الملكية تربط بين:",
+    "opts": [
+     "النقد بداية ونهاية",
+     "حقوق الملكية بداية ونهاية مع الربح والتوزيعات",
+     "الأصول والالتزامات",
+     "المبيعات والتكاليف"
+    ],
+    "a": 1,
+    "why": "وظيفتها تفسير الانتقال من رصيد حقوق الملكية الافتتاحي إلى الختامي عبر الربح والتوزيعات وإصدارات الأسهم.",
+    "whyopt": [
+     "هذا عمل قائمة التدفقات.",
+     "صحيح: هذا تعريفها.",
+     "هذه معادلة الميزانية.",
+     "هذه قائمة الدخل."
+    ]
+   },
+   {
+    "q": "الشركة ربحت ٥٠٬٠٠٠ ونقدها نقص ٢٠٬٠٠٠. التفسير الأقرب:",
+    "opts": [
+     "خطأ محاسبي بالضرورة",
+     "زيادة المدينين أو المخزون أو سداد التزامات",
+     "الإهلاك سبب النقص",
+     "المبيعات لم تُسجل"
+    ],
+    "a": 1,
+    "why": "الربح والنقد يتحركان بشكل مختلف: نمو المدينين والمخزون أو سداد التزامات يستهلك النقد رغم الربح.",
+    "whyopt": [
+     "قد يكون تفسيرًا مشروعًا بلا خطأ.",
+     "صحيح: تغير رأس المال العامل أو السداد.",
+     "الإهلاك لا يستهلك نقدًا.",
+     "عدم التسجيل يخالف فرض وجود ربح مسجل."
+    ]
+   },
+   {
+    "q": "أي مما يلي أصل وليس مصروفًا؟",
+    "opts": [
+     "إيجار الشهر",
+     "بضاعة مشتراة ولم تُبع",
+     "رواتب مدفوعة",
+     "فائدة قرض الشهر"
+    ],
+    "a": 1,
+    "why": "البضاعة غير المبيعة مخزون يُعرض أصلًا، وتصبح مصروفًا (تكلفة مبيعات) عند بيعها.",
+    "whyopt": [
+     "الإيجار مصروف فترته.",
+     "صحيح: مخزون.",
+     "الرواتب مصروف.",
+     "الفائدة مصروف تمويل."
+    ]
+   },
+   {
+    "q": "سياسة الائتمان الأكثر تحفظًا تؤدي عادة إلى:",
+    "opts": [
+     "زيادة المبيعات وزيادة المخاطرة",
+     "خفض المبيعات وخفض خسائر التحصيل",
+     "زيادة المخزون",
+     "زيادة الإهلاك"
+    ],
+    "a": 1,
+    "why": "التشدد يقلل المبيعات للعملاء الضعاف ويقلل الديون المعدومة؛ والمقايضة بين الاثنين هي جوهر قرار سياسة الائتمان.",
+    "whyopt": [
+     "هذا أثر التوسع لا التشدد.",
+     "صحيح: المقايضة الأساسية.",
+     "المخزون لا يتأثر مباشرة.",
+     "الإهلاك لا علاقة له."
+    ]
+   },
+   {
+    "q": "المحاسبة الإدارية تختلف عن المالية في أنها:",
+    "opts": [
+     "تتبع معايير موحدة",
+     "تخدم مستخدمًا داخليًا وتنظر للمستقبل",
+     "تُعد سنويًا فقط",
+     "تُراجع من مراجع خارجي"
+    ],
+    "a": 1,
+    "why": "الإدارية داخلية بلا معايير ملزمة وتستخدم تقديرات مستقبلية، والمالية خارجية بمعايير موحدة وتاريخية.",
+    "whyopt": [
+     "المعايير الموحدة سمة المالية.",
+     "صحيح: هذا الفرق الجوهري.",
+     "الإدارية مستمرة لا سنوية.",
+     "المراجعة الخارجية للمالية."
+    ]
+   },
+   {
+    "q": "دفتر الأستاذ العام يُستخدم لـ:",
+    "opts": [
+     "تسجيل المعاملة أول مرة",
+     "تجميع حركة كل حساب على حدة",
+     "إعداد القوائم مباشرة",
+     "تسجيل النقد فقط"
+    ],
+    "a": 1,
+    "why": "اليومية تسجل زمنيًا، والأستاذ يجمع كل حساب ليُستخرج منه ميزان المراجعة.",
+    "whyopt": [
+     "التسجيل الأول في اليومية.",
+     "صحيح: تجميع لكل حساب.",
+     "القوائم تُعد بعد التسويات.",
+     "الأستاذ يشمل كل الحسابات."
+    ]
+   },
+   {
+    "q": "شركة سددت موردًا ٣٠٬٠٠٠ نقدًا. الأثر:",
+    "opts": [
+     "نقص النقد ونقص الدائنين",
+     "نقص النقد ونقص المصروف",
+     "زيادة المصروف",
+     "نقص المخزون"
+    ],
+    "a": 0,
+    "why": "السداد يخفض النقد ويخفض الالتزام تجاه المورد، ولا يمس المصروف لأن الشراء سُجل أصلًا.",
+    "whyopt": [
+     "صحيح: الطرفان ينقصان.",
+     "المصروف سُجل عند الشراء.",
+     "السداد ليس مصروفًا.",
+     "المخزون لم يتغير."
+    ]
+   },
+   {
+    "q": "أي بند لا يظهر في قائمة التدفقات النقدية؟",
+    "opts": [
+     "شراء أصل ثابت",
+     "توزيعات مدفوعة",
+     "إهلاك السنة",
+     "قرض حصلت عليه الشركة"
+    ],
+    "a": 2,
+    "why": "الإهلاك مصروف غير نقدي لا يظهر كتدفق، وإنما كتسوية داخل التدفق التشغيلي بالطريقة غير المباشرة.",
+    "whyopt": [
+     "شراء الأصل تدفق استثماري.",
+     "التوزيعات تدفق تمويلي.",
+     "صحيح: لا تدفق نقدي للإهلاك.",
+     "القرض تدفق تمويلي."
+    ]
+   },
+   {
+    "q": "اشترت الشركة بضاعة بالأجل ١٥٬٠٠٠. القيد الصحيح:",
+    "opts": [
+     "مدين مخزون / دائن دائنون",
+     "مدين مصروف / دائن نقدية",
+     "مدين دائنون / دائن مخزون",
+     "مدين نقدية / دائن مخزون"
+    ],
+    "a": 0,
+    "why": "الشراء بالأجل يزيد أصلًا (مخزون) ويزيد التزامًا (دائنون)، ولا يمس المصروف ولا النقد.",
+    "whyopt": [
+     "صحيح: أصل مقابل التزام.",
+     "لا نقد دُفع ولا مصروف بعد.",
+     "عكس القيد الصحيح.",
+     "لا نقد في العملية."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح الدورة المحاسبية من المعاملة إلى القوائم، وبيّن ما يمكن أن يمر خطأً رغم توازن ميزان المراجعة.",
+    "a": [
+     "تبدأ الدورة بتحليل المعاملة إلى طرفين متساويين ثم قيد يومية، ثم ترحيل إلى الأستاذ، ثم استخراج ميزان المراجعة، ثم تسويات جردية (مخزون، إهلاك، مستحقات ومقدمات)، ثم إعداد القوائم الأربع.",
+     "ميزان المراجعة يثبت تساوي المدين بالدائن فقط، ولا يكشف: القيد في حساب غير صحيح، أو تكرار قيد، أو إغفال قيد كامل متوازن، أو خطأ في تحليل المعاملة نفسها.",
+     "ولذلك تُضاف ضوابط كشف مستقلة: المطابقة البنكية، وجرد المخزون، ومطابقة الأرصدة مع الموردين والعملاء، والمراجعة المستقلة قبل الإقفال."
+    ]
+   },
+   {
+    "q": "قارن بين المحاسبة المالية والإدارية في الغرض والمستخدم والقواعد والأفق الزمني.",
+    "a": [
+     "المالية تخدم مستخدمًا خارجيًا (مستثمر، دائن، جهة رقابية) وتتبع معايير موحدة، وتُعد دوريًا وتنظر إلى الماضي، وتُدقق خارجيًا.",
+     "الإدارية تخدم إدارة داخلية، بلا قواعد ملزمة، ومستمرة بحسب الحاجة، وتستخدم تقديرات ومعلومات غير مالية وتنظر إلى المستقبل.",
+     "الاثنتان تشتركان في البيانات الأساسية، والفرق في الغرض والجمهور ودرجة الحرية لا في الأرقام نفسها."
+    ]
+   },
+   {
+    "q": "شركة رابحة لكن حسابها البنكي على وشك السحب على المكشوف. اشرح الأسباب والعلاج بربطها برأس المال العامل.",
+    "a": [
+     "الربح ليس نقدًا: المبيعات الآجلة ترفع المدينين، وشراء المخزون يستهلك النقد، وسداد الالتزامات وتوزيعات الأرباح تخرج نقدًا.",
+     "العلاج يبدأ بقياس دورة التحويل النقدي (أيام المخزون + أيام المدينين − أيام الدائنين) وتقصيرها: سياسة تحصيل، خصم نقدي، ضبط المخزون، تفاوض على فترات سداد.",
+     "ثم إدارة النقد المتوقعة: موازنة نقدية شهرية، وخط ائتمان احتياطي، ومطابقة بنكية دورية؛ والهدف تقليل النقد المحتجز بلا تعطيل التشغيل."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "General Accounting and Financial Management",
+  "sub": "The first FMAA area at 25%: terminology and principles, the accounting cycle, the financial statements, internal control and managing daily finances, with a full worked example in numbers.",
+  "tree": [
+   {
+    "t": "Terminology and principles",
+    "kids": [
+     "Balance sheet equation",
+     "Accrual and matching",
+     "Business types",
+     "Managerial vs financial"
+    ]
+   },
+   {
+    "t": "Accounting cycle",
+    "kids": [
+     "Analyse the transaction",
+     "Journal entry",
+     "General ledger",
+     "Trial balance",
+     "Adjustments"
+    ]
+   },
+   {
+    "t": "Financial statements",
+    "kids": [
+     "Balance sheet",
+     "Income statement",
+     "Changes in equity",
+     "Cash flows"
+    ]
+   },
+   {
+    "t": "Internal control",
+    "kids": [
+     "Segregation of duties",
+     "Safeguarding assets",
+     "Control risk"
+    ]
+   },
+   {
+    "t": "Daily finance",
+    "kids": [
+     "Working capital",
+     "Cash",
+     "Receivables",
+     "Inventory",
+     "Payables"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A company has assets of 500,000 and liabilities of 180,000. Equity equals:",
+    "opts": [
+     "320,000",
+     "180,000",
+     "680,000",
+     "It cannot be computed from this data"
+    ],
+    "a": 0,
+    "why": "Equity = assets - liabilities = 500,000 - 180,000 = 320,000.",
+    "whyopt": [
+     "Correct: the remainder after liabilities.",
+     "That is the liabilities figure.",
+     "Adding instead of deducting breaks the equation.",
+     "The data are sufficient."
+    ]
+   },
+   {
+    "q": "The company paid this month rent of 10,000 in cash. The effect on the equation:",
+    "opts": [
+     "Cash falls and equity falls",
+     "Cash falls and liabilities fall",
+     "Expense rises and cash rises",
+     "No effect on the equation"
+    ],
+    "a": 0,
+    "why": "The expense reduces profit and therefore equity, while cash falls by the same amount, so the equation stays balanced.",
+    "whyopt": [
+     "Correct: cash -10,000 and equity -10,000.",
+     "Rent paid is an expense, not a liability.",
+     "Cash falls when paid.",
+     "Every transaction touches two sides."
+    ]
+   },
+   {
+    "q": "Which item does not appear in a trial balance?",
+    "opts": [
+     "Ledger account balances",
+     "Credit sales",
+     "Depreciation not yet recorded",
+     "Cash on hand"
+    ],
+    "a": 2,
+    "why": "A trial balance is drawn from the ledger after posting, so anything not yet recorded, such as unrecorded depreciation, cannot appear, which is why adjustments are made.",
+    "whyopt": [
+     "Balances are its content.",
+     "Credit sales are recorded and posted.",
+     "Correct: unrecorded items are absent.",
+     "Cash is a ledger account."
+    ]
+   },
+   {
+    "q": "A balanced trial balance proves:",
+    "opts": [
+     "All entries are correct",
+     "Total debits equal total credits",
+     "The statements are ready to publish",
+     "There is no fraud"
+    ],
+    "a": 1,
+    "why": "Balance proves only that debits equal credits; an entry in the wrong account, a duplicate, or a wholly omitted balanced entry still leaves it balanced.",
+    "whyopt": [
+     "Balance does not validate the account chosen.",
+     "Correct: that is all it proves.",
+     "Adjustments come first.",
+     "Fraud can hide in a balanced entry."
+    ]
+   },
+   {
+    "q": "Goods costing 6,000 were sold on credit for 10,000. The net effect on equity:",
+    "opts": [
+     "Increase of 10,000",
+     "Increase of 4,000",
+     "Increase of 6,000",
+     "No effect until collection"
+    ],
+    "a": 1,
+    "why": "Sales rise 10,000 and cost of sales rises 6,000, so profit and equity rise by 4,000.",
+    "whyopt": [
+     "Revenue alone ignores the matching cost.",
+     "Correct: 10,000 - 6,000.",
+     "6,000 is an expense, not profit.",
+     "Accrual recognises revenue at sale."
+    ]
+   },
+   {
+    "q": "Annual depreciation is 24,000. Its treatment in the indirect-method cash flow statement:",
+    "opts": [
+     "Deducted from profit",
+     "Added back to profit",
+     "Not shown because it is non-cash",
+     "Shown in investing"
+    ],
+    "a": 1,
+    "why": "Depreciation reduced profit without using cash, so it is added back to reach operating cash flow.",
+    "whyopt": [
+     "Deducting understates the flow.",
+     "Correct: added back as non-cash.",
+     "It must appear as an adjustment.",
+     "Buying the asset is the investing flow."
+    ]
+   },
+   {
+    "q": "Which practice is a control weakness?",
+    "opts": [
+     "Monthly bank reconciliation by an independent accountant",
+     "The cashier receives cash and keeps the cash book",
+     "Payments approved by two managers",
+     "Surprise inventory counts"
+    ],
+    "a": 1,
+    "why": "Combining custody and recording in one person opens theft and its concealment; segregation of duties is the basic control.",
+    "whyopt": [
+     "Independent reconciliation is sound.",
+     "Correct: custody plus recording conflicts.",
+     "Dual approval is sound.",
+     "Surprise counts are sound."
+    ]
+   },
+   {
+    "q": "Current assets are 150,000 and current liabilities 90,000. Working capital is:",
+    "opts": [
+     "60,000",
+     "240,000",
+     "90,000",
+     "1.67%"
+    ],
+    "a": 0,
+    "why": "Working capital = 150,000 - 90,000 = 60,000.",
+    "whyopt": [
+     "Correct: the difference.",
+     "Adding is wrong.",
+     "That is the liability figure.",
+     "That is a ratio, not an amount."
+    ]
+   },
+   {
+    "q": "The current ratio is 3.5 and the quick ratio 0.9. The better reading:",
+    "opts": [
+     "Excellent liquidity",
+     "Liquidity depends on selling inventory",
+     "The company is insolvent",
+     "The two ratios are equivalent"
+    ],
+    "a": 1,
+    "why": "A wide gap between the ratios means most current assets are inventory, so immediate payment ability is limited and depends on selling stock.",
+    "whyopt": [
+     "The quick ratio does not support that.",
+     "Correct: inventory is the gap.",
+     "0.9 is not insolvency but needs care.",
+     "They measure different things."
+    ]
+   },
+   {
+    "q": "Giving a customer longer payment terms first affects:",
+    "opts": [
+     "Profit",
+     "Cash",
+     "Working capital",
+     "Depreciation"
+    ],
+    "a": 2,
+    "why": "Longer collection days raise receivables and reduce cash, so tied-up working capital grows before any profit effect appears.",
+    "whyopt": [
+     "Profit is unaffected by the terms.",
+     "Cash feels it later as collection slows.",
+     "Correct: receivables rise at once.",
+     "Depreciation is unrelated."
+    ]
+   },
+   {
+    "q": "Salaries for the month are earned but unpaid. The correct entry:",
+    "opts": [
+     "Dr expense / Cr cash",
+     "Dr expense / Cr accrued expenses",
+     "Dr accrued expenses / Cr expense",
+     "No entry until paid"
+    ],
+    "a": 1,
+    "why": "Accrual records the expense in its month with a matching liability, and cash is untouched.",
+    "whyopt": [
+     "No cash was paid.",
+     "Correct: expense and liability rise.",
+     "This reverses the correct entry.",
+     "Omitting it breaches accrual."
+    ]
+   },
+   {
+    "q": "The statement of changes in equity links:",
+    "opts": [
+     "Opening and closing cash",
+     "Opening and closing equity through profit and dividends",
+     "Assets and liabilities",
+     "Sales and costs"
+    ],
+    "a": 1,
+    "why": "Its job is to explain the move from opening to closing equity through profit, dividends and share issues.",
+    "whyopt": [
+     "That is the cash flow statement.",
+     "Correct: that is its definition.",
+     "That is the balance sheet equation.",
+     "That is the income statement."
+    ]
+   },
+   {
+    "q": "The company earned 50,000 profit while cash fell 20,000. The closest explanation:",
+    "opts": [
+     "An accounting error necessarily",
+     "Rising receivables or inventory, or debt repayment",
+     "Depreciation caused the fall",
+     "Sales were not recorded"
+    ],
+    "a": 1,
+    "why": "Profit and cash move differently: growth in receivables and inventory, or repaying debt, consumes cash despite profit.",
+    "whyopt": [
+     "It may be entirely legitimate.",
+     "Correct: working capital change or repayment.",
+     "Depreciation uses no cash.",
+     "Not recording sales contradicts recorded profit."
+    ]
+   },
+   {
+    "q": "Which of these is an asset rather than an expense?",
+    "opts": [
+     "This month rent",
+     "Goods bought and not yet sold",
+     "Salaries paid",
+     "This month loan interest"
+    ],
+    "a": 1,
+    "why": "Unsold goods are inventory presented as an asset, and become an expense (cost of sales) when sold.",
+    "whyopt": [
+     "Rent is the period expense.",
+     "Correct: inventory.",
+     "Salaries are an expense.",
+     "Interest is a financing expense."
+    ]
+   },
+   {
+    "q": "A stricter credit policy usually leads to:",
+    "opts": [
+     "Higher sales and higher risk",
+     "Lower sales and lower collection losses",
+     "Higher inventory",
+     "Higher depreciation"
+    ],
+    "a": 1,
+    "why": "Tightening cuts sales to weak customers and cuts bad debts; that trade-off is the heart of the credit policy decision.",
+    "whyopt": [
+     "That is the effect of loosening.",
+     "Correct: the core trade-off.",
+     "Inventory is not directly affected.",
+     "Depreciation is unrelated."
+    ]
+   },
+   {
+    "q": "Management accounting differs from financial accounting because it:",
+    "opts": [
+     "Follows uniform standards",
+     "Serves internal users and looks forward",
+     "Is prepared annually only",
+     "Is audited externally"
+    ],
+    "a": 1,
+    "why": "Managerial work is internal, unconstrained by mandatory standards and forward looking, while financial reporting is external, standardised and historical.",
+    "whyopt": [
+     "Uniform standards are a financial trait.",
+     "Correct: the core difference.",
+     "Managerial reporting is continuous.",
+     "External audit belongs to financial reporting."
+    ]
+   },
+   {
+    "q": "The general ledger is used to:",
+    "opts": [
+     "Record a transaction for the first time",
+     "Accumulate the activity of each account",
+     "Prepare statements directly",
+     "Record cash only"
+    ],
+    "a": 1,
+    "why": "The journal records chronologically and the ledger accumulates each account, from which the trial balance is drawn.",
+    "whyopt": [
+     "First recording is the journal.",
+     "Correct: accumulation by account.",
+     "Statements follow adjustments.",
+     "The ledger covers all accounts."
+    ]
+   },
+   {
+    "q": "The company paid a supplier 30,000 cash. The effect:",
+    "opts": [
+     "Cash falls and payables fall",
+     "Cash falls and expense falls",
+     "Expense rises",
+     "Inventory falls"
+    ],
+    "a": 0,
+    "why": "Payment reduces cash and the liability to the supplier, and does not touch expense because the purchase was already recorded.",
+    "whyopt": [
+     "Correct: both sides fall.",
+     "The expense was recorded at purchase.",
+     "Payment is not an expense.",
+     "Inventory is unchanged."
+    ]
+   },
+   {
+    "q": "Which item does not appear in the cash flow statement?",
+    "opts": [
+     "Purchase of a fixed asset",
+     "Dividends paid",
+     "Depreciation for the year",
+     "A loan received"
+    ],
+    "a": 2,
+    "why": "Depreciation is a non-cash expense and appears only as an adjustment inside operating cash flow under the indirect method.",
+    "whyopt": [
+     "Asset purchase is an investing flow.",
+     "Dividends are a financing flow.",
+     "Correct: no cash flow for depreciation.",
+     "A loan is a financing flow."
+    ]
+   },
+   {
+    "q": "The company bought goods on credit for 15,000. The correct entry:",
+    "opts": [
+     "Dr inventory / Cr payables",
+     "Dr expense / Cr cash",
+     "Dr payables / Cr inventory",
+     "Dr cash / Cr inventory"
+    ],
+    "a": 0,
+    "why": "A credit purchase raises an asset (inventory) and a liability (payables), touching neither expense nor cash.",
+    "whyopt": [
+     "Correct: an asset against a liability.",
+     "No cash was paid and no expense arises yet.",
+     "This reverses the entry.",
+     "No cash is involved."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain the accounting cycle from transaction to statements, and what can still be wrong when the trial balance balances.",
+    "a": [
+     "It starts by analysing a transaction into two equal sides, then a journal entry, posting to the ledger, extracting a trial balance, making adjusting entries for inventory, depreciation, accruals and prepayments, then preparing the four statements.",
+     "A balanced trial balance proves only that debits equal credits. It hides an entry in the wrong account, a duplicated entry, a wholly omitted balanced entry, and a mistake in analysing the transaction itself.",
+     "Independent detection controls are therefore added: bank reconciliation, physical inventory counts, confirmation with suppliers and customers, and review before closing."
+    ]
+   },
+   {
+    "q": "Compare financial and management accounting in purpose, user, rules and time horizon.",
+    "a": [
+     "Financial accounting serves external users such as investors, lenders and regulators, follows uniform standards, is prepared periodically, looks backwards and is audited.",
+     "Management accounting serves internal management, has no mandatory rules, is continuous as needed, uses estimates and non-financial information and looks forward.",
+     "Both draw on the same underlying data; the difference lies in purpose, audience and freedom, not in the numbers."
+    ]
+   },
+   {
+    "q": "A profitable company is about to overdraw its bank account. Explain why and the remedy, linking to working capital.",
+    "a": [
+     "Profit is not cash: credit sales raise receivables, inventory purchases consume cash, and debt repayment and dividends pay cash out.",
+     "The remedy starts by measuring the cash conversion cycle (inventory days plus receivable days minus payable days) and shortening it through collection policy, cash discounts, inventory discipline and negotiated payment terms.",
+     "Then comes cash planning: a monthly cash budget, a standby facility and regular reconciliation, aiming to reduce tied-up cash without disrupting operations."
+    ]
+   }
+  ]
+ }
+}

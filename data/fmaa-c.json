@@ -1,0 +1,1055 @@
+{
+ "slug": "fmaa-c",
+ "crumb_ar": "FMAA · البند ج · ٢٠٪ من الامتحان",
+ "crumb_en": "FMAA · Area C · 20% of the exam",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموازنة ليست توقعًا للمستقبل بل التزام بخطة قابلة للقياس. وهي تبدأ من هدف الأداء، وتُبنى بترتيب لا يُخالف: مبيعات، إنتاج، مشتريات وعمالة، تكاليف غير مباشرة، نقدية، ثم قوائم مخططة. أي موازنة تبدأ بالتكاليف قبل المبيعات تكون تقديرًا لما سيُنفق لا خطة لما سيُكسب."
+    },
+    {
+     "type": "p",
+     "t": "والفرق بين الموازنة والتنبؤ مهم: التنبؤ يقول ما يُتوقع أن يحدث، والموازنة تقول ما نعتزم فعله. والموازنة المرنة هي الأداة التي تربط الاثنين: تُحدَّث بحسب الحجم الفعلي عند القياس، فيُعرف كم من الانحراف سببه الحجم وكم سببه الأداء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A budget is not a forecast of the future but a commitment to a measurable plan. It starts from a performance target and is built in an order that cannot be reversed: sales, production, purchases and labour, overhead, cash, then pro forma statements. A budget that starts with costs before sales is an estimate of spending, not a plan for earning."
+    },
+    {
+     "type": "p",
+     "t": "The difference between a forecast and a budget matters: a forecast says what is expected to happen, a budget says what we intend to do. The flexible budget links the two: it is restated at actual volume when measuring, so the variance splits into how much came from volume and how much from performance."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) مفاهيم الموازنة"
+    },
+    {
+     "type": "p",
+     "t": "أهداف الأداء تُصاغ بأرقام ومسؤول وميعاد: هدف مبيعات، هدف هامش، هدف أيام تحصيل. وعملية الموازنة الناجحة لها خصائص: مشاركة مديري التشغيل لأنهم أصحاب الأرقام، وجدول زمني معروف، وأساس تاريخي سليم، ومرونة للتعديل عند تغير الظروف، ومتابعة دورية للفعلي مقابل المخطط. والموازنة التي تُعد في الإدارة المالية وحدها في آخر أسبوع تكون دقيقة حسابيًا وغير واقعية تشغيليًا."
+    },
+    {
+     "type": "h",
+     "t": "ب) منهجيات الموازنة"
+    },
+    {
+     "type": "p",
+     "t": "الموازنة الشاملة تجمع كل الموازنات الفرعية في خطة سنوية واحدة تنتهي بالقوائم المخططة. والموازنة المرنة تُبنى على معدل متغير لكل وحدة وتُعاد صياغتها عند الحجم الفعلي، فهي أداة قياس لا أداة تخطيط فقط. والموازنة المستمرة (المتجددة) تُحدَّث كل شهر أو ربع بإضافة فترة جديدة، فتبقى الأفق الزمني ثابتًا وتقل الحاجة لإعادة بناء سنوية. والموازنة الصفرية تبدأ من صفر وتطلب تبرير كل بند من جديد، فتكشف البنود المتراكمة بلا فائدة وتُستخدم في الأنشطة الاختيارية لا في كل بند سنويًا."
+    },
+    {
+     "type": "h",
+     "t": "ج) خطة التشغيل السنوية والجداول المساندة"
+    },
+    {
+     "type": "p",
+     "t": "الموازنات التشغيلية تبدأ بالمبيعات ثم الإنتاج (المبيعات + مخزون آخر − مخزون أول) ثم المواد والعمالة والتكاليف غير المباشرة. والموازنات المالية تترجم ذلك إلى موازنة نقدية وقوائم مخططة، والقاعدة أن النقد يُسجل عند التحصيل والدفع لا عند البيع والشراء. وموازنة الإنفاق الرأسمالي تُعتمد منفصلة لأن قراراتها طويلة الأثر ولا تتغير بتغير حجم السنة، ولأنها تُموَّل غالبًا من مصادر مختلفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Budgeting concepts"
+    },
+    {
+     "type": "p",
+     "t": "Performance targets are stated as numbers with an owner and a date: a sales target, a margin target, a collection-days target. A successful budget process has identifiable traits: operating managers participate because they own the numbers, a known timetable, a sound historical base, flexibility to revise when conditions change, and periodic actual-versus-plan review. A budget prepared by finance alone in the final week is arithmetically neat and operationally unrealistic."
+    },
+    {
+     "type": "h",
+     "t": "B) Budgeting methodologies"
+    },
+    {
+     "type": "p",
+     "t": "The master budget assembles every sub-budget into one annual plan ending in the pro forma statements. A flexible budget is built on a variable rate per unit and restated at actual volume, making it a measurement tool and not only a planning one. A rolling budget is updated each month or quarter by adding a new period, so the horizon stays fixed and the annual rebuild disappears. Zero-based budgeting starts from zero and requires every item to be justified again, exposing accumulated spending, and it is used for discretionary activities rather than every line every year."
+    },
+    {
+     "type": "h",
+     "t": "C) The annual operating plan and supporting schedules"
+    },
+    {
+     "type": "p",
+     "t": "Operating budgets run from sales to production (sales plus closing inventory minus opening) to materials, labour and overhead. Financial budgets translate that into a cash budget and pro forma statements, and the rule is that cash is recorded on collection and payment, not on sale and purchase. The capital expenditure budget is approved separately because its decisions have long effects, do not move with the year volume, and are usually funded from different sources."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، تُدار الموازنة كدورة لا كملف: إعداد في الشهر الأخير من السنة، توزيع على المراكز، متابعة شهرية للفعلي مقابل المخطط، وتفسير الانحرافات في اجتماع قصير. والانحراف الذي لا يُفسَّر في الشهر لا يُفسَّر بعد سنة، لأن الذاكرة التشغيلية تفقد سببه."
+    },
+    {
+     "type": "p",
+     "t": "والجانب العملي الآخر: الموازنة النقدية أهم من الموازنة الربحية في الشركات الصغيرة. شركة رابحة قد تتعثر لأن التحصيل أبطأ من السداد؛ ولذلك تُبنى الموازنة النقدية على جدول تحصيل (نسبة في شهر البيع والباقي في الشهر التالي) وجدول دفع، لا على المبيعات والمشتريات مباشرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice a budget is run as a cycle, not a file: preparation in the last month of the year, distribution to responsibility centers, monthly actual-versus-plan review, and variance explanations in a short meeting. A variance not explained in its month will not be explained a year later, because the operating memory of its cause is gone."
+    },
+    {
+     "type": "p",
+     "t": "The other practical point: in smaller companies the cash budget matters more than the profit budget. A profitable company can stall because collection is slower than payment, so the cash budget is built on a collection schedule (a share in the month of sale and the rest the next month) and a payment schedule, not directly on sales and purchases."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة «الميزان»: مبيعات الربع الأول ١٠٬٠٠٠ وحدة بسعر ٥٠، والثاني ١٢٬٠٠٠ وحدة. سياسة مخزون آخر الفترة ٢٠٪ من مبيعات الربع التالي، ومخزون أول الربع الأول ٢٬٠٠٠ وحدة. كل وحدة تحتاج ٢ كجم بسعر ٤، ومخزون المواد آخر الفترة ١٠٪ من احتياج الربع التالي."
+    },
+    {
+     "type": "calc",
+     "title": "موازنة الإنتاج والمواد",
+     "lines": [
+      [
+       "الإنتاج = ١٠٬٠٠٠ + (٢٠٪ × ١٢٬٠٠٠) − ٢٬٠٠٠",
+       "١٠٬٤٠٠ وحدة"
+      ],
+      [
+       "احتياج المواد = ١٠٬٤٠٠ × ٢",
+       "٢٠٬٨٠٠ كجم"
+      ],
+      [
+       "تكلفة المواد = ٢٠٬٨٠٠ × ٤",
+       "٨٣٬٢٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الموازنة النقدية للربع الأول",
+     "lines": [
+      [
+       "تحصيل من مبيعات الربع = ٧٠٪ × ٥٠٠٬٠٠٠",
+       "٣٥٠٬٠٠٠"
+      ],
+      [
+       "تحصيل مدينين سابقين = ٣٠٪ × ١٢٠٬٠٠٠",
+       "٣٦٬٠٠٠"
+      ],
+      [
+       "إجمالي المتحصلات",
+       "٣٨٦٬٠٠٠"
+      ],
+      [
+       "مدفوعات المواد والرواتب والمصروفات",
+       "٣٤٠٬٠٠٠"
+      ],
+      [
+       "صافي التدفق النقدي",
+       "٤٦٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الموازنة المرنة مقابل الفعلية",
+     "lines": [
+      [
+       "المبيعات المخططة أصلًا (١٠٬٠٠٠ وحدة)",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الفعلي: ١١٬٠٠٠ وحدة",
+       "٥٥٠٬٠٠٠"
+      ],
+      [
+       "الموازنة المرنة عند ١١٬٠٠٠ وحدة (متغيرة ٣٠ + ثابتة ٢٠٠٬٠٠٠)",
+       "٥٣٠٬٠٠٠"
+      ],
+      [
+       "انحراف الحجم = ٥٠٠٬٠٠٠ − ٥٣٠٬٠٠٠",
+       "(٣٠٬٠٠٠) مؤاتٍ"
+      ],
+      [
+       "انحراف الأداء = ٥٣٠٬٠٠٠ − ٥٦٠٬٠٠٠",
+       "٣٠٬٠٠٠ غير مؤاتٍ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخلاصة التي يطلبها الامتحان: الانحراف الكلي صفر (٥٠٠٬٠٠٠ مقابل ٥٦٠٬٠٠٠ فعلية = ٦٠٬٠٠٠ غير مؤاتٍ إجمالًا؟ لا: الفعلي ٥٦٠٬٠٠٠ والموازنة المرنة ٥٣٠٬٠٠٠ فالأداء غير مؤاتٍ بـ٣٠٬٠٠٠، والحجم أعطى ٣٠٬٠٠٠ مؤاتية، فصافي الفرق عن الموازنة الأصلية ٥٠٠٬٠٠٠ هو ٦٠٬٠٠٠ غير مؤاتٍ). والدرس: لا تحكم على الأداء قبل تثبيت الحجم؛ الشركة أنتجت أكثر وباعت أكثر لكن تكلفتها لكل وحدة ارتفعت."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Al-Mizan: first quarter sales 10,000 units at 50, second quarter 12,000. Closing finished goods policy is 20% of next quarter sales, opening for Q1 is 2,000 units. Each unit needs 2 kg at 4, and closing materials are 10% of the next quarter requirement."
+    },
+    {
+     "type": "calc",
+     "title": "Production and materials budget",
+     "lines": [
+      [
+       "Production = 10,000 + (20% x 12,000) - 2,000",
+       "10,400 units"
+      ],
+      [
+       "Material requirement = 10,400 x 2",
+       "20,800 kg"
+      ],
+      [
+       "Material cost = 20,800 x 4",
+       "83,200"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Cash budget for the first quarter",
+     "lines": [
+      [
+       "Collection from quarter sales = 70% x 500,000",
+       "350,000"
+      ],
+      [
+       "Collection of earlier receivables = 30% x 120,000",
+       "36,000"
+      ],
+      [
+       "Total receipts",
+       "386,000"
+      ],
+      [
+       "Payments for materials, payroll and expenses",
+       "340,000"
+      ],
+      [
+       "Net cash flow",
+       "46,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Flexible budget against actual",
+     "lines": [
+      [
+       "Original planned sales (10,000 units)",
+       "500,000"
+      ],
+      [
+       "Actual: 11,000 units",
+       "550,000"
+      ],
+      [
+       "Flexible budget at 11,000 units (variable 30 + fixed 200,000)",
+       "530,000"
+      ],
+      [
+       "Volume variance = 500,000 - 530,000",
+       "(30,000) favourable"
+      ],
+      [
+       "Performance variance = 530,000 - 560,000",
+       "30,000 unfavourable"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The lesson the exam wants: the actual is 560,000 against a flexible budget of 530,000, so performance is 30,000 unfavourable, while volume contributed 30,000 favourable, leaving 60,000 unfavourable against the original budget of 500,000. Do not judge performance before fixing volume: the company produced and sold more, yet its cost per unit rose."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ترتيب الموازنة ثابت: مبيعات ← إنتاج ← مشتريات وعمالة ← غير مباشرة ← نقدية ← قوائم.",
+      "الإنتاج = المبيعات + مخزون آخر − مخزون أول (وليس المبيعات وحدها).",
+      "النقد يُسجل عند التحصيل والدفع؛ الموازنة النقدية لا تُبنى على المبيعات مباشرة.",
+      "الموازنة المرنة أداة قياس: تفصل انحراف الحجم عن انحراف الأداء.",
+      "الموازنة المستمرة تحافظ على أفق زمني ثابت؛ الصفرية تكشف البنود المتراكمة.",
+      "خطأ شائع: وضع مخزون آخر الفترة في الإنتاج بدل المشتريات (أو العكس).",
+      "خطأ شائع: الحكم على الأداء بمقارنة الفعلي بالموازنة الأصلية مع تغير الحجم.",
+      "خطأ شائع: موازنة رأسمالية داخل الموازنة التشغيلية بلا اعتماد منفصل."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Budget sequence is fixed: sales, production, purchases and labour, overhead, cash, statements.",
+      "Production = sales + closing inventory - opening inventory, not sales alone.",
+      "Cash is recorded on collection and payment; the cash budget is not built on sales directly.",
+      "The flexible budget is a measurement tool: it separates volume variance from performance variance.",
+      "A rolling budget keeps a fixed horizon; zero-based budgeting exposes accumulated spending.",
+      "Common error: adding closing inventory to production instead of purchases, or the reverse.",
+      "Common error: judging performance by comparing actual with the original budget after volume changed.",
+      "Common error: burying the capital budget inside the operating budget with no separate approval."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند ج يعطي الترتيب والأدوات: موازنة تُبنى من المبيعات، منهجيات تُختار بحسب الحاجة (شاملة، مرنة، مستمرة، صفرية)، وخطة تشغيل تنتهي بموازنة نقدية وقوائم مخططة. والقاعدة الجامعة: الموازنة أداة قياس قبل أن تكون أداة تنبؤ، والمرونة في القياس هي التي تجعل الانحراف ذا معنى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Area C supplies the order and the tools: a budget built from sales, methodologies chosen by need (master, flexible, rolling, zero-based), and an operating plan ending in a cash budget and pro forma statements. The governing rule: a budget is a measurement tool before it is a forecasting tool, and flexibility in measurement is what gives a variance meaning."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "موازنة الإنتاج",
+       "المبيعات + مخزون آخر − مخزون أول",
+       "حجم الإنتاج"
+      ],
+      [
+       "موازنة المواد",
+       "(الإنتاج × الكمية للوحدة) + مخزون آخر − مخزون أول",
+       "المشتريات"
+      ],
+      [
+       "الموازنة المرنة",
+       "التكلفة المتغيرة للوحدة × الحجم الفعلي + الثابتة",
+       "القياس"
+      ],
+      [
+       "انحراف الحجم",
+       "الموازنة المرنة − الموازنة الأصلية",
+       "أثر الحجم"
+      ],
+      [
+       "انحراف الأداء",
+       "الفعلي − الموازنة المرنة",
+       "أثر الكفاءة"
+      ],
+      [
+       "التحصيل المتوقع",
+       "(نسبة الشهر × مبيعاته) + (نسبة الشهر التالي × مبيعاته)",
+       "الموازنة النقدية"
+      ]
+     ],
+     "title": "معادلات البند ج"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Production budget",
+       "Sales + closing inventory - opening inventory",
+       "Output volume"
+      ],
+      [
+       "Materials budget",
+       "(Production x unit quantity) + closing - opening",
+       "Purchases"
+      ],
+      [
+       "Flexible budget",
+       "Variable cost per unit x actual volume + fixed",
+       "Measurement"
+      ],
+      [
+       "Volume variance",
+       "Flexible budget - original budget",
+       "Volume effect"
+      ],
+      [
+       "Performance variance",
+       "Actual - flexible budget",
+       "Efficiency effect"
+      ],
+      [
+       "Expected collections",
+       "(Month share x its sales) + (Next month share x its sales)",
+       "Cash budget"
+      ]
+     ],
+     "title": "Area C equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التخطيط والموازنات",
+  "sub": "البند الثالث في FMAA بوزن ٢٠٪: مفاهيم الموازنة، المنهجيات الأربع (الشاملة والمرنة والمستمرة والصفرية)، وخطة التشغيل السنوية والموازنة النقدية — بمثال محلول كامل.",
+  "tree": [
+   {
+    "t": "مفاهيم الموازنة",
+    "kids": [
+     "أهداف الأداء",
+     "خصائص عملية ناجحة"
+    ]
+   },
+   {
+    "t": "المنهجيات",
+    "kids": [
+     "الشاملة",
+     "المرنة",
+     "المستمرة",
+     "الصفرية"
+    ]
+   },
+   {
+    "t": "خطة التشغيل",
+    "kids": [
+     "التشغيلية",
+     "المالية",
+     "الإنفاق الرأسمالي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مبيعات الربع ١٠٬٠٠٠ ومخزون آخر ٢٬٥٠٠ وأول ١٬٥٠٠. الإنتاج المطلوب:",
+    "opts": [
+     "١٠٬٠٠٠",
+     "١١٬٠٠٠",
+     "٩٬٠٠٠",
+     "١٤٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "١٠٬٠٠٠ + ٢٬٥٠٠ − ١٬٥٠٠ = ١١٬٠٠٠.",
+    "whyopt": [
+     "يتجاهل المخزون.",
+     "صحيح.",
+     "طرح خاطئ.",
+     "جمع المخزونين خطأ."
+    ]
+   },
+   {
+    "q": "الموازنة التي تُعاد صياغتها عند الحجم الفعلي للقياس:",
+    "opts": [
+     "الشاملة",
+     "المرنة",
+     "الصفرية",
+     "الرأسمالية"
+    ],
+    "a": 1,
+    "why": "المرنة تفصل أثر الحجم عن أثر الأداء وهي أداة قياس.",
+    "whyopt": [
+     "الشاملة خطة سنوية.",
+     "صحيح.",
+     "الصفرية تبرير من الصفر.",
+     "الرأسمالية للاستثمار."
+    ]
+   },
+   {
+    "q": "الموازنة الصفرية تفيد أكثر في:",
+    "opts": [
+     "المواد المباشرة",
+     "الأنشطة الاختيارية",
+     "الإهلاك",
+     "الضرائب"
+    ],
+    "a": 1,
+    "why": "تكلفتها عالية فتُستخدم حيث يُشك في الحاجة للبند كالأنشطة الاختيارية.",
+    "whyopt": [
+     "المواد متغيرة ومرتبطة بالإنتاج.",
+     "صحيح.",
+     "الإهلاك محسوب بقاعدة.",
+     "الضرائب ليست بندًا اختياريًا."
+    ]
+   },
+   {
+    "q": "الموازنة النقدية تُبنى على:",
+    "opts": [
+     "المبيعات والمشتريات",
+     "التحصيلات والمدفوعات",
+     "الأرباح",
+     "الإهلاك"
+    ],
+    "a": 1,
+    "why": "النقد يتحرك عند التحصيل والدفع لا عند البيع والشراء.",
+    "whyopt": [
+     "تفترض تحصيلًا فوريًا.",
+     "صحيح.",
+     "الربح ليس نقدًا.",
+     "الإهلاك غير نقدي."
+    ]
+   },
+   {
+    "q": "الفعلي ٥٦٠٬٠٠٠ والموازنة المرنة ٥٣٠٬٠٠٠. انحراف الأداء:",
+    "opts": [
+     "٣٠٬٠٠٠ مؤاتٍ",
+     "٣٠٬٠٠٠ غير مؤاتٍ",
+     "٦٠٬٠٠٠ غير مؤاتٍ",
+     "صفر"
+    ],
+    "a": 1,
+    "why": "الفعلي أعلى من المرنة بـ٣٠٬٠٠٠ أي أداء أسوأ من المتوقع عند نفس الحجم.",
+    "whyopt": [
+     "الفعلي أعلى تكلفة.",
+     "صحيح.",
+     "٦٠٬٠٠٠ هو الفرق عن الموازنة الأصلية.",
+     "ليس صفرًا."
+    ]
+   },
+   {
+    "q": "الموازنة المستمرة تحل مشكلة:",
+    "opts": [
+     "ضعف المشاركة",
+     "ثبات الأفق الزمني مع تحديث دوري",
+     "غياب الأهداف",
+     "زيادة المخزون"
+    ],
+    "a": 1,
+    "why": "تُحدَّث كل فترة بإضافة فترة جديدة فيبقى الأفق ثابتًا.",
+    "whyopt": [
+     "المشاركة مسألة عملية لا أفق.",
+     "صحيح.",
+     "الأهداف تُحدد أولًا.",
+     "لا علاقة بالمخزون."
+    ]
+   },
+   {
+    "q": "أي بند لا يتغير بتغير حجم المبيعات داخل النطاق الملائم؟",
+    "opts": [
+     "المواد المباشرة",
+     "الإيجار الثابت",
+     "عمولة البيع",
+     "تكلفة الشحن"
+    ],
+    "a": 1,
+    "why": "الإيجار ثابت داخل النطاق، والباقي متغير.",
+    "whyopt": [
+     "المواد متغيرة.",
+     "صحيح.",
+     "العمولة متغيرة.",
+     "الشحن متغير."
+    ]
+   },
+   {
+    "q": "بداية الموازنة الصحيحة:",
+    "opts": [
+     "موازنة التكاليف",
+     "موازنة المبيعات",
+     "موازنة النقدية",
+     "موازنة الإنفاق الرأسمالي"
+    ],
+    "a": 1,
+    "why": "المبيعات تحدد الإنتاج والموارد، فأي بداية أخرى تقدير لا خطة.",
+    "whyopt": [
+     "التكاليف تتبع الحجم.",
+     "صحيح.",
+     "النقدية نتيجة لا بداية.",
+     "الرأسمالية منفصلة."
+    ]
+   },
+   {
+    "q": "مخزون المواد آخر الفترة يزيد، مع ثبات الإنتاج. أثر ذلك على المشتريات:",
+    "opts": [
+     "تزيد",
+     "تقل",
+     "لا تتغير",
+     "تزيد الإنتاج"
+    ],
+    "a": 1,
+    "why": "المشتريات = الاحتياج + مخزون آخر − أول، فزيادة مخزون آخر ترفع المشتريات.",
+    "whyopt": [
+     "صحيح.",
+     "عكس العلاقة.",
+     "تتغير.",
+     "الإنتاج ثابت."
+    ]
+   },
+   {
+    "q": "موازنة الإنفاق الرأسمالي تُعتمد منفصلة لأن:",
+    "opts": [
+     "قيمتها صغيرة",
+     "قراراتها طويلة الأثر ولا تتبع حجم السنة",
+     "لا تُدفع نقدًا",
+     "تُعدها الإدارة المالية وحدها"
+    ],
+    "a": 1,
+    "why": "طبيعة القرار والتمويل مختلفتان عن التشغيل.",
+    "whyopt": [
+     "غالبًا كبيرة.",
+     "صحيح.",
+     "تُدفع نقدًا.",
+     "الإدارة وحدها ليست سببًا."
+    ]
+   },
+   {
+    "q": "شركة تبيع ٨٠٪ نقدًا و٢٠٪ بالآجل. مبيعات الشهر ٢٠٠٬٠٠٠. التحصيل النقدي المتوقع هذا الشهر (بلا أرصدة سابقة):",
+    "opts": [
+     "١٦٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "١٨٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٨٠٪ × ٢٠٠٬٠٠٠ = ١٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "يفترض تحصيل الكل.",
+     "هذا الجزء الآجل.",
+     "لا أساس له."
+    ]
+   },
+   {
+    "q": "الموازنة المرنة عند ١١٬٠٠٠ وحدة: متغيرة ٣٠ للوحدة وثابتة ٢٠٠٬٠٠٠. الإجمالي:",
+    "opts": [
+     "٥٣٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٥٦٠٬٠٠٠",
+     "٣٣٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١١٬٠٠٠ × ٣٠ = ٣٣٠٬٠٠٠ + ٢٠٠٬٠٠٠ = ٥٣٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "هذا عند ١٠٬٠٠٠.",
+     "هذا الفعلي في المثال.",
+     "نسي الثابتة."
+    ]
+   },
+   {
+    "q": "أي مما يلي ليس من خصائص عملية موازنة ناجحة؟",
+    "opts": [
+     "مشاركة مديري التشغيل",
+     "جدول زمني معروف",
+     "إعدادها في أسبوع واحد بلا مراجعة",
+     "متابعة دورية"
+    ],
+    "a": 2,
+    "why": "الإعداد المتعجل ينتج موازنة دقيقة حسابيًا وغير واقعية تشغيليًا.",
+    "whyopt": [
+     "المشاركة أساسية.",
+     "الجدول ضروري.",
+     "صحيح: ليست من الخصائص.",
+     "المتابعة ضرورية."
+    ]
+   },
+   {
+    "q": "هدف الأداء الجيد يُصاغ بـ:",
+    "opts": [
+     "رقم ومسؤول وميعاد",
+     "نية عامة",
+     "مقارنة بالمنافس فقط",
+     "رأي الإدارة"
+    ],
+    "a": 0,
+    "why": "الهدف بلا رقم ومسؤول وميعاد نية لا هدف.",
+    "whyopt": [
+     "صحيح.",
+     "غير قابل للقياس.",
+     "جزئي.",
+     "غير قابل للقياس."
+    ]
+   },
+   {
+    "q": "زيادة الإنتاج دون زيادة المبيعات في موازنة الإنتاج تؤدي إلى:",
+    "opts": [
+     "زيادة النقد",
+     "زيادة المخزون",
+     "خفض التكاليف",
+     "زيادة المبيعات"
+    ],
+    "a": 1,
+    "why": "الإنتاج الزائد عن المبيعات يتراكم مخزونًا ويكلّف نقدًا.",
+    "whyopt": [
+     "المخزون يستهلك نقدًا.",
+     "صحيح.",
+     "يزيد التكاليف.",
+     "المبيعات لا تتأثر."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح لماذا تُعد الموازنة المرنة أداة قياس لا أداة تخطيط فقط.",
+    "a": [
+     "لأنها تُبنى بمعدل متغير للوحدة وتُعاد صياغتها عند الحجم الفعلي، فتصبح الأساس العادل لمقارنة الفعلي.",
+     "وبها يُفصل انحراف الحجم (بين الموازنة الأصلية والمرنة) عن انحراف الأداء (بين المرنة والفعلي).",
+     "وبهذا لا يُعاقب مدير على زيادة حجم مبيعاته ولا يُكافأ على خفض تكلفة سببه انخفاض الحجم."
+    ]
+   },
+   {
+    "q": "لماذا تُبنى الموازنة النقدية على التحصيلات والمدفوعات لا على المبيعات والمشتريات؟",
+    "a": [
+     "لأن التوقيت مختلف: البيع الآجل لا يعطي نقدًا اليوم، والشراء بالأجل لا يستهلك نقدًا اليوم.",
+     "فالموازنة النقدية تحتاج جدول تحصيل (نسبة في شهر البيع والباقي بعده) وجدول دفع لشروط الموردين.",
+     "وإغفال ذلك يجعل الموازنة تُظهر فائضًا بينما الحساب البنكي مكشوف."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Planning and Budgeting",
+  "sub": "The third FMAA area at 20%: budgeting concepts, the four methodologies (master, flexible, rolling, zero-based), and the annual operating plan with the cash budget, fully worked.",
+  "tree": [
+   {
+    "t": "Budgeting concepts",
+    "kids": [
+     "Performance goals",
+     "Traits of a sound process"
+    ]
+   },
+   {
+    "t": "Methodologies",
+    "kids": [
+     "Master",
+     "Flexible",
+     "Rolling",
+     "Zero-based"
+    ]
+   },
+   {
+    "t": "Operating plan",
+    "kids": [
+     "Operating budgets",
+     "Financial budgets",
+     "Capital budget"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Sales for the quarter are 10,000, closing inventory 2,500 and opening 1,500. Required production:",
+    "opts": [
+     "10,000",
+     "11,000",
+     "9,000",
+     "14,000"
+    ],
+    "a": 1,
+    "why": "10,000 + 2,500 - 1,500 = 11,000.",
+    "whyopt": [
+     "Ignores inventory.",
+     "Correct.",
+     "Wrong direction.",
+     "Adding both is wrong."
+    ]
+   },
+   {
+    "q": "The budget restated at actual volume for measurement is the:",
+    "opts": [
+     "Master budget",
+     "Flexible budget",
+     "Zero-based budget",
+     "Capital budget"
+    ],
+    "a": 1,
+    "why": "The flexible budget separates volume from performance and is a measurement tool.",
+    "whyopt": [
+     "The master budget is the annual plan.",
+     "Correct.",
+     "Zero-based justifies from zero.",
+     "Capital is for investment."
+    ]
+   },
+   {
+    "q": "Zero-based budgeting is most useful for:",
+    "opts": [
+     "Direct materials",
+     "Discretionary activities",
+     "Depreciation",
+     "Taxes"
+    ],
+    "a": 1,
+    "why": "Its cost is high, so it is used where the need for the item is in doubt.",
+    "whyopt": [
+     "Materials vary with output.",
+     "Correct.",
+     "Depreciation follows a rule.",
+     "Taxes are not discretionary."
+    ]
+   },
+   {
+    "q": "The cash budget is built on:",
+    "opts": [
+     "Sales and purchases",
+     "Collections and payments",
+     "Profits",
+     "Depreciation"
+    ],
+    "a": 1,
+    "why": "Cash moves on collection and payment, not on sale and purchase.",
+    "whyopt": [
+     "Assumes instant collection.",
+     "Correct.",
+     "Profit is not cash.",
+     "Depreciation is non-cash."
+    ]
+   },
+   {
+    "q": "Actual is 560,000 and the flexible budget 530,000. The performance variance is:",
+    "opts": [
+     "30,000 favourable",
+     "30,000 unfavourable",
+     "60,000 unfavourable",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "Actual exceeds the flexible budget by 30,000, so performance is worse at the same volume.",
+    "whyopt": [
+     "Actual is higher cost.",
+     "Correct.",
+     "60,000 is against the original budget.",
+     "Not zero."
+    ]
+   },
+   {
+    "q": "A rolling budget solves the problem of:",
+    "opts": [
+     "Weak participation",
+     "A fixed horizon with periodic updating",
+     "Missing targets",
+     "Excess inventory"
+    ],
+    "a": 1,
+    "why": "It is updated each period by adding a new one, keeping the horizon constant.",
+    "whyopt": [
+     "Participation is a process issue.",
+     "Correct.",
+     "Targets come first.",
+     "Unrelated to inventory."
+    ]
+   },
+   {
+    "q": "Which cost does not change with sales volume within the relevant range?",
+    "opts": [
+     "Direct materials",
+     "Fixed rent",
+     "Sales commission",
+     "Freight"
+    ],
+    "a": 1,
+    "why": "Rent is fixed inside the range while the others vary.",
+    "whyopt": [
+     "Materials vary.",
+     "Correct.",
+     "Commission varies.",
+     "Freight varies."
+    ]
+   },
+   {
+    "q": "The correct starting point of a budget is:",
+    "opts": [
+     "Cost budget",
+     "Sales budget",
+     "Cash budget",
+     "Capital budget"
+    ],
+    "a": 1,
+    "why": "Sales drive production and resources, so any other start is an estimate, not a plan.",
+    "whyopt": [
+     "Costs follow volume.",
+     "Correct.",
+     "Cash is a result.",
+     "Capital is separate."
+    ]
+   },
+   {
+    "q": "Closing materials inventory rises while production is unchanged. Purchases will:",
+    "opts": [
+     "Rise",
+     "Fall",
+     "Stay the same",
+     "Raise production"
+    ],
+    "a": 0,
+    "why": "Purchases = requirement + closing - opening, so higher closing raises purchases.",
+    "whyopt": [
+     "Correct.",
+     "The reverse.",
+     "They change.",
+     "Production is unchanged."
+    ]
+   },
+   {
+    "q": "The capital expenditure budget is approved separately because:",
+    "opts": [
+     "It is small",
+     "Its decisions are long-lived and do not follow the year volume",
+     "It is not paid in cash",
+     "Finance prepares it alone"
+    ],
+    "a": 1,
+    "why": "The decision and its funding differ from operations.",
+    "whyopt": [
+     "Usually large.",
+     "Correct.",
+     "It is paid in cash.",
+     "Who prepares it is not the reason."
+    ]
+   },
+   {
+    "q": "A company sells 80% for cash and 20% on credit. Sales are 200,000. Expected cash this month with no opening receivables:",
+    "opts": [
+     "160,000",
+     "200,000",
+     "40,000",
+     "180,000"
+    ],
+    "a": 0,
+    "why": "80% x 200,000 = 160,000.",
+    "whyopt": [
+     "Correct.",
+     "Assumes full collection.",
+     "That is the credit part.",
+     "No basis."
+    ]
+   },
+   {
+    "q": "Flexible budget at 11,000 units: variable 30 a unit and fixed 200,000. Total:",
+    "opts": [
+     "530,000",
+     "500,000",
+     "560,000",
+     "330,000"
+    ],
+    "a": 0,
+    "why": "11,000 x 30 = 330,000 plus 200,000 = 530,000.",
+    "whyopt": [
+     "Correct.",
+     "That is at 10,000.",
+     "That is the actual in the example.",
+     "Fixed cost omitted."
+    ]
+   },
+   {
+    "q": "Which is not a trait of a successful budget process?",
+    "opts": [
+     "Operating managers participate",
+     "A known timetable",
+     "Prepared in one week without review",
+     "Periodic follow-up"
+    ],
+    "a": 2,
+    "why": "A rushed preparation produces an arithmetically neat and operationally unrealistic budget.",
+    "whyopt": [
+     "Participation is essential.",
+     "The timetable matters.",
+     "Correct: not a trait.",
+     "Follow-up is essential."
+    ]
+   },
+   {
+    "q": "A good performance target is stated as:",
+    "opts": [
+     "A number, an owner and a date",
+     "A general intention",
+     "A competitor comparison only",
+     "Management opinion"
+    ],
+    "a": 0,
+    "why": "Without a number, owner and date it is an intention, not a target.",
+    "whyopt": [
+     "Correct.",
+     "Not measurable.",
+     "Partial.",
+     "Not measurable."
+    ]
+   },
+   {
+    "q": "Producing more than is sold in the production budget leads to:",
+    "opts": [
+     "More cash",
+     "More inventory",
+     "Lower costs",
+     "Higher sales"
+    ],
+    "a": 1,
+    "why": "Output beyond sales accumulates inventory and consumes cash.",
+    "whyopt": [
+     "Inventory consumes cash.",
+     "Correct.",
+     "It raises costs.",
+     "Sales are unaffected."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain why the flexible budget is a measurement tool rather than only a planning tool.",
+    "a": [
+     "Because it is built on a variable rate per unit and restated at actual volume, it becomes the fair base for comparing actual results.",
+     "It separates the volume variance (original versus flexible budget) from the performance variance (flexible versus actual).",
+     "No manager is then punished for selling more, or rewarded for a cost cut caused by lower volume."
+    ]
+   },
+   {
+    "q": "Why is the cash budget built on collections and payments rather than sales and purchases?",
+    "a": [
+     "Because timing differs: a credit sale gives no cash today, and a credit purchase uses no cash today.",
+     "The cash budget needs a collection schedule (a share in the month of sale and the rest later) and a payment schedule reflecting supplier terms.",
+     "Ignoring that makes a budget show a surplus while the bank account is overdrawn."
+    ]
+   }
+  ]
+ }
+}
